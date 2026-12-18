@@ -33,7 +33,6 @@ User doesn't run a dev server. After code changes, verify with `npm run check`, 
 
 - **Push directly to master, no feature branches.** TekOS workflow: write code, push, fix forward. (Real incident on 2026-05-14: drifted onto a stale `security-fixes` branch and lost work. Don't repeat.)
 - Commit format: `fix(scope): description` (lowercase, conventional). Use `git log --oneline -10` to see recent style.
-- Co-author tag: `Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>`
 - Never amend or force-push. New commits only.
 
 If the user opens a branch elsewhere (e.g. a security audit PR), ASK whether the next commit belongs there or on master.
