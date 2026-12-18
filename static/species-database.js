@@ -60637,7 +60637,7 @@ const SPECIES_DATABASE = {
     "Standard",
     "Alpha"
   ],
-  "dossierText": "Nocturnal, obsidian-scaled aerial predator that strikes fast and fires precision plasma from above; grows more confident with each unanswered strike.",
+  "dossierText": "Helena's Notes: I only ever see the Umbra at night. That is not a figure of speech — in the wild it is strictly nocturnal, and by the time the sun clears the horizon its obsidian scales have already folded back into whatever darkness it came from. What it does in those hours is hunt from above. The Umbra does not dive and grapple the way a Wyvern does; it hangs at altitude and fires precision bolts of plasma, and each strike that goes unanswered seems to make it bolder. When its Fury fills, it enters a draconic rage. Its Plasma Teleport lets it blink to where a projectile landed, which makes it maddening to chase and almost impossible to escape. Taming is passive and phase-based — no tranquilizers, a Drake Claw to mount — and it prefers Extraordinary Kibble or Cooked Lamb Chop. The saddle unlocks at level 65. I have noticed something else: an Umbra flying near a Lumina grows stronger, and the Lumina does too. The Dragontopia survivors call it Eclipsar Synergy. I call it the most romantic thing I have seen on any ARK.",
   "temperament": "Neutral",
   "diet": "Carnivore",
   "habitat": "Dragontopia",
@@ -60767,7 +60767,7 @@ const SPECIES_DATABASE = {
     "Standard",
     "Alpha"
   ],
-  "dossierText": "Daytime counterpart to Umbra; lays light-based traps to punish pursuers and vanishes in a flash.",
+  "dossierText": "Helena's Notes: Where the Umbra owns the night, the Lumina owns the day. It is the Umbra's counterpart in almost every way — similar frame, similar build, similar temperament — but it fights like a trickster rather than an assassin. The Lumina seeds the air behind it with Celestial Traps, punishing anything foolish enough to follow, and its Light Flash dashes it to the last point of light it threw, gone in an instant. Taming one is a test of nerve rather than patience: bring it down to roughly a fifth of its health, then ride out a series of aerial mini-games — Simon Says, target practice, a diving run — until it accepts you. It favours Superior Kibble or Raw Mutton, and the saddle arrives at level 65. Fly a Lumina beside an Umbra and both draw strength from the pairing. I have started to suspect they were never meant to be tamed apart.",
   "temperament": "Neutral",
   "diet": "Carnivore",
   "habitat": "Dragontopia",
@@ -60895,7 +60895,7 @@ const SPECIES_DATABASE = {
     "Standard",
     "Alpha"
   ],
-  "dossierText": "Heavily armored draconic juggernaut — a walking stockpile that inhales resources, prey, enemies and allies, protecting steeds and supplies in its gut.",
+  "dossierText": "Helena's Notes: The Gargantar is not a dragon so much as a walking storehouse with wings. It is colossal, heavily armored and, I am sorry to report, constantly hungry. It inhales — resources, prey, enemies, and if you are careless, allies — and keeps them in its gut, where the contents actually toughen its hide. A Gargantar full of stone and metal is a Gargantar that shrugs off turret fire. It can spit what it swallowed back out, vomit on command, spray acid, and settle into a Fortress Mode that turns it into a wall. Taming is the strangest courtship I have attempted: let it inhale you, feed it armor from inside, mount up, then gather whatever resources its taming display demands. The saddle unlocks at level 52. Tribes already use them as mobile depots and siege soakers. I use mine to carry my notes, which is either the safest or the most foolish place on this ARK to keep them.",
   "temperament": "Neutral",
   "diet": "Omnivore",
   "habitat": "Dragontopia",
@@ -61026,7 +61026,7 @@ const SPECIES_DATABASE = {
   "variants": [
     "Standard"
   ],
-  "dossierText": "Corrupted four-winged draconic berserker that turns attacks into rage; draws enemy aggro and can heal its rider.",
+  "dossierText": "Helena's Notes: The Xeranox is corrupted — four wings, a body that looks half-burned, and a temperament the survivors politely describe as extremely aggressive. It is a berserker that turns every hit it takes into fuel. In flight it barely tires. In a dive it reflects damage back at whatever it slams into. It spits in two modes, Predator and Prey, its projectiles stack damage with each hit, and it drinks the life of what it wounds. Then, unexpectedly, it heals its rider in bursts. You do not tame a Xeranox with food. You feed it strong tames — a Rex, a Bronto — until its hunger is sated, then mount it with a Drake Claw and ride out the Hunt. It also strips flint, metal, stone, wood, obsidian and crystal from the world with alarming efficiency. The saddle comes at level 58. Riders say it draws every enemy's attention to itself, which is either a blessing or the last mistake you make.",
   "temperament": "Extremely Aggressive",
   "diet": "Carnivore",
   "habitat": "Dragontopia",
@@ -61163,7 +61163,7 @@ const SPECIES_DATABASE = {
     "Standard",
     "Alpha"
   ],
-  "dossierText": "Two-headed draconic reptile — a granite-horned stone head and a serpentine venom head that work together to contain and poison threats.",
+  "dossierText": "Helena's Notes: Two heads, one body, two very different minds. The Khoron's stone head is crowned in granite horns and thinks in walls — it fires a petrifying beam, raises stone barriers and drops domes that trap creatures where they stand. Its serpentine venom head thinks in rot, pouring poison streams and lobbing explosive toxic projectiles into whatever the stone head has pinned. Together they are the most complete area-denial creature I have catalogued. It is extremely territorial, guarding the Elemental Sanctum like a jealous warden, yet its taming is passive and non-violent. It carries more than one rider, one to fight and one to control, and the saddle unlocks at level 68. I watched two survivors work a Khoron as a pair, one caging, one poisoning. Nothing that entered that circle walked out of it.",
   "temperament": "Extremely Territorial",
   "diet": "Carnivore",
   "habitat": "Elemental Sanctum",
@@ -61296,7 +61296,7 @@ const SPECIES_DATABASE = {
     "Standard",
     "Alpha"
   ],
-  "dossierText": "Small, loyal shoulder-mounted dragon that can project itself at would-be predators with explosive force.",
+  "dossierText": "Helena's Notes: Every expedition needs a Zuffin. It is the smallest dragon on Dragontopia, light enough to ride on a shoulder, and loyal to the point of recklessness — when something threatens its survivor, it hurls itself at the threat with explosive force. It shields its owner from damage, lobs quill-bomb grenades, spits armor-shredding acid and glides when it falls. It is also, I must warn you, a shameless egg thief. Taming one is charming: drop meat, let it snatch it, then play along with its games — flying, color memory, throwing, feeding — until the bond reaches its peak. Kibble means nothing to it. No saddle, no rider, just a small, devoted dragon on your shoulder that will not hesitate to blow something up for you.",
   "temperament": "Evasive",
   "diet": "Carnivore",
   "habitat": "Dragontopia",
@@ -61426,7 +61426,7 @@ const SPECIES_DATABASE = {
     "Standard",
     "Alpha"
   ],
-  "dossierText": "Crystalline draconic sentinel that weaponizes the air — its orbs pull crystals from midair and its lightning salvos stun. Among the fastest flyers in the game.",
+  "dossierText": "Helena's Notes: The Vitryon is a crystalline sentinel, and it weaponizes the sky. Its electric orbs drift toward targets and mark them; it pulls crystal shards out of the air and sends as many as eight of them homing in; it fires lightning salvos that stun. At the height of a fight it releases a Static Aura that shocks and slows everything nearby — at the cost of halving its own speed, which tells you how much it trusts that aura. Even at half speed it is among the fastest flyers I have recorded. Taming begins before you ever see one: clear the watchtowers on the electric islands, carry the Vitryon Offering in your first hotbar slot, tranquilize the creature, then survive the three-minute trial that the offering begins. The saddle unlocks at level 52. Aggressive, brilliant, and exhausting. I adore it.",
   "temperament": "Aggressive",
   "diet": "Carnivore",
   "habitat": "Dragontopia",
@@ -61557,7 +61557,7 @@ const SPECIES_DATABASE = {
     "Standard",
     "Alpha"
   ],
-  "dossierText": "Plant-covered dragon that guards its grove with thorns and roots; its aegis mends wounds and boosts harvests.",
+  "dossierText": "Helena's Notes: The Silvanor is a dragon that has let the forest grow over it. Moss, bark and root cover its body, and it guards the Elder Tree and the canopy around it with a patience I have not seen in any other draconic species. It is an herbivore and a healer. Its aegis mends allies and boosts their harvests; its entangling roots drain whatever they catch; it rains alchemical potions from above. Its bite strips wood, berries and seeds as easily as it strips armor. To tame one you must first knock it out, then complete the offering at the island altar — and be warned, the roaming Silvanors must be tamed before the ones in the nests will accept you. The saddle arrives at level 52. If the Umbra is a blade, the Silvanor is the field hospital behind the line.",
   "temperament": "Neutral",
   "diet": "Herbivore",
   "habitat": "Around the Elder Tree and canopy areas (roaming ones must be tamed before nest ones)",
@@ -61692,7 +61692,7 @@ const SPECIES_DATABASE = {
     "Standard",
     "Alpha"
   ],
-  "dossierText": "Frost-elemental reptile that patrols snowfields on hoarfrost-rimed wings, freezing prey with icy rain and spikes, then shattering them with a crushing bite.",
+  "dossierText": "Helena's Notes: The Nanuqo hunts the Scarlet Frost Lands on wings rimed with hoarfrost. Its method is patient and cruel: rain icicles and frost spikes on its prey until the freeze takes hold, then close in with a crushing bite that shatters the frozen target for bonus damage. It can charge a frost spike barrage, call a Frost Rain storm, and loose homing ice shards from the ground. Ordinary mount attacks barely trouble it. Taming begins at a watchtower offering, continues with tranquilizer darts or a Longneck Rifle, and ends in a frost trial. The saddle unlocks at level 52. Survivors pair it with heavy hitters for exactly that reason — freeze first, shatter second. I have learned to keep my gloves on when I write about it.",
   "temperament": "Aggressive",
   "diet": "Carnivore",
   "habitat": "Scarlet Frost Lands (top-left snow region)",
@@ -61823,7 +61823,7 @@ const SPECIES_DATABASE = {
     "Standard",
     "Alpha"
   ],
-  "dossierText": "Fire-elemental dragon that flies out of volcanic calderas, burning enemies with stacking fire and erupting like a volcano.",
+  "dossierText": "Helena's Notes: The Pyraxus is fire given a dragon's shape. It rises from volcanic calderas and burns everything beneath it with fireballs and a heavy breath whose damage stacks the longer a target stays in the flame. Crouched, it can erupt like the volcano it was born in, and that eruption empowers its fire for the strikes that follow. It heals and buffs itself as it fights. The survivors who tame one earn it: unlock five watchtowers with a hundred Volcano Alchemy Crystals each, craft the Pyraxus Offering from 150 Metal Ingots and 250 Obsidian, and present it near a Pyraxus in the volcanic zone. The saddle unlocks at level 52. Of all the elemental dragons, this is the one I would least like to be standing under.",
   "temperament": "Aggressive",
   "diet": "Carnivore",
   "habitat": "Volcanic calderas",
@@ -61953,7 +61953,7 @@ const SPECIES_DATABASE = {
     "Standard",
     "Alpha"
   ],
-  "dossierText": "Appears before great conflicts and gallops across land and cloud, deflecting blows mid-dash.",
+  "dossierText": "Helena's Notes: The legends of the Qilin say it appears before great conflicts. On Dragontopia it simply appears, gallops across land and then across cloud, and deflects blows as it dashes. It is docile and herbivorous — Rockarrots, berries, even Archelon Algae will win it over through passive taming — and it is the finest travel mount on the island. It leaves Wind Booster Rings in its wake, dashes in any direction through the air, carries momentum along the ground and rides updraft currents. Its torpor kicks knock out wild creatures, which makes it a quietly brilliant taming companion. Its saddle, unlocked at level 52, doubles as a mobile smithy. I have stopped thinking of it as a mount and started thinking of it as the reason I got home.",
   "temperament": "Docile",
   "diet": "Herbivore",
   "habitat": "Dragontopia",
@@ -62081,7 +62081,7 @@ const SPECIES_DATABASE = {
   "variants": [
     "Standard"
   ],
-  "dossierText": "Axolotl-like amphibian that starts as a shoulder healer and grows into a Thorny Dragon-sized healing mount for boss fights and raids. Stats shown are the mature form (juvenile: 100 HP, 100 STA, 900 food, 150 weight, 6 melee).",
+  "dossierText": "Helena's Notes: The Tidepup looks like an axolotl that wandered out of a children's book, and it heals like a field medic. A young Tidepup rides on your shoulder and heals, cleanses and even revives you. A grown one reaches the size of a Thorny Dragon, takes a saddle at level 36, and becomes one of the most valuable support mounts a tribe can bring into a boss arena or a raid — it reverses damage, holds allies in regenerative stasis, projects a healing zone across 25 meters and dispels harmful effects, all while storing damage it takes as healing for later. Taming it is a lesson in its nature: lead it near a hurt creature or survivor, let it heal them, then feed it — Regular Kibble or cooked lamb chops. Repeat until it trusts you. It is curious, amphibious, and genuinely kind. I did not expect to find kindness on an ARK.",
   "temperament": "Curious",
   "diet": "Carnivore",
   "habitat": "Any map (DLC ownership)",
@@ -62209,7 +62209,7 @@ const SPECIES_DATABASE = {
   "variants": [
     "Standard"
   ],
-  "dossierText": "Colorful macaw-style shoulder bird that sniffs out treasure, Alphas, crates and enemy ships.",
+  "dossierText": "Helena's Notes: The Parrot arrived with the treasure hunters and has never once let me forget it. It is a colorful macaw, curious and very loud, and it chooses you rather than the other way around: emote to a wild one and it may land on your shoulder, and from that moment you have an hour to earn its loyalty by killing Alphas, digging up message-in-a-bottle caches or finishing missions. Once it stays, it repays the effort. Its Treasure Hunter call reveals high-level creatures, enemy ships, treasure maps, flotsam, crates and Alphas for 45 seconds. Missions also earn Bonding Feathers, which stand in for imprinting and passive-taming needs. It cannot be ridden. It can wear a helmet, which I found far more delightful than I should admit.",
   "temperament": "Curious",
   "diet": "Omnivore",
   "habitat": "Any map (DLC ownership)",
@@ -62333,7 +62333,7 @@ const SPECIES_DATABASE = {
   "variants": [
     "Standard"
   ],
-  "dossierText": "Horned, rabbit-like mammal that digs tunnel networks for fast travel and kicks up dirt to blind threats. Released in ASA patch 87.11, May 20, 2026.",
+  "dossierText": "Helena's Notes: Somewhere between a hare and a stag, the Burrowbuck is a skittish, horned herbivore that lives as much under the ground as on it. It digs. Not shallow scrapes, but whole tunnel networks — up to six Gateway burrows that let it and its rider fast-travel between them, Hidey Holes to vanish into, and Trap burrows that catch the careless. When threatened it kicks up a cloud of dirt that cloaks both creature and rider for ten seconds, and its jump blinds anything nearby. It can double and triple jump and barely notices a fall. Taming is passive — Rockarrot or Superior Kibble — and the saddle comes at level 33. Raiders have taken to using them as egg thieves and escape artists. I use mine to avoid anything with teeth.",
   "temperament": "Skittish",
   "diet": "Herbivore",
   "habitat": "Any map (DLC ownership)",
@@ -62461,7 +62461,7 @@ const SPECIES_DATABASE = {
   "variants": [
     "Standard"
   ],
-  "dossierText": "Huge three-headed canid, each head carrying a different element — a land-based alternative to Wyverns for breath attacks and travel. Released in Sep 30, 2026 (autumn patch).",
+  "dossierText": "Helena's Notes: Three heads, three elements, one appetite. The Cerberax is a huge canid whose heads breathe fire, electricity and corruption, and it switches between them mid-fight, stacking elemental debuffs on whatever it bites. Its Dominion Roar commands the field; its Threefold Dominion grants each rider ten percent damage resistance and faster cooldowns — and yes, each rider, because it carries one survivor per head plus another on its back. Taming it is a trial in three acts after you first knock it out: wrestle the electric head, feed the corrupt head high-tier kibble or prime meat, and hunt beside the fire head. Then knock it out once more. It prefers Extraordinary Kibble, the saddle unlocks at level 74, and it takes no fall damage. It is the land-bound answer to the Wyvern, and the ground shakes when it agrees with you.",
   "temperament": "Aggressive",
   "diet": "Carnivore",
   "habitat": "Any map (DLC ownership)",
@@ -62593,7 +62593,7 @@ const SPECIES_DATABASE = {
   "variants": [
     "Standard"
   ],
-  "dossierText": "Chameleon/dinosaur hybrid — a shadow-veiled master of disguise, rarely seen in the same form twice. Released in ASA patch 97.0, Nov 6, 2026.",
+  "dossierText": "Helena's Notes: I have seen the Enigmasaur many times. I am almost certain I have never seen it as itself. It is a chameleon-like hybrid, shadow-veiled and evasive, and it mimics other creatures — copying them into a roster of up to five species and transforming into any of them for an hour at a time, saddle armor and all. To tame one you must play its game: note which creature it is currently pretending to be, bring a tamed creature of that same species and stand it in front of the Enigmasaur. Higher-level tames impress it more. Repeat until it gives up the act. Its true form bites and lashes with a long tongue, and its saddle unlocks at level 50. Harvester, pack mule, stun-locker — whatever you need, it becomes. I only wish I knew what it needs.",
   "temperament": "Evasive",
   "diet": "Insectivore",
   "habitat": "Any map (DLC ownership)",
@@ -62717,7 +62717,7 @@ const SPECIES_DATABASE = {
   "variants": [
     "Standard"
   ],
-  "dossierText": "Large hog-like mammal with four ivory tusks and a fiery mane that pairs brute force with fire. Released in ASA patch 93.0, Aug 27, 2026.",
+  "dossierText": "Helena's Notes: The Boaratos is a hog the size of a war beast, with four ivory tusks and a mane that is, quite literally, on fire. It roams Therokis with an extremely aggressive temper and a body built to charge. Its tusk gore makes targets bleed; its Hog's Wrath stokes it into a 33-second frenzy that adds damage and sets it alight, unlocking a Fiery Slam; its breath scorches; and its Kaboom — a 500-damage explosion — can damage any structure, which has made it an instant favorite of raiders. Its Flameproof Fur makes it immune to fire and keeps its rider insulated from the heat. Taming is a knockout, but its torpor drains alarmingly fast, so bring far more narcotics than seems reasonable. It prefers Extraordinary Kibble or raw meat. The saddle unlocks at level 66, and a Platform Cart at 22. Its bite harvests charcoal, and on a farm it drops bacon. I did not make that up.",
   "temperament": "Extremely Aggressive",
   "diet": "Omnivore",
   "habitat": "Therokis",
@@ -68054,7 +68054,7 @@ const SPECIES_DATABASE = {
     "Beta",
     "Alpha"
   ],
-  "dossierText": "Colossal stone dragon with glowing purple energy — the final boss of Dragontopia. Fought in the Drathorak Arena (flyers only); its armor plates must all be destroyed, then its energy crystal can only be damaged with a Draconic Tek Sword while Stone Constructs guard it.",
+  "dossierText": "Helena's Notes: Every legend on Dragontopia points to the Drathorak. It is a colossal dragon of ancient stone, cracked through with glowing purple energy that bleeds from its wings when it moves. It waits in an arena only flyers may enter, and it cannot simply be worn down — every armor plate on its body must be broken before the energy crystal at its core is exposed, and that crystal yields only to a Draconic Tek Sword while Stone Constructs rush to guard it. Survivors must be at least level 55, 70 or 95 for the Gamma, Beta or Alpha trial. Victory pays in Element, and sometimes in something stranger: a weakened Drathorak that accepts its conqueror, a one-in-four chance on Gamma, one in two on Beta, three in four on Alpha. I have seen one tamed. I have not yet decided whether I envy that survivor or pity them.",
   "temperament": "Aggressive",
   "diet": "N/A (boss)",
   "habitat": "Dragontopia",
@@ -68169,7 +68169,7 @@ const SPECIES_DATABASE = {
     "Beta",
     "Alpha"
   ],
-  "dossierText": "Abyssalus, the Void Beneath — colossal underwater Kraken (5/7/9 tentacles by tier), reached through the Thassalanthos Terminal; cold, underwater arena (SCUBA needed). One of the two Kraken final bosses — beat both to Ascend.",
+  "dossierText": "Helena's Notes: Below the waves of Astraeos lives Abyssalus, the Void Beneath — a Kraken so vast that its tentacles alone outnumber most armies: five in the Gamma trial, seven in Beta, nine in Alpha. You reach it through the Thassalanthos Terminal and fight it in cold, dark water, so SCUBA gear is not optional. The tribute is a mark of everything a survivor has already conquered: Astral Souls (20, 50 or 100) and the matching-tier trophies of Natrix, Thodes and Hydraskos. Player level 60, 75 or 100 is required. Abyssalus is one of the two Krakens that stand between a survivor and Ascension on Astraeos. Defeat it, and only the sky remains.",
   "temperament": "Aggressive",
   "diet": "N/A (boss)",
   "habitat": "Astraeos",
@@ -68284,7 +68284,7 @@ const SPECIES_DATABASE = {
     "Beta",
     "Alpha"
   ],
-  "dossierText": "Shallocis, the Void Above — the largest creature in ARK, a surface Kraken fought only with ships, reached through the Kraken Terminal. Harder of the two Kraken final bosses.",
+  "dossierText": "Helena's Notes: If Abyssalus is the Void Beneath, Shallocis is the Void Above — and it is larger. It is the largest creature I have ever recorded on any ARK, a surface Kraken that cannot be fought from a saddle at all, only from the deck of a ship. You reach it through the Kraken Terminal, and it asks the same proof of past victories as its sibling — the matching-tier trophies of Natrix, Thodes and Hydraskos — but in Hex Coins rather than souls: 60, 150 or 300. Survivors must be level 60, 75 or 100. Of the two Krakens it is the harder fight. Defeat both, and Astraeos lets you Ascend.",
   "temperament": "Aggressive",
   "diet": "N/A (boss)",
   "habitat": "Astraeos",
@@ -68397,7 +68397,7 @@ const SPECIES_DATABASE = {
   "variants": [
     "Standard"
   ],
-  "dossierText": "Giant living stone statue of an armored human — taller than a Rex or Giga. Slow, 200,000 base health, takes extra fire damage; teleports home and fully heals if lured too far from its terminal (southwestern Helianthos).",
+  "dossierText": "Helena's Notes: In the southwest of Helianthos stands a statue that is not a statue. The Colossus is living stone carved in the shape of an armored human, taller than a Rex, taller than a Giganotosaurus, and it wakes when its terminal is offered two Corrupt Hearts, an Alpha Rex Trophy, five Alpha Raptor Claws, ten Acro Adrenal Glands and ten Astral Souls. It is slow, and it burns badly — fire is the answer — but it carries 200,000 health and it refuses to be lured. Drag it too far from its terminal and it teleports home and heals completely. Fight it where it stands. The reward is thirty Element, and the satisfaction of having toppled a god's statue.",
   "temperament": "Aggressive",
   "diet": "N/A (boss)",
   "habitat": "Astraeos",
@@ -68510,7 +68510,7 @@ const SPECIES_DATABASE = {
   "variants": [
     "Standard"
   ],
-  "dossierText": "Much larger miniboss Boaratos in a Spartan saddle skin — 500,000 base health, torpor immune, Titan-level difficulty; its explosion hits for ~1,500-1,700. Terminal in northwestern Helianthos.",
+  "dossierText": "Helena's Notes: I thought I understood the Boaratos. Then I met the Kroaratos. It is a Boaratos grown to the scale of a titan, armored in a Spartan saddle, waiting at its terminal in northwestern Helianthos for anyone foolish enough to pay its tribute: five Corrupt Hearts, five Fire Talons, a Giganotosaurus Heart, ten Boaratos Tusks, three Flaming Boaratos Tusks and ten Astral Souls. It carries 500,000 health, ignores torpor entirely and fights at the level of a Titan; its explosion lands for fifteen to seventeen hundred damage. Bring your best. The reward is sixty Element and the Spartan saddle skin it wore into battle.",
   "temperament": "Aggressive",
   "diet": "N/A (boss)",
   "habitat": "Astraeos",
@@ -68623,7 +68623,7 @@ const SPECIES_DATABASE = {
   "variants": [
     "S-Variant of Araneo"
   ],
-  "dossierText": "Araneo deus is one of the more aggressive creatures I've seen on the island. Despite being a relatively small spider, Araneo deus is quite deadly. Its bite injects a potent neurotoxin that can paralyze smaller creatures and slow larger ones significantly. When hunting in groups, they can bring down much larger prey through coordinated attacks and web traps. The silk they produce is incredibly strong and has many applications for advanced crafting. S-Variant from Nekatus's S-Dino Variants mod: a glowing variant of the Araneo with radiation immunity that can crossbreed with the standard line. Has a chance to spawn in place of the standard creature.",
+  "dossierText": "Helena's Notes — S-Variant Observation: An ordinary Araneo is unnerving enough. A small spider whose bite carries a neurotoxin strong enough to paralyze small prey and slow large ones, that climbs walls and ceilings and shoots webs to hold its victims in place. Now imagine meeting that in a dark cave and realizing it glows. The S-Araneo carries the soft bioluminescent shimmer of every S-Variant, and if anything it makes the creature more sinister — you see it coming, and it does not matter. It is still tamed the hard way: tranquilizers, then Spoiled Meat. It still produces silk that crafters prize. What the S-Dino mod adds is radiation immunity, which makes it a far more practical companion in contaminated zones, and the ability to crossbreed with the standard line. In the wild it has a chance to appear in place of an ordinary Araneo. Holding E while mounted toggles its particle effects — though for a spider, I would recommend leaving the lights on.",
   "temperament": "Aggressive",
   "diet": "Carnivore",
   "habitat": "Caves, swamps, dark forested areas",
@@ -68784,7 +68784,7 @@ const SPECIES_DATABASE = {
   "variants": [
     "S-Variant of Giganotosaurus"
   ],
-  "dossierText": "Giganotosaurus furiosa is an enormous predator, larger than the Tyrannosaurus or Spinosaurus. Despite its similar appearance to the Rex, Giganotosaurus is in a completely different league. Its rage-filled bite can even instantly kill a Rex. When in a rage, the Giganotosaurus becomes even more dangerous, gaining increased damage and speed, but also becomes uncontrollable and will attack anything in sight, including its own rider. What makes the Giganotosaurus particularly terrifying is its ability to quickly destroy even heavily fortified structures, making it a siege weapon of unparalleled destruction. However, taming one requires extreme caution and preparation. S-Variant from Nekatus's S-Dino Variants mod: a glowing variant of the Giganotosaurus with radiation immunity that can crossbreed with the standard line. Has a chance to spawn in place of the standard creature.",
+  "dossierText": "Helena's Notes — S-Variant Observation: The Giganotosaurus needs no introduction and deserves no affection. It is the largest land predator most survivors will ever face, larger than the Rex or Spinosaurus, and its rage turns it into something that will tear apart its own rider as readily as its enemies. It levels fortifications. It ends Rexes. The S-Variant wears all of that beneath a shimmering S-Dino glow, which on a creature this large is less a light than a warning beacon. Taming is unchanged and unforgiving: tranquilizers, Exceptional Kibble, extreme caution. What the S-Dino mod adds is full radiation immunity and the ability to crossbreed into an established Giga bloodline without losing its stat gains — a meaningful choice for breeders building toward boss-ready lines. It has a chance to spawn in place of a standard Giganotosaurus. Holding E while mounted toggles its particle effects. I recommend you not hold anything while mounted on one at all.",
   "temperament": "Enraged",
   "diet": "Carnivore (prefers large prey)",
   "habitat": "Isolated areas, mountains, dangerous zones",
@@ -68944,7 +68944,7 @@ const SPECIES_DATABASE = {
   "variants": [
     "S-Variant of Helicoprion"
   ],
-  "dossierText": "A truly bizarre cartilaginous fish, the Helicoprion is most notable for its 'tooth whorl,' a spiral-shaped saw of teeth in its lower jaw. This unique adaptation is not just for show; the Helicoprion uses it to harvest resources with incredible efficiency. It can tear through coral, scrape meat from carcasses, and even process items in its inventory like a living industrial grinder. While not the most powerful combatant, its utility as a mobile resource processor is unmatched in the ocean. Survivors who tame this strange shark gain a valuable industrial partner for their aquatic operations. S-Variant from Nekatus's S-Dino Variants mod: a glowing variant of the Helicoprion with radiation immunity that can crossbreed with the standard line. Has a chance to spawn in place of the standard creature.",
+  "dossierText": "Helena's Notes — S-Variant Observation: The Helicoprion is one of the ocean's strangest gifts — a cartilaginous fish whose lower jaw carries a spiral saw of teeth, the 'tooth whorl', that tears through coral, strips carcasses and even grinds items in its own inventory like a living industrial machine. It is a worker, not a warrior. The S-Variant is the same worker with a lantern: its body shimmers with S-Dino bioluminescence. It is tamed as the standard creature is — tranquilizers and Regular Kibble. The S-Dino mod adds full radiation immunity and crossbreeding with the standard line, and it may appear in place of an ordinary Helicoprion. Holding E while mounted toggles its particle effects. A glowing grinder at the bottom of the sea. ARK has become a very strange place.",
   "temperament": "Neutral",
   "diet": "Carnivore",
   "habitat": "Oceans, deep water",
@@ -69096,7 +69096,7 @@ const SPECIES_DATABASE = {
   "variants": [
     "S-Variant of Hesperornis"
   ],
-  "dossierText": "Hesperornis avenatantes is a medium-sized fish-eating bird, common in the rivers and lakes of the island. What makes Hesperornis unique is its dual nature - it is equally at home diving deep underwater to catch fish as it is resting on the water's surface. Unlike most birds on the island, Hesperornis has developed a remarkable ability to lay golden eggs when well-fed with fish. These golden eggs are incredibly nutritious and valuable, making Hesperornis an excellent creature for tribes focusing on high-quality food production. However, its flightless nature makes it vulnerable on land. S-Variant from Nekatus's S-Dino Variants mod: a glowing variant of the Hesperornis with radiation immunity that can crossbreed with the standard line. Has a chance to spawn in place of the standard creature.",
+  "dossierText": "Helena's Notes — S-Variant Observation: The Hesperornis is a humble bird. It dives for fish, floats on the surface, waddles badly on land, and — when fed well on fish — lays the golden eggs that every serious kibble maker covets. Nothing about it suggests grandeur. The S-Variant changes none of that, except that now it glows. I watched one bob across a lake at dusk, shimmering gently like a lantern someone had set adrift, and I confess I laughed out loud. It is tamed the same way, with Raw Prime Fish Meat, and it remains a practical source of golden eggs. The S-Dino mod adds radiation immunity and crossbreeding with the standard line, and it may spawn in place of an ordinary Hesperornis. Holding E while mounted toggles its particle effects. It is the least intimidating S-Variant I have catalogued, and possibly my favorite.",
   "temperament": "Flippant",
   "diet": "Carnivore (fish specialist)",
   "habitat": "Rivers, lakes, coastal waters",
@@ -69259,7 +69259,7 @@ const SPECIES_DATABASE = {
   "variants": [
     "S-Variant of Magmasaur"
   ],
-  "dossierText": "Cherufe z Vesuvius is a living embodiment of volcanic fury, a creature born from the molten heart of the earth. What makes Magmasaur truly exceptional is its mastery over fire and magma, allowing it to smelt metal ore within its own body and unleash devastating incendiary attacks. This massive, fire-breathing reptile is immune to fire and can swim in lava as if it were water. Its most terrifying ability is its capacity to launch superheated magma projectiles that can destroy even the most fortified structures. Taming a Magmasaur requires stealing and raising its eggs from the depths of volcanic caverns, a perilous task that only the most prepared survivors can attempt. Once tamed, the Magmasaur becomes the ultimate mobile forge and siege weapon, capable of turning the tide of any battle with its overwhelming firepower. S-Variant from Nekatus's S-Dino Variants mod: a glowing variant of the Magmasaur with radiation immunity that can crossbreed with the standard line. Has a chance to spawn in place of the standard creature.",
+  "dossierText": "Helena's Notes — S-Variant Observation: The Magmasaur already burns. Born in volcanic depths, immune to fire, swimming through lava as if it were water, it smelts ore inside its own body and hurls superheated magma that breaks fortifications. It is a forge and a siege weapon in the same skin. The S-Variant adds its own shimmer over the glow of the magma, and the effect is spectacular — a creature that looks less like an animal than a slow-moving eruption. It cannot be tamed in the wild any more than its standard cousin can; its eggs must be stolen from the volcanic caverns and the young raised on Ambergris. The S-Dino mod grants full radiation immunity, a real advantage in the Genesis simulations it calls home, and the ability to crossbreed with the standard line. It may appear in place of an ordinary Magmasaur. Holding E while mounted toggles its particle effects — not that anyone nearby will be looking at the particles.",
   "temperament": "Extremely Aggressive",
   "diet": "Carnivore (Ambergris)",
   "habitat": "Volcanic regions, magma caves, lava flows",
@@ -69425,7 +69425,7 @@ const SPECIES_DATABASE = {
   "variants": [
     "S-Variant of Yutyrannus"
   ],
-  "dossierText": "The Yutyrannus is a large, feathered tyrannosaurid that is a master of leadership and psychological warfare. Instead of relying solely on brute force, it uses its powerful roar to command its allies and terrorize its enemies. Its 'Courage' roar bolsters the confidence of nearby allied creatures, increasing their damage and resistance, while its 'Fear' roar sends smaller creatures fleeing in panic. It typically travels with a pack of Carnotaurus that it directs in battle. Taming a Yutyrannus is to tame a general, a creature that can turn the tide of a large-scale battle not just with its own strength, but by amplifying the strength of your entire army. S-Variant from Nekatus's S-Dino Variants mod: a glowing variant of the Yutyrannus with radiation immunity that can crossbreed with the standard line. Has a chance to spawn in place of the standard creature.",
+  "dossierText": "Helena's Notes — S-Variant Observation: The Yutyrannus has always been a general rather than a soldier. Its Courage roar strengthens every ally within earshot; its Fear roar sends smaller creatures fleeing; it marches with a pack of Carnotaurus and turns an ordinary army into a dangerous one. The S-Variant leads from the front in a feathered shimmer of S-Dino light, which seems only fitting for a creature whose entire purpose is to be seen and heard by its own side. It is tamed as the standard Yutyrannus is: tranquilizers and Extraordinary Kibble. The S-Dino mod adds radiation immunity and crossbreeding with the standard line — so a breeder can bring the glow into an established roar line without starting over. It may spawn in place of an ordinary Yutyrannus. Holding E while mounted toggles its particle effects. Every army needs a banner. This one roars.",
   "temperament": "Aggressive (Pack Leader)",
   "diet": "Carnivore",
   "habitat": "Snow biomes, forests",
@@ -69582,7 +69582,7 @@ const SPECIES_DATABASE = {
   "variants": [
     "S-Variant of Gargantar"
   ],
-  "dossierText": "Heavily armored draconic juggernaut — a walking stockpile that inhales resources, prey, enemies and allies, protecting steeds and supplies in its gut. S-Variant from Nekatus's S-Dino Variants mod: a glowing variant of the Gargantar with radiation immunity that can crossbreed with the standard line. Has a chance to spawn in place of the standard creature.",
+  "dossierText": "Helena's Notes — S-Variant Observation: I did not think the Gargantar could become more conspicuous. I was wrong. The S-Gargantar is the same colossal, armored storehouse — inhaling resources, prey and enemies, hardening its hide with whatever fills its stomach, settling into Fortress Mode when the arrows fly — but it does all of it wrapped in the bioluminescent shimmer of an S-Variant. Nothing that size has ever needed to hide, and the S-Gargantar clearly knows it. It is tamed exactly as its standard cousin is: let it inhale you, feed it armor, mount, and gather what it asks for. The S-Dino mod adds full radiation immunity and the ability to crossbreed with the standard Gargantar line, and it may appear in place of an ordinary Gargantar. Holding E while mounted toggles its particle effects. A glowing warehouse with wings. I have run out of ways to be surprised.",
   "temperament": "Neutral",
   "diet": "Omnivore",
   "habitat": "Dragontopia",
