@@ -54,15 +54,15 @@ The key insight from the failed iterations that informed the rebuild: **the pane
 
 Now that OCR works, the polish punch list comes off the shelf. Carried forward from earlier sessions:
 
-- **Dossier:** reorder Active Breeding Projects under Tribe Snapshot, add list/card view toggle on pinned projects
-- **Specimens list:** strip advanced filters down to just Gender; add Alphabetically / Species type / Last updated sorts (Last updated needs `Creature.updatedAt` schema add)
-- **Dex:** drop "Has Badge" checkbox; consolidate "Lost Colony (boss reward only)" and "Fjordur (boss reward only)" into parent maps
+- **Dossier:** reorder Active Breeding Projects under Tribe Snapshot, add list/card view toggle on pinned projects ✅ DONE (verified 2026-12-18)
+- **Specimens list:** strip advanced filters down to just Gender; add Alphabetically / Species type / Last updated sorts (Last updated needs `Creature.updatedAt` schema add) ✅ DONE (verified 2026-12-18)
+- **Dex:** drop "Has Badge" checkbox; consolidate "Lost Colony (boss reward only)" and "Fjordur (boss reward only)" into parent maps ✅ DONE (verified 2026-12-18)
 - **Feed:** recommended sources persistence (regression from BreedingProject migration); update Loaded Crysis description
-- **Network/Messages:** promote Messages to top-level nav under Social
+- **Network/Messages:** promote Messages to top-level nav under Social ✅ DONE (verified 2026-12-18)
 - **Tribe:** name editing in Edit Tribe modal; rework Tribe Specimens into a full shared-vault page
 - **Badges:** Boss Ready cumulative tiers (lower tiers credit higher-tier species); Specialist Endurance role STA → OXY; Map Boss prune + species requirement reshape
 - **Overseer:** Lost King + Lost Queen combo card; max-player/max-tame caps per boss; tribute cycling per difficulty; war-room countdown timer
-- **Notifications:** Accept/Decline buttons (IDs missing from payloads)
+- **Notifications:** Accept/Decline buttons (IDs missing from payloads) ✅ DONE 2026-12-18 — one /api/notifications/[id]/respond endpoint; tribe invites now acceptable
 - **Settings:** BattleMetrics integration for Add Server flow
 - **Global:** Discord webhook integration for tribe / war-room events
 

@@ -71,8 +71,16 @@ When working on these areas, read the relevant detail file:
 
 ## Active work
 
-- **Current plan:** [`.claude/plans/ocr-feature.md`](.claude/plans/ocr-feature.md) — Upload Screenshot OCR via Tesseract iteration. Latest commit `a942fea` pending user test (hardcoded 9 bands + nearest-neighbor upscale).
-- **Carried forward (separate batch when OCR ships):** Polish punch list — Dossier reorder, Specimens toolbar slim, Badges rewrite (Boss Ready cumulative tiers + Endurance STA→OXY + map boss prune + species requirement), Overseer rework (Lost King/Queen combo + max caps + tribute cycling + countdown), BattleMetrics Add Server flow, Tribe Specimens shared vault, Discord webhook integration, Messages-on-top-level nav.
+- **OCR:** close-up 2-column reader is live with a level checksum (`src/lib/ocr/levelCheck.ts`) — see [`.claude/plans/fixed-font-reader.md`](.claude/plans/fixed-font-reader.md) and [`.claude/memory/ocr-ground-truth.md`](.claude/memory/ocr-ground-truth.md). Template matcher on hold.
+- **Polish batch 1 — DONE (2026-12-18):** Notifications Accept/Decline, Messages top-level nav, Specimens toolbar + sorts, Dex cleanup, Dossier reorder + pinned view toggle.
+- **Next (batch 2):** Badges rewrite (Boss Ready cumulative tiers + Endurance STA→OXY + map boss prune + species requirement), Overseer rework (Lost King/Queen combo + max caps + tribute cycling + countdown).
+- **Later (batch 3):** Tribe Specimens shared vault, Discord webhook integration, BattleMetrics Add Server flow, Discord bot role-sync.
+
+## Type-checking in a sandbox without Prisma engine downloads
+
+If `binaries.prisma.sh` is blocked, generate types only:
+`PRISMA_SCHEMA_ENGINE_BINARY=/tmp/x PRISMA_QUERY_ENGINE_LIBRARY=/tmp/y PRISMA_ENGINES_CHECKSUM_IGNORE_MISSING=1 npx prisma generate --no-engine`
+(after `touch /tmp/x /tmp/y`). Then `npm run check` gives real results. Re-run plain `npx prisma generate` before anything that needs a live DB.
 
 ---
 

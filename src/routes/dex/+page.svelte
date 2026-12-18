@@ -199,7 +199,7 @@
 			{/each}
 		</div>
 
-		<!-- Advanced filters: Map / Owned / Has Badge / Variant Type -->
+		<!-- Advanced filters: Map / Owned / Variant Type -->
 		<div class="dex-adv-row">
 			<div class="adv-group">
 				<label class="adv-label" for="dex-map">Map</label>
@@ -413,7 +413,7 @@
 .dex-filter:hover { color: var(--tek-blue); border-color: rgba(0,180,255,0.40); }
 .dex-filter.active { color: #001a2e; background: var(--tek-blue); border-color: var(--tek-blue); }
 
-/* Advanced filters row — Map / Owned / Has Badge / Variant */
+/* Advanced filters row — Map / Owned / Variant */
 .dex-adv-row {
     display: flex;
     flex-wrap: wrap;
