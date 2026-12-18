@@ -1,6 +1,7 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
+import { requireUser } from '$lib/auth';
 
 export const POST: RequestHandler = async ({ request, locals }) => {
 	if (!locals.user) return json({ error: 'Unauthorized' }, { status: 401 });
@@ -32,7 +33,8 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 	return json(r, { status: 201 });
 };
 
-export const GET: RequestHandler = async ({ url }) => {
+export const GET: RequestHandler = async ({ url, locals }) => {
+	requireUser(locals);
 	const userId = parseInt(url.searchParams.get('userId') ?? '0');
 	if (!userId) return json([]);
 	const ratings = await db.tradeRating.findMany({

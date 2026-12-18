@@ -5,7 +5,8 @@ import { randomBytes } from 'crypto';
 import { requireUser } from '$lib/auth';
 import { postToTribeChannel, COLOR_SUCCESS } from '$lib/discordTribeWebhook';
 
-export const GET: RequestHandler = async () => {
+export const GET: RequestHandler = async ({ locals }) => {
+	requireUser(locals);
 	const sessions = await db.arenaSession.findMany({
 		where: { status: 'open' }, orderBy: { createdAt: 'desc' },
 		include: { creator: { select: { nickname:true } }, _count: { select: { members:true, creatures:true } } }

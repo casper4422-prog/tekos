@@ -5,7 +5,8 @@ import { notify } from '$lib/notify';
 import { requireUser } from '$lib/auth';
 import { intParam } from '$lib/params';
 
-export const GET: RequestHandler = async ({ params }) => {
+export const GET: RequestHandler = async ({ params, locals }) => {
+	requireUser(locals);
 	const id = intParam(params.id);
 	const tribe = await db.tribe.findUnique({
 		where: { id },

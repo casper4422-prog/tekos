@@ -3,7 +3,8 @@ import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
 import { requireUser } from '$lib/auth';
 
-export const GET: RequestHandler = async () => {
+export const GET: RequestHandler = async ({ locals }) => {
+	requireUser(locals);
 	const tribes = await db.tribe.findMany({
 		orderBy: { createdAt: 'desc' },
 		include: { _count: { select: { members: true } } }

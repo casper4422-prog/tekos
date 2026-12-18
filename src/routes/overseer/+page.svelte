@@ -111,7 +111,7 @@
 		  maxPlayers:10, maxTames:20,
 		  tributeNotes:'No tribute — locate in the wild (Desert biome).' },
 		{ id:'king_titan', name:'King Titan', map:'Extinction', kind:'killable', difficulties:['gamma','beta','alpha'],
-		  description:'Open-arena fight at the Forbidden Zone. Target the corruption nodes on its body. Every tier needs the Desert, Forest and Ice Titan trophies; Beta and Alpha also need the previous tier's King Titan trophy.',
+		  description:'Open-arena fight at the Forbidden Zone. Target the corruption nodes on its body. Every tier needs the Desert, Forest and Ice Titan trophies; Beta and Alpha also need the previous tier\'s King Titan trophy.',
 		  maxPlayers:10, maxTames:20,
 		  tribute: {
 			gamma: ['Corrupt Heart ×150','Alpha Tyrannosaur Tooth ×5','Titanoboa Venom ×10','Desert Titan Trophy ×1','Forest Titan Trophy ×1','Ice Titan Trophy ×1'],

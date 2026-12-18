@@ -1,9 +1,11 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
+import { requireUser } from '$lib/auth';
 import { intParam } from '$lib/params';
 
-export const GET: RequestHandler = async ({ params }) => {
+export const GET: RequestHandler = async ({ params, locals }) => {
+	requireUser(locals);
 	const id = intParam(params.id);
 	const session = await db.arenaSession.findUnique({
 		where: { id },

@@ -4,7 +4,8 @@ import { db } from '$lib/db';
 import { requireUser } from '$lib/auth';
 import { intParam } from '$lib/params';
 
-export const GET: RequestHandler = async ({ params }) => {
+export const GET: RequestHandler = async ({ params, locals }) => {
+	requireUser(locals);
 	const trade = await db.trade.findUnique({
 		where: { id: intParam(params.id) },
 		include: {
