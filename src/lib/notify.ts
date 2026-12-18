@@ -11,6 +11,7 @@ const TYPE_TO_CATEGORY: Record<string, string> = {
 	// Tribe
 	tribe_invite:                 'tribeActivity',
 	tribe_join_request:           'tribeActivity',
+	tribe_invite_accepted:        'tribeActivity',
 	tribe_accepted:               'tribeActivity',
 	tribe_rejected:               'tribeActivity',
 	tribe_kicked:                 'tribeActivity',

@@ -900,7 +900,7 @@
 		<div class="modal-header"><h2 class="modal-title">Invite a Survivor</h2><button class="close-btn" onclick={() => inviteOpen=false}>&times;</button></div>
 		<div class="modal-body" style="display:flex;flex-direction:column;gap:12px">
 			<div class="plan-field"><label class="form-label" for="i-h">Survivor handle</label><input id="i-h" class="form-control" bind:value={iHandle} placeholder="Nickname or email" /></div>
-			<div class="tribe-tip">They'll receive an invite notification with a link to your tribe.</div>
+			<div class="tribe-tip">They'll get a notification they can accept to join right away.</div>
 		</div>
 		<div class="modal-footer">
 			<button class="btn btn-ghost" onclick={() => inviteOpen=false}>Cancel</button>

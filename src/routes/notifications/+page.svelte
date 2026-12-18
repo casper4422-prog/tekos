@@ -13,6 +13,8 @@
         payload: Record<string, unknown>;
         read: boolean;
         createdAt: string | Date;
+        actorUserId?: number | null;
+        actionState?: string | null;   // 'pending' | 'accepted' | 'declined' | 'handled' (server-computed)
     };
 
     type TabKey = 'all' | 'requests' | 'mentions' | 'boss' | 'trades' | 'badges';
@@ -81,73 +83,38 @@
     }
 
     // ---- Action handlers ----
-    // Helper: surfaces errors with an alert instead of silently swallowing them.
-    // The previous .catch(() => {}) pattern hid the missing-payload-IDs bug for
-    // weeks — keeping errors loud now so the next regression shows up immediately.
-    async function postAction(url: string, method: string, body: unknown, missingMsg: string): Promise<boolean> {
+    // Accept / decline any request notification (friend, tribe join, tribe
+    // invite). The server resolves IDs from the notification itself, so older
+    // notifications without IDs in their payload work too.
+    let responding = $state<number | null>(null);
+    async function respond(n: Notif, action: 'accept' | 'decline') {
+        if (responding != null) return;
+        responding = n.id;
         try {
-            const res = await fetch(url, {
-                method,
+            const res = await fetch(`/api/notifications/${n.id}/respond`, {
+                method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(body)
+                body: JSON.stringify({ action })
             });
-            if (!res.ok) {
-                const err = (await res.json().catch(() => ({}))).error ?? `Failed (${res.status})`;
-                alert(err);
-                return false;
+            const body = await res.json().catch(() => ({}));
+            const idx = notifs.findIndex(x => x.id === n.id);
+            if (res.ok) {
+                if (idx >= 0) notifs[idx] = { ...notifs[idx], read: true, actionState: body.resolved };
+            } else if (res.status === 410 || res.status === 409) {
+                // Already handled elsewhere — show that instead of an error popup.
+                if (idx >= 0) notifs[idx] = { ...notifs[idx], read: true, actionState: 'handled' };
+                if (res.status === 409 && body.error) alert(body.error);
+            } else {
+                alert(body.error ?? `Failed (${res.status})`);
             }
-            return true;
         } catch {
             alert('Network error — please try again.');
-            return false;
+        } finally {
+            responding = null;
         }
-        // missingMsg path handled by caller when ID lookup short-circuits
-        void missingMsg;
     }
-
-    async function acceptFriend(n: Notif) {
-        const p = n.payload ?? {};
-        const fid = (p.friendshipId ?? p.requestId ?? p.id) as number | undefined;
-        if (fid == null) {
-            alert('This notification is missing the friend request ID — try refreshing your notifications.');
-            return;
-        }
-        const ok = await postAction(`/api/friends/${fid}`, 'PUT', { action: 'accept' }, 'friend id missing');
-        if (ok) markRead(n.id);
-    }
-    async function declineFriend(n: Notif) {
-        const p = n.payload ?? {};
-        const fid = (p.friendshipId ?? p.requestId ?? p.id) as number | undefined;
-        if (fid == null) {
-            alert('This notification is missing the friend request ID — try refreshing your notifications.');
-            return;
-        }
-        const ok = await postAction(`/api/friends/${fid}`, 'PUT', { action: 'decline' }, 'friend id missing');
-        if (ok) markRead(n.id);
-    }
-
-    async function acceptTribeJoin(n: Notif) {
-        const p = n.payload ?? {};
-        const tribeId = p.tribeId as number | undefined;
-        const requestId = (p.requestId ?? p.joinRequestId) as number | undefined;
-        if (tribeId == null || requestId == null) {
-            alert('This notification is missing the tribe / request ID — try refreshing your notifications.');
-            return;
-        }
-        const ok = await postAction(`/api/tribes/${tribeId}`, 'POST', { action: 'accept', requestId }, 'tribe ids missing');
-        if (ok) markRead(n.id);
-    }
-    async function declineTribeJoin(n: Notif) {
-        const p = n.payload ?? {};
-        const tribeId = p.tribeId as number | undefined;
-        const requestId = (p.requestId ?? p.joinRequestId) as number | undefined;
-        if (tribeId == null || requestId == null) {
-            alert('This notification is missing the tribe / request ID — try refreshing your notifications.');
-            return;
-        }
-        const ok = await postAction(`/api/tribes/${tribeId}`, 'POST', { action: 'reject', requestId }, 'tribe ids missing');
-        if (ok) markRead(n.id);
-    }
+    const stateLabel = (s: string | null | undefined) =>
+        s === 'accepted' ? '✓ Accepted' : s === 'declined' ? 'Declined' : 'Already handled';
 
     // ---- Link/href derivers for "go-to" actions ----
     function linkFor(n: Notif): { label: string; href: string } | null {
@@ -178,6 +145,7 @@
                 return { label: 'View Badge', href: '/badges' };
             }
             case 'tribe_accepted':
+            case 'tribe_invite_accepted':
             case 'tribe_promoted':
             case 'tribe_demoted': {
                 return { label: 'Open Tribe', href: '/tribe' };
@@ -233,6 +201,7 @@
         if (n.type === 'tribe_invite')     return `Invited to ${p.tribeName ?? 'a tribe'}`;
         if (n.type === 'tribe_join_request') return `Join request from ${p.fromName ?? 'a Survivor'}`;
         if (n.type === 'tribe_accepted')   return `You joined ${p.tribeName ?? 'the tribe'}`;
+        if (n.type === 'tribe_invite_accepted') return `${p.fromName ?? 'A Survivor'} accepted your invite to ${p.tribeName ?? 'the tribe'}`;
         if (n.type === 'tribe_rejected')   return `Your join request to ${p.tribeName ?? 'the tribe'} was declined`;
         if (n.type === 'tribe_promoted')   return `Promoted to ${p.newRole ?? 'admin'} in ${p.tribeName ?? 'the tribe'}`;
         if (n.type === 'tribe_demoted')    return `Demoted to ${p.newRole ?? 'member'} in ${p.tribeName ?? 'the tribe'}`;
@@ -247,7 +216,7 @@
         const p = n.payload ?? {};
         if (n.type === 'friend_request')   return (p.message as string) || undefined;
         if (n.type === 'trade_offer')      return p.offerSummary as string;
-        if (n.type === 'tribe_invite')     return `Tap to accept or decline.`;
+        if (n.type === 'tribe_invite')     return n.actionState === 'pending' ? `Accept to join the tribe.` : undefined;
         return p.message as string | undefined;
     }
 
@@ -411,14 +380,11 @@
                             <div class="notif-right">
                                 <div class="notif-time">{relTime(n.createdAt)}</div>
                                 <div class="notif-actions">
-                                    {#if n.type === 'friend_request'}
-                                        <button class="n-btn success" onclick={() => acceptFriend(n)}>Accept</button>
-                                        <button class="n-btn ghost" onclick={() => declineFriend(n)}>Decline</button>
-                                    {:else if n.type === 'tribe_join_request'}
-                                        <button class="n-btn success" onclick={() => acceptTribeJoin(n)}>Accept</button>
-                                        <button class="n-btn ghost" onclick={() => declineTribeJoin(n)}>Decline</button>
-                                    {:else if n.type === 'tribe_invite'}
-                                        <a class="n-btn primary" href="/tribe" onclick={() => markRead(n.id)}>Open Tribe ▸</a>
+                                    {#if n.actionState === 'pending'}
+                                        <button class="n-btn success" disabled={responding === n.id} onclick={() => respond(n, 'accept')}>Accept</button>
+                                        <button class="n-btn ghost" disabled={responding === n.id} onclick={() => respond(n, 'decline')}>Decline</button>
+                                    {:else if n.actionState}
+                                        <span class="n-state" class:ok={n.actionState === 'accepted'}>{stateLabel(n.actionState)}</span>
                                     {:else if link}
                                         <a class="n-btn primary" href={link.href} onclick={() => markRead(n.id)}>{link.label} ▸</a>
                                     {/if}
@@ -762,6 +728,16 @@
     color: var(--tek-text-faint);
     border: 1px solid rgba(255,255,255,0.08);
 }
+.n-state {
+    font-family: var(--tek-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--tek-text-dim);
+    padding: 4px 2px;
+}
+.n-state.ok { color: var(--tek-green); }
+.n-btn:disabled { opacity: 0.5; cursor: wait; }
 .n-btn.ghost:hover { color: var(--tek-text-dim); border-color: rgba(255,255,255,0.20); }
 
 /* Countdown badge for boss timer notifications */
