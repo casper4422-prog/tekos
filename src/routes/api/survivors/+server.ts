@@ -1,8 +1,10 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
+import { requireUser } from '$lib/auth';
 
-export const GET: RequestHandler = async ({ url }) => {
+export const GET: RequestHandler = async ({ url, locals }) => {
+	requireUser(locals);
 	const q        = url.searchParams.get('q')?.trim() ?? '';
 	const online   = url.searchParams.get('online') === 'true';
 	const inTribe  = url.searchParams.get('inTribe') === 'true';
