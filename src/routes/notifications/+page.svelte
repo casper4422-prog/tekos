@@ -132,7 +132,7 @@
             case 'dm': {
                 const userId = (p.fromUserId ?? p.userId ?? p.actorUserId) as string | number | undefined;
                 if (userId != null) return { label: 'Reply', href: `/messages/${userId}` };
-                return { label: 'Open Messages', href: '/network?tab=messages' };
+                return { label: 'Open Messages', href: '/messages' };
             }
             case 'trade_offer':
             case 'trade_accepted':
