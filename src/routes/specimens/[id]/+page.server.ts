@@ -12,6 +12,7 @@ export type SpecimenDetail = {
     gender: string;
     baseStats: Stats;
     mutations: Stats;
+    domestic: Stats;
     notes?: string;
     server?: string;
     imprint?: number;
@@ -38,6 +39,7 @@ export type SpecimenLite = {
     gender: string;
     baseStats: Stats;
     mutations: Stats;
+    domestic: Stats;
     paternalId?: number;
     maternalId?: number;
     isFounder?: boolean;
@@ -76,6 +78,7 @@ function liteFromRow(r: { id: number; data: unknown; createdAt: Date }): Specime
         gender:   String(d.gender ?? 'Unknown'),
         baseStats:  (d.baseStats as Stats) ?? {},
         mutations:  (d.mutations as Stats) ?? {},
+        domestic:  (d.domestic as Stats) ?? {},
         paternalId: typeof d.paternalId === 'number' ? d.paternalId : undefined,
         maternalId: typeof d.maternalId === 'number' ? d.maternalId : undefined,
         isFounder:  d.isFounder === true,
@@ -103,6 +106,7 @@ export const load: PageServerLoad = async ({ params, locals }) => {
         gender:    String(d.gender ?? 'Unknown'),
         baseStats: (d.baseStats as Stats) ?? {},
         mutations: (d.mutations as Stats) ?? {},
+        domestic: (d.domestic as Stats) ?? {},
         notes:     typeof d.notes === 'string' ? d.notes : undefined,
         server:    typeof d.server === 'string' ? d.server : undefined,
         imprint:   typeof d.imprint === 'number' ? d.imprint : undefined,

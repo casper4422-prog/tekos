@@ -14,11 +14,12 @@ export const load: PageServerLoad = async ({ locals }) => {
         select: { data: true }
     });
     const shaped = creatures.map(c => {
-        const d = c.data as { species?: string; baseStats?: Stats; mutations?: Stats } | null;
+        const d = c.data as { species?: string; baseStats?: Stats; mutations?: Stats; domestic?: Stats } | null;
         return {
             species: String(d?.species ?? '').trim(),
             baseStats: d?.baseStats ?? {},
-            mutations: d?.mutations ?? {}
+            mutations: d?.mutations ?? {},
+            domestic: d?.domestic ?? {}
         };
     }).filter(c => c.species);
 

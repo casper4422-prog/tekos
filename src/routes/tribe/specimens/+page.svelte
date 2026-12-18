@@ -37,14 +37,14 @@
         for (const k of Object.keys(CATEGORY_MAP)) if (low.includes(k)) return CATEGORY_MAP[k];
         return 'utility';
     }
-    function totalLevel(base: Stats | undefined, mut: Stats | undefined): number {
-        return STAT_KEYS.reduce((s, k) => s + getStat(base, k) + getStat(mut, k), 0);
+    function totalLevel(base: Stats | undefined, mut: Stats | undefined, dom?: Stats): number {
+        return STAT_KEYS.reduce((s, k) => s + getStat(base, k) + getStat(mut, k) + getStat(dom, k), 0);
     }
     function totalMuts(mut: Stats | undefined): number {
         return STAT_KEYS.reduce((s, k) => s + getStat(mut, k), 0);
     }
-    function tierLabelFor(base: Stats | undefined, mut: Stats | undefined): string {
-        const b = computeBadges(base, mut);
+    function tierLabelFor(base: Stats | undefined, mut: Stats | undefined, dom?: Stats): string {
+        const b = computeBadges(base, mut, undefined, dom);
         if (b.bossReady === 'titan') return 'Apex';
         if (b.bossReady === 'alpha') return 'Bloodline';
         if (b.bossReady === 'beta')  return 'Elite';
@@ -71,11 +71,11 @@
         data.creatures.map(c => ({
             ref: c,
             cat:  categoryFor(c.species),
-            tier: tierLabelFor(c.baseStats, c.mutations),
+            tier: tierLabelFor(c.baseStats, c.mutations, c.domestic),
             muts: totalMuts(c.mutations),
-            lvl:  totalLevel(c.baseStats, c.mutations),
-            badges: computeBadges(c.baseStats, c.mutations),
-            badgeCount: badgeCountForCreature(c.baseStats, c.mutations, c.species)
+            lvl:  totalLevel(c.baseStats, c.mutations, c.domestic),
+            badges: computeBadges(c.baseStats, c.mutations, c.species, c.domestic),
+            badgeCount: badgeCountForCreature(c.baseStats, c.mutations, c.species, c.domestic)
         }))
     );
 

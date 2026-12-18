@@ -165,7 +165,7 @@
     function creatureForBadge(species: string, kind: 'bloodline'|'bossReady'|'role'|'underdog', value: string): number | null {
         for (const c of data.creatures) {
             if (c.species !== species) continue;
-            const b = computeBadges(c.baseStats, c.mutations, c.species);
+            const b = computeBadges(c.baseStats, c.mutations, c.species, c.domestic);
             if (kind === 'bloodline' && b.bloodline === value) return c.id;
             if (kind === 'bossReady' && b.bossReady === value) return c.id;
             if (kind === 'role' && value in b.roles) return c.id;
@@ -378,7 +378,7 @@
             <div class="pinned-row" class:hidden={pinnedView !== 'card'}>
                 {#each pinned as c}
                     {@const cat = categoryForSpecies(c.species)}
-                    {@const badges = computeBadges(c.baseStats, c.mutations)}
+                    {@const badges = computeBadges(c.baseStats, c.mutations, c.species, c.domestic)}
                     {@const tierLabel = badges.bossReady ? `Boss · ${badges.bossReady}` : badges.bloodline ? `${badges.bloodline.charAt(0).toUpperCase() + badges.bloodline.slice(1)} Bloodline` : 'Standard'}
                     {@const focusBase = getStatValue(c.baseStats, c.focusStat)}
                     {@const focusLabel = c.focusStat}

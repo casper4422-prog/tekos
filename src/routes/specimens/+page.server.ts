@@ -12,6 +12,7 @@ export type VaultCreature = {
     gender: string;
     baseStats: Stats;
     mutations: Stats;
+    domestic: Stats;
     notes?: string;
     server?: string;
     availableForBreeding?: boolean;
@@ -47,6 +48,7 @@ export const load: PageServerLoad = async ({ locals }) => {
             gender:    String(d.gender ?? 'Unknown'),
             baseStats: (d.baseStats as Stats) ?? {},
             mutations: (d.mutations as Stats) ?? {},
+            domestic: (d.domestic as Stats) ?? {},
             notes:     typeof d.notes === 'string' ? d.notes : undefined,
             server:    typeof d.server === 'string' ? d.server : undefined,
             availableForBreeding: d.availableForBreeding === true,

@@ -20,8 +20,8 @@
 		if (/(direwolf|ravager|equus|paraceratherium|stego|trike)/.test(s)) return 'mount';
 		return 'utility';
 	}
-	function tierLabelFor(baseStats: Record<string,number>|undefined, mutations: Record<string,number>|undefined): string {
-		const b = computeBadges(baseStats, mutations);
+	function tierLabelFor(baseStats: Record<string,number>|undefined, mutations: Record<string,number>|undefined, domestic?: Record<string,number>): string {
+		const b = computeBadges(baseStats, mutations, undefined, domestic);
 		if (b.bossReady) return `Boss · ${b.bossReady}`;
 		if (b.bloodline) return `${b.bloodline.charAt(0).toUpperCase() + b.bloodline.slice(1)}`;
 		return 'Standard';
@@ -509,7 +509,7 @@
 				{@const memberCreatures = membership.tribe.creatures.filter(c => c.creator.id === m.user.id)}
 				{@const memberBadgeCount = memberCreatures.reduce((total, c) => {
 					const cd = c.data as Record<string, unknown>;
-					return total + badgeCountForCreature(cd.baseStats as Record<string, number> | undefined, cd.mutations as Record<string, number> | undefined, cd.species as string | undefined);
+					return total + badgeCountForCreature(cd.baseStats as Record<string, number> | undefined, cd.mutations as Record<string, number> | undefined, cd.species as string | undefined, cd.domestic as Record<string, number> | undefined);
 				}, 0)}
 				<div class="member-card {rc}">
 					<div class="member-top">
@@ -574,7 +574,7 @@
 				{@const lvl = Number(cd.level ?? 1)}
 				{@const muts = Object.values((cd.mutations as Record<string,number>) ?? {}).reduce((a,b) => a + (Number(b)||0), 0)}
 				{@const cat = categoryForSpecies(String(cd.species ?? ''))}
-				{@const tier = tierLabelFor(cd.baseStats as Record<string,number>|undefined, cd.mutations as Record<string,number>|undefined)}
+				{@const tier = tierLabelFor(cd.baseStats as Record<string,number>|undefined, cd.mutations as Record<string,number>|undefined, cd.domestic as Record<string,number>|undefined)}
 				<div class="trophy-card {cat}">
 					<div class="trophy-top">
 						<span class="trophy-owner">by <span class="name">{display(c.creator)}</span></span>

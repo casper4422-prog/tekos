@@ -19,6 +19,7 @@
     const c = data.creature as Record<string, unknown> & { id: number };
     const bs = (c.baseStats as Record<string, number>) ?? {};
     const ms = (c.mutations as Record<string, number>) ?? {};
+    const ds = (c.domestic as Record<string, number>) ?? {};
     const initialColorRegions = Array.isArray(c.colorRegions)
         ? [...(c.colorRegions as string[])]
         : ['','','','','',''];
@@ -50,6 +51,13 @@
         FOOD: ms.Food ?? 0, WGT: ms.Weight ?? 0, MEL: ms.Melee ?? 0,
         CRA: ms.Crafting ?? 0
     });
+    // Domestic = levels put in after taming. Counts toward Boss Ready / Specialist /
+    // Underdog totals, never Prize Bloodline (wild stats only).
+    let fDom = $state<Record<StatKey, number>>({
+        HP: ds.Health ?? 0, STA: ds.Stamina ?? 0, OXY: ds.Oxygen ?? 0,
+        FOOD: ds.Food ?? 0, WGT: ds.Weight ?? 0, MEL: ds.Melee ?? 0,
+        CRA: ds.Crafting ?? 0
+    });
 
     let speciesList = $state<string[]>([]);
 
@@ -61,11 +69,12 @@
     const badges = $derived(computeBadges(
         { Health: fStats.HP, Stamina: fStats.STA, Oxygen: fStats.OXY, Food: fStats.FOOD, Weight: fStats.WGT, Melee: fStats.MEL, Crafting: fStats.CRA },
         { Health: fMuts.HP, Stamina: fMuts.STA, Oxygen: fMuts.OXY, Food: fMuts.FOOD, Weight: fMuts.WGT, Melee: fMuts.MEL, Crafting: fMuts.CRA },
-        fSpecies.trim()
+        fSpecies.trim(),
+        { Health: fDom.HP, Stamina: fDom.STA, Oxygen: fDom.OXY, Food: fDom.FOOD, Weight: fDom.WGT, Melee: fDom.MEL, Crafting: fDom.CRA }
     ));
 
     // Mutations store TOTAL mutation levels, not events — no ×2 multiplier.
-    function totalLevel(s: StatKey) { return fStats[s] + fMuts[s]; }
+    function totalLevel(s: StatKey) { return (fStats[s] || 0) + (fMuts[s] || 0) + (fDom[s] || 0); }
 
     async function save() {
         if (!fName.trim()) { error = 'Specimen name required.'; return; }
@@ -74,9 +83,11 @@
 
         const baseStats: Record<string, number> = {};
         const mutations: Record<string, number> = {};
+        const domestic: Record<string, number> = {};
         for (const k of STATS) {
             baseStats[LONG[k]] = fStats[k];
             mutations[LONG[k]] = fMuts[k];
+            domestic[LONG[k]]  = fDom[k];
         }
 
         // Start from the existing data blob so unknown/related fields (statOrigins,
@@ -99,6 +110,7 @@
             notes: fNotes.trim() || undefined,
             baseStats,
             mutations,
+            domestic,
             availableForBreeding: fAvailBreed,
             availableForTrade: fAvailTrade,
             colorRegions: fColorRegions.some(s => s.trim()) ? fColorRegions : undefined
@@ -179,21 +191,23 @@
             <!-- Stats + Mutations -->
             <div class="form-section">
                 <div class="form-section-head">
-                    <div class="form-section-title">Base Stats & Mutations</div>
+                    <div class="form-section-title">Stats · Base, Mutations & Domestic</div>
                 </div>
                 <div class="form-section-hint">
-                    Enter total mutation levels per stat (what the in-game UI shows). Total = base + mutations.
+                    Per stat, as your in-game panel shows it: base (wild levels at tame), total mutation levels, and domestic (levels you put in after taming). Total = all three. Prize Bloodline only looks at base.
                 </div>
                 <div class="stats-grid">
                     <div class="stats-head">Stat</div>
                     <div class="stats-head r">Base</div>
                     <div class="stats-head r">Mut</div>
+                    <div class="stats-head r">Dom</div>
                     <div class="stats-head r">Total</div>
 
                     {#each STATS as s}
                         <div class="stats-stat-label">{s}</div>
                         <input class="stats-input" type="number" min="0" bind:value={fStats[s]} />
                         <input class="stats-input mut" class:has-val={fMuts[s] > 0} type="number" min="0" bind:value={fMuts[s]} />
+                        <input class="stats-input dom" class:has-val={fDom[s] > 0} type="number" min="0" bind:value={fDom[s]} />
                         <div class="stats-total"><span class="arrow">→</span><span class="t">{totalLevel(s)}</span></div>
                     {/each}
                 </div>
@@ -407,7 +421,7 @@
 }
 .gender-opt.active { background: rgba(0,180,255,0.15); color: var(--tek-blue); }
 
-.stats-grid { display: grid; grid-template-columns: 70px 1fr 1fr 60px; gap: 8px 14px; align-items: center; }
+.stats-grid { display: grid; grid-template-columns: 62px 1fr 1fr 1fr 52px; gap: 8px 10px; align-items: center; }
 .stats-head {
     font-family: var(--tek-mono);
     font-size: 0.58rem;
@@ -438,6 +452,7 @@
     width: 100%;
 }
 .stats-input:focus { outline: none; border-color: var(--tek-blue); box-shadow: 0 0 0 1px var(--tek-blue); }
+.stats-input.dom.has-val { color: var(--tek-green); border-color: rgba(34,197,94,0.40); }
 .stats-input.mut.has-val {
     color: var(--tek-blue);
     text-shadow: 0 0 6px var(--tek-blue-glow);

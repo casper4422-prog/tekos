@@ -1,11 +1,16 @@
 /**
  * Badge computation — derives TekOS badges from a creature's stats.
  *
+ * Domestic levels (added 2026-12): points the player spent after taming.
+ * Stored on creature.data.domestic (same key shape as baseStats/mutations).
+ * They count toward Boss Ready, Specialist Roles and Underdog — NOT Prize
+ * Bloodline, which is base (wild) stats only. Missing = 0.
+ *
  * IMPORTANT — Mutation math (changed 2026-05):
  *   The `mutations` field holds the TOTAL mutation LEVELS for each stat,
  *   not the count of mutation events. Survivors enter this manually based
  *   on what their UI shows. So the total is a simple addition:
- *       total = base + mutationLevels  (no ×2 multiplier)
+ *       total = base + mutationLevels + domesticLevels  (no ×2 multiplier)
  *   Example: Rex with base HP 70 and 10 mutation levels → 80 total HP.
  *
  * Four systems:
@@ -104,8 +109,13 @@ export function getStat(s: Stats | undefined, key: 'HP'|'STA'|'OXY'|'FOOD'|'WGT'
     return 0;
 }
 
-function totalStat(base: Stats | undefined, mut: Stats | undefined, key: Parameters<typeof getStat>[1]) {
-    return getStat(base, key) + getStat(mut, key);
+function totalStat(base: Stats | undefined, mut: Stats | undefined, dom: Stats | undefined, key: Parameters<typeof getStat>[1]) {
+    return getStat(base, key) + getStat(mut, key) + getStat(dom, key);
+}
+
+/** Total points for a stat as the badge systems count it: base + mutations + domestic. */
+export function badgeTotal(base: Stats | undefined, mut: Stats | undefined, dom: Stats | undefined, key: Parameters<typeof getStat>[1]): number {
+    return totalStat(base, mut, dom, key);
 }
 
 // Specialist role tier thresholds — each role checked highest-to-lowest, first match wins.
@@ -169,7 +179,7 @@ const ROLE_DEFS: Array<{
     },
 ];
 
-export function computeBadges(base: Stats | undefined, mut: Stats | undefined, species?: string): CreatureBadges {
+export function computeBadges(base: Stats | undefined, mut: Stats | undefined, species?: string, dom?: Stats): CreatureBadges {
     // Bloodline (base only)
     const minCore = Math.min(
         getStat(base, 'HP'),
@@ -184,11 +194,11 @@ export function computeBadges(base: Stats | undefined, mut: Stats | undefined, s
     else if (minCore >= 50) bloodline = 'silver';
     else if (minCore >= 45) bloodline = 'bronze';
 
-    // Boss Ready (total = base + mutation levels, BOTH HP and MEL must meet threshold)
-    const tHP  = totalStat(base, mut, 'HP');
-    const tMEL = totalStat(base, mut, 'MEL');
-    const tWGT = totalStat(base, mut, 'WGT');
-    const tSTA = totalStat(base, mut, 'STA');
+    // Boss Ready (total = base + mutation + domestic levels, BOTH HP and MEL must meet threshold)
+    const tHP  = totalStat(base, mut, dom, 'HP');
+    const tMEL = totalStat(base, mut, dom, 'MEL');
+    const tWGT = totalStat(base, mut, dom, 'WGT');
+    const tSTA = totalStat(base, mut, dom, 'STA');
     const minBoss = Math.min(tHP, tMEL);
     let bossReady: BossTier = null;
     if (minBoss >= 150) bossReady = 'titan';
@@ -202,7 +212,7 @@ export function computeBadges(base: Stats | undefined, mut: Stats | undefined, s
     };
     function getTotal(stat: Parameters<typeof getStat>[1]): number {
         if (stat in statCache) return statCache[stat]!;
-        const v = totalStat(base, mut, stat);
+        const v = totalStat(base, mut, dom, stat);
         statCache[stat] = v;
         return v;
     }
@@ -230,14 +240,14 @@ export function computeBadges(base: Stats | undefined, mut: Stats | undefined, s
 }
 
 /** Total badge count for a single creature (across all systems). */
-export function badgeCountForCreature(base: Stats | undefined, mut: Stats | undefined, species?: string): number {
-    const b = computeBadges(base, mut, species);
+export function badgeCountForCreature(base: Stats | undefined, mut: Stats | undefined, species?: string, dom?: Stats): number {
+    const b = computeBadges(base, mut, species, dom);
     return (b.bloodline ? 1 : 0) + (b.bossReady ? 1 : 0) + Object.keys(b.roles).length + (b.underdog ? 1 : 0);
 }
 
 /** Aggregate badge count across a Vault — counts UNIQUE badge x species combinations,
  * since the Badge Wall shows one entry per badge+species earned. */
-export function aggregateBadgesByCategory(creatures: Array<{ species: string; baseStats?: Stats; mutations?: Stats }>) {
+export function aggregateBadgesByCategory(creatures: Array<{ species: string; baseStats?: Stats; mutations?: Stats; domestic?: Stats }>) {
     const bloodline = new Map<string, BloodlineTier>();
     const bossReady = new Map<string, BossTier>();
     // roles: species → roleKey → highest tier
@@ -250,7 +260,7 @@ export function aggregateBadgesByCategory(creatures: Array<{ species: string; ba
     const roleTierOrder  = { standard: 1, elite: 2, apex: 3, legendary: 4 } as const;
 
     for (const c of creatures) {
-        const b = computeBadges(c.baseStats, c.mutations, c.species);
+        const b = computeBadges(c.baseStats, c.mutations, c.species, c.domestic);
         const sp = c.species || 'Unknown';
 
         if (b.bloodline) {
@@ -285,10 +295,10 @@ export function aggregateBadgesByCategory(creatures: Array<{ species: string; ba
 }
 
 /** Per-creature badge count across a Vault (returns map of creature id-key -> count). */
-export function badgeCountByCreature(creatures: Array<{ id: number|string; species?: string; baseStats?: Stats; mutations?: Stats }>) {
+export function badgeCountByCreature(creatures: Array<{ id: number|string; species?: string; baseStats?: Stats; mutations?: Stats; domestic?: Stats }>) {
     const out = new Map<number|string, number>();
     for (const c of creatures) {
-        out.set(c.id, badgeCountForCreature(c.baseStats, c.mutations, c.species));
+        out.set(c.id, badgeCountForCreature(c.baseStats, c.mutations, c.species, c.domestic));
     }
     return out;
 }

@@ -154,8 +154,8 @@
         return 'utility';
     }
 
-    function tierLabelFor(base: any, mut: any): string {
-        const b = computeBadges(base, mut);
+    function tierLabelFor(base: any, mut: any, dom?: any): string {
+        const b = computeBadges(base, mut, undefined, dom);
         if (b.bossReady === 'titan') return 'Apex';
         if (b.bossReady === 'alpha') return 'Bloodline';
         if (b.bossReady === 'beta')  return 'Elite';
@@ -163,7 +163,7 @@
     }
 
     function totalLevel(c: typeof data.creatures[0]): number {
-        return STAT_KEYS.reduce((sum, s) => sum + getStat(c.baseStats, s) + getStat(c.mutations, s), 0);
+        return STAT_KEYS.reduce((sum, s) => sum + getStat(c.baseStats, s) + getStat(c.mutations, s) + getStat(c.domestic, s), 0);
     }
 
     function totalMuts(c: typeof data.creatures[0]): number {
@@ -193,10 +193,10 @@
         data.creatures.map(c => ({
             ref: c,
             cat: categoryFor(c.species),
-            tier: tierLabelFor(c.baseStats, c.mutations),
+            tier: tierLabelFor(c.baseStats, c.mutations, c.domestic),
             muts: totalMuts(c),
             lvl: totalLevel(c),
-            badges: computeBadges(c.baseStats, c.mutations)
+            badges: computeBadges(c.baseStats, c.mutations, c.species, c.domestic)
         }))
     );
 

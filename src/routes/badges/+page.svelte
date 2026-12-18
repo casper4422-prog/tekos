@@ -97,7 +97,7 @@
     const underdogEligibleSamples = 'Carno, Sabertooth, Direwolf, Pteranodon, Argentavis, Pachy';
 
     // ── Earned-state lookups ──────────────────────────────────────────────
-    // Boss Ready + Specialist Roles credit cumulatively: a Titan-tier species also counts
+    // Boss Ready + Specialist Roles (and Bloodline + Underdog below) credit cumulatively: a Titan-tier species also counts
     // toward Alpha/Beta/Gamma cards (you had to clear those tiers first). Same logic for
     // Specialist Legendary → Apex/Elite/Standard.
     const bossTierOrder: Record<string, number> = { gamma: 1, beta: 2, alpha: 3, titan: 4 };
@@ -107,11 +107,16 @@
         const min = bossTierOrder[tier] ?? 0;
         return (data.badgeWall.bossReady ?? []).filter(b => (bossTierOrder[b.tier ?? ''] ?? 0) >= min);
     }
+    // Bloodline + Underdog credit cumulatively too (Gold species also clear Silver/Bronze).
+    const bloodlineTierOrder: Record<string, number> = { bronze: 1, silver: 2, gold: 3, diamond: 4 };
+    const underdogTierOrder: Record<string, number> = { champion: 1, hero: 2, legend: 3, titan: 4 };
     function bloodlineEarned(tier: string) {
-        return (data.badgeWall.bloodline ?? []).filter(b => b.tier === tier);
+        const min = bloodlineTierOrder[tier] ?? 0;
+        return (data.badgeWall.bloodline ?? []).filter(b => (bloodlineTierOrder[b.tier ?? ''] ?? 0) >= min);
     }
     function underdogEarned(tier: string) {
-        return (data.badgeWall.underdog ?? []).filter(b => b.tier === tier);
+        const min = underdogTierOrder[tier] ?? 0;
+        return (data.badgeWall.underdog ?? []).filter(b => (underdogTierOrder[b.tier ?? ''] ?? 0) >= min);
     }
     function specialistEarned(role: RoleKey, tier: RoleTier) {
         const min = roleTierOrder[tier] ?? 0;

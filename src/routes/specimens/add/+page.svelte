@@ -25,6 +25,9 @@
     let fNotes   = $state('');
     let fStats   = $state<Record<StatKey, number>>({ HP:0, STA:0, OXY:0, FOOD:0, WGT:0, MEL:0, CRA:0 });
     let fMuts    = $state<Record<StatKey, number>>({ HP:0, STA:0, OXY:0, FOOD:0, WGT:0, MEL:0, CRA:0 });
+    // Domestic = levels the player put in after taming. Counts toward Boss Ready /
+    // Specialist / Underdog totals, never Prize Bloodline (wild stats only).
+    let fDom     = $state<Record<StatKey, number>>({ HP:0, STA:0, OXY:0, FOOD:0, WGT:0, MEL:0, CRA:0 });
 
     let founderOn = $state(false);
 
@@ -98,6 +101,7 @@
     let shotRawText  = $state('');
     let shotParsed   = $state<Partial<Record<StatKey, number>> & { name?: string; species?: string; level?: number }>({});
     let shotParsedMuts = $state<Partial<Record<StatKey, number>>>({});
+    let shotParsedDom  = $state<Partial<Record<StatKey, number>>>({});
     let shotCheck = $state<{ status: CheckResult['status']; fixed: string[]; suspect: string | null } | null>(null);
     let shotError    = $state('');
     let shotSource   = $state<ShotSource | null>(null);
@@ -1070,6 +1074,7 @@
     type GridReadResult = {
         stats: Partial<Record<StatKey, number>>;
         muts: Partial<Record<StatKey, number>>;
+        doms: Partial<Record<StatKey, number>>;
         name?: string;
         species?: string;
         level?: number;
@@ -1170,9 +1175,10 @@
         const debug: HTMLCanvasElement[] = [];
         const stats: Partial<Record<StatKey, number>> = {};
         const muts: Partial<Record<StatKey, number>> = {};
+        const doms: Partial<Record<StatKey, number>> = {};
 
         const mc = minChannelRegion(img, box, 1500);
-        if (!mc) return { stats, muts, debug, log: ['minChannel failed'] };
+        if (!mc) return { stats, muts, doms, debug, log: ['minChannel failed'] };
         const { w, h } = mc;
         const bin = adaptiveBin(mc.mn, w, h);
         debug.push(binToCanvas(bin, w, h));
@@ -1290,12 +1296,12 @@
         const picks = valid.length === 4 ? check.picks : cells.map(c => (c && c.length ? c[0].t : null));
         picks.forEach((t, i) => {
             const k = cellKeys[i];
-            if (t && k) { stats[k] = t[0]; muts[k] = t[1]; }
+            if (t && k) { stats[k] = t[0]; muts[k] = t[1]; doms[k] = t[2]; }
         });
         log.push(`level check: ${check.status} (panel total+1 = ${check.total != null ? check.total + 1 : '?'}, level = ${headerOut.level ?? '?'})` +
             (check.changed.length ? ` · fixed ${check.changed.map(i => checkNames[i]).join(', ')}` : '') +
             (check.suspect != null ? ` · check ${checkNames[check.suspect]}` : ''));
-        return { stats, muts, name: headerOut.name, species: headerOut.species, level: headerOut.level, check, checkNames, debug, log };
+        return { stats, muts, doms, name: headerOut.name, species: headerOut.species, level: headerOut.level, check, checkNames, debug, log };
     }
 
     /** Locate the stat panel as the MEDIUM-brightness band. The ARK panel is a
@@ -1339,7 +1345,7 @@
     async function runCloseupOcr() {
         if (!shotImage) { shotError = 'Take a close-up photo first.'; return; }
         shotRunning = true; shotError = ''; shotProgress = 0; shotPhase = 'recognizing';
-        shotRawText = ''; shotParsed = {}; shotParsedMuts = {}; shotSource = null; shotCheck = null;
+        shotRawText = ''; shotParsed = {}; shotParsedMuts = {}; shotParsedDom = {}; shotSource = null; shotCheck = null;
         if (shotProcUrl) { URL.revokeObjectURL(shotProcUrl); shotProcUrl = null; }
         // Update progress AND yield so the UI repaints (heavy sync steps would
         // otherwise freeze the % display, making it look hung).
@@ -1381,6 +1387,7 @@
             if (r.species) shotParsed.species = r.species;
             if (r.level)   shotParsed.level = r.level;
             shotParsedMuts = { ...r.muts };
+            shotParsedDom  = { ...r.doms };
             if (r.check && r.checkNames) {
                 const names = r.checkNames;
                 shotCheck = {
@@ -1665,7 +1672,7 @@
     async function runOcr() {
         if (!shotImage) { shotError = 'Drop a screenshot first.'; return; }
         shotRunning = true; shotError = ''; shotProgress = 0; shotPhase = 'preprocessing';
-        shotRawText = ''; shotParsed = {}; shotParsedMuts = {}; shotSource = null; shotCheck = null;
+        shotRawText = ''; shotParsed = {}; shotParsedMuts = {}; shotParsedDom = {}; shotSource = null; shotCheck = null;
         if (shotProcUrl) { URL.revokeObjectURL(shotProcUrl); shotProcUrl = null; }
         const dbg: string[] = [];
 
@@ -2067,6 +2074,8 @@
             if (typeof v === 'number') fStats[k] = v;
             const m = shotParsedMuts[k];
             if (typeof m === 'number') fMuts[k] = m;
+            const d = shotParsedDom[k];
+            if (typeof d === 'number') fDom[k] = d;
         }
         // Switch back to manual so the user can review/correct before saving
         mode = 'manual';
@@ -2087,12 +2096,13 @@
     const badges = $derived(computeBadges(
         { Health: fStats.HP, Stamina: fStats.STA, Oxygen: fStats.OXY, Food: fStats.FOOD, Weight: fStats.WGT, Melee: fStats.MEL, Crafting: fStats.CRA },
         { Health: fMuts.HP, Stamina: fMuts.STA, Oxygen: fMuts.OXY, Food: fMuts.FOOD, Weight: fMuts.WGT, Melee: fMuts.MEL, Crafting: fMuts.CRA },
-        fSpecies.trim()
+        fSpecies.trim(),
+        { Health: fDom.HP, Stamina: fDom.STA, Oxygen: fDom.OXY, Food: fDom.FOOD, Weight: fDom.WGT, Melee: fDom.MEL, Crafting: fDom.CRA }
     ));
 
     function totalLevel(s: StatKey) {
         // Mutations store TOTAL mutation levels, not events — no ×2 multiplier.
-        return (fStats[s] || 0) + (fMuts[s] || 0);
+        return (fStats[s] || 0) + (fMuts[s] || 0) + (fDom[s] || 0);
     }
 
     function tradeBump(): string {
@@ -2129,6 +2139,10 @@
                 Health: fMuts.HP, Stamina: fMuts.STA, Oxygen: fMuts.OXY,
                 Food: fMuts.FOOD, Weight: fMuts.WGT, Melee: fMuts.MEL, Crafting: fMuts.CRA
             },
+            domestic: {
+                Health: fDom.HP, Stamina: fDom.STA, Oxygen: fDom.OXY,
+                Food: fDom.FOOD, Weight: fDom.WGT, Melee: fDom.MEL, Crafting: fDom.CRA
+            },
             isFounder: founderOn,
             statGenealogy: founderSources,
             availableForBreeding: fAvailBreed,
@@ -2150,6 +2164,7 @@
                 fNotes = '';
                 fStats = { HP:0, STA:0, OXY:0, FOOD:0, WGT:0, MEL:0, CRA:0 };
                 fMuts  = { HP:0, STA:0, OXY:0, FOOD:0, WGT:0, MEL:0, CRA:0 };
+                fDom   = { HP:0, STA:0, OXY:0, FOOD:0, WGT:0, MEL:0, CRA:0 };
                 fAvailBreed = false;
                 fAvailTrade = false;
                 fColorRegions = ['','','','','',''];
@@ -2497,15 +2512,16 @@
                 <!-- BASE STATS + MUTATIONS -->
                 <div class="form-section">
                     <div class="form-section-head">
-                        <div class="form-section-title">Base Stats & Mutations</div>
+                        <div class="form-section-title">Stats · Base, Mutations & Domestic</div>
                     </div>
                     <div class="form-section-hint">
-                        Enter base stat levels (at tame) and total mutation levels per stat (as shown in your in-game UI). Total = base + mutations.
+                        Per stat, as your in-game panel shows it: <strong>base</strong> (wild levels at tame), <strong>mutations</strong> (total mutation levels) and <strong>domestic</strong> (levels you put in after taming). Total = all three. Prize Bloodline only looks at base.
                     </div>
                     <div class="stats-grid">
                         <div class="stats-head">Stat</div>
                         <div class="stats-head r">Base</div>
                         <div class="stats-head r">Mutations</div>
+                        <div class="stats-head r">Domestic</div>
                         <div class="stats-head r">Total</div>
 
                         {#each STATS as s}
@@ -2513,6 +2529,7 @@
                                 <div class="stats-stat-label">{s}</div>
                                 <input class="stats-input base" type="number" min="0" bind:value={fStats[s]} />
                                 <input class="stats-input mut" class:has-val={fMuts[s] > 0} type="number" min="0" bind:value={fMuts[s]} />
+                                <input class="stats-input dom" class:has-val={fDom[s] > 0} type="number" min="0" bind:value={fDom[s]} />
                                 <div class="stats-total"><span class="arrow">→</span><span class="t">{totalLevel(s)}</span></div>
                             </div>
                         {/each}
@@ -2989,8 +3006,8 @@
    ═════════════════════════════════════════════════════════════════════════ */
 .stats-grid {
     display: grid;
-    grid-template-columns: 70px 1fr 1fr 60px;
-    gap: 8px 14px;
+    grid-template-columns: 62px 1fr 1fr 1fr 52px;
+    gap: 8px 10px;
     align-items: center;
 }
 .ocr-edit-grid {
@@ -3385,6 +3402,10 @@
     border-color: var(--tek-blue);
     box-shadow: 0 0 0 1px var(--tek-blue);
     background: rgba(5,8,18,0.85);
+}
+.stats-input.dom.has-val {
+    color: var(--tek-green);
+    border-color: rgba(34,197,94,0.40);
 }
 .stats-input.mut.has-val {
     color: var(--tek-blue);

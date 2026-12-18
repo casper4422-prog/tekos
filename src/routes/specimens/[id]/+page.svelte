@@ -11,10 +11,10 @@
     const STATS = ['HP', 'STA', 'OXY', 'FOOD', 'WGT', 'MEL', 'CRA'] as const;
     type StatKey = typeof STATS[number];
 
-    const badges = $derived(computeBadges(c.baseStats, c.mutations, c.species));
+    const badges = $derived(computeBadges(c.baseStats, c.mutations, c.species, c.domestic));
 
     function totalLevel(s: StatKey) {
-        return getStat(c.baseStats, s) + getStat(c.mutations, s);
+        return getStat(c.baseStats, s) + getStat(c.mutations, s) + getStat(c.domestic, s);
     }
 
     const totalMuts = $derived(STATS.reduce((sum, s) => sum + getStat(c.mutations, s), 0));
@@ -459,14 +459,17 @@
                                     <span>Stat</span>
                                     <span class="col-right">Base</span>
                                     <span class="col-right">Mut</span>
+                                    <span class="col-right">Dom</span>
                                 </div>
                                 {#each STATS as s}
                                     {@const base = getStat(c.baseStats, s)}
                                     {@const mut  = getStat(c.mutations, s)}
+                                    {@const dom  = getStat(c.domestic, s)}
                                     <div class="stat-row">
                                         <span class="stat-row-label">{s}</span>
                                         <span class="stat-row-base">{base}</span>
                                         <span class="stat-row-mut" class:has-mut={mut > 0} class:zero={mut === 0}>{mut > 0 ? `+${mut}` : '·'}</span>
+                                        <span class="stat-row-mut dom" class:has-dom={dom > 0} class:zero={dom === 0}>{dom > 0 ? `+${dom}` : '·'}</span>
                                     </div>
                                 {/each}
                             </div>
@@ -743,7 +746,7 @@
             <div class="offspring-grid">
                 {#each data.offspring as o (o.id)}
                     {@const oCat = categoryFor(o.species)}
-                    {@const oBadges = computeBadges(o.baseStats, o.mutations, o.species)}
+                    {@const oBadges = computeBadges(o.baseStats, o.mutations, o.species, o.domestic)}
                     {@const tierLabel = oBadges.bossReady ? oBadges.bossReady.charAt(0).toUpperCase() + oBadges.bossReady.slice(1) : oBadges.bloodline ? oBadges.bloodline.charAt(0).toUpperCase() + oBadges.bloodline.slice(1) : 'Standard'}
                     <a class="offspring-card {oCat}" href="/specimens/{o.id}">
                         <div class="offspring-top"><span>{genderGlyph(o.gender)} {tierLabel}</span><span>{relTime(o.createdAt)}</span></div>
@@ -1050,7 +1053,7 @@
 }
 .stat-values-header {
     display: grid;
-    grid-template-columns: 60px 1fr 1fr;
+    grid-template-columns: 60px 1fr 1fr 1fr;
     gap: 16px;
     padding-bottom: 7px;
     margin-bottom: 4px;
@@ -1065,7 +1068,7 @@
 .stat-values-header .col-right { text-align: right; color: var(--tek-blue); opacity: 0.65; }
 .stat-row {
     display: grid;
-    grid-template-columns: 60px 1fr 1fr;
+    grid-template-columns: 60px 1fr 1fr 1fr;
     gap: 16px;
     padding: 5px 0;
     border-bottom: 1px solid rgba(255,255,255,0.03);
@@ -1084,6 +1087,7 @@
 .stat-row-mut  { font-family: var(--tek-mono); font-size: 0.98rem; font-weight: 700; text-align: right; }
 .stat-row-mut.has-mut { color: var(--tek-blue); text-shadow: 0 0 8px var(--tek-blue-glow); }
 .stat-row-mut.zero    { color: var(--tek-text-faint); font-weight: 400; }
+.stat-row-mut.dom.has-dom { color: var(--tek-green); }
 
 .artifact-mutations {
     text-align: center;

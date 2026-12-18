@@ -1,6 +1,6 @@
 import type { PageServerLoad } from './$types';
 import { db } from '$lib/db';
-import { computeBadges, getStat, aggregateBadgesByCategory, type Stats } from '$lib/badges';
+import { computeBadges, getStat, badgeTotal, aggregateBadgesByCategory, type Stats } from '$lib/badges';
 import { computeMapBossBadges, MAP_BOSSES, ULTIMATE_BADGES, SPECIAL_ACHIEVEMENTS, type BossTier } from '$lib/mapBosses';
 
 /**
@@ -15,10 +15,14 @@ import { computeMapBossBadges, MAP_BOSSES, ULTIMATE_BADGES, SPECIAL_ACHIEVEMENTS
  *  8. Homo Deus         — Diamond on 5 species
  */
 function computeBreederRank(bloodlineEntries: Array<{ species: string; tier: 'bronze'|'silver'|'gold'|'diamond' }>) {
-    const bronzeSpecies  = new Set(bloodlineEntries.filter(b => b.tier === 'bronze').map(b => b.species));
-    const silverSpecies  = new Set(bloodlineEntries.filter(b => b.tier === 'silver').map(b => b.species));
-    const goldSpecies    = new Set(bloodlineEntries.filter(b => b.tier === 'gold').map(b => b.species));
-    const diamondSpecies = new Set(bloodlineEntries.filter(b => b.tier === 'diamond').map(b => b.species));
+    // Cumulative: a Gold species has also cleared Bronze and Silver, so it counts
+    // toward every lower "X on 5 species" milestone (same rule as Boss Ready).
+    const order = { bronze: 1, silver: 2, gold: 3, diamond: 4 } as const;
+    const atLeast = (min: number) => new Set(bloodlineEntries.filter(b => order[b.tier] >= min).map(b => b.species));
+    const bronzeSpecies  = atLeast(1);
+    const silverSpecies  = atLeast(2);
+    const goldSpecies    = atLeast(3);
+    const diamondSpecies = atLeast(4);
 
     const ladder = [
         { id: 'beach_bob',       name: 'Beach Bob',       achieved: bronzeSpecies.size  >= 1 },
@@ -69,6 +73,7 @@ type CreatureLite = {
     species: string;
     baseStats: Stats;
     mutations: Stats;
+    domestic: Stats;
 };
 
 /**
@@ -91,8 +96,8 @@ function computeClose(creatures: CreatureLite[]) {
     function bestForBoth(thresh: number) {
         let best: { c: CreatureLite; gap: number; statKey: string } | null = null;
         for (const c of creatures) {
-            const hp  = getStat(c.baseStats, 'HP') + getStat(c.mutations, 'HP');
-            const mel = getStat(c.baseStats, 'MEL') + getStat(c.mutations, 'MEL');
+            const hp  = badgeTotal(c.baseStats, c.mutations, c.domestic, 'HP');
+            const mel = badgeTotal(c.baseStats, c.mutations, c.domestic, 'MEL');
             const min = Math.min(hp, mel);
             if (min >= thresh) continue; // already earned
             const gap = thresh - min;
@@ -163,8 +168,8 @@ function computeBestInProgress(creatures: CreatureLite[]) {
         let best: Best | null = null;
         for (const c of creatures) {
             if (filterSpecies && !filterSpecies(c.species)) continue;
-            const hp  = getStat(c.baseStats, 'HP') + getStat(c.mutations, 'HP');
-            const mel = getStat(c.baseStats, 'MEL') + getStat(c.mutations, 'MEL');
+            const hp  = badgeTotal(c.baseStats, c.mutations, c.domestic, 'HP');
+            const mel = badgeTotal(c.baseStats, c.mutations, c.domestic, 'MEL');
             const min = Math.min(hp, mel);
             if (min >= thresh) continue;
             if (!best || min > best.minStat) {
@@ -209,7 +214,8 @@ export const load: PageServerLoad = async ({ locals }) => {
             name:    String(d.name ?? 'Unnamed'),
             species: String(d.species ?? 'Unknown'),
             baseStats: (d.baseStats as Stats) ?? {},
-            mutations: (d.mutations as Stats) ?? {}
+            mutations: (d.mutations as Stats) ?? {},
+            domestic:  (d.domestic as Stats) ?? {}
         };
     });
 
@@ -232,8 +238,8 @@ export const load: PageServerLoad = async ({ locals }) => {
     const highestBossTierBySpecies = new Map<string, 'gamma'|'beta'|'alpha'|'titan'>();
     const creatureStats: Array<{ species: string; bossTier: BossTier | null; staTotal: number }> = [];
     for (const c of creatures) {
-        const b = computeBadges(c.baseStats, c.mutations, c.species);
-        const staTotal = getStat(c.baseStats, 'STA') + getStat(c.mutations, 'STA');
+        const b = computeBadges(c.baseStats, c.mutations, c.species, c.domestic);
+        const staTotal = badgeTotal(c.baseStats, c.mutations, c.domestic, 'STA');
         creatureStats.push({ species: c.species, bossTier: b.bossReady, staTotal });
         if (!b.bossReady) continue;
         const cur = highestBossTierBySpecies.get(c.species);

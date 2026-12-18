@@ -47,7 +47,8 @@ export const load: PageServerLoad = async ({ params, locals }) => {
             level:   Number(d.level ?? 1),
             gender:  String(d.gender ?? 'Unknown'),
             baseStats: (d.baseStats as Stats) ?? {},
-            mutations: (d.mutations as Stats) ?? {}
+            mutations: (d.mutations as Stats) ?? {},
+            domestic:  (d.domestic as Stats) ?? {}
         };
     });
 

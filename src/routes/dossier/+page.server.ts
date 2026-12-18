@@ -110,6 +110,7 @@ export const load: PageServerLoad = async ({ locals }) => {
             gender:   String(d.gender ?? 'Unknown'),
             baseStats:  (d.baseStats as Record<string, number>) ?? {},
             mutations:  (d.mutations as Record<string, number>) ?? {},
+            domestic:   (d.domestic as Record<string, number>) ?? {},
             notes:    typeof d.notes === 'string' ? d.notes : undefined,
             server:   typeof d.server === 'string' ? d.server : undefined
         };
