@@ -1,6 +1,7 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
+import { TRIBE_PUBLIC_SELECT } from '$lib/tribePublic';
 import { notify } from '$lib/notify';
 import { requireUser } from '$lib/auth';
 import { intParam } from '$lib/params';
@@ -10,7 +11,8 @@ export const GET: RequestHandler = async ({ params, locals }) => {
 	const id = intParam(params.id);
 	const tribe = await db.tribe.findUnique({
 		where: { id },
-		include: {
+		select: {
+			...TRIBE_PUBLIC_SELECT,
 			members: { include: { user: { select: { id:true, nickname:true, lastSeen:true } } }, orderBy: { role: 'asc' } },
 			_count: { select: { members: true } }
 		}
@@ -53,9 +55,14 @@ export const POST: RequestHandler = async ({ params, request, locals }) => {
 	if (action === 'accept' || action === 'reject') {
 		const membership = await db.tribeMembership.findFirst({ where: { tribeId: id, userId: uid, role: { in: ['owner','admin'] } } });
 		if (!membership) return json({ error: 'Unauthorized' }, { status: 403 });
-		const req = await db.tribeJoinRequest.findFirst({ where: { id: requestId, tribeId: id } });
+		const req = await db.tribeJoinRequest.findFirst({ where: { id: requestId, tribeId: id, status: 'pending' } });
 		if (!req) return json({ error: 'Not found' }, { status: 404 });
 		if (action === 'accept') {
+			const already = await db.tribeMembership.findFirst({ where: { userId: req.userId }, select: { id: true } });
+			if (already) {
+				await db.tribeJoinRequest.update({ where: { id: requestId }, data: { status: 'rejected' } });
+				return json({ error: 'That survivor already joined another tribe.' }, { status: 409 });
+			}
 			await db.tribeMembership.create({ data: { tribeId: id, userId: req.userId, role: 'member' } });
 			await db.tribeJoinRequest.update({ where: { id: requestId }, data: { status: 'accepted' } });
 			const tribe = await db.tribe.findUnique({ where: { id }, select: { name:true } });

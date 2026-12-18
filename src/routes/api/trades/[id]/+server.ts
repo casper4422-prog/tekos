@@ -5,7 +5,7 @@ import { requireUser } from '$lib/auth';
 import { intParam } from '$lib/params';
 
 export const GET: RequestHandler = async ({ params, locals }) => {
-	requireUser(locals);
+	const uid = requireUser(locals).id;
 	const trade = await db.trade.findUnique({
 		where: { id: intParam(params.id) },
 		include: {
@@ -14,6 +14,8 @@ export const GET: RequestHandler = async ({ params, locals }) => {
 		}
 	});
 	if (!trade) return json({ error: 'Not found' }, { status: 404 });
+	// Everyone sees the listing; only the owner sees every offer, others see their own.
+	if (trade.userId !== uid) trade.offers = trade.offers.filter(o => o.fromUserId === uid);
 	return json(trade);
 };
 

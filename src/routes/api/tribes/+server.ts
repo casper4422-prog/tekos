@@ -1,13 +1,14 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
+import { TRIBE_PUBLIC_SELECT } from '$lib/tribePublic';
 import { requireUser } from '$lib/auth';
 
 export const GET: RequestHandler = async ({ locals }) => {
 	requireUser(locals);
 	const tribes = await db.tribe.findMany({
 		orderBy: { createdAt: 'desc' },
-		include: { _count: { select: { members: true } } }
+		select: { ...TRIBE_PUBLIC_SELECT, _count: { select: { members: true } } }
 	});
 	return json(tribes.map(t => ({ ...t, memberCount: t._count.members })));
 };

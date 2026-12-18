@@ -23,9 +23,5 @@ export const GET: RequestHandler = async ({ locals }) => {
 	return json(events);
 };
 
-export const POST: RequestHandler = async ({ request, locals }) => {
-	const uid = requireUser(locals).id;
-	const { type, data } = await request.json();
-	const event = await db.activityEvent.create({ data: { userId:uid, type, data: data ?? {} } });
-	return json(event, { status: 201 });
-};
+// No POST: feed events are only written server-side (creature add, trade list, boss fight)
+// so nobody can post fake badges or boss kills into friends' feeds.

@@ -37,15 +37,20 @@ export const GET: RequestHandler = async ({ url, cookies }) => {
 	const profile = await profileRes.json();
 	if (!profile.id) redirect(302, '/login?error=profile_fetch');
 
-	const discordEmail = profile.email ?? `discord_${profile.id}@tekos.local`;
+	// Only trust an email Discord has verified; otherwise anyone could claim someone else's address.
+	const placeholderEmail = `discord_${profile.id}@tekos.local`;
+	const verifiedEmail = profile.verified === true && typeof profile.email === 'string' ? profile.email.trim().toLowerCase() : null;
+	let discordEmail = verifiedEmail ?? placeholderEmail;
 	const discordName = profile.global_name ?? profile.username;
 
 	// Find or create user — match by discordId only, never by email
 	let user = await db.user.findFirst({ where: { discordId: profile.id } });
 	if (!user) {
 		// Guard: if this email already belongs to a password account, don't auto-link
-		const existingByEmail = await db.user.findFirst({ where: { email: discordEmail } });
+		const existingByEmail = await db.user.findFirst({ where: { email: { equals: discordEmail, mode: 'insensitive' } } });
 		if (existingByEmail?.passwordHash) redirect(302, '/login?error=email_in_use');
+		// Email already taken by another Discord-only account: use the placeholder instead of crashing.
+		if (existingByEmail) discordEmail = placeholderEmail;
 		user = await db.user.create({ data: { email: discordEmail, discordId: profile.id, discordName, nickname: null } });
 	} else {
 		await db.user.update({ where: { id: user.id }, data: { discordId: profile.id, discordName, lastSeen: new Date() } });

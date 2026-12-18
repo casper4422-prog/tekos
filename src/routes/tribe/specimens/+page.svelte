@@ -56,8 +56,8 @@
         if (l === 'female') return '♀';
         return '?';
     }
-    function displayName(u: { nickname: string | null; discordName: string | null; email: string }): string {
-        return u.nickname || u.discordName || (u.email || '').split('@')[0] || 'Survivor';
+    function displayName(u: { nickname: string | null; discordName: string | null }): string {
+        return u.nickname || u.discordName || 'Survivor';
     }
 
     // The user's tribe role gates moderation power. Creators can always remove

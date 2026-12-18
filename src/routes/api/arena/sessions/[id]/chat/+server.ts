@@ -16,9 +16,7 @@ export const GET: RequestHandler = async ({ params, locals }) => {
 	const msgs = await db.arenaChat.findMany({
 		where: { sessionId },
 		orderBy: { createdAt: 'asc' }, take: 200,
-		// `email` is included as a last-resort fallback for users who haven't set a nickname
-		// or linked Discord — the client renders the local-part before @.
-		include: { user: { select: { nickname: true, discordName: true, email: true } } }
+		include: { user: { select: { nickname: true, discordName: true } } }
 	});
 	return json(msgs);
 };
@@ -30,7 +28,10 @@ export const POST: RequestHandler = async ({ params, request, locals }) => {
 	const member = await db.arenaSessionMember.findFirst({ where: { sessionId, userId: locals.user.id } });
 	if (!member) return json({ error: 'Forbidden' }, { status: 403 });
 	const uid = locals.user.id;
-	const { content, messageType } = await request.json();
-	const msg = await db.arenaChat.create({ data: { sessionId, userId: uid, content, messageType: messageType ?? 'text' } });
+	const body = (await request.json().catch(() => ({}))) as Record<string, unknown>;
+	const content = typeof body.content === 'string' ? body.content.trim() : '';
+	if (!content || content.length > 2000) return json({ error: 'Message must be 1–2000 characters' }, { status: 400 });
+	const messageType = body.messageType === 'system' || body.messageType === 'strategy' ? body.messageType : 'text';
+	const msg = await db.arenaChat.create({ data: { sessionId, userId: uid, content, messageType } });
 	return json(msg, { status: 201 });
 };

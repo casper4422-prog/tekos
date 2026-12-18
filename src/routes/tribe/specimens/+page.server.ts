@@ -15,7 +15,7 @@ export type TribeVaultCreature = {
     domestic: Stats;
     notes?: string;
     server?: string;
-    creator: { id: number; nickname: string | null; discordName: string | null; email: string };
+    creator: { id: number; nickname: string | null; discordName: string | null };
 };
 
 export const load: PageServerLoad = async ({ locals }) => {
@@ -32,7 +32,7 @@ export const load: PageServerLoad = async ({ locals }) => {
     const rows = await db.tribeCreature.findMany({
         where: { tribeId: membership.tribeId },
         orderBy: { createdAt: 'desc' },
-        include: { creator: { select: { id: true, nickname: true, discordName: true, email: true } } }
+        include: { creator: { select: { id: true, nickname: true, discordName: true } } }
     });
 
     const creatures: TribeVaultCreature[] = rows.map(r => {

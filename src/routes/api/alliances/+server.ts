@@ -27,9 +27,14 @@ export const GET: RequestHandler = async ({ locals }) => {
 
 export const POST: RequestHandler = async ({ request, locals }) => {
 	const uid = requireUser(locals).id;
-	const { targetTribeId } = await request.json();
+	const body = (await request.json().catch(() => ({}))) as Record<string, unknown>;
+	const targetTribeId = Number(body.targetTribeId);
+	if (!Number.isInteger(targetTribeId) || targetTribeId <= 0) return json({ error: 'Invalid tribe' }, { status: 400 });
 	const membership = await db.tribeMembership.findFirst({ where: { userId: uid, role: { in: ['owner','admin'] } } });
 	if (!membership) return json({ error: 'You must be a tribe owner or admin' }, { status: 403 });
+	if (targetTribeId === membership.tribeId) return json({ error: 'You can\'t ally with your own tribe' }, { status: 400 });
+	const target = await db.tribe.findUnique({ where: { id: targetTribeId }, select: { id: true } });
+	if (!target) return json({ error: 'Tribe not found' }, { status: 404 });
 	const [t1, t2] = [Math.min(membership.tribeId, targetTribeId), Math.max(membership.tribeId, targetTribeId)];
 	const existing = await db.tribeAlliance.findFirst({ where: { tribe1Id: t1, tribe2Id: t2 } });
 	if (existing) return json({ error: 'Alliance already exists or pending' }, { status: 409 });

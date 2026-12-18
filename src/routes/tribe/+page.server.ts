@@ -1,5 +1,6 @@
 import type { PageServerLoad } from './$types';
 import { db } from '$lib/db';
+import { TRIBE_PUBLIC_SELECT } from '$lib/tribePublic';
 
 export const load: PageServerLoad = async ({ locals }) => {
 	const uid = locals.user!.id;
@@ -45,9 +46,14 @@ export const load: PageServerLoad = async ({ locals }) => {
 	const allTribesRaw = await db.tribe.findMany({
 		where: membership ? { NOT: { id: membership.tribe.id } } : {},
 		orderBy: { createdAt: 'desc' },
-		include: { _count: { select: { members: true } } }
+		select: { ...TRIBE_PUBLIC_SELECT, _count: { select: { members: true } } }
 	});
 	const allTribes = allTribesRaw.map(t => ({ ...t, memberCount: t._count.members }));
+
+	// Only the owner edits the Discord webhook, so only the owner receives it.
+	if (membership && membership.tribe.ownerUserId !== uid) {
+		(membership.tribe as { discordWebhookUrl: string | null }).discordWebhookUrl = null;
+	}
 
 	return { membership, myId: uid, allTribes, activity, warRooms };
 };

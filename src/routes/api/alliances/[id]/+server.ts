@@ -14,6 +14,12 @@ export const PUT: RequestHandler = async ({ params, request, locals }) => {
 	const alliance = await db.tribeAlliance.findFirst({ where: { id, OR: [{ tribe1Id: membership.tribeId }, { tribe2Id: membership.tribeId }] } });
 	if (!alliance) return json({ error: 'Not found' }, { status: 404 });
 	if (action === 'accept') {
+		if (alliance.status !== 'pending') return json({ error: 'Already answered' }, { status: 409 });
+		// The tribe that sent the request can't accept it for the other side.
+		const requester = await db.tribeMembership.findFirst({ where: { userId: alliance.requestedById }, select: { tribeId: true } });
+		if (alliance.requestedById === uid || requester?.tribeId === membership.tribeId) {
+			return json({ error: 'The other tribe has to accept this alliance.' }, { status: 403 });
+		}
 		await db.tribeAlliance.update({ where: { id }, data: { status: 'accepted' } });
 		await notify(alliance.requestedById, uid, 'alliance_accepted', {});
 	} else {
