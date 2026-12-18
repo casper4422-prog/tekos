@@ -93,3 +93,5 @@ Sources: ark.wiki.gg creature pages (stats, taming, saddle level, abilities) + C
 - **Tides of Fortune (Jul 2026):** Tidepup, Parrot. **Fantastic Tames S1:** Burrowbuck, Cerberax, Enigmasaur.
 - **S-Dinos:** S-Araneo, S-Giganotosaurus, S-Helicoprion, S-Hesperornis, S-Magmasaur, S-Yutyrannus, S-Gargantar (cloned from base + S-variant notes + `mod` tag). **S-Titanoscorpius not added** — no Titanoscorpius base entry yet; add the base first.
 - **Unknown = null, never guessed:** fields the wiki hasn't published (incubation/maturation, speeds, ratings, saddle armor, Alpha/Astral/Lightning stat values) are `null` or `'Not yet documented'`. The Dex detail page renders null stats as "—". Fill these in as the wiki catches up.
+
+- **After editing the species database, run `node scripts/gen-species-groups.mjs`** — it regenerates `src/lib/speciesGroups.ts` (the tameable-flyer list used by the Sky Sovereign badge).

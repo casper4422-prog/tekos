@@ -190,3 +190,19 @@ Every "X on 5 species" milestone is now uniform (old ladder mixed 5/3/2).
 - Silver: "Expert Breeder" + Hall of Fame
 - Gold: "Master Breeder" + special Discord role
 - Diamond: "Legendary Breeder" + permanent server monument
+
+## Boss badges added 2026-12-18 (src/lib/mapBosses.ts)
+
+**Map Boss (win + qualifying tame, same model as the original 7):**
+- Abyssal Diver — Abyssalus + Alpha Ready water tame (Megalodon/Mosasaurus/Tusoteuthis/Basilosaurus + variants) + 150 OXY
+- Stonebreaker — Colossus + Gamma Ready fire tame (Fire Wyvern, Pyraxus, Magmasaur, Boaratos + S-)
+- Titan Slayer — Kroaratos + any Titan Ready tame
+- Crown Breaker — Lost King & Lost Queen + Alpha Ready tame + 100 STA
+- Deep Hunter — Moeder + Beta Ready water tame
+- Sky Sovereign — Drathorak + Beta Ready flyer (`TAMEABLE_FLYERS`, generated)
+
+**Conquest (war-room wins only, tier-aware via BossRecord.difficulty):** Kraken Slayer (both Krakens), Void Walker (both at Alpha), Captain of the Void (Shallocis), Final Test (Master Controller), The Gauntlet (10 distinct bosses at Alpha), plus one "<Map> Conqueror" per map from `MAP_ROSTER` (arena bosses + minibosses; names must match the Overseer BOSSES list exactly).
+
+**Collection (owned species):** Drathorak's Chosen, Eclipsar (Umbra + Lumina), Elemental Court (Nanuqo, Pyraxus, Vitryon, Silvanor), Dragon Hoard (all 11 Dragontopia dragons; S-Gargantar counts).
+
+New badges use exact boss-name matching (`bossMatch`) instead of the legacy loose id/first-word match.

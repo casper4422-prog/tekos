@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { MAP_BOSSES, MAP_NAMES, ULTIMATE_BADGES, SPECIAL_ACHIEVEMENTS, type MapId } from '$lib/mapBosses';
+    import { MAP_BOSSES, MAP_NAMES, ULTIMATE_BADGES, SPECIAL_ACHIEVEMENTS, CONQUEST_BADGES, COLLECTION_BADGES, type MapId } from '$lib/mapBosses';
     import type { RoleKey, RoleTier } from '$lib/badges';
     import PageHeader from '$lib/components/PageHeader.svelte';
     import type { PageData } from './$types';
@@ -295,7 +295,7 @@
             <h2 class="bs-title">Map Boss Badges</h2>
             <p class="bs-desc">
                 Each badge requires defeating the boss with at least one creature of the listed
-                species at the listed tier — and clearing any stamina floor noted on the card.
+                species at the listed tier — and clearing any stamina or oxygen floor noted on the card.
             </p>
         </header>
         {#each mapsWithBosses as group}
@@ -338,6 +338,75 @@
                     <div class="badge-criteria">{u.description}</div>
                     {#if status.earned}
                         <div class="badge-status earned">⬡ Earned{status.reason ? ` · ${status.reason}` : ''}</div>
+                    {:else}
+                        <div class="badge-status locked">🔒 {status.reason ?? 'Not yet earned'}</div>
+                    {/if}
+                </div>
+            {/each}
+        </div>
+    </section>
+
+    <!-- ────────────── CONQUEST BADGES ────────────── -->
+    <section class="badge-section">
+        <header class="bs-head">
+            <h2 class="bs-title">Conquest Badges</h2>
+            <p class="bs-desc">
+                Earned by winning fights logged in the war room — no tame requirement. Close a room with a
+                success to count it; Alpha-only badges need the room set to Alpha.
+            </p>
+        </header>
+        <div class="badge-grid">
+            {#each CONQUEST_BADGES.filter(b => b.group === 'conquest') as b}
+                {@const status = data.conquestEarned?.[b.id] ?? { earned: false, reason: undefined as string|undefined }}
+                <div class="badge-card" class:earned={status.earned}>
+                    <div class="badge-glyph" style="color:{b.iconColor}">⚔</div>
+                    <div class="badge-name">{b.name}</div>
+                    <div class="badge-criteria">{b.description}</div>
+                    {#if status.earned}
+                        <div class="badge-status earned">⬡ Earned</div>
+                    {:else}
+                        <div class="badge-status locked">🔒 {status.reason ?? 'Not yet earned'}</div>
+                    {/if}
+                </div>
+            {/each}
+        </div>
+        <div class="map-group">
+            <div class="map-head">Map Conquerors</div>
+            <div class="badge-grid">
+                {#each CONQUEST_BADGES.filter(b => b.group === 'conqueror') as b}
+                    {@const status = data.conquestEarned?.[b.id] ?? { earned: false, reason: undefined as string|undefined }}
+                    <div class="badge-card" class:earned={status.earned}>
+                        <div class="badge-glyph" style="color:{b.iconColor}">⬢</div>
+                        <div class="badge-name">{b.name}</div>
+                        <div class="badge-criteria">{b.description}</div>
+                        {#if status.earned}
+                            <div class="badge-status earned">⬡ Earned</div>
+                        {:else}
+                            <div class="badge-status locked">🔒 {status.reason ?? 'Not yet earned'}</div>
+                        {/if}
+                    </div>
+                {/each}
+            </div>
+        </div>
+    </section>
+
+    <!-- ────────────── COLLECTION BADGES ────────────── -->
+    <section class="badge-section">
+        <header class="bs-head">
+            <h2 class="bs-title">Collection Badges</h2>
+            <p class="bs-desc">
+                Earned by having the right species logged in your specimens. S-variants count where noted.
+            </p>
+        </header>
+        <div class="badge-grid">
+            {#each COLLECTION_BADGES as b}
+                {@const status = data.collectionEarned?.[b.id] ?? { earned: false, reason: undefined as string|undefined }}
+                <div class="badge-card" class:earned={status.earned}>
+                    <div class="badge-glyph" style="color:{b.iconColor}">🐉</div>
+                    <div class="badge-name">{b.name}</div>
+                    <div class="badge-criteria">{b.description}</div>
+                    {#if status.earned}
+                        <div class="badge-status earned">⬡ Earned</div>
                     {:else}
                         <div class="badge-status locked">🔒 {status.reason ?? 'Not yet earned'}</div>
                     {/if}

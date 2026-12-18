@@ -1,7 +1,7 @@
 import type { PageServerLoad } from './$types';
 import { db } from '$lib/db';
 import { computeBadges, getStat, badgeTotal, aggregateBadgesByCategory, type Stats } from '$lib/badges';
-import { computeMapBossBadges, MAP_BOSSES, ULTIMATE_BADGES, SPECIAL_ACHIEVEMENTS, type BossTier } from '$lib/mapBosses';
+import { computeMapBossBadges, computeConquestBadges, computeCollectionBadges, MAP_BOSSES, ULTIMATE_BADGES, SPECIAL_ACHIEVEMENTS, type BossTier } from '$lib/mapBosses';
 
 /**
  * Breeder Rank ladder — 8 ranks:
@@ -198,6 +198,8 @@ export const load: PageServerLoad = async ({ locals }) => {
             mapBossEarned: {} as Record<string, { earned: boolean; reason?: string }>,
             ultimateEarned: {} as Record<string, { earned: boolean; reason?: string }>,
             specialEarned: {} as Record<string, { earned: boolean; current: number; target: number; reason?: string }>,
+            conquestEarned: {} as Record<string, { earned: boolean; reason?: string }>,
+            collectionEarned: {} as Record<string, { earned: boolean; reason?: string }>,
             bestInProgress: {} as Record<string, { creatureId: number; name: string; species: string; hp: number; mel: number; minStat: number } | null>
         };
     }
@@ -221,7 +223,7 @@ export const load: PageServerLoad = async ({ locals }) => {
 
     const bossRecordRows = await db.bossRecord.findMany({
         where: { userId: locals.user.id },
-        select: { bossName: true, mapName: true, outcome: true }
+        select: { bossName: true, mapName: true, outcome: true, difficulty: true }
     });
     const bossRecords = bossRecordRows.map(r => ({
         bossName: r.bossName,
@@ -236,11 +238,12 @@ export const load: PageServerLoad = async ({ locals }) => {
     // stamina-floored badges need that creature's actual STA total.
     const tierOrder = { gamma: 1, beta: 2, alpha: 3, titan: 4 } as const;
     const highestBossTierBySpecies = new Map<string, 'gamma'|'beta'|'alpha'|'titan'>();
-    const creatureStats: Array<{ species: string; bossTier: BossTier | null; staTotal: number }> = [];
+    const creatureStats: Array<{ species: string; bossTier: BossTier | null; staTotal: number; oxyTotal: number }> = [];
     for (const c of creatures) {
         const b = computeBadges(c.baseStats, c.mutations, c.species, c.domestic);
         const staTotal = badgeTotal(c.baseStats, c.mutations, c.domestic, 'STA');
-        creatureStats.push({ species: c.species, bossTier: b.bossReady, staTotal });
+        const oxyTotal = badgeTotal(c.baseStats, c.mutations, c.domestic, 'OXY');
+        creatureStats.push({ species: c.species, bossTier: b.bossReady, staTotal, oxyTotal });
         if (!b.bossReady) continue;
         const cur = highestBossTierBySpecies.get(c.species);
         if (!cur || tierOrder[b.bossReady] > tierOrder[cur]) {
@@ -321,5 +324,9 @@ export const load: PageServerLoad = async ({ locals }) => {
         bronze:  badgeWall.bloodline.filter(b => b.tier === 'bronze').length
     };
 
-    return { badgeWall, close, rank, totals, bossRecords, mapBossEarned, ultimateEarned, specialEarned, bestInProgress };
+    // Conquest (war-room wins, tier-aware) + Collection (owned species) badges
+    const conquestEarned = computeConquestBadges(bossRecordRows.map(r => ({ bossName: r.bossName, difficulty: r.difficulty, outcome: r.outcome })));
+    const collectionEarned = computeCollectionBadges(creatures.map(c => c.species));
+
+    return { badgeWall, close, rank, totals, bossRecords, mapBossEarned, ultimateEarned, specialEarned, conquestEarned, collectionEarned, bestInProgress };
 };
