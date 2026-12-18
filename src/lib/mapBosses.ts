@@ -1,6 +1,10 @@
 /**
  * Static map-boss data for the Boss Ready badge system.
  *
+ * Variants (S-, Tek, R-, X-) of a required species count too (user decision
+ * 2026-12-18) — listed explicitly with their exact species-database.js names.
+ * Aberrant forms are separate species and only count where listed.
+ *
  * Each surviving badge now requires:
  *   - A specific species (or species list) at a specific tier (typically Alpha Ready)
  *   - Optional minimum total Stamina (base + mutation levels)
@@ -45,21 +49,21 @@ export const MAP_BOSSES: MapBoss[] = [
         id: 'broodmother', map: 'island', name: 'Broodmother Specialist',
         description: 'Alpha Ready Megatherium',
         iconColor: '#22c55e',
-        requiredSpecies: ['Megatherium'],
+        requiredSpecies: ['Megatherium', 'R-Megatherium'],
         requiredTier:    'alpha'
     },
     {
         id: 'megapithecus', map: 'island', name: 'Megapithecus Specialist',
         description: 'Alpha Ready Rex',
         iconColor: '#8b5cf6',
-        requiredSpecies: ['Rex', 'X-Rex'],
+        requiredSpecies: ['Rex', 'X-Rex', 'Tek Rex', 'S-Rex'],
         requiredTier:    'alpha'
     },
     {
         id: 'dragon', map: 'island', name: 'Dragon Specialist',
         description: 'Alpha Ready Therizinosaur',
         iconColor: '#ef4444',
-        requiredSpecies: ['Therizinosaur'],
+        requiredSpecies: ['Therizinosaur', 'S-Therizinosaurus'],
         requiredTier:    'alpha'
     },
 
@@ -69,8 +73,9 @@ export const MAP_BOSSES: MapBoss[] = [
         description: 'Alpha Ready Rex or Wyvern · 100+ Stamina',
         iconColor: '#fbbf24',
         requiredSpecies: [
-            'Rex','X-Rex',
+            'Rex','X-Rex','Tek Rex','S-Rex',
             'Fire Wyvern','Lightning Wyvern','Poison Wyvern','Ice Wyvern',
+            'S-Fire Wyvern','S-Lightning Wyvern','S-Poison Wyvern','S-Ice Wyvern',
             'Crystal Wyvern','Ember Crystal Wyvern','Tropical Crystal Wyvern','Blood Crystal Wyvern'
         ],
         requiredTier:    'alpha',
@@ -82,7 +87,7 @@ export const MAP_BOSSES: MapBoss[] = [
         id: 'rockwell', map: 'aberration', name: 'Rockwell Slayer',
         description: 'Alpha Ready Rock Drake or Aberrant Megalosaurus',
         iconColor: '#a855f7',
-        requiredSpecies: ['Rock Drake', 'Aberrant Megalosaurus'],
+        requiredSpecies: ['Rock Drake', 'S-Rock Drake', 'Aberrant Megalosaurus'],
         requiredTier:    'alpha'
     },
 
@@ -91,7 +96,7 @@ export const MAP_BOSSES: MapBoss[] = [
         id: 'nunatak', map: 'ragnarok', name: 'Nunatak Slayer',
         description: 'Alpha Ready Rex or Ice Wyvern · 100+ Stamina',
         iconColor: '#06b6d4',
-        requiredSpecies: ['Rex', 'X-Rex', 'Ice Wyvern'],
+        requiredSpecies: ['Rex', 'X-Rex', 'Tek Rex', 'S-Rex', 'Ice Wyvern', 'S-Ice Wyvern'],
         requiredTier:    'alpha',
         minStamina:      100
     },
@@ -101,7 +106,7 @@ export const MAP_BOSSES: MapBoss[] = [
         id: 'grendel', map: 'valguero', name: 'Grendel Slayer',
         description: 'Alpha Ready Deinonychus · 100+ Stamina',
         iconColor: '#ef4444',
-        requiredSpecies: ['Deinonychus'],
+        requiredSpecies: ['Deinonychus', 'S-Deinonychus'],
         requiredTier:    'alpha',
         minStamina:      100
     }
