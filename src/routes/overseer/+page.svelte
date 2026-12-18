@@ -14,7 +14,8 @@
 		difficulties:string[];
 		kind:BossKind;
 		description:string;
-		/** Per-tier tribute item lists. When omitted, falls back to tributeNotes. */
+		/** Per-tier tribute item lists, verified against ark.wiki.gg 2026-12-18. Never
+		 *  invent counts — see .claude/memory/boss-caps.md. When omitted, falls back to tributeNotes. */
 		tribute?: TributeByTier;
 		/** Plain-text tribute description for non-tier bosses or bosses without per-tier breakdown yet. */
 		tributeNotes?: string;
@@ -36,42 +37,46 @@
 		  description:'Spawns Araneo swarms. Megatherium is META — gains a massive damage buff vs insects.',
 		  maxPlayers:10, maxTames:20,
 		  tribute: {
-			gamma: ['Artifact of the Clever ×1','Artifact of the Hunter ×1','Artifact of the Massive ×1','Sarcosuchus Skin ×5','Sauropod Vertebra ×5','Argentavis Talon ×5','Megalodon Fin ×5','Thylacoleo Hook-Claw ×5'],
-			beta:  ['Artifact of the Clever ×1','Artifact of the Hunter ×1','Artifact of the Massive ×1','Sarcosuchus Skin ×10','Sauropod Vertebra ×10','Argentavis Talon ×10','Megalodon Fin ×10','Thylacoleo Hook-Claw ×10'],
-			alpha: ['Artifact of the Clever ×1','Artifact of the Hunter ×1','Artifact of the Massive ×1','Sarcosuchus Skin ×15','Sauropod Vertebra ×15','Argentavis Talon ×15','Megalodon Fin ×15','Thylacoleo Hook-Claw ×15']
+			gamma: ['Player level 30+','Artifact of the Clever ×1','Artifact of the Hunter ×1','Artifact of the Massive ×1'],
+			beta:  ['Player level 50+','Artifact of the Clever ×1','Artifact of the Hunter ×1','Artifact of the Massive ×1','Argentavis Talon ×5','Sarcosuchus Skin ×5','Sauropod Vertebra ×5','Titanoboa Venom ×5'],
+			alpha: ['Player level 70+','Artifact of the Clever ×1','Artifact of the Hunter ×1','Artifact of the Massive ×1','Argentavis Talon ×10','Sarcosuchus Skin ×10','Sauropod Vertebra ×10','Titanoboa Venom ×10']
 		  }
 		},
 		{ id:'megapithecus', name:'Megapithecus', map:'The Island', kind:'killable', difficulties:['gamma','beta','alpha'],
 		  description:'Hurls boulders with AoE damage. Spread out to avoid rock wipes.',
 		  maxPlayers:10, maxTames:20,
 		  tribute: {
-			gamma: ['Artifact of the Brute ×1','Artifact of the Hunter ×1','Artifact of the Pack ×1','Argentavis Talon ×5','Megalodon Fin ×5','Sauropod Vertebra ×5','Tyrannosaurus Arm ×5','Woolly Rhino Horn ×5'],
-			beta:  ['Artifact of the Brute ×1','Artifact of the Hunter ×1','Artifact of the Pack ×1','Argentavis Talon ×10','Megalodon Fin ×10','Sauropod Vertebra ×10','Tyrannosaurus Arm ×10','Woolly Rhino Horn ×10'],
-			alpha: ['Artifact of the Brute ×1','Artifact of the Hunter ×1','Artifact of the Pack ×1','Argentavis Talon ×15','Megalodon Fin ×15','Sauropod Vertebra ×15','Tyrannosaurus Arm ×15','Woolly Rhino Horn ×15']
+			gamma: ['Player level 45+','Artifact of the Brute ×1','Artifact of the Devourer ×1','Artifact of the Pack ×1'],
+			beta:  ['Player level 65+','Artifact of the Brute ×1','Artifact of the Devourer ×1','Artifact of the Pack ×1','Megalania Toxin ×5','Megalodon Tooth ×5','Spinosaurus Sail ×5','Therizino Claws ×5','Thylacoleo Hook-Claw ×5'],
+			alpha: ['Player level 85+','Artifact of the Brute ×1','Artifact of the Devourer ×1','Artifact of the Pack ×1','Megalania Toxin ×10','Megalodon Tooth ×10','Spinosaurus Sail ×10','Therizino Claws ×10','Thylacoleo Hook-Claw ×10']
 		  }
 		},
 		{ id:'dragon', name:'Dragon', map:'The Island', kind:'killable', difficulties:['gamma','beta','alpha'],
 		  description:'Immune to fire. Therizinosaur is META — fire-resistant and high damage.',
 		  maxPlayers:10, maxTames:20,
 		  tribute: {
-			gamma: ['Artifact of the Massive ×1','Artifact of the Strong ×1','Artifact of the Skylord ×1','Argentavis Talon ×5','Sarcosuchus Skin ×5','Megalania Toxin ×5','Titanoboa Venom ×5','Allosaurus Brain ×5'],
-			beta:  ['Artifact of the Massive ×1','Artifact of the Strong ×1','Artifact of the Skylord ×1','Argentavis Talon ×10','Sarcosuchus Skin ×10','Megalania Toxin ×10','Titanoboa Venom ×10','Allosaurus Brain ×10'],
-			alpha: ['Artifact of the Massive ×1','Artifact of the Strong ×1','Artifact of the Skylord ×1','Argentavis Talon ×15','Sarcosuchus Skin ×15','Megalania Toxin ×15','Titanoboa Venom ×15','Allosaurus Brain ×15']
+			gamma: ['Player level 55+','Artifact of the Cunning ×1','Artifact of the Immune ×1','Artifact of the Skylord ×1','Artifact of the Strong ×1'],
+			beta:  ['Player level 75+','Artifact of the Cunning ×1','Artifact of the Immune ×1','Artifact of the Skylord ×1','Artifact of the Strong ×1','Allosaurus Brain ×5','Basilosaurus Blubber ×5','Giganotosaurus Heart ×1','Tusoteuthis Tentacle ×5','Tyrannosaurus Arm ×5','Yutyrannus Lungs ×5'],
+			alpha: ['Player level 100+','Artifact of the Cunning ×1','Artifact of the Immune ×1','Artifact of the Skylord ×1','Artifact of the Strong ×1','Allosaurus Brain ×10','Basilosaurus Blubber ×10','Giganotosaurus Heart ×2','Tusoteuthis Tentacle ×10','Tyrannosaurus Arm ×15','Yutyrannus Lungs ×10']
 		  }
 		},
 		{ id:'overseer', name:'Overseer', map:'The Island', kind:'killable', difficulties:['gamma','beta','alpha'],
 		  description:'Final Island boss. Cycles through Broodmother / Megapithecus / Dragon avatars in phases. META: Theri rotation with Daeodon heal-passive.',
 		  maxPlayers:10, maxTames:20,
-		  tributeNotes:'Defeat all three Island guardians at the matching tier, then traverse the Tek Cave to the Ascension chamber.' },
+		  tribute: {
+			gamma: ['Player level 60+','Gamma Broodmother Trophy ×1','Gamma Megapithecus Trophy ×1','Gamma Dragon Trophy ×1','(not consumed — higher-tier trophies also work)'],
+			beta:  ['Player level 80+','Beta Broodmother Trophy ×1','Beta Megapithecus Trophy ×1','Beta Dragon Trophy ×1','Alpha Raptor Claw ×1','Alpha Carnotaurus Arm ×1','Alpha Tyrannosaur Tooth ×1','(not consumed)'],
+			alpha: ['Player level 100+','Alpha Broodmother Trophy ×1','Alpha Megapithecus Trophy ×1','Alpha Dragon Trophy ×1','Alpha Raptor Claw ×1','Alpha Carnotaurus Arm ×1','Alpha Tyrannosaur Tooth ×1','Alpha Megalodon Fin ×1','Alpha Mosasaur Tooth ×1','Alpha Tusoteuthis Eye ×1','Alpha Leedsichthys Blubber ×1','(not consumed)']
+		  } },
 
 		// ─── Scorched Earth (Apr 2024) ───
 		{ id:'manticore', name:'Manticore', map:'Scorched Earth', kind:'killable', difficulties:['gamma','beta','alpha'],
 		  description:'Flying phase is immune. Burst damage during landings. META: Rex/Theri frontline with a Yutyrannus courage buff.',
 		  maxPlayers:10, maxTames:20,
 		  tribute: {
-			gamma: ['Artifact of the Crag ×1','Artifact of the Destroyer ×1','Artifact of the Gatekeeper ×1','Argentavis Talon ×5','Sauropod Vertebra ×5','Tusoteuthis Tentacle ×5','Deathworm Horn ×5'],
-			beta:  ['Artifact of the Crag ×1','Artifact of the Destroyer ×1','Artifact of the Gatekeeper ×1','Argentavis Talon ×10','Sauropod Vertebra ×10','Tusoteuthis Tentacle ×10','Deathworm Horn ×10'],
-			alpha: ['Artifact of the Crag ×1','Artifact of the Destroyer ×1','Artifact of the Gatekeeper ×1','Argentavis Talon ×15','Sauropod Vertebra ×15','Tusoteuthis Tentacle ×15','Deathworm Horn ×15']
+			gamma: ['Player level 55+','Artifact of the Gatekeeper ×1','Artifact of the Crag ×1','Artifact of the Destroyer ×1','Fire Talon ×2','Lightning Talon ×2','Poison Talon ×2'],
+			beta:  ['Player level 70+','Artifact of the Gatekeeper ×1','Artifact of the Crag ×1','Artifact of the Destroyer ×1','Fire Talon ×10','Lightning Talon ×10','Poison Talon ×10'],
+			alpha: ['Player level 95+','Artifact of the Gatekeeper ×1','Artifact of the Crag ×1','Artifact of the Destroyer ×1','Fire Talon ×20','Lightning Talon ×20','Poison Talon ×20']
 		  }
 		},
 
@@ -79,16 +84,16 @@
 		{ id:'center_combo', name:'Broodmother & Megapithecus', map:'The Center', kind:'killable', difficulties:['gamma','beta','alpha'],
 		  description:'Combined Floating Island arena. Both bosses fight you on a 25-minute timer. Araneo swarms + boulder throws + Gigantopithecus minions.',
 		  maxPlayers:10, maxTames:20,
-		  tributeNotes:'Center artifact set · Trophies: Allosaurus Brain, Argentavis Talon, Sarco Skin, Sauropod Vertebra, Tusoteuthis Tentacle, Tyrannosaurus Arm, Yutyrannus Lungs' },
+		  tributeNotes:'Uses the Broodmother Lysrix and Megapithecus tributes (same as The Island — see those bosses). The wiki lists no separate combined tribute.' },
 
 		// ─── Aberration (Sep 2024) ───
 		{ id:'rockwell', name:'Rockwell', map:'Aberration', kind:'killable', difficulties:['gamma','beta','alpha'],
 		  description:'No flyers allowed. Target the glowing Element tentacle nodes. Reaper Kings excel here.',
 		  maxPlayers:10, maxTames:20,
 		  tribute: {
-			gamma: ['Artifact of the Depths ×1','Artifact of the Shadows ×1','Artifact of the Stalker ×1','Karkinos Claw ×5','Basilisk Scale ×5','Reaper Queen Pheromone Gland ×5','Nameless Venom ×5'],
-			beta:  ['Artifact of the Depths ×1','Artifact of the Shadows ×1','Artifact of the Stalker ×1','Karkinos Claw ×10','Basilisk Scale ×10','Reaper Queen Pheromone Gland ×10','Nameless Venom ×10'],
-			alpha: ['Artifact of the Depths ×1','Artifact of the Shadows ×1','Artifact of the Stalker ×1','Karkinos Claw ×15','Basilisk Scale ×15','Reaper Queen Pheromone Gland ×15','Nameless Venom ×15']
+			gamma: ['Player level 60+','Artifact of the Depths ×1','Artifact of the Shadows ×1','Artifact of the Stalker ×1'],
+			beta:  ['Player level 75+','Artifact of the Depths ×1','Artifact of the Shadows ×1','Artifact of the Stalker ×1','Basilisk Scale ×4','Nameless Venom ×12','Reaper Pheromone Gland ×2','Rock Drake Feather ×2'],
+			alpha: ['Player level 100+','Artifact of the Depths ×1','Artifact of the Shadows ×1','Artifact of the Stalker ×1','Basilisk Scale ×8','Nameless Venom ×20','Reaper Pheromone Gland ×7','Rock Drake Feather ×7','Alpha Basilisk Fang ×1','Alpha Karkinos Claw ×1','Alpha Reaper King Barb ×1']
 		  }
 		},
 
@@ -108,21 +113,37 @@
 		{ id:'king_titan', name:'King Titan', map:'Extinction', kind:'killable', difficulties:['gamma','beta','alpha'],
 		  description:'Open-arena fight at the Forbidden Zone. Target the corruption nodes on its body. Alpha tier requires all three field Titans tamed.',
 		  maxPlayers:10, maxTames:20,
-		  tributeNotes:'Summoned at the King Titan Terminal — Corrupted Heart and tier-scaling Element costs.' },
+		  tribute: {
+			gamma: ['Player level 1+','Corrupt Heart ×150','Alpha Tyrannosaur Tooth ×5','Titanoboa Venom ×10','Desert Titan Trophy ×1','Forest Titan Trophy ×1','Ice Titan Trophy ×1'],
+			beta:  ['Player level 1+','Corrupt Heart ×300','Alpha Tyrannosaur Tooth ×10','Titanoboa Venom ×20','Desert Titan Trophy ×1','Forest Titan Trophy ×1','Ice Titan Trophy ×1','Gamma King Titan Trophy ×1'],
+			alpha: ['Player level 1+','Corrupt Heart ×300','Alpha Tyrannosaur Tooth ×10','Titanoboa Venom ×20','Giganotosaurus Heart ×20','Spinosaurus Sail ×20','Desert Titan Trophy ×1','Forest Titan Trophy ×1','Ice Titan Trophy ×1','Beta King Titan Trophy ×1']
+		  } },
 
 		// ─── Astraeos (Feb 2025, premium partner) ───
 		{ id:'hydraskos', name:'Hydraskos, The Unbroken', map:'Astraeos', kind:'killable', difficulties:['gamma','beta','alpha'],
 		  description:'Five-headed serpent with elemental breath (Fire/Ice/Dark/Lightning/Poison). Attack from behind. META: Stego tanks + Deinonychus bleed.',
 		  maxPlayers:10, maxTames:20,
-		  tributeNotes:'Astraeos tribute altar — artifacts + apex drops.' },
+		  tribute: {
+			gamma: ['Player level 55+','Artifact of the Cunning ×1','Artifact of the Immune ×1','Artifact of the Skylord ×1','Artifact of the Strong ×1'],
+			beta:  ['Player level 75+','Artifact of the Cunning ×1','Artifact of the Immune ×1','Artifact of the Skylord ×1','Artifact of the Strong ×1','Allosaurus Brain ×5','Basilosaurus Blubber ×5','Giganotosaurus Heart ×1','Tusoteuthis Tentacle ×5','Tyrannosaurus Arm ×5','Yutyrannus Lungs ×5'],
+			alpha: ['Player level 100+','Artifact of the Cunning ×1','Artifact of the Immune ×1','Artifact of the Skylord ×1','Artifact of the Strong ×1','Allosaurus Brain ×10','Basilosaurus Blubber ×10','Giganotosaurus Heart ×2','Tusoteuthis Tentacle ×10','Tyrannosaurus Arm ×15','Yutyrannus Lungs ×10']
+		  } },
 		{ id:'natrix', name:'Natrix, the Devious', map:'Astraeos', kind:'killable', difficulties:['gamma','beta','alpha'],
 		  description:'Medusa-style boss. Summons Araneo, Titanoboa, Onyc with torpor/disease debuffs. Swamp arena.',
 		  maxPlayers:10, maxTames:20,
-		  tributeNotes:'Artifacts of Clever, Hunter, Massive · Trophies: Argentavis Talon, Sarco Skin, Sauropod Vertebra, Titanoboa Venom (5×/10× per tier)' },
+		  tribute: {
+			gamma: ['Player level 30+','Artifact of the Clever ×1','Artifact of the Hunter ×1','Artifact of the Massive ×1'],
+			beta:  ['Player level 50+','Artifact of the Clever ×1','Artifact of the Hunter ×1','Artifact of the Massive ×1','Argentavis Talon ×5','Sarcosuchus Skin ×5','Sauropod Vertebra ×5','Titanoboa Venom ×5'],
+			alpha: ['Player level 70+','Artifact of the Clever ×1','Artifact of the Hunter ×1','Artifact of the Massive ×1','Argentavis Talon ×10','Sarcosuchus Skin ×10','Sauropod Vertebra ×10','Titanoboa Venom ×10']
+		  } },
 		{ id:'thodes', name:'Thodes, the Widowmaker', map:'Astraeos', kind:'killable', difficulties:['gamma','beta','alpha'],
 		  description:'Damage-resistant until eye glows — shoot the eye to open damage windows. Club melee, close quarters.',
 		  maxPlayers:10, maxTames:20,
-		  tributeNotes:'Artifacts of Brute, Pack, Devourer · Alpha adds 10× Megalodon Teeth, Therizino Claws, Megalania Toxin, Spino Sail, Thylacoleo Hook-Claw' },
+		  tribute: {
+			gamma: ['Player level 45+','Artifact of the Brute ×1','Artifact of the Pack ×1','Artifact of the Devourer ×1'],
+			beta:  ['Player level 65+','Artifact of the Brute ×1','Artifact of the Pack ×1','Artifact of the Devourer ×1','Megalodon Tooth ×5','Megalania Toxin ×5','Spinosaurus Sail ×5','Therizino Claws ×5','Thylacoleo Hook-Claw ×5'],
+			alpha: ['Player level 85+','Artifact of the Brute ×1','Artifact of the Pack ×1','Artifact of the Devourer ×1','Megalodon Tooth ×10','Megalania Toxin ×10','Spinosaurus Sail ×10','Therizino Claws ×10','Thylacoleo Hook-Claw ×10']
+		  } },
 		{ id:'thanatos', name:'Thanatos', map:'Astraeos', kind:'world', difficulties:[],
 		  description:'World boss. Spawns naturally in Therokis region on a periodic timer — no summon ritual. 15-minute fight with lava-river positioning. META: Giga, Carcha, Dreadnoughtus, Wyverns.',
 		  maxPlayers:10, maxTames:20,
@@ -145,9 +166,9 @@
 		  description:'Colossal Ice Wyvern. Flyers banned in arena. Summons Ice Worm adds. Alpha ~1.25M HP, drops ~550 Element on kill. Player lvl 70/80/90.',
 		  maxPlayers:10, maxTames:20,
 		  tribute: {
-			gamma: ['Full 10-artifact Island set ×1 each','Argentavis Talon ×5','Megalodon Fin ×5','Sauropod Vertebra ×5','Tyrannosaurus Arm ×5'],
-			beta:  ['Full 10-artifact Island set ×1 each','Argentavis Talon ×10','Megalodon Fin ×10','Sauropod Vertebra ×10','Tyrannosaurus Arm ×10','Allosaurus Brain ×5'],
-			alpha: ['Full 10-artifact Island set ×1 each','Argentavis Talon ×15','Megalodon Fin ×15','Sauropod Vertebra ×15','Tyrannosaurus Arm ×15','Allosaurus Brain ×10','Wyvern Talon ×5']
+			gamma: ['Player level 70+','Artifact of the Clever ×1','Artifact of the Cunning ×1','Artifact of the Devious ×1','Artifact of the Devourer ×1','Artifact of the Hunter ×1','Artifact of the Immune ×1','Artifact of the Massive ×1','Artifact of the Pack ×1','Artifact of the Skylord ×1','Artifact of the Strong ×1'],
+			beta:  ['Player level 80+','Argentavis Talon ×10','Basilosaurus Blubber ×5','Megalania Toxin ×10','Megalodon Tooth ×10','Sarcosuchus Skin ×10','Sauropod Vertebra ×10','Spinosaurus Sail ×10','Thylacoleo Hook-Claw ×10','Titanoboa Venom ×10','Tusoteuthis Tentacle ×10'],
+			alpha: ['Player level 90+','Argentavis Talon ×25','Basilosaurus Blubber ×10','Megalania Toxin ×25','Megalodon Tooth ×25','Sarcosuchus Skin ×25','Sauropod Vertebra ×25','Spinosaurus Sail ×25','Thylacoleo Hook-Claw ×25','Titanoboa Venom ×25','Tusoteuthis Tentacle ×25']
 		  }
 		},
 		{ id:'iceworm_queen', name:'Iceworm Queen', map:'Ragnarok', kind:'world', difficulties:[],
@@ -160,9 +181,9 @@
 		  description:'Massive Megaraptor-type. Bleed damage is the main threat. Fog phase requires lighting the arena braziers. META: Therizinosaur DPS, Daeodon heal-passive, Yutyrannus courage buff.',
 		  maxPlayers:10, maxTames:20,
 		  tribute: {
-			gamma: ['Artifact of the Devourer ×1','Artifact of the Pack ×1','Artifact of the Skylord ×1','Allosaurus Brain ×5','Argentavis Talon ×5','Sarcosuchus Skin ×5','Sauropod Vertebra ×5','Titanoboa Venom ×5'],
-			beta:  ['Artifact of the Cunning ×1','Artifact of the Immune ×1','Artifact of the Strong ×1','Tyrannosaurus Arm ×5','Allosaurus Brain ×10','Argentavis Talon ×10','Sarcosuchus Skin ×10','Sauropod Vertebra ×10','Titanoboa Venom ×10'],
-			alpha: ['Artifact of the Devourer ×1','Artifact of the Pack ×1','Artifact of the Skylord ×1','Artifact of the Cunning ×1','Artifact of the Immune ×1','Artifact of the Strong ×1','Tyrannosaurus Arm ×10','Allosaurus Brain ×15','Argentavis Talon ×15','Sarcosuchus Skin ×15','Sauropod Vertebra ×15','Titanoboa Venom ×15']
+			gamma: ['Player level 70+','Artifact of the Devourer ×1','Artifact of the Pack ×1','Artifact of the Skylord ×1','Allosaurus Brain ×5','Argentavis Talon ×5','Sauropod Vertebra ×5','Sarcosuchus Skin ×5','Titanoboa Venom ×5'],
+			beta:  ['Player level 80+','Artifact of the Cunning ×1','Artifact of the Immune ×1','Artifact of the Strong ×1','Allosaurus Brain ×10','Argentavis Talon ×8','Sauropod Vertebra ×8','Sarcosuchus Skin ×8','Titanoboa Venom ×5','Tyrannosaurus Arm ×10'],
+			alpha: ['Player level 90+','Artifact of the Brute ×1','Artifact of the Crag ×1','Artifact of the Destroyer ×1','Artifact of the Gatekeeper ×1','Allosaurus Brain ×15','Argentavis Talon ×15','Giganotosaurus Heart ×2','Sarcosuchus Skin ×10','Titanoboa Venom ×10','Tyrannosaurus Arm ×15']
 		  }
 		},
 
@@ -170,7 +191,11 @@
 		{ id:'lost_combo', name:'Lost King & Lost Queen', map:'Lost Colony', kind:'killable', difficulties:['gamma','beta','alpha'],
 		  description:'Chained arena encounter — defeat the Lost King first, then the Lost Queen auto-triggers on cutscene. Phase 1: Gigadesmodus + power-pole rotation. Phase 2: foot duel + healing-tether break. Player lvl 55/70/95.',
 		  maxPlayers:10, maxTames:20,
-		  tributeNotes:'Alpha Ossidon Skull, Alpha Zombie Brains, Neophyte Horns (counts scale per tier). Sigils required at Alpha. Single Red-Handed mission entry covers both bosses.' },
+		  tribute: {
+			gamma: ['Player level 55+','Alpha Zombie Brains ×1','Neophyte Horns ×5','Minor Aberrant Sigil ×100','Minor Crimson Sigil ×100'],
+			beta:  ['Player level 70+','Alpha Ossidon Skull ×1','Alpha Zombie Brains ×5','Neophyte Horns ×10','Greater Aberrant Sigil ×150','Greater Crimson Sigil ×150'],
+			alpha: ['Player level 95+','Alpha Ossidon Skull ×5','Alpha Zombie Brains ×10','Neophyte Horns ×15','Prime Aberrant Sigil ×200','Prime Crimson Sigil ×200']
+		  } },
 
 		// ─── COMING SOON — confirmed in ASA pipeline but not yet released ───
 		{ id:'soon_genesis1', name:'Genesis: Part 1 (Ascended)', map:'Genesis: Part 1', kind:'soon', difficulties:[],

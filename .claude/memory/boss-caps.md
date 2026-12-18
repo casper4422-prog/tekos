@@ -21,4 +21,4 @@ When touching the `BOSSES` array in [`src/routes/overseer/+page.svelte`](../../s
 
 ## Related risk
 
-Tribute amounts on the same array were ALSO invented (5/10/15 trophies per tier) in m5 without verification. Treat those with the same skepticism — get the real per-tier item counts from the user or `ark.wiki.gg`, don't make them up.
+Tribute amounts on the same array were originally invented (5/10/15 per tier). **Fixed 2026-12-18:** every per-tier tribute (Brood, Mega, Dragon, Overseer, Manticore, Rockwell, King Titan, Hydraskos, Natrix, Thodes, Nunatak, Grendel, Lost King & Queen) was re-entered from `ark.wiki.gg`. Real pattern for the Island-style bosses: Gamma = artifacts only, Beta = ×5 apex drops, Alpha = ×10. Astraeos wiki tables merge the artifact cell into the Gamma column; treated as every tier, matching their Island equivalents. The Center has no combined tribute on the wiki. Same rule as caps: never invent a count.
