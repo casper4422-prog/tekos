@@ -3,6 +3,7 @@
     import { goto } from '$app/navigation';
     import { page } from '$app/stores';
     import { computeBadges } from '$lib/badges';
+    import { checkLevel, type CellCandidate, type CheckResult, type Triple } from '$lib/ocr/levelCheck';
     import CreatureNotesFields from '$lib/components/CreatureNotesFields.svelte';
     import PageHeader from '$lib/components/PageHeader.svelte';
     import type { PageData } from './$types';
@@ -97,6 +98,7 @@
     let shotRawText  = $state('');
     let shotParsed   = $state<Partial<Record<StatKey, number>> & { name?: string; species?: string; level?: number }>({});
     let shotParsedMuts = $state<Partial<Record<StatKey, number>>>({});
+    let shotCheck = $state<{ status: CheckResult['status']; fixed: string[]; suspect: string | null } | null>(null);
     let shotError    = $state('');
     let shotSource   = $state<ShotSource | null>(null);
     let shotAutoDetected = $state(false);
@@ -129,6 +131,7 @@
         shotRawText = '';
         shotParsed = {};
         shotSource = null;
+        shotCheck = null;
         shotAutoDetected = false;
         if (shotProcUrl)   { URL.revokeObjectURL(shotProcUrl);   shotProcUrl = null; }
         if (shotImageUrl)  { URL.revokeObjectURL(shotImageUrl);  shotImageUrl = null; }
@@ -1070,6 +1073,8 @@
         name?: string;
         species?: string;
         level?: number;
+        check?: CheckResult;
+        checkNames?: string[];
         debug: HTMLCanvasElement[];
         log: string[];
     };
@@ -1084,7 +1089,7 @@
     // survives. Verified 6/6 on the real phone-photo fixture.
     async function readGridCell(
         worker: TessWorker, bin: Uint8Array, w: number, items: Comp[], medH: number, comps: Comp[]
-    ): Promise<[number, number, number] | null> {
+    ): Promise<CellCandidate[]> {
         const render = (a: number, b: number, c: number, d: number, sc: number): HTMLCanvasElement => {
             const cw = b - a + 1, ch = d - c + 1, P = 10, W2 = cw + 2 * P, H2 = ch + 2 * P;
             const c1 = document.createElement('canvas'); c1.width = W2; c1.height = H2;
@@ -1122,15 +1127,21 @@
                 votes.set(k, (votes.get(k) ?? 0) + 1);
             }
         }
-        let best: string | null = null, bestN = 0;
-        for (const [k, n] of votes) if (n > bestN) { best = k; bestN = n; }
-        if (best) {
+        if (votes.size) {
             // base overflow = trailing phantom (slash trails the base → "51"+7);
             // mut/dom overflow = leading phantom (slash leads them → 7+"26").
+            // Every surviving reading is kept as a candidate — the level
+            // checksum (levelCheck.ts) picks between them.
             const dropTail = (v: number) => { while (v > 255 && String(v).length > 1) v = parseInt(String(v).slice(0, -1), 10); return v; };
             const dropHead = (v: number) => { while (v > 255 && String(v).length > 1) v = parseInt(String(v).slice(1), 10); return v; };
-            const [b0, m0, d0] = best.split('|').map(Number);
-            return [dropTail(b0), dropHead(m0), dropHead(d0)];
+            const merged = new Map<string, number>();
+            for (const [k, n] of votes) {
+                const [b0, m0, d0] = k.split('|').map(Number);
+                const kk = `${dropTail(b0)}|${dropHead(m0)}|${dropHead(d0)}`;
+                merged.set(kk, (merged.get(kk) ?? 0) + n);
+            }
+            return [...merged].map(([k, n]) => ({ t: k.split('|').map(Number) as Triple, votes: n }))
+                .sort((x, y) => y.votes - x.votes);
         }
 
         // Fallback: read only the base — leading clean digits before the first
@@ -1150,9 +1161,8 @@
             const t = (r.data.text.match(/\d{1,3}/) ?? [])[0];
             if (t) { const v = norm(t); bv.set(v, (bv.get(v) ?? 0) + 1); }
         }
-        let bb2: number | null = null, bn2 = 0;
-        for (const [v, n] of bv) if (n > bn2) { bb2 = v; bn2 = n; }
-        return bb2 != null ? [bb2, 0, 0] : null;
+        return [...bv].map(([v, n]) => ({ t: [v, 0, 0] as Triple, votes: n }))
+            .sort((x, y) => y.votes - x.votes);
     }
 
     async function readCloseupGrid(worker: TessWorker, img: HTMLImageElement, box: CropBox, onStep?: (p: number) => Promise<void>): Promise<GridReadResult> {
@@ -1229,29 +1239,35 @@
             const big = cells.filter(c => c.length >= 2);
             if (big.length >= 2) cand.push({ cy: row.cy, cells: big });
         }
+        // Fixed order: HP|WGT, STA|MEL, OXY|Speed, FOOD|CRA. Speed is not a
+        // breeding stat, but its points count toward the level checksum.
         const leftStats: Array<StatKey | null>  = ['HP', 'STA', 'OXY', 'FOOD'];
         const rightStats: Array<StatKey | null> = ['WGT', 'MEL', null, 'CRA'];
+        const rightNames = ['WGT', 'MEL', 'Speed', 'CRA'];
         // Read candidates top→bottom; a row only counts as a stat row if a cell
         // actually yields a value — this skips spurious rows (the "Needs Care"
-        // strip, bars) that would otherwise shift every label. First 4 valid →
-        // fixed-position map: HP|WGT, STA|MEL, OXY|Speed, FOOD|CRA.
-        type ValidRow = { cy: number; L: [number, number, number] | null; R: [number, number, number] | null };
+        // strip, bars) that would otherwise shift every label.
+        type ValidRow = { cy: number; L: CellCandidate[]; R: CellCandidate[] };
         const valid: ValidRow[] = [];
         for (const cd of cand) {
             const L = await readGridCell(worker, bin, w, cd.cells[0], medH, comps);
             const R = await readGridCell(worker, bin, w, cd.cells[1], medH, comps);
-            if (L || R) valid.push({ cy: Math.min(...cd.cells[0].map(c => c.mny)), L, R });
+            if (L.length || R.length) valid.push({ cy: Math.min(...cd.cells[0].map(c => c.mny)), L, R });
             await onStep?.(45 + Math.round((valid.length / 4) * 40));
             if (valid.length >= 4) break;
         }
         log.push(`stat rows (valid): ${valid.length}`);
         const firstStatY = valid.length ? valid[0].cy : h;
+        const cellKeys: Array<StatKey | null> = [];
+        const checkNames: string[] = [];
+        const cells: Array<CellCandidate[] | null> = [];
         for (let i = 0; i < valid.length; i++) {
             const { L, R } = valid[i];
-            const ls = leftStats[i], rs = rightStats[i];
-            if (L && ls) { stats[ls] = L[0]; muts[ls] = L[1]; }
-            if (R && rs) { stats[rs] = R[0]; muts[rs] = R[1]; }
-            log.push(`row ${i}: ${ls ?? '—'}=${L ? L.join('|') : '?'}  ${rs ?? '—'}=${R ? R.join('|') : '?'}`);
+            cellKeys.push(leftStats[i], rightStats[i]);
+            checkNames.push(leftStats[i] ?? '—', rightNames[i]);
+            cells.push(L.length ? L : null, R.length ? R : null);
+            const fmt = (c: CellCandidate[]) => c.length ? c.map(x => `${x.t.join('|')}×${x.votes}`).join(' ') : '?';
+            log.push(`row ${i}: ${leftStats[i] ?? '—'}=${fmt(L)}  ${rightNames[i]}=${fmt(R)}`);
         }
 
         // Name / species / level from the region above the stat block.
@@ -1267,7 +1283,19 @@
             log.push(`title: ${JSON.stringify(lines.slice(0, 5))} → name=${headerOut.name ?? '—'} species=${headerOut.species ?? '—'} lvl=${headerOut.level ?? '—'}`);
         }
         await onStep?.(90);
-        return { stats, muts, name: headerOut.name, species: headerOut.species, level: headerOut.level, debug, log };
+
+        // Level checksum: level = 1 + every base/mut/dom point on the panel.
+        // A full panel is 4 rows × 2 cells; anything less can't be checked.
+        const check = checkLevel(valid.length === 4 ? cells : [null], headerOut.level);
+        const picks = valid.length === 4 ? check.picks : cells.map(c => (c && c.length ? c[0].t : null));
+        picks.forEach((t, i) => {
+            const k = cellKeys[i];
+            if (t && k) { stats[k] = t[0]; muts[k] = t[1]; }
+        });
+        log.push(`level check: ${check.status} (panel total+1 = ${check.total != null ? check.total + 1 : '?'}, level = ${headerOut.level ?? '?'})` +
+            (check.changed.length ? ` · fixed ${check.changed.map(i => checkNames[i]).join(', ')}` : '') +
+            (check.suspect != null ? ` · check ${checkNames[check.suspect]}` : ''));
+        return { stats, muts, name: headerOut.name, species: headerOut.species, level: headerOut.level, check, checkNames, debug, log };
     }
 
     /** Locate the stat panel as the MEDIUM-brightness band. The ARK panel is a
@@ -1311,7 +1339,7 @@
     async function runCloseupOcr() {
         if (!shotImage) { shotError = 'Take a close-up photo first.'; return; }
         shotRunning = true; shotError = ''; shotProgress = 0; shotPhase = 'recognizing';
-        shotRawText = ''; shotParsed = {}; shotParsedMuts = {}; shotSource = null;
+        shotRawText = ''; shotParsed = {}; shotParsedMuts = {}; shotSource = null; shotCheck = null;
         if (shotProcUrl) { URL.revokeObjectURL(shotProcUrl); shotProcUrl = null; }
         // Update progress AND yield so the UI repaints (heavy sync steps would
         // otherwise freeze the % display, making it look hung).
@@ -1353,6 +1381,14 @@
             if (r.species) shotParsed.species = r.species;
             if (r.level)   shotParsed.level = r.level;
             shotParsedMuts = { ...r.muts };
+            if (r.check && r.checkNames) {
+                const names = r.checkNames;
+                shotCheck = {
+                    status: r.check.status,
+                    fixed: r.check.changed.map(i => names[i]),
+                    suspect: r.check.suspect != null ? names[r.check.suspect] : null
+                };
+            }
             shotSource = 'tek';
             shotRawText = r.log.join('\n');
             renderDebugStrip(r.debug);
@@ -1629,7 +1665,7 @@
     async function runOcr() {
         if (!shotImage) { shotError = 'Drop a screenshot first.'; return; }
         shotRunning = true; shotError = ''; shotProgress = 0; shotPhase = 'preprocessing';
-        shotRawText = ''; shotParsed = {}; shotParsedMuts = {}; shotSource = null;
+        shotRawText = ''; shotParsed = {}; shotParsedMuts = {}; shotSource = null; shotCheck = null;
         if (shotProcUrl) { URL.revokeObjectURL(shotProcUrl); shotProcUrl = null; }
         const dbg: string[] = [];
 
@@ -2351,6 +2387,22 @@
                                     Detected as <strong>Tek Binoculars / u+Binoculars</strong>
                                     · Adjust anything OCR got wrong below, then apply to the form.
                                 </div>
+                                {#if shotCheck && shotCheck.status !== 'unchecked'}
+                                    {@const statLabel = (n: string) => ({ HP: 'Health', STA: 'Stamina', OXY: 'Oxygen', FOOD: 'Food', WGT: 'Weight', MEL: 'Melee', CRA: 'Crafting', Speed: 'Speed' } as Record<string, string>)[n] ?? n}
+                                    <div class="shot-check-banner {shotCheck.status === 'mismatch' ? 'warn' : 'ok'}">
+                                        {#if shotCheck.status === 'verified'}
+                                            <span class="ss-mark ok">✓</span>
+                                            <span><strong>Verified</strong> · every stat adds up to the creature's level.</span>
+                                        {:else if shotCheck.status === 'corrected'}
+                                            <span class="ss-mark ok">✓</span>
+                                            <span><strong>Verified</strong> · auto-fixed a misread on {shotCheck.fixed.map(statLabel).join(', ')} so every stat adds up to the level.</span>
+                                        {:else}
+                                            <span class="ss-mark warn">!</span>
+                                            <span><strong>Doesn't add up</strong> · the stats don't total the level.
+                                                {#if shotCheck.suspect}Check <strong>{statLabel(shotCheck.suspect)}</strong> first, then the level.{:else}Double-check the level and any odd-looking numbers.{/if}</span>
+                                        {/if}
+                                    </div>
+                                {/if}
                                 <div class="ocr-edit-grid">
                                     <div class="stats-stat-label">Name</div>
                                     <input class="ocr-edit-input" type="text" bind:value={shotParsed.name} placeholder="—" />
@@ -2360,7 +2412,7 @@
                                     <input class="ocr-edit-input" type="number" min="1" max="9999" bind:value={shotParsed.level} />
                                     {#each STATS as s}
                                         <div class="stats-stat-label">{s}</div>
-                                        <input class="ocr-edit-input" type="number" min="0" max="999" bind:value={shotParsed[s]} placeholder="0" />
+                                        <input class="ocr-edit-input" class:suspect={shotCheck?.status === 'mismatch' && shotCheck.suspect === s} type="number" min="0" max="999" bind:value={shotParsed[s]} placeholder="0" />
                                     {/each}
                                 </div>
                                 <button class="btn shot-apply-btn" onclick={applyOcrToForm}>
@@ -3049,6 +3101,7 @@
 }
 .shot-pane.review > .shot-step-label,
 .shot-pane.review > .shot-source-banner,
+.shot-pane.review > .shot-check-banner,
 .shot-pane.review > .form-error,
 .shot-pane.review > .shot-hint {
     grid-column: 1 / -1;
@@ -3245,6 +3298,32 @@
     clip-path: polygon(4px 0%, 100% 0%, calc(100% - 4px) 100%, 0% 100%);
 }
 .shot-source-banner strong { color: var(--tek-green); }
+.shot-check-banner {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    font-family: var(--tek-mono);
+    font-size: 0.72rem;
+    border: 1px solid;
+    border-left-width: 3px;
+    color: var(--tek-text);
+    clip-path: polygon(4px 0%, 100% 0%, calc(100% - 4px) 100%, 0% 100%);
+}
+.shot-check-banner.ok { background: rgba(34, 197, 94, 0.08); border-color: rgba(34, 197, 94, 0.30); }
+.shot-check-banner.ok strong { color: var(--tek-green); }
+.shot-check-banner.warn { background: rgba(245, 158, 11, 0.08); border-color: rgba(245, 158, 11, 0.40); }
+.shot-check-banner.warn strong { color: var(--tek-amber); }
+.ss-mark.warn {
+    background: rgba(245, 158, 11, 0.12);
+    color: var(--tek-amber);
+    border: 1px solid rgba(245, 158, 11, 0.45);
+}
+.ocr-edit-input.suspect {
+    border-color: var(--tek-amber);
+    background: rgba(245, 158, 11, 0.10);
+}
 
 .shot-details-summary {
     font-family: var(--tek-mono);

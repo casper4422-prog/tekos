@@ -72,3 +72,16 @@ that flags crafting-capable species.)
 
 > ⚠️ VERTICAL fixtures (not yet handled): `burrowbuck.webp` (HP58 STA46 FOOD46 WGT59 OXY50 MEL52), `unicorn.webp` (HP49 STA40 FOOD41 WGT51 OXY48 MEL39). Both Awesome-Spyglass vertical panels w/ location text.
 > 2-COLUMN reader verified 4/4: giga, mororex, lightning-wyvern, 4wolf.
+## Level checksum (shipped 2026-12-18)
+
+**Invariant:** `level = 1 + sum of every base + mut + dom point on the panel`
+(Speed included, Torpor excluded). Holds exactly on all 5 fixtures with a known
+level (giga 304, mororex 528, lightning-wyvern 334, 4wolf 345, alap 287).
+
+`src/lib/ocr/levelCheck.ts` uses it to pick between each cell's OCR candidates:
+- Dropping a phantom "7" (the `/` separator misread — `/0` → `70`) is cheap and
+  auto-applied. This was the ONLY error left on the 2-column fixtures.
+- Any real digit change is never auto-applied (a misread LEVEL looks identical);
+  the player is pointed at that cell instead.
+- Harness: `node --experimental-strip-types scripts/ocr-harness.mjs <file> <level>`
+  → giga, mororex, lightning-wyvern, 4wolf all come out 100% (base + mut + dom).

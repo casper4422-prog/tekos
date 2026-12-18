@@ -92,6 +92,11 @@ translucent panel scene bleed-through (→ local/adaptive threshold), glare.
   phone-test shows skew hurting; then swap per-cell Tesseract for the fixed-font
   template matcher once a real photo is committed for calibration.
 
+- **Level checksum SHIPPED (2026-12-18):** the close-up reader now verifies
+  every read against `level = 1 + all panel points` and auto-fixes the phantom-7
+  slash misread. 4/4 two-column fixtures read 100%. Template matcher is on hold —
+  revisit only if real-world reads still fail. See `ocr-ground-truth.md`.
+
 ## Blocked on (for the template-matcher upgrade, not v1)
 
 One real full-res panel photo committed to `static/ocr-samples/` — the raw
