@@ -139,7 +139,7 @@
 		{@const catClass = CAT_CLASS[cat] ?? 'combat'}
 		{@const catLabel = CAT_LABEL[cat] ?? cat.toUpperCase()}
 		{@const sizeClass = nameLengthClass(name)}
-		{@const stats = (s.baseStats && typeof s.baseStats === 'object') ? Object.entries(s.baseStats as Record<string, number>) : []}
+		{@const stats = (s.baseStats && typeof s.baseStats === 'object') ? Object.entries(s.baseStats as Record<string, number | null>) : []}
 		{@const roles = Array.isArray(s.roles) ? (s.roles as unknown[]) : []}
 		{@const maps = Array.isArray(s.spawnMaps) ? (s.spawnMaps as unknown[]) : []}
 
@@ -196,7 +196,7 @@
 									{#each stats as [k, v]}
 										<div class="stat-row">
 											<span class="stat-row-label">{STAT_LABEL[k] ?? k.slice(0,4).toUpperCase()}</span>
-											<span class="stat-row-base">{v}</span>
+											<span class="stat-row-base">{v ?? '—'}</span>
 											<span class="stat-row-mut zero">·</span>
 										</div>
 									{/each}

@@ -60623,6 +60623,9089 @@ const SPECIES_DATABASE = {
   resourceInvestment: "N/A",
   maintenanceLevel: "N/A",
   badgeCategories: ["combat", "boss"]
+},
+
+// ── Added 2026-12-18: Dragontopia, Astraeos Heaven & Abyss, Tides of Fortune, Fantastic Tames S1, S-Dinos ──
+'Umbra': {
+  "id": "UMBRA_2273",
+  "name": "Umbra",
+  "icon": "🐉",
+  "category": "flyer",
+  "rarity": "rare",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Standard",
+    "Alpha"
+  ],
+  "dossierText": "Nocturnal, obsidian-scaled aerial predator that strikes fast and fires precision plasma from above; grows more confident with each unanswered strike.",
+  "temperament": "Neutral",
+  "diet": "Carnivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional (draconic)",
+  "sizeClass": "Large",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive, phase-based (no tranqs); Drake Claw",
+  "preferredKibble": "Extraordinary Kibble",
+  "favoriteFood": "Cooked Lamb Chop",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 750,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Requires the Dragontopia DLC (released December 10, 2026).",
+  "baseStats": {
+    "health": 800,
+    "stamina": 650,
+    "oxygen": 150,
+    "food": 1650,
+    "weight": 350,
+    "melee": 35,
+    "speed": 100,
+    "torpor": 750
+  },
+  "statScaling": {
+    "health": 160,
+    "stamina": 32.5,
+    "oxygen": 15,
+    "food": 165,
+    "weight": 7,
+    "melee": 1.75,
+    "speed": 0
+  },
+  "saddleLevel": 65,
+  "saddleType": "Umbra Saddle",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Bite",
+    "Dash Claw",
+    "Plasma Projectile",
+    "Projectile Burst",
+    "Plasma Teleport",
+    "Draco Fury (rage at full Fury)",
+    "Nocturnal (wild only at night)",
+    "Eclipsar Synergy (bonuses near Lumina)"
+  ],
+  "attackTypes": [
+    "Bite",
+    "Dash Claw",
+    "Plasma Projectile"
+  ],
+  "canCarry": [],
+  "primaryRole": "Ranged plasma combat",
+  "secondaryRoles": [
+    "high mobility",
+    "teleport dive"
+  ],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Umbra Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": 6,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Passive (non-violent) taming"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [],
+  "rarityRating": "Rare",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "combat",
+    "pvp"
+  ]
+},
+'Lumina': {
+  "id": "LUMINA_2274",
+  "name": "Lumina",
+  "icon": "🐉",
+  "category": "flyer",
+  "rarity": "rare",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Standard",
+    "Alpha"
+  ],
+  "dossierText": "Daytime counterpart to Umbra; lays light-based traps to punish pursuers and vanishes in a flash.",
+  "temperament": "Neutral",
+  "diet": "Carnivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional (draconic)",
+  "sizeClass": "Large",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive: shoot to ~20% health, then ride-phase mini-games (Simon Says, Target Practice, Diving)",
+  "preferredKibble": "Superior Kibble",
+  "favoriteFood": "Raw Mutton",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 750,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Requires the Dragontopia DLC (released December 10, 2026).",
+  "baseStats": {
+    "health": 800,
+    "stamina": 650,
+    "oxygen": 150,
+    "food": 1650,
+    "weight": 350,
+    "melee": 35,
+    "speed": 100,
+    "torpor": 750
+  },
+  "statScaling": {
+    "health": 160,
+    "stamina": 32.5,
+    "oxygen": 15,
+    "food": 165,
+    "weight": 7,
+    "melee": 1.75,
+    "speed": 0
+  },
+  "saddleLevel": 65,
+  "saddleType": "Lumina Saddle",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Bite",
+    "Dash Claw",
+    "Celestial Trap",
+    "Light Flash (dash to last light projectile, 15s)",
+    "Draco Fury",
+    "Eclipsar Synergy (bonuses near Umbra)"
+  ],
+  "attackTypes": [
+    "Bite",
+    "Dash Claw",
+    "Celestial Trap"
+  ],
+  "canCarry": [],
+  "primaryRole": "Aerial crowd control",
+  "secondaryRoles": [
+    "tactical evasion",
+    "synergy with Umbra"
+  ],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Lumina Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": 6,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Passive (non-violent) taming"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [],
+  "rarityRating": "Rare",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "combat",
+    "utility"
+  ]
+},
+'Gargantar': {
+  "id": "GARGANTAR_2275",
+  "name": "Gargantar",
+  "icon": "🐉",
+  "category": "flyer",
+  "rarity": "rare",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Standard",
+    "Alpha"
+  ],
+  "dossierText": "Heavily armored draconic juggernaut — a walking stockpile that inhales resources, prey, enemies and allies, protecting steeds and supplies in its gut.",
+  "temperament": "Neutral",
+  "diet": "Omnivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional (draconic)",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive: get inhaled, feed it armor, mount, then harvest the resources its taming HUD requests",
+  "preferredKibble": "Not listed",
+  "favoriteFood": "Not listed",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 475,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Requires the Dragontopia DLC (released December 10, 2026).",
+  "baseStats": {
+    "health": 1500,
+    "stamina": 400,
+    "oxygen": 150,
+    "food": 4500,
+    "weight": 950,
+    "melee": 25,
+    "speed": 100,
+    "torpor": 475
+  },
+  "statScaling": {
+    "health": 225,
+    "stamina": 20,
+    "oxygen": 15,
+    "food": 450,
+    "weight": 19,
+    "melee": 1.25,
+    "speed": 0
+  },
+  "saddleLevel": 52,
+  "saddleType": "Gargantar Saddle",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Bite",
+    "Acid Spit",
+    "Inhale",
+    "Vomit",
+    "Fortress Mode",
+    "Swallow/Spit Out Creature",
+    "Stomach Shield (damage reduction from stomach contents)"
+  ],
+  "attackTypes": [
+    "Bite",
+    "Acid Spit",
+    "Inhale"
+  ],
+  "canCarry": [
+    "Swallows creatures (allies or enemies) and resources"
+  ],
+  "primaryRole": "Mobile resource gatherer",
+  "secondaryRoles": [
+    "turret soaker",
+    "battlefield control"
+  ],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Gargantar Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": 6,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Passive (non-violent) taming"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [],
+  "rarityRating": "Rare",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "harvesting",
+    "transport",
+    "utility"
+  ]
+},
+'Xeranox': {
+  "id": "XERANOX_2276",
+  "name": "Xeranox",
+  "icon": "🐉",
+  "category": "flyer",
+  "rarity": "rare",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Standard"
+  ],
+  "dossierText": "Corrupted four-winged draconic berserker that turns attacks into rage; draws enemy aggro and can heal its rider.",
+  "temperament": "Extremely Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional (draconic)",
+  "sizeClass": "Large",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive: feed it strong tamed creatures (e.g. Rex, Bronto) until the bar fills, then mount with a Drake Claw; Hunt mini-game",
+  "preferredKibble": "Not listed",
+  "favoriteFood": "Not listed",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 750,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Requires the Dragontopia DLC (released December 10, 2026).",
+  "baseStats": {
+    "health": 1295,
+    "stamina": 795,
+    "oxygen": 175,
+    "food": 2100,
+    "weight": 550,
+    "melee": 60,
+    "speed": 100,
+    "torpor": 750
+  },
+  "statScaling": {
+    "health": 194.25,
+    "stamina": 39.75,
+    "oxygen": 17.5,
+    "food": 210,
+    "weight": 11,
+    "melee": 3,
+    "speed": 0
+  },
+  "saddleLevel": 58,
+  "saddleType": "Xeranox Saddle",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Near-infinite flight stamina",
+    "Damage-reflecting plummet dive",
+    "Predator/Prey spit modes",
+    "Stacking projectile damage",
+    "Lifesteal",
+    "Burst-heal meter (heals rider)"
+  ],
+  "attackTypes": [
+    "Near-infinite flight stamina",
+    "Damage-reflecting plummet dive",
+    "Predator/Prey spit modes"
+  ],
+  "canCarry": [],
+  "primaryRole": "Aerial assassin",
+  "secondaryRoles": [
+    "aggro manipulation",
+    "gathering"
+  ],
+  "gatheringResources": [
+    "Flint",
+    "Metal",
+    "Stone",
+    "Wood",
+    "Obsidian",
+    "Crystal"
+  ],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Xeranox Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Passive (non-violent) taming"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [],
+  "rarityRating": "Rare",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "combat",
+    "pvp",
+    "harvesting",
+    "support"
+  ]
+},
+'Khoron': {
+  "id": "KHORON_2277",
+  "name": "Khoron",
+  "icon": "🐉",
+  "category": "flyer",
+  "rarity": "rare",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Standard",
+    "Alpha"
+  ],
+  "dossierText": "Two-headed draconic reptile — a granite-horned stone head and a serpentine venom head that work together to contain and poison threats.",
+  "temperament": "Extremely Territorial",
+  "diet": "Carnivore",
+  "habitat": "Elemental Sanctum",
+  "realWorldBasis": "Fictional (two-headed draconic)",
+  "sizeClass": "Large",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive (non-violent)",
+  "preferredKibble": "Not listed",
+  "favoriteFood": "Not listed",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 750,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Requires the Dragontopia DLC (released December 10, 2026).",
+  "baseStats": {
+    "health": 1295,
+    "stamina": 800,
+    "oxygen": 150,
+    "food": 1800,
+    "weight": 400,
+    "melee": 60,
+    "speed": 100,
+    "torpor": 750
+  },
+  "statScaling": {
+    "health": 194.25,
+    "stamina": 40,
+    "oxygen": 15,
+    "food": 180,
+    "weight": 8,
+    "melee": 3,
+    "speed": 0
+  },
+  "saddleLevel": 68,
+  "saddleType": "Khoron Saddle",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Poison streams + explosive toxic projectiles (venom head)",
+    "Petrifying beam (stone head)",
+    "Stone barriers",
+    "Stone domes that trap creatures",
+    "Stone traps",
+    "Multi-rider (offense + control)"
+  ],
+  "attackTypes": [
+    "Poison streams + explosive toxic projectiles (venom head)",
+    "Petrifying beam (stone head)",
+    "Stone barriers"
+  ],
+  "canCarry": [],
+  "primaryRole": "Tank shredding (poison)",
+  "secondaryRoles": [
+    "area denial",
+    "multi-rider synergy"
+  ],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Elemental Sanctum",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Khoron Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [
+    "Poison streams + explosive toxic projectiles (venom head)",
+    "Petrifying beam (stone head)"
+  ],
+  "uniqueMechanics": [
+    "Passive (non-violent) taming"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Elemental Sanctum"
+  ],
+  "rarityRating": "Rare",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "combat",
+    "pvp"
+  ]
+},
+'Zuffin': {
+  "id": "ZUFFIN_2278",
+  "name": "Zuffin",
+  "icon": "🐲",
+  "category": "pet",
+  "rarity": "uncommon",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Standard",
+    "Alpha"
+  ],
+  "dossierText": "Small, loyal shoulder-mounted dragon that can project itself at would-be predators with explosive force.",
+  "temperament": "Evasive",
+  "diet": "Carnivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional (miniature dragon)",
+  "sizeClass": "Small",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive: drop meat, pick it up for mini-games (Flight, Color Memory, Throw Attack, Feed) until 100%; kibble doesn't work",
+  "preferredKibble": "Not listed",
+  "favoriteFood": "Any meat",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 450,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Requires the Dragontopia DLC (released December 10, 2026).",
+  "baseStats": {
+    "health": 200,
+    "stamina": 260,
+    "oxygen": 150,
+    "food": 1200,
+    "weight": 200,
+    "melee": 10,
+    "speed": 100,
+    "torpor": 450
+  },
+  "statScaling": {
+    "health": 40,
+    "stamina": 26,
+    "oxygen": 15,
+    "food": 120,
+    "weight": 4,
+    "melee": 0.5,
+    "speed": 0
+  },
+  "saddleLevel": null,
+  "saddleType": "None (no saddle)",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Damage shield",
+    "Egg pilfering",
+    "Quill-bomb grenade (thrown)",
+    "Armor-shredding acid spit",
+    "Glide (crouch)"
+  ],
+  "attackTypes": [
+    "Damage shield",
+    "Egg pilfering",
+    "Quill-bomb grenade (thrown)"
+  ],
+  "canCarry": [],
+  "primaryRole": "Shoulder pet",
+  "secondaryRoles": [
+    "egg theft",
+    "early harvesting"
+  ],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Zuffin Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": 6,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [
+    "Armor-shredding acid spit"
+  ],
+  "uniqueMechanics": [
+    "Passive (non-violent) taming",
+    "Shoulder pet"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [],
+  "rarityRating": "Uncommon",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "utility",
+    "harvesting"
+  ]
+},
+'Vitryon': {
+  "id": "VITRYON_2279",
+  "name": "Vitryon",
+  "icon": "🐉",
+  "category": "flyer",
+  "rarity": "rare",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Standard",
+    "Alpha"
+  ],
+  "dossierText": "Crystalline draconic sentinel that weaponizes the air — its orbs pull crystals from midair and its lightning salvos stun. Among the fastest flyers in the game.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional (crystalline draconic)",
+  "sizeClass": "Large",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive: clear the electric islands' watchtowers, put the Vitryon Offering in hotbar slot 0, tranq it, then use the offering for a 180-second mini-game",
+  "preferredKibble": "Not listed",
+  "favoriteFood": "Not listed",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 750,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Requires the Dragontopia DLC (released December 10, 2026).",
+  "baseStats": {
+    "health": 950,
+    "stamina": 775,
+    "oxygen": 200,
+    "food": 1650,
+    "weight": 450,
+    "melee": 64,
+    "speed": 100,
+    "torpor": 750
+  },
+  "statScaling": {
+    "health": 142.5,
+    "stamina": 46.5,
+    "oxygen": 20,
+    "food": 165,
+    "weight": 9,
+    "melee": 3.2,
+    "speed": 0
+  },
+  "saddleLevel": 52,
+  "saddleType": "Vitryon Saddle",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Homing electric orbs that mark targets",
+    "Up to 8 homing crystal projectiles (200-800 dmg each)",
+    "Stunning lightning salvos",
+    "Static Aura ultimate (shocks + slows nearby enemies; halves own speed)"
+  ],
+  "attackTypes": [
+    "Homing electric orbs that mark targets",
+    "Up to 8 homing crystal projectiles (200-800 dmg each)",
+    "Stunning lightning salvos"
+  ],
+  "canCarry": [],
+  "primaryRole": "Aerial dogfighter",
+  "secondaryRoles": [
+    "burst salvos",
+    "stun/slow",
+    "fast exploration"
+  ],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Vitryon Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [
+    "Stunning lightning salvos",
+    "Static Aura ultimate (shocks + slows nearby enemies; halves own speed)"
+  ],
+  "uniqueMechanics": [
+    "Passive (non-violent) taming"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [],
+  "rarityRating": "Rare",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "combat",
+    "pvp",
+    "transport"
+  ]
+},
+'Silvanor': {
+  "id": "SILVANOR_2280",
+  "name": "Silvanor",
+  "icon": "🐉",
+  "category": "flyer",
+  "rarity": "rare",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Standard",
+    "Alpha"
+  ],
+  "dossierText": "Plant-covered dragon that guards its grove with thorns and roots; its aegis mends wounds and boosts harvests.",
+  "temperament": "Neutral",
+  "diet": "Herbivore",
+  "habitat": "Around the Elder Tree and canopy areas (roaming ones must be tamed before nest ones)",
+  "realWorldBasis": "Fictional (plant-covered dragon)",
+  "sizeClass": "Large",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive: knock out with tranquilizers, then the island-altar offering mini-game",
+  "preferredKibble": "Not listed",
+  "favoriteFood": "Not listed",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 775,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Requires the Dragontopia DLC (released December 10, 2026).",
+  "baseStats": {
+    "health": 905,
+    "stamina": 750,
+    "oxygen": 185,
+    "food": 1600,
+    "weight": 575,
+    "melee": 48,
+    "speed": 100,
+    "torpor": 775
+  },
+  "statScaling": {
+    "health": 135.75,
+    "stamina": 45,
+    "oxygen": 18.5,
+    "food": 160,
+    "weight": 11.5,
+    "melee": 2.4,
+    "speed": 0
+  },
+  "saddleLevel": 52,
+  "saddleType": "Silvanor Saddle",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Entangling root projectiles that drain enemies",
+    "Allied healing aura",
+    "Rains alchemical potions from above",
+    "Harvesting bite (wood, berries, seeds)"
+  ],
+  "attackTypes": [
+    "Entangling root projectiles that drain enemies",
+    "Allied healing aura",
+    "Rains alchemical potions from above"
+  ],
+  "canCarry": [],
+  "primaryRole": "Healing support",
+  "secondaryRoles": [
+    "life-siphon crowd control",
+    "harvesting"
+  ],
+  "gatheringResources": [
+    "Wood",
+    "Berries",
+    "Seeds"
+  ],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Around the Elder Tree and canopy areas (roaming ones must be tamed before nest ones)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Silvanor Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [
+    "Allied healing aura"
+  ],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Passive (non-violent) taming"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Around the Elder Tree and canopy areas (roaming ones must be tamed before nest ones)"
+  ],
+  "rarityRating": "Rare",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "support",
+    "harvesting",
+    "combat"
+  ]
+},
+'Nanuqo': {
+  "id": "NANUQO_2281",
+  "name": "Nanuqo",
+  "icon": "🐉",
+  "category": "flyer",
+  "rarity": "rare",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Standard",
+    "Alpha"
+  ],
+  "dossierText": "Frost-elemental reptile that patrols snowfields on hoarfrost-rimed wings, freezing prey with icy rain and spikes, then shattering them with a crushing bite.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Scarlet Frost Lands (top-left snow region)",
+  "realWorldBasis": "Fictional (frost dragon)",
+  "sizeClass": "Large",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive: watchtower offering, knock out with tranq darts / Longneck Rifle, then a frost mini-game",
+  "preferredKibble": "Not listed",
+  "favoriteFood": "Not listed",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 775,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Requires the Dragontopia DLC (released December 10, 2026).",
+  "baseStats": {
+    "health": 915,
+    "stamina": 750,
+    "oxygen": 150,
+    "food": 1650,
+    "weight": 575,
+    "melee": 48,
+    "speed": 100,
+    "torpor": 775
+  },
+  "statScaling": {
+    "health": 137.25,
+    "stamina": 45,
+    "oxygen": 15,
+    "food": 165,
+    "weight": 11.5,
+    "melee": 2.4,
+    "speed": 0
+  },
+  "saddleLevel": 52,
+  "saddleType": "Nanuqo Saddle",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Freeze stacks slow targets; freeze-then-bite shatter bonus",
+    "Chargeable frost spike barrage",
+    "Frost Rain icicle storm (skill tree)",
+    "Crouch homing ice shards",
+    "Takes reduced damage from standard mount attacks"
+  ],
+  "attackTypes": [
+    "Freeze stacks slow targets; freeze-then-bite shatter bonus",
+    "Chargeable frost spike barrage",
+    "Frost Rain icicle storm (skill tree)"
+  ],
+  "canCarry": [],
+  "primaryRole": "Freeze-and-shatter",
+  "secondaryRoles": [
+    "frost artillery",
+    "area denial"
+  ],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Scarlet Frost Lands (top-left snow region)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Nanuqo Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [
+    "Freeze stacks slow targets; freeze-then-bite shatter bonus"
+  ],
+  "uniqueMechanics": [
+    "Passive (non-violent) taming"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Scarlet Frost Lands (top-left snow region)"
+  ],
+  "rarityRating": "Rare",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "combat",
+    "pvp"
+  ]
+},
+'Pyraxus': {
+  "id": "PYRAXUS_2282",
+  "name": "Pyraxus",
+  "icon": "🐉",
+  "category": "flyer",
+  "rarity": "rare",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Standard",
+    "Alpha"
+  ],
+  "dossierText": "Fire-elemental dragon that flies out of volcanic calderas, burning enemies with stacking fire and erupting like a volcano.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Volcanic calderas",
+  "realWorldBasis": "Fictional (fire dragon)",
+  "sizeClass": "Large",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive: unlock 5 watchtowers (100 Volcano Alchemy Crystals each), craft a Pyraxus Offering (150 Metal Ingots, 250 Obsidian), use it near a Pyraxus in the volcanic area",
+  "preferredKibble": "Not listed",
+  "favoriteFood": "Not listed",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 750,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Requires the Dragontopia DLC (released December 10, 2026).",
+  "baseStats": {
+    "health": 875,
+    "stamina": 775,
+    "oxygen": 225,
+    "food": 1650,
+    "weight": 515,
+    "melee": 48,
+    "speed": 100,
+    "torpor": 750
+  },
+  "statScaling": {
+    "health": 131.25,
+    "stamina": 46.5,
+    "oxygen": 22.5,
+    "food": 165,
+    "weight": 10.3,
+    "melee": 2.4,
+    "speed": 0
+  },
+  "saddleLevel": 52,
+  "saddleType": "Pyraxus Saddle",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Fireballs + Heavy Breath (stacking burn)",
+    "Volcanic Eruption (crouch) empowers fire attacks",
+    "Self-healing and buffs"
+  ],
+  "attackTypes": [
+    "Fireballs + Heavy Breath (stacking burn)",
+    "Volcanic Eruption (crouch) empowers fire attacks",
+    "Self-healing and buffs"
+  ],
+  "canCarry": [],
+  "primaryRole": "Stacking burn damage",
+  "secondaryRoles": [
+    "self-sustain",
+    "fast aerial exploration"
+  ],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Volcanic calderas",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Pyraxus Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [
+    "Fireballs + Heavy Breath (stacking burn)"
+  ],
+  "uniqueMechanics": [
+    "Passive (non-violent) taming"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Volcanic calderas"
+  ],
+  "rarityRating": "Rare",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "combat",
+    "pvp",
+    "transport"
+  ]
+},
+'Qilin': {
+  "id": "QILIN_2283",
+  "name": "Qilin",
+  "icon": "🦄",
+  "category": "transport",
+  "rarity": "rare",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Standard",
+    "Alpha"
+  ],
+  "dossierText": "Appears before great conflicts and gallops across land and cloud, deflecting blows mid-dash.",
+  "temperament": "Docile",
+  "diet": "Herbivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Qilin (East Asian mythology)",
+  "sizeClass": "Large",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive",
+  "preferredKibble": "Not listed",
+  "favoriteFood": "Rockarrot (veggies, berries, Archelon Algae also work)",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 750,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Requires the Dragontopia DLC (released December 10, 2026).",
+  "baseStats": {
+    "health": 700,
+    "stamina": 560,
+    "oxygen": 150,
+    "food": 1800,
+    "weight": 400,
+    "melee": 35,
+    "speed": 100,
+    "torpor": 750
+  },
+  "statScaling": {
+    "health": 105,
+    "stamina": 14,
+    "oxygen": 15,
+    "food": 180,
+    "weight": 8,
+    "melee": 1.75,
+    "speed": 0
+  },
+  "saddleLevel": 52,
+  "saddleType": "Qilin Saddle",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Wind Booster Rings",
+    "Omnidirectional Air Dash",
+    "Ground Momentum",
+    "Updraft Currents",
+    "Torpor Kicks (knock out wild creatures)",
+    "Mobile Smithy saddle"
+  ],
+  "attackTypes": [
+    "Wind Booster Rings",
+    "Omnidirectional Air Dash",
+    "Ground Momentum"
+  ],
+  "canCarry": [],
+  "primaryRole": "Travel mount",
+  "secondaryRoles": [
+    "aerial mobility",
+    "mobile crafting",
+    "KO tool for taming"
+  ],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Qilin Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "Mobile Smithy saddle",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Passive (non-violent) taming"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [],
+  "rarityRating": "Rare",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "transport",
+    "utility"
+  ]
+},
+'Tidepup': {
+  "id": "TIDEPUP_2284",
+  "name": "Tidepup",
+  "icon": "🦎",
+  "category": "utility",
+  "rarity": "uncommon",
+  "source": "Tides of Fortune (Bob's True Tales)",
+  "variants": [
+    "Standard"
+  ],
+  "dossierText": "Axolotl-like amphibian that starts as a shoulder healer and grows into a Thorny Dragon-sized healing mount for boss fights and raids. Stats shown are the mature form (juvenile: 100 HP, 100 STA, 900 food, 150 weight, 6 melee).",
+  "temperament": "Curious",
+  "diet": "Carnivore",
+  "habitat": "Any map (DLC ownership)",
+  "realWorldBasis": "Axolotl (Ambystoma mexicanum)",
+  "sizeClass": "Small (juvenile) / Medium (mature, Thorny Dragon-sized)",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive: lure it near a tame or player, drop that creature's health under 10% (or use a Campfire / Blood Extraction Syringe), let it heal, then feed it; repeat",
+  "preferredKibble": "Regular Kibble",
+  "favoriteFood": "Cooked Lamb Chop, Raw Meat, Raw Mutton",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 500,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Requires the Tides of Fortune DLC (released alongside Genesis Ascended Part 1, July 2026).",
+  "baseStats": {
+    "health": 850,
+    "stamina": 500,
+    "oxygen": null,
+    "food": 3250,
+    "weight": 350,
+    "melee": 30,
+    "speed": 100,
+    "torpor": 500
+  },
+  "statScaling": {
+    "health": 170,
+    "stamina": 50,
+    "oxygen": null,
+    "food": 325,
+    "weight": 7,
+    "melee": 1.5,
+    "speed": 0
+  },
+  "saddleLevel": 36,
+  "saddleType": "Tidepup Saddle",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Juvenile: shoulder pet that heals, cleanses and revives",
+    "Mature: Regenerative Reversal, Regenerative Stasis, Regenerative Zone (heals allies within 25 m), Restorative Dispel",
+    "Health Buffer passive (stores damage as healing)",
+    "Toggle Life Sense",
+    "Jump/Lunge"
+  ],
+  "attackTypes": [
+    "Juvenile: shoulder pet that heals, cleanses and revives",
+    "Mature: Regenerative Reversal, Regenerative Stasis, Regenerative Zone (heals allies within 25 m), Restorative Dispel",
+    "Health Buffer passive (stores damage as healing)"
+  ],
+  "canCarry": [],
+  "primaryRole": "Healing mount for boss fights and raids",
+  "secondaryRoles": [
+    "shoulder healer / reviver"
+  ],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Any",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Amphibious",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Tidepup Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": 6,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [
+    "Juvenile: shoulder pet that heals, cleanses and revives",
+    "Mature: Regenerative Reversal, Regenerative Stasis, Regenerative Zone (heals allies within 25 m), Restorative Dispel",
+    "Health Buffer passive (stores damage as healing)"
+  ],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Passive (non-violent) taming",
+    "Shoulder pet"
+  ],
+  "spawnMaps": [],
+  "spawnZones": [],
+  "rarityRating": "Uncommon",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "support",
+    "utility"
+  ]
+},
+'Parrot': {
+  "id": "PARROT_2285",
+  "name": "Parrot",
+  "icon": "🦜",
+  "category": "pet",
+  "rarity": "common",
+  "source": "Tides of Fortune (Bob's True Tales)",
+  "variants": [
+    "Standard"
+  ],
+  "dossierText": "Colorful macaw-style shoulder bird that sniffs out treasure, Alphas, crates and enemy ships.",
+  "temperament": "Curious",
+  "diet": "Omnivore",
+  "habitat": "Any map (DLC ownership)",
+  "realWorldBasis": "Macaw",
+  "sizeClass": "Small",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive: emote near a wild Parrot so it lands on your shoulder (1-hour timer); raise affinity by killing Alphas, digging up message-in-a-bottle treasure caches, or completing missions",
+  "preferredKibble": "Not listed",
+  "favoriteFood": "Not listed",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 100,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Requires the Tides of Fortune DLC (released alongside Genesis Ascended Part 1, July 2026).",
+  "baseStats": {
+    "health": 150,
+    "stamina": 150,
+    "oxygen": 150,
+    "food": 1000,
+    "weight": 65,
+    "melee": 15,
+    "speed": 100,
+    "torpor": 100
+  },
+  "statScaling": {
+    "health": 30,
+    "stamina": 15,
+    "oxygen": 15,
+    "food": 100,
+    "weight": 1.3,
+    "melee": 0.75,
+    "speed": 0
+  },
+  "saddleLevel": null,
+  "saddleType": "Not rideable",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Peck (15 dmg)",
+    "Treasure Hunter: 45 s buff revealing high-level creatures, NPC ships, treasure maps, flotsam, crates and Alphas (120 s cooldown)",
+    "Bonding Feathers from missions (wildcard for imprint / passive-tame needs)",
+    "Can wear helmets"
+  ],
+  "attackTypes": [
+    "Peck (15 dmg)",
+    "Treasure Hunter: 45 s buff revealing high-level creatures, NPC ships, treasure maps, flotsam, crates and Alphas (120 s cooldown)",
+    "Bonding Feathers from missions (wildcard for imprint / passive-tame needs)"
+  ],
+  "canCarry": [],
+  "primaryRole": "Treasure tracker",
+  "secondaryRoles": [
+    "scout",
+    "mission bonding"
+  ],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Any",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Parrot Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": 6,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Passive (non-violent) taming",
+    "Shoulder pet"
+  ],
+  "spawnMaps": [],
+  "spawnZones": [],
+  "rarityRating": "Common",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "utility",
+    "scout"
+  ]
+},
+'Burrowbuck': {
+  "id": "BURROWBUCK_2286",
+  "name": "Burrowbuck",
+  "icon": "🐇",
+  "category": "transport",
+  "rarity": "uncommon",
+  "source": "Fantastic Tames DLC (Season 1)",
+  "variants": [
+    "Standard"
+  ],
+  "dossierText": "Horned, rabbit-like mammal that digs tunnel networks for fast travel and kicks up dirt to blind threats. Released in ASA patch 87.11, May 20, 2026.",
+  "temperament": "Skittish",
+  "diet": "Herbivore",
+  "habitat": "Any map (DLC ownership)",
+  "realWorldBasis": "Fictional (horned hare / jackalope)",
+  "sizeClass": "Large",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive",
+  "preferredKibble": "Superior Kibble",
+  "favoriteFood": "Rockarrot",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 650,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Paid Fantastic Tames Season 1 creature — usable on any map by owners.",
+  "baseStats": {
+    "health": 550,
+    "stamina": 500,
+    "oxygen": 150,
+    "food": 2000,
+    "weight": 350,
+    "melee": 19,
+    "speed": 100,
+    "torpor": 650
+  },
+  "statScaling": {
+    "health": 110,
+    "stamina": 50,
+    "oxygen": 15,
+    "food": 200,
+    "weight": 7,
+    "melee": 0.95,
+    "speed": 0
+  },
+  "saddleLevel": 33,
+  "saddleType": "Burrowbuck Saddle",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Bite (19) / Antler Swipe (32, Antler Strike)",
+    "Dirt Camouflage: cloaks creature + rider 10 s (25 s cooldown)",
+    "Jump blinds nearby targets; double/triple jump",
+    "Burrows: Gateway fast-travel (up to 6), Hidey Hole, Trap (up to 3)",
+    "Reduced fall damage"
+  ],
+  "attackTypes": [
+    "Bite (19) / Antler Swipe (32, Antler Strike)",
+    "Dirt Camouflage: cloaks creature + rider 10 s (25 s cooldown)",
+    "Jump blinds nearby targets; double/triple jump"
+  ],
+  "canCarry": [],
+  "primaryRole": "Fast-travel tunnels",
+  "secondaryRoles": [
+    "stealth / map control",
+    "egg thief",
+    "trapper"
+  ],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Any",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Burrowbuck Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": 6,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [
+    "Jump blinds nearby targets; double/triple jump"
+  ],
+  "uniqueMechanics": [
+    "Passive (non-violent) taming"
+  ],
+  "spawnMaps": [],
+  "spawnZones": [],
+  "rarityRating": "Uncommon",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "transport",
+    "utility",
+    "pvp"
+  ]
+},
+'Cerberax': {
+  "id": "CERBERAX_2287",
+  "name": "Cerberax",
+  "icon": "🐺",
+  "category": "combat",
+  "rarity": "rare",
+  "source": "Fantastic Tames DLC (Season 1)",
+  "variants": [
+    "Standard"
+  ],
+  "dossierText": "Huge three-headed canid, each head carrying a different element — a land-based alternative to Wyverns for breath attacks and travel. Released in Sep 30, 2026 (autumn patch).",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Any map (DLC ownership)",
+  "realWorldBasis": "Cerberus (Greek mythology)",
+  "sizeClass": "Large",
+  "tamingMethod": "Knockout",
+  "tamingType": "Knockout, then three head trials (Electric: wrestling prompts; Corrupt: feed high-tier kibble, prime meat or mutton; Fire: hunt together), then one more knockout",
+  "preferredKibble": "Extraordinary Kibble",
+  "favoriteFood": "Not listed",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 1350,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Paid Fantastic Tames Season 1 creature — usable on any map by owners.",
+  "baseStats": {
+    "health": 1400,
+    "stamina": 500,
+    "oxygen": 150,
+    "food": 3000,
+    "weight": 666,
+    "melee": 62,
+    "speed": 100,
+    "torpor": 1350
+  },
+  "statScaling": {
+    "health": 280,
+    "stamina": 50,
+    "oxygen": 15,
+    "food": 300,
+    "weight": 13.32,
+    "melee": 3.1,
+    "speed": 0
+  },
+  "saddleLevel": 74,
+  "saddleType": "Cerberax Saddle",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Three elemental heads (fire, electric, corrupt) — Switch Head",
+    "Venom Breath / Burn Breath",
+    "Devour Burn / Devour Venom",
+    "Dominion Roar",
+    "Threefold Dominion: 10% damage resistance + cooldown reduction for riders",
+    "Elemental debuff stacks",
+    "Fall damage immunity",
+    "Multi-rider (one per head + body)"
+  ],
+  "attackTypes": [
+    "Three elemental heads (fire, electric, corrupt) — Switch Head",
+    "Venom Breath / Burn Breath",
+    "Devour Burn / Devour Venom"
+  ],
+  "canCarry": [],
+  "primaryRole": "Breath-attack combat",
+  "secondaryRoles": [
+    "multi-rider",
+    "long-range travel"
+  ],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Any",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Cerberax Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": 6,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [
+    "Venom Breath / Burn Breath",
+    "Devour Burn / Devour Venom",
+    "Elemental debuff stacks"
+  ],
+  "uniqueMechanics": [
+    "Knockout taming"
+  ],
+  "spawnMaps": [],
+  "spawnZones": [],
+  "rarityRating": "Rare",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "combat",
+    "transport",
+    "pvp"
+  ]
+},
+'Enigmasaur': {
+  "id": "ENIGMASAUR_2288",
+  "name": "Enigmasaur",
+  "icon": "🦎",
+  "category": "utility",
+  "rarity": "rare",
+  "source": "Fantastic Tames DLC (Season 1)",
+  "variants": [
+    "Standard"
+  ],
+  "dossierText": "Chameleon/dinosaur hybrid — a shadow-veiled master of disguise, rarely seen in the same form twice. Released in ASA patch 97.0, Nov 6, 2026.",
+  "temperament": "Evasive",
+  "diet": "Insectivore",
+  "habitat": "Any map (DLC ownership)",
+  "realWorldBasis": "Fictional (chameleon / dinosaur hybrid)",
+  "sizeClass": "Large",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive scanning: note a wild Enigmasaur's current mimic form, bring a tamed creature of that species and stand in front of it; repeat (higher-level tames add more)",
+  "preferredKibble": "Not listed",
+  "favoriteFood": "Not listed",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 350,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Paid Fantastic Tames Season 1 creature — usable on any map by owners.",
+  "baseStats": {
+    "health": 375,
+    "stamina": 300,
+    "oxygen": 150,
+    "food": 2000,
+    "weight": 300,
+    "melee": 35,
+    "speed": 100,
+    "torpor": 350
+  },
+  "statScaling": {
+    "health": 75,
+    "stamina": 30,
+    "oxygen": 15,
+    "food": 200,
+    "weight": 6,
+    "melee": 1.75,
+    "speed": 0
+  },
+  "saddleLevel": 50,
+  "saddleType": "Enigmasaur Saddle",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Bite (35) / Tongue Lash (50, ~5 m)",
+    "Mimic: copy a target into its roster (hold C, land only)",
+    "Transforms into up to 5 saved species (1 hour each); saddle armor carries over"
+  ],
+  "attackTypes": [
+    "Bite (35) / Tongue Lash (50, ~5 m)",
+    "Mimic: copy a target into its roster (hold C, land only)",
+    "Transforms into up to 5 saved species (1 hour each); saddle armor carries over"
+  ],
+  "canCarry": [],
+  "primaryRole": "Shapeshifting roster",
+  "secondaryRoles": [
+    "harvester",
+    "pack mule",
+    "stun-locker"
+  ],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Any",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Enigmasaur Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Passive (non-violent) taming"
+  ],
+  "spawnMaps": [],
+  "spawnZones": [],
+  "rarityRating": "Rare",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "utility",
+    "harvesting",
+    "transport"
+  ]
+},
+'Boaratos': {
+  "id": "BOARATOS_2289",
+  "name": "Boaratos",
+  "icon": "🐗",
+  "category": "combat",
+  "rarity": "rare",
+  "source": "Astraeos DLC (Heaven & Abyss update)",
+  "variants": [
+    "Standard"
+  ],
+  "dossierText": "Large hog-like mammal with four ivory tusks and a fiery mane that pairs brute force with fire. Released in ASA patch 93.0, Aug 27, 2026.",
+  "temperament": "Extremely Aggressive",
+  "diet": "Omnivore",
+  "habitat": "Therokis",
+  "realWorldBasis": "Fictional (fire boar)",
+  "sizeClass": "Large",
+  "tamingMethod": "Knockout",
+  "tamingType": "Knockout with tranquilizers; torpor drops very fast, so bring plenty of Narcotics / Bio Toxin",
+  "preferredKibble": "Extraordinary Kibble",
+  "favoriteFood": "Raw Meat",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 5000,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Requires the Astraeos DLC; added in the Heaven & Abyss update.",
+  "baseStats": {
+    "health": 1050,
+    "stamina": 400,
+    "oxygen": 150,
+    "food": 5000,
+    "weight": 500,
+    "melee": 60,
+    "speed": 100,
+    "torpor": 5000
+  },
+  "statScaling": {
+    "health": 210,
+    "stamina": 40,
+    "oxygen": 15,
+    "food": 500,
+    "weight": 10,
+    "melee": 3,
+    "speed": 0
+  },
+  "saddleLevel": 66,
+  "saddleType": "Boaratos Saddle",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Bite (60, harvests Charcoal)",
+    "Tusk Gore (60, Bleeding)",
+    "Hog's Wrath: 33 s, +10% damage + Enflamed (60 s cooldown)",
+    "Fiery Slam (150, needs Hog's Wrath)",
+    "Hog's Breath fire breath (25)",
+    "Kaboom: 500 dmg, damages any structure (10 s cooldown)",
+    "Flameproof Fur: fire immunity + heat insulation for rider",
+    "Platform Cart (level 22)"
+  ],
+  "attackTypes": [
+    "Bite (60, harvests Charcoal)",
+    "Tusk Gore (60, Bleeding)",
+    "Hog's Wrath: 33 s, +10% damage + Enflamed (60 s cooldown)"
+  ],
+  "canCarry": [],
+  "primaryRole": "Battle mount",
+  "secondaryRoles": [
+    "Dragon boss fighter",
+    "structure demolisher",
+    "charcoal harvester"
+  ],
+  "gatheringResources": [
+    "Charcoal",
+    "Bacon (farm drop)"
+  ],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [
+    "Fire immunity + heat insulation for rider (Flameproof Fur)"
+  ],
+  "preferredBiome": "Therokis",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Boaratos Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": 6,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "Bacon (farm drop)",
+  "structureFunctions": "Kaboom can damage any structure",
+  "buffAuras": [],
+  "debuffAbilities": [
+    "Tusk Gore (60, Bleeding)"
+  ],
+  "uniqueMechanics": [
+    "Knockout taming"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis"
+  ],
+  "rarityRating": "Rare",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "combat",
+    "harvesting",
+    "pvp"
+  ]
+},
+'Alpha Gargantar': {
+  "id": "ALPHA_GARGANTAR_2290",
+  "name": "Alpha Gargantar",
+  "icon": "🐉",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Alpha variant of Gargantar"
+  ],
+  "dossierText": "Alpha Gargantar roaming Dragontopia. Untameable — hunt it for loot, not as a tame. Base creature: Gargantar.",
+  "temperament": "Aggressive",
+  "diet": "Omnivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional (draconic)",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Bite",
+    "Acid Spit",
+    "Inhale"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Alpha variant"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Dragontopia"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Alpha Khoron': {
+  "id": "ALPHA_KHORON_2291",
+  "name": "Alpha Khoron",
+  "icon": "🐉",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Alpha variant of Khoron"
+  ],
+  "dossierText": "Alpha Khoron roaming Dragontopia. Untameable — hunt it for loot, not as a tame. Base creature: Khoron.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional (two-headed draconic)",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Poison streams + explosive toxic projectiles (venom head)",
+    "Petrifying beam (stone head)",
+    "Stone barriers"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Alpha variant"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Dragontopia"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Alpha Lumina': {
+  "id": "ALPHA_LUMINA_2292",
+  "name": "Alpha Lumina",
+  "icon": "🐉",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Alpha variant of Lumina"
+  ],
+  "dossierText": "Alpha Lumina roaming Dragontopia. Untameable — hunt it for loot, not as a tame. Base creature: Lumina.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional (draconic)",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Bite",
+    "Dash Claw",
+    "Celestial Trap"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Alpha variant"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Dragontopia"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Alpha Nanuqo': {
+  "id": "ALPHA_NANUQO_2293",
+  "name": "Alpha Nanuqo",
+  "icon": "🐉",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Alpha variant of Nanuqo"
+  ],
+  "dossierText": "Alpha Nanuqo roaming Dragontopia. Untameable — hunt it for loot, not as a tame. Base creature: Nanuqo.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional (frost dragon)",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Freeze stacks slow targets; freeze-then-bite shatter bonus",
+    "Chargeable frost spike barrage",
+    "Frost Rain icicle storm (skill tree)"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Alpha variant"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Dragontopia"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Alpha Pyraxus': {
+  "id": "ALPHA_PYRAXUS_2294",
+  "name": "Alpha Pyraxus",
+  "icon": "🐉",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Alpha variant of Pyraxus"
+  ],
+  "dossierText": "Alpha Pyraxus roaming Dragontopia. Untameable — hunt it for loot, not as a tame. Base creature: Pyraxus.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional (fire dragon)",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Fireballs + Heavy Breath (stacking burn)",
+    "Volcanic Eruption (crouch) empowers fire attacks",
+    "Self-healing and buffs"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Alpha variant"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Dragontopia"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Alpha Qilin': {
+  "id": "ALPHA_QILIN_2295",
+  "name": "Alpha Qilin",
+  "icon": "🦄",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Alpha variant of Qilin"
+  ],
+  "dossierText": "Alpha Qilin roaming Dragontopia. Untameable — hunt it for loot, not as a tame. Base creature: Qilin.",
+  "temperament": "Aggressive",
+  "diet": "Herbivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Qilin (East Asian mythology)",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Wind Booster Rings",
+    "Omnidirectional Air Dash",
+    "Ground Momentum"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Alpha variant"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Dragontopia"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Alpha Silvanor': {
+  "id": "ALPHA_SILVANOR_2296",
+  "name": "Alpha Silvanor",
+  "icon": "🐉",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Alpha variant of Silvanor"
+  ],
+  "dossierText": "Alpha Silvanor roaming Dragontopia. Untameable — hunt it for loot, not as a tame. Base creature: Silvanor.",
+  "temperament": "Aggressive",
+  "diet": "Herbivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional (plant-covered dragon)",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Entangling root projectiles that drain enemies",
+    "Allied healing aura",
+    "Rains alchemical potions from above"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Alpha variant"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Dragontopia"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Alpha Umbra': {
+  "id": "ALPHA_UMBRA_2297",
+  "name": "Alpha Umbra",
+  "icon": "🐉",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Alpha variant of Umbra"
+  ],
+  "dossierText": "Alpha Umbra roaming Dragontopia. Untameable — hunt it for loot, not as a tame. Base creature: Umbra.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional (draconic)",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Bite",
+    "Dash Claw",
+    "Plasma Projectile"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Alpha variant"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Dragontopia"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Alpha Vitryon': {
+  "id": "ALPHA_VITRYON_2298",
+  "name": "Alpha Vitryon",
+  "icon": "🐉",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Alpha variant of Vitryon"
+  ],
+  "dossierText": "Alpha Vitryon roaming Dragontopia. Untameable — hunt it for loot, not as a tame. Base creature: Vitryon.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional (crystalline draconic)",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Homing electric orbs that mark targets",
+    "Up to 8 homing crystal projectiles (200-800 dmg each)",
+    "Stunning lightning salvos"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Alpha variant"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Dragontopia"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Alpha Zuffin': {
+  "id": "ALPHA_ZUFFIN_2299",
+  "name": "Alpha Zuffin",
+  "icon": "🐲",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Alpha variant of Zuffin"
+  ],
+  "dossierText": "Alpha Zuffin roaming Dragontopia. Untameable — hunt it for loot, not as a tame. Base creature: Zuffin.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional (miniature dragon)",
+  "sizeClass": "Small",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Damage shield",
+    "Egg pilfering",
+    "Quill-bomb grenade (thrown)"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Alpha variant"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Dragontopia"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Alpha Ice Wyvern': {
+  "id": "ALPHA_ICE_WYVERN_2300",
+  "name": "Alpha Ice Wyvern",
+  "icon": "❄️",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Alpha variant of Ice Wyvern"
+  ],
+  "dossierText": "Alpha Ice Wyvern roaming Dragontopia. Untameable — hunt it for loot, not as a tame. Base creature: Ice Wyvern.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore (meat, prime meat, wyvern milk as baby)",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "European dragon adapted to arctic environments",
+  "sizeClass": "Massive",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Ice breath attack",
+    "bite",
+    "claw strikes",
+    "aerial dive attacks"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Alpha variant"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Dragontopia"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Alpha Lightning Wyvern': {
+  "id": "ALPHA_LIGHTNING_WYVERN_2301",
+  "name": "Alpha Lightning Wyvern",
+  "icon": "⚡",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Alpha variant of Lightning Wyvern"
+  ],
+  "dossierText": "Alpha Lightning Wyvern roaming Dragontopia. Untameable — hunt it for loot, not as a tame. Base creature: Lightning Wyvern.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore (large prey, electrical energy)",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Draco (Dragon mythology)",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Lightning beam (precision long-range)",
+    "bite",
+    "claw strikes",
+    "electrical aura"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Alpha variant"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Dragontopia"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Alpha Poison Wyvern': {
+  "id": "ALPHA_POISON_WYVERN_2302",
+  "name": "Alpha Poison Wyvern",
+  "icon": "☠️",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Dragontopia DLC",
+  "variants": [
+    "Alpha variant of Poison Wyvern"
+  ],
+  "dossierText": "Alpha Poison Wyvern roaming Dragontopia. Untameable — hunt it for loot, not as a tame. Base creature: Poison Wyvern.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore (large prey, toxic compounds)",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Draco (Dragon mythology)",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Poison gas breath (area control)",
+    "bite",
+    "claw strikes",
+    "toxic aura"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Alpha variant"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [
+    "Dragontopia"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Astral Argentavis': {
+  "id": "ASTRAL_ARGENTAVIS_2303",
+  "name": "Astral Argentavis",
+  "icon": "🦅",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Astral variant of Argentavis"
+  ],
+  "dossierText": "Astral variant found on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Argentavis.",
+  "temperament": "Aggressive",
+  "diet": "Carrion Feeder",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Argentavis magnificens",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Talon grab",
+    "barrel roll",
+    "beak attack"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Astral variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Astraeos"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Astral Boaratos': {
+  "id": "ASTRAL_BOARATOS_2304",
+  "name": "Astral Boaratos",
+  "icon": "🐗",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Astral variant of Boaratos"
+  ],
+  "dossierText": "Astral variant found on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Boaratos.",
+  "temperament": "Aggressive",
+  "diet": "Omnivore",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Fictional (fire boar)",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Bite (60, harvests Charcoal)",
+    "Tusk Gore (60, Bleeding)",
+    "Hog's Wrath: 33 s, +10% damage + Enflamed (60 s cooldown)"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Astral variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Astraeos"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Astral Carnotaurus': {
+  "id": "ASTRAL_CARNOTAURUS_2305",
+  "name": "Astral Carnotaurus",
+  "icon": "🦖",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Astral variant of Carnotaurus"
+  ],
+  "dossierText": "Astral variant found on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Carnotaurus.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Carnotaurus sastrei",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Bite",
+    "horn charge",
+    "tail swipe"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Astral variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Astraeos"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Astral Deinosuchus': {
+  "id": "ASTRAL_DEINOSUCHUS_2306",
+  "name": "Astral Deinosuchus",
+  "icon": "🐊",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Astral variant of Deinosuchus"
+  ],
+  "dossierText": "Astral variant found on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Deinosuchus.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Deinosuchus (giant prehistoric crocodile)",
+  "sizeClass": "Massive",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Massive bite",
+    "death roll",
+    "tail sweep",
+    "ambush lunge"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Can hold breath for extended periods",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Astral variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Astraeos"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Astral Direwolf': {
+  "id": "ASTRAL_DIREWOLF_2307",
+  "name": "Astral Direwolf",
+  "icon": "🐺",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Astral variant of Direwolf"
+  ],
+  "dossierText": "Astral variant found on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Direwolf.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore (pack hunters)",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Canis dirus (Dire Wolf)",
+  "sizeClass": "Medium",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Bite",
+    "pounce",
+    "pack coordination"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Astral variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Astraeos"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Astral Mammoth': {
+  "id": "ASTRAL_MAMMOTH_2308",
+  "name": "Astral Mammoth",
+  "icon": "🐘",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Astral variant of Mammoth"
+  ],
+  "dossierText": "Astral variant found on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Mammoth.",
+  "temperament": "Aggressive",
+  "diet": "Herbivore",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Woolly Mammoth",
+  "sizeClass": "Massive",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Tusk Swipe",
+    "Stomp (AoE)",
+    "Trunk Trumpet (debuff)"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Astral variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Astraeos"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Astral Megalodon': {
+  "id": "ASTRAL_MEGALODON_2309",
+  "name": "Astral Megalodon",
+  "icon": "🦈",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Astral variant of Megalodon"
+  ],
+  "dossierText": "Astral variant found on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Megalodon.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore (large fish, marine creatures)",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Carcharocles megalodon",
+  "sizeClass": "Massive",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Devastating bite",
+    "ram attack",
+    "thrashing"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Water breathing only",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Astral variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Astraeos"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Astral Mosasaurus': {
+  "id": "ASTRAL_MOSASAURUS_2310",
+  "name": "Astral Mosasaurus",
+  "icon": "🐊",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Astral variant of Mosasaurus"
+  ],
+  "dossierText": "Astral variant found on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Mosasaurus.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore (large marine creatures, humans)",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Mosasaurus hoffmanni",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Devastating bite",
+    "ram attack",
+    "tail swipe"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Water breathing only",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Astral variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Astraeos"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Astral Raptor': {
+  "id": "ASTRAL_RAPTOR_2311",
+  "name": "Astral Raptor",
+  "icon": "🦖",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Astral variant of Raptor"
+  ],
+  "dossierText": "Astral variant found on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Raptor.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Utahraptor",
+  "sizeClass": "Small",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Bite",
+    "Pounce (pins small targets)",
+    "Claw Slash"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Astral variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Astraeos"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Astral Rock Drake': {
+  "id": "ASTRAL_ROCK_DRAKE_2312",
+  "name": "Astral Rock Drake",
+  "icon": "🐲",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Astral variant of Rock Drake"
+  ],
+  "dossierText": "Astral variant found on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Rock Drake.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore (subterranean predator)",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Drake (dragon-like creature)",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Bite",
+    "claw strikes",
+    "stealth attacks",
+    "gliding dives"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Astral variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Astraeos"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Astral Pulmonoscorpius Monarch': {
+  "id": "ASTRAL_PULMONOSCORPIUS_MONARCH_2313",
+  "name": "Astral Pulmonoscorpius Monarch",
+  "icon": "🦂",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Astral variant of Pulmonoscorpius Monarch"
+  ],
+  "dossierText": "Astral variant found on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Pulmonoscorpius Monarch.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Pulmonoscorpius (royal variant)",
+  "sizeClass": "Massive",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Claw sweep",
+    "tail strike (paralytic)",
+    "venom spray"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Astral variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Astraeos"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Astral Rex': {
+  "id": "ASTRAL_REX_2314",
+  "name": "Astral Rex",
+  "icon": "🦖",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Astral variant of Rex"
+  ],
+  "dossierText": "Astral variant found on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Rex.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Tyrannosaurus rex",
+  "sizeClass": "Massive",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Bite",
+    "Roar",
+    "Stomp"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Astral variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Astraeos"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Astral Tusoteuthis': {
+  "id": "ASTRAL_TUSOTEUTHIS_2315",
+  "name": "Astral Tusoteuthis",
+  "icon": "🦑",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Astral variant of Tusoteuthis"
+  ],
+  "dossierText": "Astral variant found on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Tusoteuthis.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore (large marine creatures, blood)",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Tusoteuthis (Giant Vampire Squid concept)",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Tentacle grab",
+    "blood drain",
+    "ink spray",
+    "constriction"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Water breathing only",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Astral variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Astraeos"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Enraged Lightning Rex': {
+  "id": "ENRAGED_LIGHTNING_REX_2316",
+  "name": "Enraged Lightning Rex",
+  "icon": "🦖",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Rex"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Rex.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Tyrannosaurus rex",
+  "sizeClass": "Massive",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Bite",
+    "Roar",
+    "Stomp"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Lightning Infused Rex': {
+  "id": "LIGHTNING_INFUSED_REX_2317",
+  "name": "Lightning Infused Rex",
+  "icon": "🦖",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Rex"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Rex.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Tyrannosaurus rex",
+  "sizeClass": "Massive",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Bite",
+    "Roar",
+    "Stomp"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Enraged Lightning Triceratops': {
+  "id": "ENRAGED_LIGHTNING_TRICERATOPS_2318",
+  "name": "Enraged Lightning Triceratops",
+  "icon": "🦏",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Triceratops"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Triceratops.",
+  "temperament": "Aggressive",
+  "diet": "Herbivore (berries, vegetation, preferably berries)",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Triceratops horridus",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Ramming charge (dismounts riders)",
+    "horn gore",
+    "headbutt"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Lightning Arthropluera': {
+  "id": "LIGHTNING_ARTHROPLUERA_2319",
+  "name": "Lightning Arthropluera",
+  "icon": "🐛",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Arthropluera"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Arthropluera.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Arthropleura (prehistoric millipede)",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Acid projectile",
+    "bite attack"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Lightning Carnotaurus': {
+  "id": "LIGHTNING_CARNOTAURUS_2320",
+  "name": "Lightning Carnotaurus",
+  "icon": "🦖",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Carnotaurus"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Carnotaurus.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Carnotaurus sastrei",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Bite",
+    "horn charge",
+    "tail swipe"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Lightning Chalicotherium': {
+  "id": "LIGHTNING_CHALICOTHERIUM_2321",
+  "name": "Lightning Chalicotherium",
+  "icon": "🦣",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Chalicotherium"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Chalicotherium.",
+  "temperament": "Aggressive",
+  "diet": "Herbivore (leaves, vegetation)",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Chalicotherium",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Claw swipe",
+    "dung projectile (slows and weakens enemies)"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Lightning Deathworm': {
+  "id": "LIGHTNING_DEATHWORM_2322",
+  "name": "Lightning Deathworm",
+  "icon": "🐛",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Deathworm"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Deathworm.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Mongolian Death Worm (cryptozoology)",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Emerge and bite",
+    "tail swipe"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Lightning Dilophosaur': {
+  "id": "LIGHTNING_DILOPHOSAUR_2323",
+  "name": "Lightning Dilophosaur",
+  "icon": "🦎",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Dilophosaur"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Dilophosaur.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore (small prey)",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Dilophosaurus wetherilli",
+  "sizeClass": "Small",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Venomous spit (ranged)",
+    "bite"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Lightning Dimorphodon': {
+  "id": "LIGHTNING_DIMORPHODON_2324",
+  "name": "Lightning Dimorphodon",
+  "icon": "🦅",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Dimorphodon"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Dimorphodon.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore (insects, small prey)",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Dimorphodon macronyx",
+  "sizeClass": "Small",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Dive attack",
+    "bite"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Lightning Fire Wyvern': {
+  "id": "LIGHTNING_FIRE_WYVERN_2325",
+  "name": "Lightning Fire Wyvern",
+  "icon": "🔥",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Fire Wyvern"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Fire Wyvern.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore (large prey, elemental energy)",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Draco (Dragon mythology)",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Fire breath (long range AoE)",
+    "bite",
+    "claw strikes",
+    "tail attacks"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Lightning Giganotosaurus': {
+  "id": "LIGHTNING_GIGANOTOSAURUS_2326",
+  "name": "Lightning Giganotosaurus",
+  "icon": "🐲",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Giganotosaurus"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Giganotosaurus.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore (prefers large prey)",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Giganotosaurus carolinii",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Devastating bite",
+    "tail sweep",
+    "rage rampage"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Lightning Paraceratherium': {
+  "id": "LIGHTNING_PARACERATHERIUM_2327",
+  "name": "Lightning Paraceratherium",
+  "icon": "🦒",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Paraceratherium"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Paraceratherium.",
+  "temperament": "Aggressive",
+  "diet": "Herbivore",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Paraceratherium",
+  "sizeClass": "Massive",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Stomp",
+    "Bite"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Lightning Pteranodon': {
+  "id": "LIGHTNING_PTERANODON_2328",
+  "name": "Lightning Pteranodon",
+  "icon": "🦅",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Pteranodon"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Pteranodon.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Pteranodon longiceps",
+  "sizeClass": "Small",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Bite",
+    "Barrel Roll"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Lightning Raptor': {
+  "id": "LIGHTNING_RAPTOR_2329",
+  "name": "Lightning Raptor",
+  "icon": "🦖",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Raptor"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Raptor.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Utahraptor",
+  "sizeClass": "Small",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Bite",
+    "Pounce (pins small targets)",
+    "Claw Slash"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Lightning Reaper King': {
+  "id": "LIGHTNING_REAPER_KING_2330",
+  "name": "Lightning Reaper King",
+  "icon": "👹",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of R-Reaper King"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: R-Reaper King.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Xenomorph (science fiction)",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Acid spit",
+    "tail impale",
+    "bite",
+    "grab attacks"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Lightning Rock Drake': {
+  "id": "LIGHTNING_ROCK_DRAKE_2331",
+  "name": "Lightning Rock Drake",
+  "icon": "🐲",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Rock Drake"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Rock Drake.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore (subterranean predator)",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Drake (dragon-like creature)",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Bite",
+    "claw strikes",
+    "stealth attacks",
+    "gliding dives"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Lightning Spinosaurus': {
+  "id": "LIGHTNING_SPINOSAURUS_2332",
+  "name": "Lightning Spinosaurus",
+  "icon": "🦕",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Spinosaurus"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Spinosaurus.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore (fish, large prey, amphibious hunter)",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Spinosaurus aegyptiacus",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Powerful bite",
+    "claw swipes",
+    "tail attack",
+    "bipedal charge"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing (excellent underwater capability)",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Lightning Stegosaurus': {
+  "id": "LIGHTNING_STEGOSAURUS_2333",
+  "name": "Lightning Stegosaurus",
+  "icon": "🦕",
+  "category": "alpha",
+  "rarity": "legendary",
+  "source": "Astraeos DLC",
+  "variants": [
+    "Lightning variant of Stegosaurus"
+  ],
+  "dossierText": "Lightning creature that appears only in Therokis on Astraeos. Untameable — hunt it for loot, not as a tame. Base creature: Stegosaurus.",
+  "temperament": "Aggressive",
+  "diet": "Herbivore (berries, vegetation, preferably ferns)",
+  "habitat": "Therokis (Astraeos)",
+  "realWorldBasis": "Stegosaurus stenops",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Cannot be tamed",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Untameable wild encounter",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [
+    "Tail spike impalement",
+    "plate bash",
+    "hardened stance"
+  ],
+  "canCarry": [],
+  "primaryRole": "Hostile wild encounter",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Therokis (Astraeos)",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Lightning variant"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [
+    "Therokis (Astraeos)"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat"
+  ]
+},
+'Drathorak': {
+  "id": "DRATHORAK_2334",
+  "name": "Drathorak",
+  "icon": "🐉",
+  "category": "flyer",
+  "rarity": "legendary",
+  "source": "Dragontopia DLC (Final Boss)",
+  "variants": [
+    "Gamma",
+    "Beta",
+    "Alpha"
+  ],
+  "dossierText": "Colossal stone dragon with glowing purple energy — the final boss of Dragontopia. Fought in the Drathorak Arena (flyers only); its armor plates must all be destroyed, then its energy crystal can only be damaged with a Draconic Tek Sword while Stone Constructs guard it.",
+  "temperament": "Aggressive",
+  "diet": "N/A (boss)",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Boss Reward",
+  "tamingType": "Chance to receive a weakened tamed Drathorak (25% / 50% / 75% by tier)",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "Torpor immune"
+  },
+  "specialRequirements": "Summon tribute: Player level 55 / 70 / 95 (Gamma / Beta / Alpha)",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [],
+  "canCarry": [],
+  "primaryRole": "Arena boss",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Element reward: 100 / 400 / 750"
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [],
+  "rarityRating": "Legendary",
+  "levelRange": "N/A",
+  "packBehavior": "Solitary",
+  "territorialBehavior": "Arena",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": true,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat",
+    "boss"
+  ]
+},
+'Abyssalus': {
+  "id": "ABYSSALUS_2335",
+  "name": "Abyssalus",
+  "icon": "🐙",
+  "category": "aquatic",
+  "rarity": "legendary",
+  "source": "Astraeos DLC (Heaven & Abyss, Final Boss)",
+  "variants": [
+    "Gamma",
+    "Beta",
+    "Alpha"
+  ],
+  "dossierText": "Abyssalus, the Void Beneath — colossal underwater Kraken (5/7/9 tentacles by tier), reached through the Thassalanthos Terminal; cold, underwater arena (SCUBA needed). One of the two Kraken final bosses — beat both to Ascend.",
+  "temperament": "Aggressive",
+  "diet": "N/A (boss)",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Fictional",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Boss encounter",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "Torpor immune"
+  },
+  "specialRequirements": "Summon tribute: Gamma: Player level 60+, Astral Soul ×20, Gamma Natrix Trophy ×1, Gamma Thodes Trophy ×1, Gamma Hydraskos Trophy ×1 | Beta: Player level 75+, Astral Soul ×50, Beta Natrix Trophy ×1, Beta Thodes Trophy ×1, Beta Hydraskos Trophy ×1 | Alpha: Player level 100+, Astral Soul ×100, Alpha Natrix Trophy ×1, Alpha Thodes Trophy ×1, Alpha Hydraskos Trophy ×1",
+  "baseStats": {
+    "health": 250000,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [],
+  "canCarry": [],
+  "primaryRole": "Arena boss",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Aquatic",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Boss encounter"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [],
+  "rarityRating": "Legendary",
+  "levelRange": "N/A",
+  "packBehavior": "Solitary",
+  "territorialBehavior": "Arena",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": true,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat",
+    "boss"
+  ]
+},
+'Shallocis': {
+  "id": "SHALLOCIS_2336",
+  "name": "Shallocis",
+  "icon": "🐙",
+  "category": "aquatic",
+  "rarity": "legendary",
+  "source": "Astraeos DLC (Heaven & Abyss, Final Boss)",
+  "variants": [
+    "Gamma",
+    "Beta",
+    "Alpha"
+  ],
+  "dossierText": "Shallocis, the Void Above — the largest creature in ARK, a surface Kraken fought only with ships, reached through the Kraken Terminal. Harder of the two Kraken final bosses.",
+  "temperament": "Aggressive",
+  "diet": "N/A (boss)",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Fictional",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "Boss encounter",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "Torpor immune"
+  },
+  "specialRequirements": "Summon tribute: Gamma: Player level 60+, Hex Coins ×60, Gamma Natrix Trophy ×1, Gamma Thodes Trophy ×1, Gamma Hydraskos Trophy ×1 | Beta: Player level 75+, Hex Coins ×150, Beta Natrix Trophy ×1, Beta Thodes Trophy ×1, Beta Hydraskos Trophy ×1 | Alpha: Player level 100+, Hex Coins ×300, Alpha Natrix Trophy ×1, Alpha Thodes Trophy ×1, Alpha Hydraskos Trophy ×1",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [],
+  "canCarry": [],
+  "primaryRole": "Arena boss",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Aquatic",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Boss encounter"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [],
+  "rarityRating": "Legendary",
+  "levelRange": "N/A",
+  "packBehavior": "Solitary",
+  "territorialBehavior": "Arena",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": true,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat",
+    "boss"
+  ]
+},
+'Colossus': {
+  "id": "COLOSSUS_2337",
+  "name": "Colossus",
+  "icon": "🗿",
+  "category": "boss",
+  "rarity": "legendary",
+  "source": "Astraeos DLC (Heaven & Abyss, Miniboss)",
+  "variants": [
+    "Standard"
+  ],
+  "dossierText": "Giant living stone statue of an armored human — taller than a Rex or Giga. Slow, 200,000 base health, takes extra fire damage; teleports home and fully heals if lured too far from its terminal (southwestern Helianthos).",
+  "temperament": "Aggressive",
+  "diet": "N/A (boss)",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Fictional",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "30 Element",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "Torpor immune"
+  },
+  "specialRequirements": "Summon tribute: Corrupt Heart ×2, Alpha Rex Trophy ×1, Alpha Raptor Claw ×5, Acro Adrenal Gland ×10, Astral Soul ×10",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [],
+  "canCarry": [],
+  "primaryRole": "Miniboss",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Reward: 30 Element"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [],
+  "rarityRating": "Legendary",
+  "levelRange": "N/A",
+  "packBehavior": "Solitary",
+  "territorialBehavior": "Arena",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": true,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat",
+    "boss"
+  ]
+},
+'Kroaratos': {
+  "id": "KROARATOS_2338",
+  "name": "Kroaratos",
+  "icon": "🐗",
+  "category": "boss",
+  "rarity": "legendary",
+  "source": "Astraeos DLC (Heaven & Abyss, Miniboss)",
+  "variants": [
+    "Standard"
+  ],
+  "dossierText": "Much larger miniboss Boaratos in a Spartan saddle skin — 500,000 base health, torpor immune, Titan-level difficulty; its explosion hits for ~1,500-1,700. Terminal in northwestern Helianthos.",
+  "temperament": "Aggressive",
+  "diet": "N/A (boss)",
+  "habitat": "Astraeos",
+  "realWorldBasis": "Fictional",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": "60 Element + Boaratos Spartan Saddle Skin",
+  "preferredKibble": "N/A",
+  "favoriteFood": "N/A",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": null,
+    "depleteRate": "Torpor immune"
+  },
+  "specialRequirements": "Summon tribute: Corrupt Heart ×5, Fire Talon ×5, Giganotosaurus Heart ×1, Boaratos Tusk ×10, Flaming Boaratos Tusk ×3, Astral Soul ×10",
+  "baseStats": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null,
+    "torpor": null
+  },
+  "statScaling": {
+    "health": null,
+    "stamina": null,
+    "oxygen": null,
+    "food": null,
+    "weight": null,
+    "melee": null,
+    "speed": null
+  },
+  "saddleLevel": null,
+  "saddleType": "N/A",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [],
+  "attackTypes": [],
+  "canCarry": [],
+  "primaryRole": "Miniboss",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [],
+  "preferredBiome": "Astraeos",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Cannot breed",
+    "gestationTime": "N/A",
+    "babyFoodConsumption": "N/A",
+    "maturationTime": "N/A",
+    "colorRegions": null,
+    "colorRegionNames": [],
+    "mutationChance": 0,
+    "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Reward: 60 Element + Boaratos Spartan Saddle Skin"
+  ],
+  "spawnMaps": [
+    "Astraeos"
+  ],
+  "spawnZones": [],
+  "rarityRating": "Legendary",
+  "levelRange": "N/A",
+  "packBehavior": "Solitary",
+  "territorialBehavior": "Arena",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": true,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "N/A",
+  "maintenanceLevel": "N/A",
+  "badgeCategories": [
+    "combat",
+    "boss"
+  ]
+},
+'S-Araneo': {
+  "id": "S_ARANEO_2339",
+  "name": "S-Araneo",
+  "icon": "🕷️",
+  "category": "utility",
+  "rarity": "common",
+  "source": "S-Dino Variants (Nekatus mod) — Base Game (S-Variant)",
+  "variants": [
+    "S-Variant of Araneo"
+  ],
+  "dossierText": "Araneo deus is one of the more aggressive creatures I've seen on the island. Despite being a relatively small spider, Araneo deus is quite deadly. Its bite injects a potent neurotoxin that can paralyze smaller creatures and slow larger ones significantly. When hunting in groups, they can bring down much larger prey through coordinated attacks and web traps. The silk they produce is incredibly strong and has many applications for advanced crafting. S-Variant from Nekatus's S-Dino Variants mod: a glowing variant of the Araneo with radiation immunity that can crossbreed with the standard line. Has a chance to spawn in place of the standard creature.",
+  "temperament": "Aggressive",
+  "diet": "Carnivore",
+  "habitat": "Caves, swamps, dark forested areas",
+  "realWorldBasis": "Various large spider species",
+  "sizeClass": "Small-Medium",
+  "tamingMethod": "Passive",
+  "tamingType": "Violent taming with tranquilizers",
+  "preferredKibble": "N/A",
+  "favoriteFood": "Spoiled Meat",
+  "tamingSpeed": "Moderate",
+  "torpor": {
+    "baseValue": 420,
+    "depleteRate": "Fast"
+  },
+  "specialRequirements": "Often found in caves, produces webs when attacking",
+  "baseStats": {
+    "health": 324,
+    "stamina": 200,
+    "oxygen": 150,
+    "food": 1500,
+    "weight": 140,
+    "melee": 20,
+    "speed": 100,
+    "torpor": 420
+  },
+  "statScaling": {
+    "health": 64.8,
+    "stamina": 20,
+    "oxygen": 15,
+    "food": 150,
+    "weight": 2.8,
+    "melee": 1,
+    "speed": 1.5
+  },
+  "saddleLevel": 40,
+  "saddleType": "Araneo Saddle",
+  "saddleArmor": 25,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Web shooting",
+    "wall/ceiling climbing",
+    "torpor-inducing bite"
+  ],
+  "attackTypes": [
+    "Venomous bite (causes torpor)",
+    "web projectile"
+  ],
+  "canCarry": [
+    "Small creatures and items"
+  ],
+  "primaryRole": "Cave exploration and web production",
+  "secondaryRoles": [
+    "Torpor application",
+    "wall climbing mount"
+  ],
+  "gatheringResources": [
+    "Chitin",
+    "raw meat",
+    "hide"
+  ],
+  "gatheringEfficiency": {
+    "Chitin": 6,
+    "Hide": 5,
+    "Meat": 4
+  },
+  "ratings": {
+    "combat": 6,
+    "transport": 4,
+    "speed": 6,
+    "survivability": 5
+  },
+  "speeds": {
+    "land": 22,
+    "flying": 0,
+    "swimming": 15,
+    "climbing": 1
+  },
+  "environmentalResistances": [
+    "None",
+    "Radiation immunity (S-variant)"
+  ],
+  "preferredBiome": "Caves, swamps, dense forests",
+  "temperatureRange": {
+    "min": 15,
+    "max": 30
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "18-48 hours",
+    "gestationTime": "2 hours",
+    "babyFoodConsumption": "Moderate",
+    "maturationTime": "1 day, 4 hours",
+    "colorRegions": 5,
+    "colorRegionNames": [
+      "Body",
+      "legs",
+      "abdomen",
+      "spots",
+      "eyes"
+    ],
+    "mutationChance": 7.31,
+    "breedingDifficulty": "Medium"
+  },
+  "workstation": "None",
+  "resourceProduction": "Silk/webs when attacking",
+  "structureFunctions": "None",
+  "buffAuras": [
+    "None"
+  ],
+  "debuffAbilities": [
+    "Torpor-inducing venom",
+    "web immobilization"
+  ],
+  "uniqueMechanics": [
+    "Wall/ceiling climbing",
+    "web projectiles",
+    "S-Dinos can crossbreed with non-S-Dinos."
+  ],
+  "spawnMaps": [
+    "The Island",
+    "The Center",
+    "Ragnarok",
+    "Valguero",
+    "Crystal Isles",
+    "Lost Island",
+    "Fjordur",
+    "Aberration"
+  ],
+  "spawnZones": [
+    "Caves (primarily)",
+    "swamps",
+    "dark forest areas"
+  ],
+  "rarityRating": "Common (in caves)",
+  "levelRange": "1-150",
+  "packBehavior": "Small groups (2-5)",
+  "territorialBehavior": "Aggressive, will attack on sight",
+  "difficultyRating": "Medium",
+  "beginnerFriendly": false,
+  "endGameViable": true,
+  "bossFightCapable": false,
+  "pvpMeta": "Low",
+  "resourceInvestment": "Low",
+  "maintenanceLevel": "Low",
+  "badgeCategories": [
+    "utility",
+    "combat",
+    "mod"
+  ]
+},
+'S-Giganotosaurus': {
+  "id": "S_GIGANOTOSAURUS_2340",
+  "name": "S-Giganotosaurus",
+  "icon": "🐲",
+  "category": "combat",
+  "rarity": "legendary",
+  "source": "S-Dino Variants (Nekatus mod) — Base Game (S-Variant)",
+  "variants": [
+    "S-Variant of Giganotosaurus"
+  ],
+  "dossierText": "Giganotosaurus furiosa is an enormous predator, larger than the Tyrannosaurus or Spinosaurus. Despite its similar appearance to the Rex, Giganotosaurus is in a completely different league. Its rage-filled bite can even instantly kill a Rex. When in a rage, the Giganotosaurus becomes even more dangerous, gaining increased damage and speed, but also becomes uncontrollable and will attack anything in sight, including its own rider. What makes the Giganotosaurus particularly terrifying is its ability to quickly destroy even heavily fortified structures, making it a siege weapon of unparalleled destruction. However, taming one requires extreme caution and preparation. S-Variant from Nekatus's S-Dino Variants mod: a glowing variant of the Giganotosaurus with radiation immunity that can crossbreed with the standard line. Has a chance to spawn in place of the standard creature.",
+  "temperament": "Enraged",
+  "diet": "Carnivore (prefers large prey)",
+  "habitat": "Isolated areas, mountains, dangerous zones",
+  "realWorldBasis": "Giganotosaurus carolinii",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Knockout",
+  "tamingType": "Violent taming with tranquilizers",
+  "preferredKibble": "Exceptional Kibble",
+  "favoriteFood": "Exceptional Kibble",
+  "tamingSpeed": "Extremely Slow",
+  "torpor": {
+    "baseValue": 10000,
+    "depleteRate": "Very Fast"
+  },
+  "specialRequirements": "Rage mechanic makes it extremely dangerous, massive torpor pool",
+  "baseStats": {
+    "health": 80000,
+    "stamina": 400,
+    "oxygen": 150,
+    "food": 4000,
+    "weight": 700,
+    "melee": 1200,
+    "speed": 100,
+    "torpor": 10000
+  },
+  "statScaling": {
+    "health": 1640,
+    "stamina": 40,
+    "oxygen": 15,
+    "food": 400,
+    "weight": 14,
+    "melee": 40,
+    "speed": 1.5
+  },
+  "saddleLevel": 96,
+  "saddleType": "Giganotosaurus Saddle",
+  "saddleArmor": 45,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Rage mode",
+    "massive structure damage",
+    "overwhelming bite force"
+  ],
+  "attackTypes": [
+    "Devastating bite",
+    "tail sweep",
+    "rage rampage"
+  ],
+  "canCarry": [
+    "None"
+  ],
+  "primaryRole": "Ultimate siege weapon and alpha predator",
+  "secondaryRoles": [
+    "Base destruction",
+    "large creature elimination",
+    "territory control"
+  ],
+  "gatheringResources": [
+    "Massive amounts of meat, hide, keratin"
+  ],
+  "gatheringEfficiency": {
+    "Meat": 10,
+    "Hide": 10,
+    "Keratin": 9
+  },
+  "ratings": {
+    "combat": 10,
+    "transport": 8,
+    "speed": 7,
+    "survivability": 10
+  },
+  "speeds": {
+    "land": 28,
+    "flying": 0,
+    "swimming": 20,
+    "climbing": 0
+  },
+  "environmentalResistances": [
+    "Massive health provides resistance to most damage",
+    "Radiation immunity (S-variant)"
+  ],
+  "preferredBiome": "Isolated mountain areas, dangerous zones",
+  "temperatureRange": {
+    "min": 10,
+    "max": 45
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "18-48 hours",
+    "gestationTime": "9 hours, 57 minutes",
+    "babyFoodConsumption": "Extreme",
+    "maturationTime": "13 days, 18 hours",
+    "colorRegions": 6,
+    "colorRegionNames": [
+      "Body",
+      "spine",
+      "belly",
+      "back",
+      "stripes",
+      "accents"
+    ],
+    "mutationChance": 7.31,
+    "breedingDifficulty": "Extremely Hard"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "Destroys structures with extreme efficiency",
+  "buffAuras": [
+    "Fear effect on smaller creatures"
+  ],
+  "debuffAbilities": [
+    "Rage mode causes friendly fire"
+  ],
+  "uniqueMechanics": [
+    "Rage system",
+    "massive structure damage",
+    "uncontrollable when enraged",
+    "S-Dinos can crossbreed with non-S-Dinos."
+  ],
+  "spawnMaps": [
+    "The Island",
+    "The Center",
+    "Ragnarok",
+    "Valguero",
+    "Crystal Isles",
+    "Lost Island",
+    "Fjordur"
+  ],
+  "spawnZones": [
+    "Isolated mountain areas",
+    "extremely limited spawns"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "1-150",
+  "packBehavior": "Solitary",
+  "territorialBehavior": "Extremely aggressive, attacks everything on sight",
+  "difficultyRating": "Extreme",
+  "beginnerFriendly": false,
+  "endGameViable": true,
+  "bossFightCapable": true,
+  "pvpMeta": "Very High",
+  "resourceInvestment": "Extreme",
+  "maintenanceLevel": "Very High",
+  "badgeCategories": [
+    "boss",
+    "combat",
+    "mod"
+  ]
+},
+'S-Helicoprion': {
+  "id": "S_HELICOPRION_2341",
+  "name": "S-Helicoprion",
+  "icon": "🦈",
+  "category": "aquatic",
+  "rarity": "uncommon",
+  "source": "S-Dino Variants (Nekatus mod) — ARK Additions Mod (S-Variant)",
+  "variants": [
+    "S-Variant of Helicoprion"
+  ],
+  "dossierText": "A truly bizarre cartilaginous fish, the Helicoprion is most notable for its 'tooth whorl,' a spiral-shaped saw of teeth in its lower jaw. This unique adaptation is not just for show; the Helicoprion uses it to harvest resources with incredible efficiency. It can tear through coral, scrape meat from carcasses, and even process items in its inventory like a living industrial grinder. While not the most powerful combatant, its utility as a mobile resource processor is unmatched in the ocean. Survivors who tame this strange shark gain a valuable industrial partner for their aquatic operations. S-Variant from Nekatus's S-Dino Variants mod: a glowing variant of the Helicoprion with radiation immunity that can crossbreed with the standard line. Has a chance to spawn in place of the standard creature.",
+  "temperament": "Neutral",
+  "diet": "Carnivore",
+  "habitat": "Oceans, deep water",
+  "realWorldBasis": "Helicoprion",
+  "sizeClass": "Medium",
+  "tamingMethod": "Knockout",
+  "tamingType": "Violent taming with tranquilizers",
+  "preferredKibble": "Regular Kibble",
+  "favoriteFood": "Regular Kibble",
+  "tamingSpeed": "Medium",
+  "torpor": {
+    "baseValue": 600,
+    "depleteRate": "Medium"
+  },
+  "specialRequirements": "Neutral temperament, but will defend itself if attacked.",
+  "baseStats": {
+    "health": 450,
+    "stamina": 300,
+    "oxygen": 150,
+    "food": 2000,
+    "weight": 300,
+    "melee": 30,
+    "speed": 100,
+    "torpor": 600
+  },
+  "statScaling": {
+    "health": 90,
+    "stamina": 30,
+    "oxygen": 15,
+    "food": 200,
+    "weight": 6,
+    "melee": 1.5,
+    "speed": 1
+  },
+  "saddleLevel": 36,
+  "saddleType": "Helicoprion Saddle",
+  "saddleArmor": 25,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Resource processing (acts as grinder)",
+    "enhanced harvesting",
+    "scraping ability"
+  ],
+  "attackTypes": [
+    "Bite (saw whorl)"
+  ],
+  "canCarry": [
+    "Moderate weight, can process items in inventory"
+  ],
+  "primaryRole": "Mobile industrial grinder and resource harvester",
+  "secondaryRoles": [
+    "Chitin/Keratin gathering",
+    "scrap metal production",
+    "underwater utility"
+  ],
+  "gatheringResources": [
+    "Chitin",
+    "Keratin",
+    "Fish Meat",
+    "can grind items for resources"
+  ],
+  "gatheringEfficiency": {
+    "Chitin": 9,
+    "Keratin": 9,
+    "Item Grinding": 10
+  },
+  "ratings": {
+    "combat": 5,
+    "transport": 6,
+    "speed": 6,
+    "survivability": 6
+  },
+  "speeds": {
+    "land": 0,
+    "flying": 0,
+    "swimming": 30,
+    "climbing": 0
+  },
+  "environmentalResistances": [
+    "Pressure resistance",
+    "Radiation immunity (S-variant)"
+  ],
+  "preferredBiome": "Ocean, deep water",
+  "temperatureRange": {
+    "min": 0,
+    "max": 30
+  },
+  "oxygenRequirement": "Water breathing only",
+  "breeding": {
+    "cooldown": "18-48 hours",
+    "gestationTime": "4 hours",
+    "babyFoodConsumption": "Medium",
+    "maturationTime": "2 days",
+    "colorRegions": 4,
+    "colorRegionNames": [
+      "Body",
+      "Fins",
+      "Stripes",
+      "Teeth"
+    ],
+    "mutationChance": 7.31,
+    "breedingDifficulty": "Medium"
+  },
+  "workstation": "Acts as a mobile Industrial Grinder",
+  "resourceProduction": "Can grind items into their base components.",
+  "structureFunctions": "None",
+  "buffAuras": [
+    "None"
+  ],
+  "debuffAbilities": [
+    "None"
+  ],
+  "uniqueMechanics": [
+    "Inventory grinding ability",
+    "S-Dinos can crossbreed with non-S-Dinos."
+  ],
+  "spawnMaps": [
+    "The Island",
+    "The Center",
+    "Ragnarok"
+  ],
+  "spawnZones": [
+    "Ocean"
+  ],
+  "rarityRating": "Uncommon",
+  "levelRange": "1-150",
+  "packBehavior": "Solitary or small schools",
+  "territorialBehavior": "Neutral, attacks only when provoked",
+  "difficultyRating": "Medium",
+  "beginnerFriendly": false,
+  "endGameViable": true,
+  "bossFightCapable": false,
+  "pvpMeta": "Low",
+  "resourceInvestment": "Medium",
+  "maintenanceLevel": "Low",
+  "badgeCategories": [
+    "utility",
+    "harvesting",
+    "mod"
+  ]
+},
+'S-Hesperornis': {
+  "id": "S_HESPERORNIS_2342",
+  "name": "S-Hesperornis",
+  "icon": "🐧",
+  "category": "aquatic",
+  "rarity": "uncommon",
+  "source": "S-Dino Variants (Nekatus mod) — Base Game (S-Variant)",
+  "variants": [
+    "S-Variant of Hesperornis"
+  ],
+  "dossierText": "Hesperornis avenatantes is a medium-sized fish-eating bird, common in the rivers and lakes of the island. What makes Hesperornis unique is its dual nature - it is equally at home diving deep underwater to catch fish as it is resting on the water's surface. Unlike most birds on the island, Hesperornis has developed a remarkable ability to lay golden eggs when well-fed with fish. These golden eggs are incredibly nutritious and valuable, making Hesperornis an excellent creature for tribes focusing on high-quality food production. However, its flightless nature makes it vulnerable on land. S-Variant from Nekatus's S-Dino Variants mod: a glowing variant of the Hesperornis with radiation immunity that can crossbreed with the standard line. Has a chance to spawn in place of the standard creature.",
+  "temperament": "Flippant",
+  "diet": "Carnivore (fish specialist)",
+  "habitat": "Rivers, lakes, coastal waters",
+  "realWorldBasis": "Hesperornis regalis",
+  "sizeClass": "Medium",
+  "tamingMethod": "Passive",
+  "tamingType": "Violent taming with tranquilizers",
+  "preferredKibble": "N/A",
+  "favoriteFood": "Raw Prime Fish Meat",
+  "tamingSpeed": "Fast",
+  "torpor": {
+    "baseValue": 420,
+    "depleteRate": "Fast"
+  },
+  "specialRequirements": "Prefers fish-based foods, found near water",
+  "baseStats": {
+    "health": 190,
+    "stamina": 160,
+    "oxygen": 200,
+    "food": 900,
+    "weight": 120,
+    "melee": 18,
+    "speed": 100,
+    "torpor": 420
+  },
+  "statScaling": {
+    "health": 38,
+    "stamina": 16,
+    "oxygen": 20,
+    "food": 90,
+    "weight": 2.4,
+    "melee": 0.9,
+    "speed": 1.2
+  },
+  "saddleLevel": 17,
+  "saddleType": "Hesperornis Saddle",
+  "saddleArmor": 25,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Golden egg production",
+    "excellent swimmer",
+    "fish catching"
+  ],
+  "attackTypes": [
+    "Peck",
+    "underwater diving attack"
+  ],
+  "canCarry": [
+    "Small fish and items"
+  ],
+  "primaryRole": "Golden egg producer and fishing specialist",
+  "secondaryRoles": [
+    "Underwater exploration",
+    "food production",
+    "fish gathering"
+  ],
+  "gatheringResources": [
+    "Golden eggs",
+    "fish meat",
+    "prime fish meat"
+  ],
+  "gatheringEfficiency": {
+    "Golden eggs": 10,
+    "Fish meat": 8,
+    "Prime fish meat": 7
+  },
+  "ratings": {
+    "combat": 4,
+    "transport": 4,
+    "speed": 8,
+    "survivability": 5
+  },
+  "speeds": {
+    "land": 8,
+    "flying": 0,
+    "swimming": 40,
+    "climbing": 0
+  },
+  "environmentalResistances": [
+    "Excellent underwater capability",
+    "Radiation immunity (S-variant)"
+  ],
+  "preferredBiome": "Rivers, lakes, coastal waters, anywhere with fish",
+  "temperatureRange": {
+    "min": 10,
+    "max": 30
+  },
+  "oxygenRequirement": "Air breathing (excellent underwater duration)",
+  "breeding": {
+    "cooldown": "18-48 hours",
+    "gestationTime": "1 hour, 25 minutes",
+    "babyFoodConsumption": "Moderate",
+    "maturationTime": "1 day, 20 hours",
+    "colorRegions": 6,
+    "colorRegionNames": [
+      "Body",
+      "beak",
+      "feet",
+      "wings",
+      "neck",
+      "belly"
+    ],
+    "mutationChance": 7.31,
+    "breedingDifficulty": "Easy"
+  },
+  "workstation": "None",
+  "resourceProduction": "Golden eggs (when well-fed with fish)",
+  "structureFunctions": "None",
+  "buffAuras": [
+    "None"
+  ],
+  "debuffAbilities": [
+    "None"
+  ],
+  "uniqueMechanics": [
+    "Golden egg production",
+    "fish-based diet requirement",
+    "amphibious nature",
+    "S-Dinos can crossbreed with non-S-Dinos."
+  ],
+  "spawnMaps": [
+    "The Island",
+    "The Center",
+    "Ragnarok",
+    "Valguero",
+    "Crystal Isles",
+    "Lost Island",
+    "Fjordur"
+  ],
+  "spawnZones": [
+    "Rivers",
+    "lakes",
+    "coastal waters",
+    "anywhere with abundant fish"
+  ],
+  "rarityRating": "Uncommon",
+  "levelRange": "1-150",
+  "packBehavior": "Small flocks (3-6)",
+  "territorialBehavior": "Flippant, will flee or fight depending on situation",
+  "difficultyRating": "Easy",
+  "beginnerFriendly": true,
+  "endGameViable": true,
+  "bossFightCapable": false,
+  "pvpMeta": "Low",
+  "resourceInvestment": "Low",
+  "maintenanceLevel": "Low",
+  "badgeCategories": [
+    "utility",
+    "harvesting",
+    "mod"
+  ]
+},
+'S-Magmasaur': {
+  "id": "S_MAGMASAUR_2343",
+  "name": "S-Magmasaur",
+  "icon": "🔥",
+  "category": "combat",
+  "rarity": "legendary",
+  "source": "S-Dino Variants (Nekatus mod) — Genesis Part 1 DLC (S-Variant)",
+  "variants": [
+    "S-Variant of Magmasaur"
+  ],
+  "dossierText": "Cherufe z Vesuvius is a living embodiment of volcanic fury, a creature born from the molten heart of the earth. What makes Magmasaur truly exceptional is its mastery over fire and magma, allowing it to smelt metal ore within its own body and unleash devastating incendiary attacks. This massive, fire-breathing reptile is immune to fire and can swim in lava as if it were water. Its most terrifying ability is its capacity to launch superheated magma projectiles that can destroy even the most fortified structures. Taming a Magmasaur requires stealing and raising its eggs from the depths of volcanic caverns, a perilous task that only the most prepared survivors can attempt. Once tamed, the Magmasaur becomes the ultimate mobile forge and siege weapon, capable of turning the tide of any battle with its overwhelming firepower. S-Variant from Nekatus's S-Dino Variants mod: a glowing variant of the Magmasaur with radiation immunity that can crossbreed with the standard line. Has a chance to spawn in place of the standard creature.",
+  "temperament": "Extremely Aggressive",
+  "diet": "Carnivore (Ambergris)",
+  "habitat": "Volcanic regions, magma caves, lava flows",
+  "realWorldBasis": "Mythological fire lizard/salamander",
+  "sizeClass": "Massive",
+  "tamingMethod": "Special",
+  "tamingType": "Must steal eggs and raise babies with Ambergris",
+  "preferredKibble": "N/A",
+  "favoriteFood": "Ambergris",
+  "tamingSpeed": "N/A",
+  "torpor": {
+    "baseValue": 1500,
+    "depleteRate": "N/A"
+  },
+  "specialRequirements": "Must steal eggs from extremely hot and dangerous volcanic nests",
+  "baseStats": {
+    "health": 1200,
+    "stamina": 400,
+    "oxygen": 150,
+    "food": 3000,
+    "weight": 600,
+    "melee": 50,
+    "speed": 100,
+    "torpor": 1500
+  },
+  "statScaling": {
+    "health": 240,
+    "stamina": 40,
+    "oxygen": 15,
+    "food": 300,
+    "weight": 12,
+    "melee": 2.5,
+    "speed": 1
+  },
+  "saddleLevel": 95,
+  "saddleType": "Magmasaur Saddle",
+  "saddleArmor": 50,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Magma projectiles",
+    "mobile forge",
+    "lava swimming",
+    "fire immunity",
+    "taunt"
+  ],
+  "attackTypes": [
+    "Magma spit",
+    "bite",
+    "tail swipe",
+    "area of effect heat wave"
+  ],
+  "canCarry": [
+    "Massive amounts of metal and smelted ingots"
+  ],
+  "primaryRole": "Mobile siege weapon and industrial forge",
+  "secondaryRoles": [
+    "Base destruction",
+    "metal smelting",
+    "lava exploration",
+    "area denial"
+  ],
+  "gatheringResources": [
+    "Metal",
+    "obsidian",
+    "crystal (smelts automatically)"
+  ],
+  "gatheringEfficiency": {
+    "Metal Smelting": 10,
+    "Resource Gathering": 8
+  },
+  "ratings": {
+    "combat": 10,
+    "transport": 8,
+    "speed": 4,
+    "survivability": 9
+  },
+  "speeds": {
+    "land": 20,
+    "flying": 0,
+    "swimming": 30,
+    "climbing": 0
+  },
+  "environmentalResistances": [
+    "Fire immunity",
+    "lava immunity",
+    "extreme heat immunity",
+    "Radiation immunity (S-variant)"
+  ],
+  "preferredBiome": "Volcanic regions, magma caves, lava flows",
+  "temperatureRange": {
+    "min": 20,
+    "max": 200
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "18-48 hours",
+    "gestationTime": "4 hours, 59 minutes",
+    "babyFoodConsumption": "Extreme",
+    "maturationTime": "3 days, 20 hours",
+    "colorRegions": 6,
+    "colorRegionNames": [
+      "Body",
+      "plates",
+      "magma glow",
+      "belly",
+      "spines",
+      "patterns"
+    ],
+    "mutationChance": 7.31,
+    "breedingDifficulty": "Extreme"
+  },
+  "workstation": "Acts as a mobile forge for smelting metal",
+  "resourceProduction": "Smelts metal ore into ingots",
+  "structureFunctions": "Can destroy structures with magma attacks",
+  "buffAuras": [
+    "None"
+  ],
+  "debuffAbilities": [
+    "Magma projectiles cause burning damage over time"
+  ],
+  "uniqueMechanics": [
+    "Mobile forge system",
+    "magma projectile weapon",
+    "egg stealing taming",
+    "S-Dinos can crossbreed with non-S-Dinos."
+  ],
+  "spawnMaps": [
+    "Genesis Part 1",
+    "Genesis Part 2",
+    "Lost Island",
+    "Fjordur"
+  ],
+  "spawnZones": [
+    "Volcanic biome (Genesis 1)",
+    "magma caves",
+    "lava regions"
+  ],
+  "rarityRating": "Legendary",
+  "levelRange": "1-150",
+  "packBehavior": "Solitary or mated pairs",
+  "territorialBehavior": "Extremely aggressive, defends nests fiercely",
+  "difficultyRating": "Extreme",
+  "beginnerFriendly": false,
+  "endGameViable": true,
+  "bossFightCapable": true,
+  "pvpMeta": "Ultimate",
+  "resourceInvestment": "Extreme",
+  "maintenanceLevel": "High",
+  "badgeCategories": [
+    "boss",
+    "combat",
+    "harvesting",
+    "mod"
+  ]
+},
+'S-Yutyrannus': {
+  "id": "S_YUTYRANNUS_2344",
+  "name": "S-Yutyrannus",
+  "icon": "🦖",
+  "category": "combat",
+  "rarity": "rare",
+  "source": "S-Dino Variants (Nekatus mod) — Base Game (S-Variant)",
+  "variants": [
+    "S-Variant of Yutyrannus"
+  ],
+  "dossierText": "The Yutyrannus is a large, feathered tyrannosaurid that is a master of leadership and psychological warfare. Instead of relying solely on brute force, it uses its powerful roar to command its allies and terrorize its enemies. Its 'Courage' roar bolsters the confidence of nearby allied creatures, increasing their damage and resistance, while its 'Fear' roar sends smaller creatures fleeing in panic. It typically travels with a pack of Carnotaurus that it directs in battle. Taming a Yutyrannus is to tame a general, a creature that can turn the tide of a large-scale battle not just with its own strength, but by amplifying the strength of your entire army. S-Variant from Nekatus's S-Dino Variants mod: a glowing variant of the Yutyrannus with radiation immunity that can crossbreed with the standard line. Has a chance to spawn in place of the standard creature.",
+  "temperament": "Aggressive (Pack Leader)",
+  "diet": "Carnivore",
+  "habitat": "Snow biomes, forests",
+  "realWorldBasis": "Yutyrannus huali",
+  "sizeClass": "Massive",
+  "tamingMethod": "Knockout",
+  "tamingType": "Violent taming with tranquilizers",
+  "preferredKibble": "Extraordinary Kibble",
+  "favoriteFood": "Extraordinary Kibble",
+  "tamingSpeed": "Very Slow",
+  "torpor": {
+    "baseValue": 1500,
+    "depleteRate": "Very Slow"
+  },
+  "specialRequirements": "Its fear roar and Carnotaurus pack make it extremely dangerous to approach and tame.",
+  "baseStats": {
+    "health": 1100,
+    "stamina": 420,
+    "oxygen": 150,
+    "food": 3000,
+    "weight": 500,
+    "melee": 62,
+    "speed": 100,
+    "torpor": 1500
+  },
+  "statScaling": {
+    "health": 220,
+    "stamina": 42,
+    "oxygen": 15,
+    "food": 300,
+    "weight": 10,
+    "melee": 3.1,
+    "speed": 1
+  },
+  "saddleLevel": 80,
+  "saddleType": "Yutyrannus Saddle",
+  "saddleArmor": 25,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Fear roar (debuffs enemies)",
+    "Courage roar (buffs allies)"
+  ],
+  "attackTypes": [
+    "Bite",
+    "Roar"
+  ],
+  "canCarry": [
+    "None"
+  ],
+  "primaryRole": "Pack leader and support mount",
+  "secondaryRoles": [
+    "Boss fight support",
+    "alpha creature hunter"
+  ],
+  "gatheringResources": [
+    "Raw Prime Meat",
+    "Raw Meat",
+    "Hide"
+  ],
+  "gatheringEfficiency": {
+    "Raw Prime Meat": 9
+  },
+  "ratings": {
+    "combat": 10,
+    "transport": 7,
+    "speed": 6,
+    "survivability": 9
+  },
+  "speeds": {
+    "land": 30,
+    "flying": 0,
+    "swimming": 20,
+    "climbing": 0
+  },
+  "environmentalResistances": [
+    "Cold resistance",
+    "Radiation immunity (S-variant)"
+  ],
+  "preferredBiome": "Snow biomes, forests",
+  "temperatureRange": {
+    "min": -20,
+    "max": 30
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "18-48 hours",
+    "gestationTime": "5 hours",
+    "babyFoodConsumption": "High",
+    "maturationTime": "3 days, 20 hours",
+    "colorRegions": 6,
+    "colorRegionNames": [
+      "Body",
+      "Feathers",
+      "Head",
+      "Belly",
+      "Legs",
+      "Spine"
+    ],
+    "mutationChance": 7.31,
+    "breedingDifficulty": "Very Hard"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [
+    "Courage roar buffs ally damage by 25% and reduces incoming damage by 20%."
+  ],
+  "debuffAbilities": [
+    "Fear roar causes enemies to flee."
+  ],
+  "uniqueMechanics": [
+    "Dual-roar system for buffing and debuffing",
+    "S-Dinos can crossbreed with non-S-Dinos."
+  ],
+  "spawnMaps": [
+    "The Island",
+    "The Center",
+    "Ragnarok",
+    "Valguero",
+    "Extinction",
+    "Crystal Isles",
+    "Lost Island",
+    "Fjordur"
+  ],
+  "spawnZones": [
+    "Snow",
+    "Redwood Forest"
+  ],
+  "rarityRating": "Rare",
+  "levelRange": "1-150",
+  "packBehavior": "Leads a pack of Carnotaurus",
+  "territorialBehavior": "Aggressive",
+  "difficultyRating": "Very Hard",
+  "beginnerFriendly": false,
+  "endGameViable": true,
+  "bossFightCapable": true,
+  "pvpMeta": "Very High",
+  "resourceInvestment": "High",
+  "maintenanceLevel": "High",
+  "badgeCategories": [
+    "combat",
+    "boss",
+    "support",
+    "mod"
+  ]
+},
+'S-Gargantar': {
+  "id": "S_GARGANTAR_2345",
+  "name": "S-Gargantar",
+  "icon": "🐉",
+  "category": "flyer",
+  "rarity": "rare",
+  "source": "S-Dino Variants (Nekatus mod) — Dragontopia DLC (S-Variant)",
+  "variants": [
+    "S-Variant of Gargantar"
+  ],
+  "dossierText": "Heavily armored draconic juggernaut — a walking stockpile that inhales resources, prey, enemies and allies, protecting steeds and supplies in its gut. S-Variant from Nekatus's S-Dino Variants mod: a glowing variant of the Gargantar with radiation immunity that can crossbreed with the standard line. Has a chance to spawn in place of the standard creature.",
+  "temperament": "Neutral",
+  "diet": "Omnivore",
+  "habitat": "Dragontopia",
+  "realWorldBasis": "Fictional (draconic)",
+  "sizeClass": "Colossal",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive: get inhaled, feed it armor, mount, then harvest the resources its taming HUD requests",
+  "preferredKibble": "Not listed",
+  "favoriteFood": "Not listed",
+  "tamingSpeed": "Not yet documented",
+  "torpor": {
+    "baseValue": 475,
+    "depleteRate": "Not yet documented"
+  },
+  "specialRequirements": "Requires the Dragontopia DLC (released December 10, 2026).",
+  "baseStats": {
+    "health": 1500,
+    "stamina": 400,
+    "oxygen": 150,
+    "food": 4500,
+    "weight": 950,
+    "melee": 25,
+    "speed": 100,
+    "torpor": 475
+  },
+  "statScaling": {
+    "health": 225,
+    "stamina": 20,
+    "oxygen": 15,
+    "food": 450,
+    "weight": 19,
+    "melee": 1.25,
+    "speed": 0
+  },
+  "saddleLevel": 52,
+  "saddleType": "Gargantar Saddle",
+  "saddleArmor": null,
+  "platformLimit": 0,
+  "specialAbilities": [
+    "Bite",
+    "Acid Spit",
+    "Inhale",
+    "Vomit",
+    "Fortress Mode",
+    "Swallow/Spit Out Creature",
+    "Stomach Shield (damage reduction from stomach contents)"
+  ],
+  "attackTypes": [
+    "Bite",
+    "Acid Spit",
+    "Inhale"
+  ],
+  "canCarry": [
+    "Swallows creatures (allies or enemies) and resources"
+  ],
+  "primaryRole": "Mobile resource gatherer",
+  "secondaryRoles": [
+    "turret soaker",
+    "battlefield control"
+  ],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+    "combat": null,
+    "transport": null,
+    "speed": null,
+    "survivability": null
+  },
+  "speeds": {
+    "land": null,
+    "flying": null,
+    "swimming": null,
+    "climbing": null
+  },
+  "environmentalResistances": [
+    "Radiation immunity (S-variant)"
+  ],
+  "preferredBiome": "Dragontopia",
+  "temperatureRange": {
+    "min": null,
+    "max": null
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+    "cooldown": "Not yet documented",
+    "gestationTime": "Gargantar Egg — incubation not yet documented",
+    "babyFoodConsumption": "Not yet documented",
+    "maturationTime": "Not yet documented",
+    "colorRegions": 6,
+    "colorRegionNames": [],
+    "mutationChance": null,
+    "breedingDifficulty": "Not yet documented"
+  },
+  "workstation": "None",
+  "resourceProduction": "None",
+  "structureFunctions": "None",
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+    "Passive (non-violent) taming",
+    "S-Dinos can crossbreed with non-S-Dinos."
+  ],
+  "spawnMaps": [
+    "Dragontopia"
+  ],
+  "spawnZones": [],
+  "rarityRating": "Rare",
+  "levelRange": "Not yet documented",
+  "packBehavior": "Not yet documented",
+  "territorialBehavior": "Not yet documented",
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": "Not yet documented",
+  "maintenanceLevel": "Not yet documented",
+  "badgeCategories": [
+    "harvesting",
+    "transport",
+    "utility",
+    "mod"
+  ]
 }
 
 // Close top-level SPECIES_DATABASE (ensures object literal is terminated)

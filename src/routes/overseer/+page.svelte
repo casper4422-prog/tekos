@@ -161,6 +161,32 @@
 		  maxPlayers:10, maxTames:20,
 		  tributeNotes:'No tribute — encounter in cave.' },
 
+		// ─── Astraeos: Heaven & Abyss (Aug 2026) — two Kraken finales + new minibosses ───
+		{ id:'abyssalus', name:'Abyssalus, the Void Beneath', map:'Astraeos', kind:'killable', difficulties:['gamma','beta','alpha'],
+		  description:'Colossal underwater Kraken (5 / 7 / 9 tentacles by tier) reached through the Thassalanthos Terminal. Cold, underwater arena — bring SCUBA. Beat both Krakens to Ascend.',
+		  maxPlayers:10, maxTames:20,
+		  tribute: {
+			gamma: ['Player level 60+','Astral Soul ×20','Gamma Natrix Trophy ×1','Gamma Thodes Trophy ×1','Gamma Hydraskos Trophy ×1'],
+			beta:  ['Player level 75+','Astral Soul ×50','Beta Natrix Trophy ×1','Beta Thodes Trophy ×1','Beta Hydraskos Trophy ×1'],
+			alpha: ['Player level 100+','Astral Soul ×100','Alpha Natrix Trophy ×1','Alpha Thodes Trophy ×1','Alpha Hydraskos Trophy ×1']
+		  } },
+		{ id:'shallocis', name:'Shallocis, the Void Above', map:'Astraeos', kind:'killable', difficulties:['gamma','beta','alpha'],
+		  description:'The largest creature in ARK — a surface Kraken fought only with ships, reached through the Kraken Terminal. Harder of the two Kraken finales.',
+		  maxPlayers:10, maxTames:20,
+		  tribute: {
+			gamma: ['Player level 60+','Hex Coins ×60','Gamma Natrix Trophy ×1','Gamma Thodes Trophy ×1','Gamma Hydraskos Trophy ×1'],
+			beta:  ['Player level 75+','Hex Coins ×150','Beta Natrix Trophy ×1','Beta Thodes Trophy ×1','Beta Hydraskos Trophy ×1'],
+			alpha: ['Player level 100+','Hex Coins ×300','Alpha Natrix Trophy ×1','Alpha Thodes Trophy ×1','Alpha Hydraskos Trophy ×1']
+		  } },
+		{ id:'colossus', name:'Colossus', map:'Astraeos', kind:'killable', difficulties:['gamma'],
+		  description:'Living stone statue miniboss, terminal in southwestern Helianthos. Slow, 200k HP, weak to fire — but teleports home and fully heals if pulled too far. Reward: 30 Element.',
+		  maxPlayers:10, maxTames:20,
+		  tribute: { gamma: ['Corrupt Heart ×2','Alpha Rex Trophy ×1','Alpha Raptor Claw ×5','Acro Adrenal Gland ×10','Astral Soul ×10'] } },
+		{ id:'kroaratos', name:'Kroaratos', map:'Astraeos', kind:'killable', difficulties:['gamma'],
+		  description:'Giant miniboss Boaratos, terminal in northwestern Helianthos. 500k HP, torpor immune, Titan-level fight; its explosion hits ~1,500-1,700. Reward: 60 Element + Boaratos Spartan Saddle Skin.',
+		  maxPlayers:10, maxTames:20,
+		  tribute: { gamma: ['Corrupt Heart ×5','Fire Talon ×5','Giganotosaurus Heart ×1','Boaratos Tusk ×10','Flaming Boaratos Tusk ×3','Astral Soul ×10'] } },
+
 		// ─── Ragnarok (ASA, Jun 2025) — Nunatak replaces ASE Dragon/Manticore combo ───
 		{ id:'nunatak', name:'Nunatak', map:'Ragnarok', kind:'killable', difficulties:['gamma','beta','alpha'],
 		  description:'Colossal Ice Wyvern. Flyers banned in arena. Summons Ice Worm adds. Alpha ~1.25M HP, drops ~550 Element on kill. Player lvl 70/80/90.',
@@ -197,11 +223,31 @@
 			alpha: ['Player level 95+','Alpha Ossidon Skull ×5','Alpha Zombie Brains ×10','Neophyte Horns ×15','Prime Aberrant Sigil ×200','Prime Crimson Sigil ×200']
 		  } },
 
-		// ─── COMING SOON — confirmed in ASA pipeline but not yet released ───
-		{ id:'soon_genesis1', name:'Genesis: Part 1 (Ascended)', map:'Genesis: Part 1', kind:'soon', difficulties:[],
-		  description:'Expected June 2026 — release window opens next month. Includes Moeder (Ocean biome) and the Corrupted Master Controller multi-phase finale.',
+		// ─── Genesis Ascended Part 1 (Jul 2026) ───
+		{ id:'moeder', name:'Moeder, Master of the Ocean', map:'Genesis: Part 1', kind:'killable', difficulties:['gamma','beta','alpha'],
+		  description:'Giant eel boss in the Ocean biome, fought in the Moeder Arena via the Mission Dispatcher ("One Tough Moeder"). Bring strong aquatic tames.',
 		  maxPlayers:10, maxTames:20,
-		  tributeNotes:'Release pending.' },
+		  tributeNotes:'No tribute items — start the "One Tough Moeder" mission at a Mission Dispatcher. (Wiki only documents the ASE version so far; verify the Ascended requirements in-game.)' },
+		{ id:'master_controller', name:'Corrupted Master Controller', map:'Genesis: Part 1', kind:'killable', difficulties:['gamma','beta','alpha'],
+		  description:'Genesis Part 1 finale in the System Root ("The Final Test"). Talk to HLN-A and choose Arrival Protocol, then pick a difficulty.',
+		  maxPlayers:10, maxTames:20,
+		  tribute: {
+			gamma: ['Missions completed by the teleporting survivor ×58','(ASE figures — verify in Genesis Ascended)'],
+			beta:  ['Missions completed ×116','(ASE figures — verify in Genesis Ascended)'],
+			alpha: ['Missions completed ×168','(ASE figures — verify in Genesis Ascended)']
+		  } },
+
+		// ─── Dragontopia (Dec 2026) ───
+		{ id:'drathorak', name:'Drathorak', map:'Dragontopia', kind:'killable', difficulties:['gamma','beta','alpha'],
+		  description:'Colossal stone dragon, Dragontopia finale. Flyers only. Break every armor plate, then hit its energy crystal with a Draconic Tek Sword while Stone Constructs guard it. Chance to earn a tamed Drathorak (25 / 50 / 75%).',
+		  maxPlayers:10, maxTames:20,
+		  tribute: {
+			gamma: ['Player level 55+','Enter via the boss terminal — flyers only','(no tribute items listed on the wiki yet)'],
+			beta:  ['Player level 70+','Enter via the boss terminal — flyers only','(no tribute items listed on the wiki yet)'],
+			alpha: ['Player level 95+','Enter via the boss terminal — flyers only','(no tribute items listed on the wiki yet)']
+		  } },
+
+		// ─── COMING SOON — confirmed in ASA pipeline but not yet released ───
 		{ id:'soon_genesis2', name:'Genesis: Part 2 (Ascended)', map:'Genesis: Part 2', kind:'soon', difficulties:[],
 		  description:'Expected Q2 2027 — free release. Will include Rockwell Prime as the multi-phase finale.',
 		  maxPlayers:10, maxTames:20,
@@ -239,7 +285,9 @@
 		hydraskos:'rockwell', natrix:'brood', thodes:'desert', thanatos:'king',
 		pulmonoscorpius_monarch:'manticore', minotarchos:'king', erymanthian_kalydonios:'forest',
 		lost_combo:'king',
-		soon_genesis1:'soon', soon_genesis2:'soon', soon_lost_island:'soon', soon_crystal:'soon', soon_fjordur:'soon'
+		abyssalus:'ice', shallocis:'rockwell', colossus:'overseer', kroaratos:'lava',
+		moeder:'ice', master_controller:'overseer', drathorak:'lava',
+		soon_genesis2:'soon', soon_lost_island:'soon', soon_crystal:'soon', soon_fjordur:'soon'
 	};
 	const BOSS_LETTER: Record<string,string> = {
 		broodmother:'B',
@@ -255,7 +303,9 @@
 		hydraskos:'H', natrix:'Nx', thodes:'Td', thanatos:'Th',
 		pulmonoscorpius_monarch:'PM', minotarchos:'Mt', erymanthian_kalydonios:'EK',
 		lost_combo:'LK+Q',
-		soon_genesis1:'G1', soon_genesis2:'G2', soon_lost_island:'LI', soon_crystal:'CW', soon_fjordur:'Fn'
+		abyssalus:'Ab', shallocis:'Sh', colossus:'Co', kroaratos:'Kr',
+		moeder:'Mo', master_controller:'MC', drathorak:'Dr',
+		soon_genesis2:'G2', soon_lost_island:'LI', soon_crystal:'CW', soon_fjordur:'Fn'
 	};
 	// Per-boss fill / stroke / text colors matching preview SVGs
 	const BOSS_SVG: Record<string,{ fill:string; stroke:string; text:string }> = {
@@ -286,7 +336,8 @@
 		'Genesis: Part 2':'aberration',
 		'Lost Island':'island',
 		'Crystal Isles':'aberration',
-		'Fjordur':'extinction'
+		'Fjordur':'extinction',
+		'Dragontopia':'scorched'
 	};
 
 	function bossColor(id: string) { return BOSS_COLOR[id] ?? 'overseer'; }
