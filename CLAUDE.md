@@ -25,7 +25,7 @@ npm run dev      # Local dev server (user doesn't run this)
 npm run build    # Production build
 ```
 
-User doesn't run a dev server. After code changes, verify with `npm run check`, then push.
+User doesn't run a dev server. After code changes, verify with `npm run check` **before every commit** (not just before push), then push.
 
 ---
 
@@ -73,8 +73,9 @@ When working on these areas, read the relevant detail file:
 
 - **OCR:** close-up 2-column reader is live with a level checksum (`src/lib/ocr/levelCheck.ts`) — see [`.claude/plans/fixed-font-reader.md`](.claude/plans/fixed-font-reader.md) and [`.claude/memory/ocr-ground-truth.md`](.claude/memory/ocr-ground-truth.md). Template matcher on hold.
 - **Polish batch 1 — DONE (2026-12-18):** Notifications Accept/Decline, Messages top-level nav, Specimens toolbar + sorts, Dex cleanup, Dossier reorder + pinned view toggle.
-- **Next (batch 2):** Badges rewrite (Boss Ready cumulative tiers + Endurance STA→OXY + map boss prune + species requirement), Overseer rework (Lost King/Queen combo + max caps + tribute cycling + countdown).
-- **Later (batch 3):** Tribe Specimens shared vault, Discord webhook integration, BattleMetrics Add Server flow, Discord bot role-sync.
+- **Polish batch 2 — DONE (2026-12-18):** domestic levels count toward Boss Ready/roles/underdog (`creature.data.domestic`); cumulative Bloodline/Underdog tiers + Breeder Rank; S-/Tek/R-/X- variants count for map boss badges; every boss tribute re-entered from ark.wiki.gg; Overseer rooms get an optional start time + countdown (`ArenaSession.scheduledAt`). Also locked 7 GET endpoints that answered without login.
+- **Next (batch 3):** verify what's left — Discord webhooks for tribe war rooms shipped earlier (m8) and `/tribe/specimens` (shared vault) exists; still open: BattleMetrics Add Server flow, Discord bot role-sync.
+- **Separate phase:** update `static/species-database.js` with tames from the newer ASA maps.
 
 ## Type-checking in a sandbox without Prisma engine downloads
 

@@ -8,9 +8,15 @@ Full blueprint for the three badge systems in TekOS — Boss Ready, Underdog, an
 
 **Why:** Survivors enter the `mutations` field manually as the TOTAL mutation LEVELS for each stat (what their in-game UI already shows), not the count of mutation events. So there is NO ×2 multiplier — just simple addition.
 
-Example: Rex with 70 base HP and 10 mutation levels = 80 HP total. (Not 70 + 20 = 90.)
+Example: Rex with 50 base Melee, 10 mutation levels and 20 domestic (post-tame) levels = 80 Melee total.
 
-The codebase (`src/lib/badges.ts → totalStat()`) reflects this — `base + mut` with no multiplier.
+**Domestic levels — implemented 2026-12-18 (user confirmed they count):** stored on `creature.data.domestic` (same keys as baseStats/mutations), entered on Add/Edit specimen and filled by the photo reader. `src/lib/badges.ts → totalStat()` = `base + mut + dom`. Existing creatures without the field count as 0.
+
+**Cumulative tiers (all systems):** a higher tier also counts toward every lower tier — Titan Boss Ready counts for Alpha/Beta/Gamma, Gold Bloodline counts toward Bronze/Silver "on 5 species", etc.
+
+## Map Boss Badges — variants
+
+S-, Tek, R- and X- variants of a required species count (user decision 2026-12-18). Listed explicitly in `src/lib/mapBosses.ts` with exact species-database names; Aberrant forms are separate species.
 
 ## Prize Bloodline Formula
 
@@ -161,7 +167,7 @@ Rewards perfectly consistent base stats across all five core stats. All-or-nothi
 |------|------|-------------|
 | 1 | Beach Bob | 1 Bronze Bloodline |
 | 2 | Primitive Tamer | Bronze on 5 species |
-| 3 | Vault Keeper | 1 Silver Bloodline |
+| 3 | Bloodline Keeper | 1 Silver Bloodline |
 | 4 | Mutation Hunter | Silver on 5 species |
 | 5 | Alpha Line | 1 Gold Bloodline |
 | 6 | Element Forged | Gold on 5 species |
