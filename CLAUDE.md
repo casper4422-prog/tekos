@@ -77,6 +77,15 @@ When working on these areas, read the relevant detail file:
 - **Next (batch 3):** verify what's left — Discord webhooks for tribe war rooms shipped earlier (m8) and `/tribe/specimens` (shared vault) exists; still open: BattleMetrics Add Server flow, Discord bot role-sync.
 - **Species database — DONE (2026-12-18):** 554 entries (Dragontopia, Astraeos Heaven & Abyss, Tides of Fortune, Fantastic Tames S1, 7 new S-Dinos). New war-room bosses: Abyssalus, Shallocis, Colossus, Kroaratos, Moeder, Corrupted Master Controller, Drathorak. Open: fill `null` / 'Not yet documented' fields as ark.wiki.gg publishes them; S-Titanoscorpius needs a Titanoscorpius base first; Moeder + Master Controller requirements are ASE figures pending in-game check. See `.claude/memory/species-conventions.md`.
 
+## Parked verification items (check in-game when possible)
+
+- Umbra + Lumina Health per wild level: wiki +160 vs ARK Smart Breeding +120 (site shows 160).
+- The Center combined tribute: single source (arkcommands.com).
+- Hydraskos: 3 sources say Gamma = artifacts only; blendsgaming says apex drops on Gamma too (site shows the majority).
+- Master Controller mission counts 58/116/168 are ASE figures.
+- Stats for Xeranox, Khoron, Zuffin, Vitryon, Silvanor, Nanuqo, Pyraxus, Qilin, Tidepup are wiki-only until ARK Smart Breeding updates.
+- Never seen live: Notifications Accept/Decline, war-room start time, Domestic column, new badge sections, OCR level read from a real photo.
+
 ## Type-checking in a sandbox without Prisma engine downloads
 
 If `binaries.prisma.sh` is blocked, generate types only:
