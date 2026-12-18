@@ -3,6 +3,7 @@ import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
 import { randomBytes } from 'crypto';
 import { requireUser } from '$lib/auth';
+import { parseStart } from '$lib/arena';
 import { postToTribeChannel, COLOR_SUCCESS } from '$lib/discordTribeWebhook';
 
 export const GET: RequestHandler = async ({ locals }) => {
@@ -16,9 +17,11 @@ export const GET: RequestHandler = async ({ locals }) => {
 
 export const POST: RequestHandler = async ({ request, locals }) => {
 	const uid = requireUser(locals).id;
-	const { bossId, bossName, difficulty } = await request.json();
+	const { bossId, bossName, difficulty, scheduledAt: rawStart } = await request.json();
+	const scheduledAt = parseStart(rawStart);
+	if (scheduledAt === 'invalid') return json({ error: 'Start time must be in the future and within 30 days.' }, { status: 400 });
 	const joinCode = randomBytes(4).toString('hex').toUpperCase();
-	const session = await db.arenaSession.create({ data: { bossId, bossName, creatorUserId: uid, joinCode, difficulty: difficulty ?? 'alpha' } });
+	const session = await db.arenaSession.create({ data: { bossId, bossName, creatorUserId: uid, joinCode, difficulty: difficulty ?? 'alpha', scheduledAt } });
 	await db.arenaSessionMember.create({ data: { sessionId: session.id, userId: uid } });
 
 	// Discord — post to the creator's tribe webhook (if they're in a tribe with a webhook set).
@@ -30,6 +33,8 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 			color: COLOR_SUCCESS,
 			fields: [
 				{ name: 'Join Code', value: `\`${joinCode}\``, inline: true },
+				// <t:unix:F> renders in each Discord viewer's own time zone.
+				...(scheduledAt ? [{ name: 'Starts', value: `<t:${Math.floor(scheduledAt.getTime() / 1000)}:F> (<t:${Math.floor(scheduledAt.getTime() / 1000)}:R>)`, inline: true }] : []),
 				{ name: 'Status',    value: 'Recruiting tribe to commit creatures & roll out.', inline: false }
 			],
 			timestamp: new Date().toISOString()

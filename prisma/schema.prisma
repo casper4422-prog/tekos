@@ -339,6 +339,8 @@ model ArenaSession {
   difficulty    String   @default("alpha")
   status        String   @default("open")
   createdAt     DateTime @default(now()) @map("created_at")
+  // Optional planned start — cross-tribe rooms coordinate around it. Null = "now".
+  scheduledAt   DateTime? @map("scheduled_at")
 
   creator   User                 @relation(fields: [creatorUserId], references: [id], onDelete: Cascade)
   members   ArenaSessionMember[]

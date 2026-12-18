@@ -306,6 +306,10 @@
 				<span class="war-meta-pill {String(session.difficulty).toLowerCase()}">{String(session.difficulty).toUpperCase()}</span>
 				<span>· Code: <strong>{String(session.joinCode)}</strong></span>
 				<span>· {members.length} online</span>
+				{#if session.scheduledAt}
+					{@const st = new Date(String(session.scheduledAt))}
+					<span>· {st.getTime() > Date.now() ? 'Starts' : 'Started'} <strong>{st.toLocaleDateString([], { weekday: 'short', month: 'short', day: 'numeric' })} · {st.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}</strong></span>
+				{/if}
 			</div>
 		</div>
 		<button class="tek-btn-v2 ghost sm" onclick={loadFriends}>

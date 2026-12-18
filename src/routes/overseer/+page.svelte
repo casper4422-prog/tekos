@@ -323,6 +323,62 @@
 	// for hour/minute display; we don't need second-by-second updates here.
 	let now = $state(Date.now());
 
+	// Optional planned start for a new room (datetime-local value, viewer's local time).
+	let startAt    = $state('');
+	let startError = $state('');
+	let editingStart = $state(false);
+	let editStartAt  = $state('');
+
+	/** Unix ms of a room's planned start, or null. */
+	function startMs(s: Record<string, unknown> | null | undefined): number | null {
+		if (!s?.scheduledAt) return null;
+		const t = new Date(String(s.scheduledAt)).getTime();
+		return Number.isNaN(t) ? null : t;
+	}
+	/** "2d 4h" · "3h 12m" · "4m 09s" until target. */
+	function formatCountdown(target: number, ticker: number): string {
+		let diff = Math.max(0, target - ticker);
+		const d = Math.floor(diff / 86_400_000); diff -= d * 86_400_000;
+		const h = Math.floor(diff / 3_600_000);  diff -= h * 3_600_000;
+		const m = Math.floor(diff / 60_000);     diff -= m * 60_000;
+		const sec = Math.floor(diff / 1000);
+		if (d > 0) return `${d}d ${h}h`;
+		if (h > 0) return `${h}h ${m}m`;
+		return `${m}m ${String(sec).padStart(2, '0')}s`;
+	}
+	/** Start time in the viewer's own time zone, e.g. "Sat, Dec 20 · 8:00 PM". */
+	function formatLocalStart(t: number): string {
+		const d = new Date(t);
+		return `${d.toLocaleDateString([], { weekday: 'short', month: 'short', day: 'numeric' })} · ${d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`;
+	}
+	/** datetime-local input value for a timestamp (local time). */
+	function toLocalInput(t: number): string {
+		const d = new Date(t - new Date(t).getTimezoneOffset() * 60_000);
+		return d.toISOString().slice(0, 16);
+	}
+	const minStartInput = $derived(toLocalInput(now));
+
+	// Second-by-second ticking only while the open room is counting down.
+	$effect(() => {
+		const t = startMs(activeSession);
+		if (t == null || t <= Date.now()) return;
+		const iv = setInterval(() => { now = Date.now(); }, 1000);
+		return () => clearInterval(iv);
+	});
+
+	async function saveStart(clear = false) {
+		if (!activeSession) return;
+		startError = '';
+		const scheduledAt = clear || !editStartAt ? null : new Date(editStartAt).toISOString();
+		const res = await fetch(`/api/arena/sessions/${activeSession.id}`, {
+			method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ scheduledAt })
+		});
+		const body = await res.json().catch(() => ({}));
+		if (!res.ok) { startError = body.error ?? 'Could not save the start time.'; return; }
+		activeSession = { ...activeSession, scheduledAt: body.scheduledAt };
+		editingStart = false;
+	}
+
 	// Active war room (inline)
 	let activeSession   = $state<Record<string,unknown>|null>(null);
 	let messages        = $state<ChatMsg[]>([]);
@@ -416,8 +472,11 @@
 
 	async function createAndEnter() {
 		if (!detailBoss) return;
-		const res = await fetch('/api/arena/sessions', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({ bossId:detailBoss.id, bossName:detailBoss.name, difficulty }) });
-		if (res.ok) { const s = await res.json(); detailBoss = null; await loadSession(s.id); }
+		startError = '';
+		const scheduledAt = startAt ? new Date(startAt).toISOString() : null;
+		const res = await fetch('/api/arena/sessions', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({ bossId:detailBoss.id, bossName:detailBoss.name, difficulty, scheduledAt }) });
+		if (res.ok) { const s = await res.json(); detailBoss = null; startAt = ''; await loadSession(s.id); }
+		else { startError = (await res.json().catch(() => ({}))).error ?? 'Could not open the war room.'; }
 	}
 
 	async function joinByCode() {
@@ -568,6 +627,7 @@
 				<div class="boss-grid">
 					{#each sessions as s}
 						{@const sd = s as Record<string,unknown>}
+						{@const sst = startMs(sd)}
 						<button class="boss-card dragon" onclick={() => loadSession(sd.id as number)}>
 							<span class="boss-warroom-flag">● War Room Active</span>
 							<div class="boss-top">
@@ -587,7 +647,11 @@
 							</div>
 							<div class="boss-status">
 								<span class="status-badge ready"><span class="status-pip"></span>Join Room</span>
-								<span class="boss-extra">{(sd.memberCount as number) ?? 0} in <span class="time">room</span></span>
+								{#if sst != null && sst > now}
+									<span class="boss-extra" title={formatLocalStart(sst)}>Starts in <span class="time">{formatCountdown(sst, now)}</span> · {(sd.memberCount as number) ?? 0} in</span>
+								{:else}
+									<span class="boss-extra">{(sd.memberCount as number) ?? 0} in <span class="time">room</span></span>
+								{/if}
 							</div>
 						</button>
 					{/each}
@@ -694,6 +758,7 @@
 		<!-- ═══════════ ACTIVE WAR ROOM (boss-detail-preview port) ═══════════ -->
 		{@const closed = activeSession.status === 'closed'}
 		{@const isCreator = (activeSession.creatorUserId as number) === data.myId}
+		{@const st = startMs(activeSession)}
 		{@const activeBoss = bossFor(activeSession.bossName)}
 		{@const maxPlayers = activeBoss?.maxPlayers ?? 10}
 		{@const maxTames = activeBoss?.maxTames ?? 10}
@@ -754,8 +819,30 @@
 						</div>
 					</div>
 					<div class="warroom-timer-block">
-						<div class="warroom-timer-label">Open For</div>
-						<div class="warroom-timer">{formatOpenFor(activeSession.createdAt, now)}</div>
+						{#if st != null && st > now}
+							<div class="warroom-timer-label">Starts In</div>
+							<div class="warroom-timer">{formatCountdown(st, now)}</div>
+							<div class="warroom-scheduled">{formatLocalStart(st)}</div>
+						{:else if st != null}
+							<div class="warroom-timer-label">Live · Started</div>
+							<div class="warroom-timer">{formatOpenFor(new Date(st).toISOString(), now)} ago</div>
+						{:else}
+							<div class="warroom-timer-label">Open For</div>
+							<div class="warroom-timer">{formatOpenFor(activeSession.createdAt, now)}</div>
+						{/if}
+						{#if isCreator && !closed}
+							{#if editingStart}
+								<div class="start-edit">
+									<input class="start-input" type="datetime-local" min={minStartInput} bind:value={editStartAt} />
+									<button class="diff-btn" onclick={() => saveStart()}>Save</button>
+									{#if st != null}<button class="diff-btn" onclick={() => saveStart(true)}>Remove</button>{/if}
+									<button class="diff-btn" onclick={() => { editingStart = false; startError = ''; }}>Cancel</button>
+								</div>
+								{#if startError}<div class="start-error">{startError}</div>{/if}
+							{:else}
+								<button class="start-link" onclick={() => { editStartAt = st != null && st > now ? toLocalInput(st) : ''; editingStart = true; }}>⏱ {st != null && st > now ? 'Change start time' : 'Set start time'}</button>
+							{/if}
+						{/if}
 						<div class="warroom-scheduled">{sessionMembers.length} / {maxPlayers} SURVIVORS · {sessionCreatures.length} / {maxTames} TAMES</div>
 					</div>
 				</div>
@@ -1038,8 +1125,16 @@
 			</div>
 		</section>
 
+		<div class="start-picker">
+			<label class="start-label" for="room-start">Start time <span class="start-opt">optional · your local time</span></label>
+			<input id="room-start" class="start-input" type="datetime-local" min={minStartInput} bind:value={startAt} />
+			{#if startAt}<button class="diff-btn" onclick={() => startAt = ''}>Clear</button>{/if}
+			<div class="start-hint">Set a time so survivors from other tribes know when to show up. Leave blank to start now.</div>
+			{#if startError}<div class="start-error">{startError}</div>{/if}
+		</div>
+
 		<div class="modal-actions">
-			<button class="diff-btn" onclick={() => detailBoss = null}>Close</button>
+			<button class="diff-btn" onclick={() => { detailBoss = null; startAt = ''; startError = ''; }}>Close</button>
 			<button class="btn-create" onclick={createAndEnter}>
 				{#if b.kind === 'tame'}⊡ Plan Tame Run
 				{:else if b.kind === 'world'}◈ Plan Hunt
@@ -1988,6 +2083,50 @@
     clip-path: polygon(4px 0%, 100% 0%, calc(100% - 4px) 100%, 0% 100%);
 }
 .warroom-timer-block { text-align: right; }
+.start-picker {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 10px;
+    margin-top: 20px;
+    padding: 12px 14px;
+    background: rgba(5,8,18,0.55);
+    border: 1px solid rgba(0,180,255,0.18);
+    clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+}
+.start-label {
+    font-family: var(--tek-mono);
+    font-size: 0.66rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--tek-text-dim);
+}
+.start-opt { color: var(--tek-text-faint); letter-spacing: 0.08em; text-transform: none; }
+.start-input {
+    background: rgba(5,8,18,0.75);
+    border: 1px solid rgba(100,116,139,0.30);
+    color: var(--tek-text);
+    font-family: var(--tek-mono);
+    font-size: 0.82rem;
+    padding: 6px 10px;
+    color-scheme: dark;
+}
+.start-input:focus { outline: none; border-color: var(--tek-blue); }
+.start-hint { flex-basis: 100%; font-size: 0.74rem; color: var(--tek-text-faint); }
+.start-error { flex-basis: 100%; font-size: 0.74rem; color: #ef4444; margin-top: 4px; }
+.start-edit { display: flex; gap: 6px; justify-content: flex-end; flex-wrap: wrap; margin-top: 6px; }
+.start-link {
+    background: none;
+    border: none;
+    padding: 0;
+    margin-top: 6px;
+    cursor: pointer;
+    font-family: var(--tek-mono);
+    font-size: 0.62rem;
+    letter-spacing: 0.10em;
+    color: var(--tek-blue);
+}
+.start-link:hover { text-decoration: underline; }
 .warroom-timer-label {
     font-family: var(--tek-mono);
     font-size: 0.56rem;
