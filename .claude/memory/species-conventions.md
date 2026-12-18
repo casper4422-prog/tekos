@@ -95,3 +95,5 @@ Sources: ark.wiki.gg creature pages (stats, taming, saddle level, abilities) + C
 - **Unknown = null, never guessed:** fields the wiki hasn't published (incubation/maturation, speeds, ratings, saddle armor, Alpha/Astral/Lightning stat values) are `null` or `'Not yet documented'`. The Dex detail page renders null stats as "—". Fill these in as the wiki catches up.
 
 - **After editing the species database, run `node scripts/gen-species-groups.mjs`** — it regenerates `src/lib/speciesGroups.ts` (the tameable-flyer list used by the Sky Sovereign badge).
+
+- **Stat second-source check (2026-12-18):** ARK Smart Breeding's `ASA-values.json` (GitHub cadon/ARKStatsExtractor, game-file data, updated 2026-12-01) matches our base stats + per-level gains exactly for Gargantar, Boaratos, Parrot, Burrowbuck, Cerberax, Enigmasaur. **Disputed:** Umbra + Lumina Health per wild level — wiki says +160, ASB says +120 (kept wiki; check in-game). The other 9 new creatures post-date ASB's update — single-source (wiki) until ASB updates. ASB is the best stat cross-check: `git clone --sparse` it and compare `fullStatsRaw`.

@@ -84,7 +84,11 @@
 		{ id:'center_combo', name:'Broodmother & Megapithecus', map:'The Center', kind:'killable', difficulties:['gamma','beta','alpha'],
 		  description:'Combined Floating Island arena. Both bosses fight you on a 25-minute timer. Araneo swarms + boulder throws + Gigantopithecus minions.',
 		  maxPlayers:10, maxTames:20,
-		  tributeNotes:'Uses the Broodmother Lysrix and Megapithecus tributes (same as The Island — see those bosses). The wiki lists no separate combined tribute.' },
+		  tribute: {
+			gamma: ['Player level 70+','Artifact of the Brute ×1','Artifact of the Clever ×1','Artifact of the Devourer ×1','Artifact of the Hunter ×1','Artifact of the Massive ×1','Artifact of the Pack ×1'],
+			beta:  ['Player level 80+','Artifact of the Brute ×1','Artifact of the Clever ×1','Artifact of the Devourer ×1','Artifact of the Hunter ×1','Artifact of the Massive ×1','Artifact of the Pack ×1','Argentavis Talon ×10','Basilosaurus Blubber ×10','Megalania Toxin ×10','Megalodon Tooth ×10','Sarcosuchus Skin ×10','Sauropod Vertebra ×10','Spinosaurus Sail ×10','Thylacoleo Hook-Claw ×10','Titanoboa Venom ×10','Tusoteuthis Tentacle ×10'],
+			alpha: ['Player level 90+','Artifact of the Brute ×1','Artifact of the Clever ×1','Artifact of the Devourer ×1','Artifact of the Hunter ×1','Artifact of the Massive ×1','Artifact of the Pack ×1','Argentavis Talon ×25','Basilosaurus Blubber ×25','Megalania Toxin ×25','Megalodon Tooth ×25','Sarcosuchus Skin ×25','Sauropod Vertebra ×25','Spinosaurus Sail ×25','Thylacoleo Hook-Claw ×25','Titanoboa Venom ×25','Tusoteuthis Tentacle ×25']
+		  } },
 
 		// ─── Aberration (Sep 2024) ───
 		{ id:'rockwell', name:'Rockwell', map:'Aberration', kind:'killable', difficulties:['gamma','beta','alpha'],
@@ -193,8 +197,8 @@
 		  maxPlayers:10, maxTames:20,
 		  tribute: {
 			gamma: ['Player level 70+','Artifact of the Clever ×1','Artifact of the Cunning ×1','Artifact of the Devious ×1','Artifact of the Devourer ×1','Artifact of the Hunter ×1','Artifact of the Immune ×1','Artifact of the Massive ×1','Artifact of the Pack ×1','Artifact of the Skylord ×1','Artifact of the Strong ×1'],
-			beta:  ['Player level 80+','Argentavis Talon ×10','Basilosaurus Blubber ×5','Megalania Toxin ×10','Megalodon Tooth ×10','Sarcosuchus Skin ×10','Sauropod Vertebra ×10','Spinosaurus Sail ×10','Thylacoleo Hook-Claw ×10','Titanoboa Venom ×10','Tusoteuthis Tentacle ×10'],
-			alpha: ['Player level 90+','Argentavis Talon ×25','Basilosaurus Blubber ×10','Megalania Toxin ×25','Megalodon Tooth ×25','Sarcosuchus Skin ×25','Sauropod Vertebra ×25','Spinosaurus Sail ×25','Thylacoleo Hook-Claw ×25','Titanoboa Venom ×25','Tusoteuthis Tentacle ×25']
+			beta:  ['Player level 80+','Artifact of the Clever ×1','Artifact of the Cunning ×1','Artifact of the Devious ×1','Artifact of the Devourer ×1','Artifact of the Hunter ×1','Artifact of the Immune ×1','Artifact of the Massive ×1','Artifact of the Pack ×1','Artifact of the Skylord ×1','Artifact of the Strong ×1','Argentavis Talon ×10','Basilosaurus Blubber ×5','Megalania Toxin ×10','Megalodon Tooth ×10','Sarcosuchus Skin ×10','Sauropod Vertebra ×10','Spinosaurus Sail ×10','Thylacoleo Hook-Claw ×10','Titanoboa Venom ×10','Tusoteuthis Tentacle ×10'],
+			alpha: ['Player level 90+','Artifact of the Clever ×1','Artifact of the Cunning ×1','Artifact of the Devious ×1','Artifact of the Devourer ×1','Artifact of the Hunter ×1','Artifact of the Immune ×1','Artifact of the Massive ×1','Artifact of the Pack ×1','Artifact of the Skylord ×1','Artifact of the Strong ×1','Argentavis Talon ×25','Basilosaurus Blubber ×10','Megalania Toxin ×25','Megalodon Tooth ×25','Sarcosuchus Skin ×25','Sauropod Vertebra ×25','Spinosaurus Sail ×25','Thylacoleo Hook-Claw ×25','Titanoboa Venom ×25','Tusoteuthis Tentacle ×25']
 		  }
 		},
 		{ id:'iceworm_queen', name:'Iceworm Queen', map:'Ragnarok', kind:'world', difficulties:[],
@@ -242,9 +246,9 @@
 		  description:'Colossal stone dragon, Dragontopia finale. Flyers only. Break every armor plate, then hit its energy crystal with a Draconic Tek Sword while Stone Constructs guard it. Chance to earn a tamed Drathorak (25 / 50 / 75%).',
 		  maxPlayers:10, maxTames:20,
 		  tribute: {
-			gamma: ['Player level 55+','Enter via the boss terminal — flyers only','(no tribute items listed on the wiki yet)'],
-			beta:  ['Player level 70+','Enter via the boss terminal — flyers only','(no tribute items listed on the wiki yet)'],
-			alpha: ['Player level 95+','Enter via the boss terminal — flyers only','(no tribute items listed on the wiki yet)']
+			gamma: ['Player level 55+','Corrupted Alchemy Crystal ×3','Gold Ingot ×25','Zuffin Scale ×5','Qilin Scales ×5','Silvanor Scales ×5','Relight every Watchtower first','Draconic Tek Sword for the crystal phase'],
+			beta:  ['Player level 70+','Corrupted Alchemy Crystal ×8','Gold Ingot ×50','Pyraxus Scales ×10','Lumina Scales ×10','Nanuqo Scales ×10','Vitryon Scales ×10','Relight every Watchtower first','Draconic Tek Sword for the crystal phase'],
+			alpha: ['Player level 95+','Corrupted Alchemy Crystal ×15','Gold Ingot ×100','Umbra Scales ×10','Xeranox Scales ×10','Khoron Quartz Scales ×5','Khoron Toxic Scales ×5','Relight every Watchtower first','Draconic Tek Sword for the crystal phase']
 		  } },
 
 		// ─── COMING SOON — confirmed in ASA pipeline but not yet released ───

@@ -68069,7 +68069,7 @@ const SPECIES_DATABASE = {
     "baseValue": null,
     "depleteRate": "Torpor immune"
   },
-  "specialRequirements": "Summon tribute: Player level 55 / 70 / 95 (Gamma / Beta / Alpha)",
+  "specialRequirements": "Summon tribute (portal recipe): Gamma \u2014 3 Corrupted Alchemy Crystal, 25 Gold Ingot, 5 each Zuffin/Qilin/Silvanor scales | Beta \u2014 8 crystals, 50 Gold Ingot, 10 each Pyraxus/Lumina/Nanuqo/Vitryon scales | Alpha \u2014 15 crystals, 100 Gold Ingot, 10 each Umbra/Xeranox scales, 5 each Khoron Quartz/Toxic scales. Player level 55/70/95; all Watchtowers relit; flyers only.",
   "baseStats": {
     "health": null,
     "stamina": null,

@@ -21,4 +21,15 @@ When touching the `BOSSES` array in [`src/routes/overseer/+page.svelte`](../../s
 
 ## Related risk
 
-Tribute amounts on the same array were originally invented (5/10/15 per tier). **Fixed 2026-12-18:** every per-tier tribute (Brood, Mega, Dragon, Overseer, Manticore, Rockwell, King Titan, Hydraskos, Natrix, Thodes, Nunatak, Grendel, Lost King & Queen) was re-entered from `ark.wiki.gg`. Real pattern for the Island-style bosses: Gamma = artifacts only, Beta = ×5 apex drops, Alpha = ×10. Astraeos wiki tables merge the artifact cell into the Gamma column; treated as every tier, matching their Island equivalents. The Center has no combined tribute on the wiki. Same rule as caps: never invent a count.
+Tribute amounts on the same array were originally invented (5/10/15 per tier). **Fixed 2026-12-18:** every per-tier tribute (Brood, Mega, Dragon, Overseer, Manticore, Rockwell, King Titan, Hydraskos, Natrix, Thodes, Nunatak, Grendel, Lost King & Queen) was re-entered from `ark.wiki.gg`. Real pattern for the Island-style bosses: Gamma = artifacts only, Beta = ×5 apex drops, Alpha = ×10. Astraeos wiki tables merge the artifact cell into the Gamma column; treated as every tier, matching their Island equivalents. Same rule as caps: never invent a count.
+
+
+## Second-source check (2026-12-18)
+
+Every tribute was re-checked against non-wiki sources (arkcommands.com, arkstatus.com, dinoindex.com, wikily.gg, sportskeeda, dotesports, quietlyascended, Dododex, gamesomg).
+
+- **Confirmed by 2+ sources:** Broodmother, Megapithecus, Dragon, Overseer (lvl 60/80/100), Manticore, Rockwell, King Titan, Grendel, Natrix, Thodes, Abyssalus, Shallocis, Colossus, Kroaratos, Lost King & Queen, Moeder (mission, no tribute), Drathorak tame chance 25/50/75% (since v101.19).
+- **Fixed:** Nunatak (artifacts at every tier, not Gamma only), The Center (own combined tribute: lvl 70/80/90, six artifacts every tier, ten apex drops ×10 Beta / ×25 Alpha — single source: arkcommands.com), Drathorak (portal recipe from Dododex + gamesomg; the wiki listed levels only).
+- **Disputed:** Hydraskos — arkstatus, wikily and the wiki say artifacts only on Gamma / ×5 Beta / ×10 Alpha (what we show); blendsgaming says apex drops on Gamma too. Kept the majority.
+- **Unconfirmed for ASA:** Master Controller mission counts 58/116/168 (every source cites the ASE numbers).
+- **Lesson:** the wiki's merged table cells read as "Gamma only" through the page summarizer — that caused the Nunatak error. Verify artifact rows against a second source.
