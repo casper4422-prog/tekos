@@ -111,12 +111,12 @@
 		  maxPlayers:10, maxTames:20,
 		  tributeNotes:'No tribute — locate in the wild (Desert biome).' },
 		{ id:'king_titan', name:'King Titan', map:'Extinction', kind:'killable', difficulties:['gamma','beta','alpha'],
-		  description:'Open-arena fight at the Forbidden Zone. Target the corruption nodes on its body. Alpha tier requires all three field Titans tamed.',
+		  description:'Open-arena fight at the Forbidden Zone. Target the corruption nodes on its body. Every tier needs the Desert, Forest and Ice Titan trophies; Beta and Alpha also need the previous tier's King Titan trophy.',
 		  maxPlayers:10, maxTames:20,
 		  tribute: {
-			gamma: ['Player level 1+','Corrupt Heart ×150','Alpha Tyrannosaur Tooth ×5','Titanoboa Venom ×10','Desert Titan Trophy ×1','Forest Titan Trophy ×1','Ice Titan Trophy ×1'],
-			beta:  ['Player level 1+','Corrupt Heart ×300','Alpha Tyrannosaur Tooth ×10','Titanoboa Venom ×20','Desert Titan Trophy ×1','Forest Titan Trophy ×1','Ice Titan Trophy ×1','Gamma King Titan Trophy ×1'],
-			alpha: ['Player level 1+','Corrupt Heart ×300','Alpha Tyrannosaur Tooth ×10','Titanoboa Venom ×20','Giganotosaurus Heart ×20','Spinosaurus Sail ×20','Desert Titan Trophy ×1','Forest Titan Trophy ×1','Ice Titan Trophy ×1','Beta King Titan Trophy ×1']
+			gamma: ['Corrupt Heart ×150','Alpha Tyrannosaur Tooth ×5','Titanoboa Venom ×10','Desert Titan Trophy ×1','Forest Titan Trophy ×1','Ice Titan Trophy ×1'],
+			beta:  ['Corrupt Heart ×300','Alpha Tyrannosaur Tooth ×10','Titanoboa Venom ×20','Desert Titan Trophy ×1','Forest Titan Trophy ×1','Ice Titan Trophy ×1','Gamma King Titan Trophy ×1'],
+			alpha: ['Corrupt Heart ×300','Alpha Tyrannosaur Tooth ×10','Titanoboa Venom ×20','Giganotosaurus Heart ×20','Spinosaurus Sail ×20','Desert Titan Trophy ×1','Forest Titan Trophy ×1','Ice Titan Trophy ×1','Beta King Titan Trophy ×1']
 		  } },
 
 		// ─── Astraeos (Feb 2025, premium partner) ───
