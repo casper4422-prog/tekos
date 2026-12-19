@@ -90,6 +90,7 @@
                 const parts: string[] = [];
                 if (body.added?.length) parts.push(`Added: ${body.added.join(', ')}`);
                 if (body.removed?.length) parts.push(`Removed: ${body.removed.join(', ')}`);
+                if (body.missingRoles?.length) { parts.push(`Couldn't create ${body.missingRoles.length} role(s) — the TekOS bot needs Manage Roles`); roleSyncErr = true; }
                 roleSyncMsg = parts.length ? parts.join(' · ') : 'Your Discord roles are already up to date.';
             }
         } catch { roleSyncMsg = 'Network error'; roleSyncErr = true; }
