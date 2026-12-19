@@ -4,7 +4,7 @@ SvelteKit web app for the ARK: Survival Ascended community. Rebranded from "Dino
 
 **Community context:** User runs a Discord of ~10k ARK ASA players — they are the primary audience.
 
-**Repo:** `casper4422-prog/tekos` on GitHub. Live at `tekos.onrender.com` (Render paid Starter tier as of 2026-06-11).
+**Repo:** `casper4422-prog/tekos` on GitHub. Live at `tekos.onrender.com` (Render Free tier while in private testing; upgrade before the community launch — Free sleeps after ~15 min idle).
 
 ---
 
