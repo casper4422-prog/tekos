@@ -78,11 +78,13 @@ export const PUT: RequestHandler = async ({ request, locals }) => {
 					.map(({ live: _live, ...rest }) => rest);
 			}
 			const incomingRcon = (incomingCluster.rcon ?? {}) as Record<string, unknown>;
-			if (!incomingRcon.password && existingRcon.password) {
-				next[key] = { ...incomingCluster, rcon: { ...incomingRcon, password: existingRcon.password } };
-			} else {
-				next[key] = incomingCluster;
+			// Merge, don't replace: saving RCON alone must not wipe the server list (and vice versa).
+			const merged: Record<string, unknown> = { ...existingCluster, ...incomingCluster };
+			if (incomingCluster.rcon !== undefined) {
+				merged.rcon = { ...existingRcon, ...incomingRcon };
+				if (!incomingRcon.password && existingRcon.password) (merged.rcon as Record<string, unknown>).password = existingRcon.password;
 			}
+			next[key] = merged;
 			continue;
 		}
 		next[key] = value;

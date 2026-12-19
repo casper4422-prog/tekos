@@ -476,6 +476,19 @@
         } catch { serverLookupMsg = { kind: 'err', text: 'Network error — try again.' }; }
         serverLookupBusy = false;
     }
+    // Server list saves the moment it changes — no separate Save step to miss.
+    async function persistServers(okText: string) {
+        try {
+            const res = await fetch('/api/settings', {
+                method: 'PUT',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ cluster: { servers } })
+            });
+            serverLookupMsg = res.ok ? { kind: 'ok', text: okText } : { kind: 'err', text: 'Could not save — try again.' };
+        } catch {
+            serverLookupMsg = { kind: 'err', text: 'Network error — not saved. Try again.' };
+        }
+    }
     function addServerHit(h: SearchHit) {
         if (servers.length >= MAX_SERVERS) { serverLookupMsg = { kind: 'err', text: `Max ${MAX_SERVERS} servers.` }; return; }
         if (servers.some(s => String(s.name ?? '').toLowerCase() === h.serverKey)) return;
@@ -484,21 +497,20 @@
             host: h.ip ?? undefined, port: h.port ?? undefined,
             players: h.players, maxPlayers: h.maxPlayers, live: true
         }];
-        serverLookupMsg = { kind: 'ok', text: `✓ Added ${h.name} — press Save to keep it.` };
-        markDirty();
+        persistServers(`✓ Added and saved ${h.name}.`);
     }
     function addServerManual() {
         const name = serverQuery.trim();
         if (!name) return;
         if (servers.length >= MAX_SERVERS) { serverLookupMsg = { kind: 'err', text: `Max ${MAX_SERVERS} servers.` }; return; }
         servers = [...servers, { id: crypto.randomUUID(), name: name.slice(0, 100), role: 'member', online: false }];
-        serverLookupMsg = { kind: 'warn', text: `Added "${name}" without live status — press Save to keep it.` };
         serverHits = null; serverQuery = '';
-        markDirty();
+        persistServers(`✓ Saved "${name}" (no live status).`);
     }
     function removeServer(id: string) {
+        const gone = servers.find(s => s.id === id);
         servers = servers.filter(s => s.id !== id);
-        markDirty();
+        persistServers(`✓ Removed ${gone?.name ?? 'server'}.`);
     }
     // RCON credential validation + save. There's no live socket connector yet
     // (Render's Node runtime can't reliably reach typical home-server RCON
@@ -1434,7 +1446,7 @@
                     {/if}
 
                     <form class="add-server-row" style="flex-wrap:wrap; gap:8px;" onsubmit={(e) => { e.preventDefault(); searchServers(); }}>
-                        <input class="input" bind:value={serverQuery} placeholder="Search by server name or IP (e.g. TheIsland5326)" style="flex:1; min-width:240px;" maxlength="100" />
+                        <input class="input server-search-input" bind:value={serverQuery} placeholder="Server name, number or IP" maxlength="100" inputmode="search" enterkeyhint="search" />
                         <button class="btn" type="submit" disabled={serverLookupBusy}>
                             {serverLookupBusy ? '… searching' : '⌕ FIND SERVER'}
                         </button>
@@ -2586,6 +2598,17 @@
 .server-hit .hit-info { flex: 1; min-width: 0; }
 .server-hit .hit-name { font-size: 0.85rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .server-hit .hit-meta { font-family: var(--tek-mono); font-size: 0.7rem; color: var(--tek-text-dim); }
+.server-search-input { flex: 1; min-width: 200px; }
+@media (max-width: 600px) {
+    .server-list { grid-template-columns: 1fr; }
+    .server-chip .x { min-width: 36px; min-height: 36px; font-size: 1rem; }
+    .add-server-row .server-search-input { min-width: 0; width: 100%; flex-basis: 100%; }
+    .add-server-row .btn { width: 100%; }
+    .server-hit { flex-wrap: wrap; }
+    .server-hit .hit-info { flex-basis: calc(100% - 20px); }
+    .server-hit .hit-name { white-space: normal; word-break: break-word; }
+    .server-hit .btn { width: 100%; min-height: 40px; }
+}
 .server-lookup-msg {
     margin-top: 8px;
     padding: 6px 10px;

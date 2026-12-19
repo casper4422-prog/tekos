@@ -39,8 +39,9 @@ export const load: PageServerLoad = async ({ locals, fetch }) => {
 	const clusterObj = (settingsObj.cluster && typeof settingsObj.cluster === 'object' && !Array.isArray(settingsObj.cluster))
 		? (settingsObj.cluster as Record<string, unknown>)
 		: {};
-	const clusterServers = Array.isArray(clusterObj.servers) ? (clusterObj.servers as Json[]) : [];
-	const joinedServers = await withLiveStatus(clusterServers.length > 0 ? clusterServers : pickServers(me?.pinnedCreatures));
+	// Once Settings has saved a server list (even an empty one) it's the source of truth;
+	// the old pinned-creatures copy is only a fallback for accounts that never saved one.
+	const joinedServers = await withLiveStatus(Array.isArray(clusterObj.servers) ? (clusterObj.servers as Json[]) : pickServers(me?.pinnedCreatures));
 	// derive a primary serverCode (first server) for scope=server filtering
 	const myServerCode = (joinedServers[0]?.code ?? joinedServers[0]?.name ?? null) as string | null;
 
