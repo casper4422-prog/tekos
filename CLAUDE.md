@@ -86,9 +86,9 @@ Full scope doc: https://claude.ai/artifact/6Lxg6vNr6UsgLrw2xLCtFy (built / half-
 - **Launch:** everything built so far ships; small test group first, then the whole Discord (~10k). No donations for now. Stay on Render Free until busy.
 - **Finish, don't cut:** RCON server events, boss timer reminders (24h/1h/15m), personal Discord webhook posts for badge/trade/war room.
 - **Build next:** spreadsheet bulk import; Discord slash-command lookups, trade cards with buttons, `/link`; extra roles Verified Survivor + Tribe Leader; badge progress bars + badges on trade listings.
-- **Delete:** old `static/*-preview.html` pages and the six unused tables (BossTimer, BossPlanner, BossInvite, ArenaCollection, Reaction, AllianceChat).
+- **Deleted 2026-12-19:** old `static/*-preview.html` pages (~1 MB) and the six unused tables (BossTimer, BossPlanner, BossInvite, ArenaCollection, Reaction, AllianceChat).
 - **Not doing:** phone app (mobile site is enough), Discord activity channels, monthly Champion role, chat mirroring.
-- **Conflict flagged:** RCON, reminders and slash commands need an always-awake server; on Free they're unreliable (Discord needs a reply in 3s; Free cold start is 30–60s).
+- **Always-on features:** RCON, reminders and slash commands need an always-awake server (Discord needs a reply in 3s; Free cold start is 30–60s). Casper's call: build them now, test after upgrading Render to Starter when everything's done.
 
 ## Parked verification items (check in-game when possible)
 

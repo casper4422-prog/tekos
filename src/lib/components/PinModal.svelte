@@ -3,7 +3,7 @@
 
     MODES
     ─────
-    project  (default) — "Pin Breeding Project" picker per pin-modal-preview.html.
+    project  (default) — "Pin Breeding Project" picker (original design preview, since removed).
                          Single-select creature + focus stat + target mutations.
                          onSave({ creatureId, focusStat, targetMutations })
     featured           — legacy multi-select (up to 4) for dossier "Featured Specimens"
@@ -11,7 +11,7 @@
 
     Layout, classes, and CSS hooks (`.pm-overlay`, `.pm-card`, `.pm-head`,
     `.pm-step`, `.stat-pick`, `.stat-pick-cell`, `.mut-counter`) match the
-    static preview at static/pin-modal-preview.html.
+    original static preview (since removed).
 -->
 <script lang="ts">
     import { onMount } from 'svelte';

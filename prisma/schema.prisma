@@ -33,7 +33,6 @@ model User {
   messagesSent         DirectMessage[]      @relation("MessageFrom")
   messagesReceived     DirectMessage[]      @relation("MessageTo")
   notifications        Notification[]
-  reactions            Reaction[]
   wishlists            Wishlist[]
   ratingsGiven         TradeRating[]        @relation("RaterUser")
   ratingsReceived      TradeRating[]        @relation("RatedUser")
@@ -44,17 +43,11 @@ model User {
   tribeCreatures       TribeCreature[]
   tribeJoinRequests    TribeJoinRequest[]
   allianceRequests     TribeAlliance[]      @relation("AllianceRequester")
-  allianceChats        AllianceChat[]
   arenaSessionsCreated ArenaSession[]
   arenaSessionMembers  ArenaSessionMember[]
   arenaCreatures       ArenaCreature[]
   arenaChats           ArenaChat[]
-  arenaCollection      ArenaCollection?
   bossRecords          BossRecord[]
-  bossInvitesSent      BossInvite[]         @relation("BossInviter")
-  bossInvitesReceived  BossInvite[]         @relation("BossInvited")
-  bossTimers           BossTimer[]
-  bossPlanner          BossPlanner?
   tribalActivity       TribalActivity[]     @relation("TribalActivityUser")
   warRoomsCreated      WarRoom[]            @relation("WarRoomCreator")
   breedingProjects     BreedingProject[]
@@ -312,24 +305,11 @@ model TribeAlliance {
   tribe1      Tribe          @relation("Tribe1", fields: [tribe1Id], references: [id], onDelete: Cascade)
   tribe2      Tribe          @relation("Tribe2", fields: [tribe2Id], references: [id], onDelete: Cascade)
   requestedBy User           @relation("AllianceRequester", fields: [requestedById], references: [id], onDelete: Cascade)
-  chats       AllianceChat[]
 
   @@unique([tribe1Id, tribe2Id])
   @@map("tribe_alliances")
 }
 
-model AllianceChat {
-  id         Int      @id @default(autoincrement())
-  allianceId Int      @map("alliance_id")
-  userId     Int      @map("user_id")
-  message    String
-  createdAt  DateTime @default(now()) @map("created_at")
-
-  alliance TribeAlliance @relation(fields: [allianceId], references: [id], onDelete: Cascade)
-  user     User          @relation(fields: [userId], references: [id], onDelete: Cascade)
-
-  @@map("alliance_chat")
-}
 
 model ArenaSession {
   id            Int      @id @default(autoincrement())
@@ -393,16 +373,6 @@ model ArenaChat {
   @@map("arena_chat")
 }
 
-model ArenaCollection {
-  id        Int      @id @default(autoincrement())
-  userId    Int      @unique @map("user_id")
-  data      Json
-  updatedAt DateTime @updatedAt @map("updated_at")
-
-  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
-
-  @@map("arena_collections")
-}
 
 model BossRecord {
   id            Int      @id @default(autoincrement())
@@ -420,44 +390,8 @@ model BossRecord {
   @@map("boss_records")
 }
 
-model BossInvite {
-  id            Int      @id @default(autoincrement())
-  bossId        String   @map("boss_id")
-  inviterUserId Int      @map("inviter_user_id")
-  invitedUserId Int      @map("invited_user_id")
-  message       String?
-  status        String   @default("pending")
-  createdAt     DateTime @default(now()) @map("created_at")
 
-  inviter User @relation("BossInviter", fields: [inviterUserId], references: [id], onDelete: Cascade)
-  invited User @relation("BossInvited", fields: [invitedUserId], references: [id], onDelete: Cascade)
 
-  @@map("boss_invites")
-}
-
-model BossTimer {
-  id              Int      @id @default(autoincrement())
-  bossId          String   @map("boss_id")
-  scheduledAt     DateTime @map("scheduled_at")
-  createdByUserId Int      @map("created_by_user_id")
-  status          String   @default("scheduled")
-  createdAt       DateTime @default(now()) @map("created_at")
-
-  createdBy User @relation(fields: [createdByUserId], references: [id], onDelete: Cascade)
-
-  @@map("boss_timers")
-}
-
-model BossPlanner {
-  id        Int      @id @default(autoincrement())
-  userId    Int      @unique @map("user_id")
-  data      Json
-  updatedAt DateTime @updatedAt @map("updated_at")
-
-  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
-
-  @@map("boss_planner")
-}
 
 model Notification {
   id          Int      @id @default(autoincrement())
@@ -473,19 +407,6 @@ model Notification {
   @@map("notifications")
 }
 
-model Reaction {
-  id         Int      @id @default(autoincrement())
-  userId     Int      @map("user_id")
-  entityType String   @map("entity_type")
-  entityId   Int      @map("entity_id")
-  emoji      String   @default("❤️")
-  createdAt  DateTime @default(now()) @map("created_at")
-
-  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
-
-  @@unique([userId, entityType, entityId])
-  @@map("reactions")
-}
 
 model Wishlist {
   id        Int      @id @default(autoincrement())

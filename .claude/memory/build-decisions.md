@@ -28,4 +28,4 @@ Technical decisions made during design that should carry over to the real Svelte
 
 **How to apply:** When the Server tab is implemented, build the A2S poller first as the universal layer. Add the RCON listener as a separate worker that activates per-cluster when credentials are configured. The cluster-configuration UI needs an "RCON connection (optional)" section where admins can paste credentials to unlock richer events.
 
-**Reference:** Design preview at `static/feed-preview.html` shows the Server tab UI both layers populate.
+**Reference:** The old design preview (`static/feed-preview.html`) was deleted 2026-12-19; the live Feed page is the reference now.
