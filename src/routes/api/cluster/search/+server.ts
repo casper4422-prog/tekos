@@ -13,7 +13,9 @@ export const GET: RequestHandler = async ({ url, locals }) => {
 	if (rateLimit(`bm-search:${uid}`, 15, 60 * 1000)) return json({ error: 'Slow down a little — try again in a minute.' }, { status: 429 });
 	try {
 		return json({ results: await searchServers(q) });
-	} catch {
-		return json({ error: 'BattleMetrics is not answering right now. Try again shortly.' }, { status: 502 });
+	} catch (e) {
+		const msg = e instanceof Error ? e.message : String(e);
+		console.error('[cluster/search]', msg);
+		return json({ error: `BattleMetrics lookup failed (${msg.slice(0, 160)})` }, { status: 502 });
 	}
 };

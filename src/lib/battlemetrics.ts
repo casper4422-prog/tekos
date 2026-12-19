@@ -58,10 +58,14 @@ function shape(s: RawServer): BMServer {
 
 async function bm(params: URLSearchParams): Promise<RawServer[]> {
 	const res = await fetch(`${API}/servers?${params}`, {
-		headers: { Accept: 'application/json' },
+		headers: { Accept: 'application/json', 'User-Agent': 'TekOS (tekos.onrender.com)' },
 		signal: AbortSignal.timeout(8000)
 	});
-	if (!res.ok) throw new Error(`BattleMetrics returned ${res.status}`);
+	if (!res.ok) {
+		const detail = (await res.text().catch(() => '')).slice(0, 200);
+		console.error(`[battlemetrics] ${res.status} for ${params}: ${detail}`);
+		throw new Error(`BattleMetrics returned ${res.status}${detail ? `: ${detail}` : ''}`);
+	}
 	const body = (await res.json()) as { data?: RawServer[] };
 	return body.data ?? [];
 }
