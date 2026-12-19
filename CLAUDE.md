@@ -79,6 +79,17 @@ When working on these areas, read the relevant detail file:
 - **Add Server + live status — LIVE, confirmed on phone (2026-12-19):** Settings → Cluster searches ASA servers by name/IP (`/api/cluster/search`). Live status/players from Wildcard's official + Nitrado server lists via `src/lib/arkServers.ts` (2-min shared cache, matched by name) in Settings + Feed. Feed no longer fakes "Online". BattleMetrics API is subscription-only now (rejected); ASA has no Steam A2S — see build-decisions.md. Server add/remove auto-saves; cluster saves merge (RCON save no longer wipes servers).
 - **Species database — DONE (2026-12-18):** 554 entries (Dragontopia, Astraeos Heaven & Abyss, Tides of Fortune, Fantastic Tames S1, 7 new S-Dinos). New war-room bosses: Abyssalus, Shallocis, Colossus, Kroaratos, Moeder, Corrupted Master Controller, Drathorak. Open: fill `null` / 'Not yet documented' fields as ark.wiki.gg publishes them; S-Titanoscorpius needs a Titanoscorpius base first; Moeder + Master Controller requirements are ASE figures pending in-game check. See `.claude/memory/species-conventions.md`.
 
+## Roadmap decisions (Casper, 2026-12-19)
+
+Full scope doc: https://claude.ai/artifact/6Lxg6vNr6UsgLrw2xLCtFy (built / half-built / planned / decisions).
+
+- **Launch:** everything built so far ships; small test group first, then the whole Discord (~10k). No donations for now. Stay on Render Free until busy.
+- **Finish, don't cut:** RCON server events, boss timer reminders (24h/1h/15m), personal Discord webhook posts for badge/trade/war room.
+- **Build next:** spreadsheet bulk import; Discord slash-command lookups, trade cards with buttons, `/link`; extra roles Verified Survivor + Tribe Leader; badge progress bars + badges on trade listings.
+- **Delete:** old `static/*-preview.html` pages and the six unused tables (BossTimer, BossPlanner, BossInvite, ArenaCollection, Reaction, AllianceChat).
+- **Not doing:** phone app (mobile site is enough), Discord activity channels, monthly Champion role, chat mirroring.
+- **Conflict flagged:** RCON, reminders and slash commands need an always-awake server; on Free they're unreliable (Discord needs a reply in 3s; Free cold start is 30–60s).
+
 ## Parked verification items (check in-game when possible)
 
 - Umbra + Lumina Health per wild level: wiki +160 vs ARK Smart Breeding +120 (site shows 160).
