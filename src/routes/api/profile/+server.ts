@@ -3,6 +3,8 @@ import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
 import { syncDiscordRoles } from '$lib/discordRoles';
 import bcrypt from 'bcryptjs';
+import { signToken, COOKIE_NAME } from '$lib/auth';
+import { revokeAllSessions } from '$lib/sessions';
 
 export const GET: RequestHandler = async ({ locals }) => {
 	if (!locals.user) return json({ error: 'Unauthorized' }, { status: 401 });
@@ -13,7 +15,7 @@ export const GET: RequestHandler = async ({ locals }) => {
 	return json(user);
 };
 
-export const PUT: RequestHandler = async ({ request, locals }) => {
+export const PUT: RequestHandler = async ({ request, locals, cookies }) => {
 	if (!locals.user) return json({ error: 'Unauthorized' }, { status: 401 });
 	const { nickname, bio, lookingFor, bannerImage, avatarImage, currentPassword, newPassword } = await request.json();
 	const optStr = (v: unknown) => v === undefined || v === null || typeof v === 'string';
@@ -40,6 +42,10 @@ export const PUT: RequestHandler = async ({ request, locals }) => {
 		if (!ok) return json({ error: 'Current password is incorrect' }, { status: 403 });
 		const passwordHash = await bcrypt.hash(newPassword, 12);
 		await db.user.update({ where: { id: locals.user.id }, data: { passwordHash } });
+		// New password → sign out every other device, keep this one signed in with a fresh token.
+		await revokeAllSessions(locals.user.id);
+		const token = await signToken({ userId: user.id, email: user.email });
+		cookies.set(COOKIE_NAME, token, { path: '/', httpOnly: true, sameSite: 'lax', maxAge: 60 * 60 * 24 * 7, secure: process.env.NODE_ENV === 'production' });
 	}
 
 	const updated = await db.user.update({

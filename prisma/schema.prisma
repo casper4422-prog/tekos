@@ -11,6 +11,7 @@ model User {
   id              Int      @id @default(autoincrement())
   email           String   @unique
   passwordHash    String?  @map("password_hash")
+  sessionsValidAfter DateTime? @map("sessions_valid_after")
   nickname        String?  @unique
   discordId       String?  @unique @map("discord_id")
   discordName     String?  @map("discord_name")
@@ -538,4 +539,13 @@ model Announcement {
   createdBy User @relation(fields: [createdById], references: [id], onDelete: Cascade)
 
   @@map("announcements")
+}
+
+// Sessions ended by logout. Rows are useless after the token's own expiry and get pruned.
+model RevokedSession {
+  jti       String   @id
+  expiresAt DateTime @map("expires_at")
+
+  @@index([expiresAt])
+  @@map("revoked_sessions")
 }

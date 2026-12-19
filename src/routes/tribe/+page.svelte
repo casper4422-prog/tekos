@@ -258,7 +258,7 @@
 			body:JSON.stringify({ handle:iHandle.trim() })
 		});
 		saving = false;
-		if (res.ok) { inviteOpen = false; iHandle = ''; alert('Invite sent.'); }
+		if (res.ok) { const b = await res.json().catch(() => ({})); inviteOpen = false; iHandle = ''; alert(b.message ?? 'Invite sent.'); }
 		else alert((await res.json()).error ?? 'Failed');
 	}
 

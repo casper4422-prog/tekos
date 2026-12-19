@@ -140,10 +140,12 @@
 						<span class="nav-icon-wrap"><Settings size={15} strokeWidth={1.75} /></span>
 						<span class="tek-nav-label-text">Settings</span>
 					</a>
-					<a class="tek-nav-item disconnect-item" href="/api/auth/logout">
-						<span class="nav-icon-wrap"><Power size={15} strokeWidth={1.75} /></span>
-						<span class="tek-nav-label-text">Disconnect</span>
-					</a>
+					<form method="POST" action="/api/auth/logout" style="margin:0">
+						<button type="submit" class="tek-nav-item disconnect-item" style="width:100%;text-align:left;font-family:inherit;background:none;border:none;cursor:pointer">
+							<span class="nav-icon-wrap"><Power size={15} strokeWidth={1.75} /></span>
+							<span class="tek-nav-label-text">Disconnect</span>
+						</button>
+					</form>
 				{:else}
 					<button class="tek-nav-item disconnect-item" onclick={exitGuest} style="width:100%;text-align:left;font-family:inherit">
 						<span class="nav-icon-wrap"><Power size={15} strokeWidth={1.75} /></span>

@@ -1,16 +1,20 @@
 import type { Handle } from '@sveltejs/kit';
 import { verifyToken, COOKIE_NAME } from '$lib/auth';
+import { isSessionValid } from '$lib/sessions';
 
 export const handle: Handle = async ({ event, resolve }) => {
+	event.locals.user = null;
 	const token = event.cookies.get(COOKIE_NAME);
 	if (token) {
 		const payload = await verifyToken(token);
-		if (payload) {
+		const valid = payload ? await isSessionValid(payload).catch(() => false) : false;
+		if (payload && valid) {
 			event.locals.user = { id: payload.userId, email: payload.email, nickname: null };
 			// Lazily load nickname — pages that need it will fetch from DB directly
+		} else {
+			// Expired, revoked, or the account is gone — drop the dead cookie.
+			event.cookies.delete(COOKIE_NAME, { path: '/' });
 		}
-	} else {
-		event.locals.user = null;
 	}
 
 	const response = await resolve(event);

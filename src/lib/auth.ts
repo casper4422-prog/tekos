@@ -14,6 +14,7 @@ function getSecret() {
 export async function signToken(payload: { userId: number; email: string }) {
 	return new SignJWT(payload)
 		.setProtectedHeader({ alg: 'HS256' })
+		.setJti(crypto.randomUUID()) // lets a single session be revoked on logout
 		.setIssuedAt()
 		.setExpirationTime(`${EXPIRY_SECONDS}s`)
 		.sign(getSecret());
@@ -22,7 +23,7 @@ export async function signToken(payload: { userId: number; email: string }) {
 export async function verifyToken(token: string) {
 	try {
 		const { payload } = await jwtVerify(token, getSecret());
-		return payload as { userId: number; email: string };
+		return payload as { userId: number; email: string; jti?: string; iat?: number; exp?: number };
 	} catch {
 		return null;
 	}
