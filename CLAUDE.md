@@ -86,6 +86,7 @@ When working on these areas, read the relevant detail file:
 - Hydraskos: 3 sources say Gamma = artifacts only; blendsgaming says apex drops on Gamma too (site shows the majority).
 - Master Controller mission counts 58/116/168 are ASE figures.
 - Stats for Xeranox, Khoron, Zuffin, Vitryon, Silvanor, Nanuqo, Pyraxus, Qilin, Tidepup are wiki-only until ARK Smart Breeding updates.
+- **Mobile bug (user-reported 2026-12-19):** Overseer main page header is cut off in portrait. The mock-data check at 390/360 didn't catch it — likely real-data content (long names / counts) in the hero. Fix next UI pass.
 - Never seen live: Notifications Accept/Decline, war-room start time, Domestic column, new badge sections, OCR level read from a real photo.
 
 ## Mobile layout check (sandbox)
