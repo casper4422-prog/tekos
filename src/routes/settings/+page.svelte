@@ -428,14 +428,14 @@
         password?: string;
         host?: string;
         port?: number;
-        battlemetricsId?: string;
+        live?: boolean;
         players?: number;
         maxPlayers?: number;
     };
 
     const seededServers = (SERVER_SETTINGS.cluster?.servers ?? SERVER_SETTINGS.servers ?? []) as ServerEntry[];
     let servers = $state<ServerEntry[]>(Array.isArray(seededServers) ? seededServers : []);
-    type SearchHit = { battlemetricsId: string; name: string; map: string | null; players: number; maxPlayers: number; online: boolean; ip: string | null; port: number | null };
+    type SearchHit = { serverKey: string; name: string; map: string | null; players: number; maxPlayers: number; online: boolean; ip: string | null; port: number | null; official: boolean };
     const MAX_SERVERS = 25;
     let serverQuery        = $state('');
     let serverHits         = $state<SearchHit[] | null>(null);
@@ -471,18 +471,18 @@
             if (!res.ok) serverLookupMsg = { kind: 'err', text: body.error ?? 'Search failed.' };
             else {
                 serverHits = body.results ?? [];
-                if (!serverHits!.length) serverLookupMsg = { kind: 'warn', text: 'No ASA servers on BattleMetrics match that. Check the spelling, or add it by name without live status.' };
+                if (!serverHits!.length) serverLookupMsg = { kind: 'warn', text: 'No official or Nitrado ASA server matches that. Check the spelling, or add it by name without live status.' };
             }
         } catch { serverLookupMsg = { kind: 'err', text: 'Network error — try again.' }; }
         serverLookupBusy = false;
     }
     function addServerHit(h: SearchHit) {
         if (servers.length >= MAX_SERVERS) { serverLookupMsg = { kind: 'err', text: `Max ${MAX_SERVERS} servers.` }; return; }
-        if (servers.some(s => s.battlemetricsId === h.battlemetricsId)) return;
+        if (servers.some(s => String(s.name ?? '').toLowerCase() === h.serverKey)) return;
         servers = [...servers, {
             id: crypto.randomUUID(), name: h.name, map: h.map ?? undefined, role: 'member', online: h.online,
-            host: h.ip ?? undefined, port: h.port ?? undefined, battlemetricsId: h.battlemetricsId,
-            players: h.players, maxPlayers: h.maxPlayers
+            host: h.ip ?? undefined, port: h.port ?? undefined,
+            players: h.players, maxPlayers: h.maxPlayers, live: true
         }];
         serverLookupMsg = { kind: 'ok', text: `✓ Added ${h.name} — press Save to keep it.` };
         markDirty();
@@ -1422,7 +1422,7 @@
                             {#each servers as s}
                                 <div class="server-chip" class:offline={!s.online}>
                                     <span class="pip"></span>
-                                    <span class="name">{s.name}{#if s.map || s.role === 'admin' || s.maxPlayers} <span style="color:var(--tek-text-faint);font-size:0.7em;">{s.map ? `· ${s.map}` : ''}{s.battlemetricsId && s.maxPlayers ? ` · ${s.players ?? 0}/${s.maxPlayers}` : ''}{!s.battlemetricsId ? ' · no live status' : ''}{s.role === 'admin' ? ' · ADMIN' : ''}</span>{/if}</span>
+                                    <span class="name">{s.name}{#if s.map || s.role === 'admin' || s.maxPlayers} <span style="color:var(--tek-text-faint);font-size:0.7em;">{s.map ? `· ${s.map}` : ''}{s.live && s.maxPlayers ? ` · ${s.players ?? 0}/${s.maxPlayers}` : ''}{!s.live ? ' · no live status' : ''}{s.role === 'admin' ? ' · ADMIN' : ''}</span>{/if}</span>
                                     <button type="button" class="x" onclick={() => removeServer(s.id)} title="Remove" aria-label="Remove server">✕</button>
                                 </div>
                             {/each}
@@ -1444,13 +1444,13 @@
                     {/if}
                     {#if serverHits && serverHits.length}
                         <div class="server-hits">
-                            {#each serverHits as h (h.battlemetricsId)}
-                                {@const added = servers.some(s => s.battlemetricsId === h.battlemetricsId)}
+                            {#each serverHits as h (h.serverKey)}
+                                {@const added = servers.some(s => String(s.name ?? '').toLowerCase() === h.serverKey)}
                                 <div class="server-hit" class:offline={!h.online}>
                                     <span class="pip"></span>
                                     <div class="hit-info">
                                         <div class="hit-name">{h.name}</div>
-                                        <div class="hit-meta">{h.map ?? 'Unknown map'} · {h.players}/{h.maxPlayers} players{h.online ? '' : ' · OFFLINE'}</div>
+                                        <div class="hit-meta">{h.official ? 'Official' : 'Nitrado'} · {h.map ?? 'Unknown map'} · {h.players}/{h.maxPlayers} players{h.online ? '' : ' · OFFLINE'}</div>
                                     </div>
                                     <button class="btn ghost" type="button" onclick={() => addServerHit(h)} disabled={added}>{added ? 'Added' : '＋ Add'}</button>
                                 </div>
@@ -1493,7 +1493,7 @@
                                         <strong>Dedicated/self-hosted:</strong> Check your <code>GameUserSettings.ini</code> — the <code>SessionName</code> line is the broadcast name.
                                     </li>
                                 </ol>
-                                <p class="srv-help-tip">Search with the server number or part of the name (e.g. <code>5326</code> or <code>TheIsland5326</code>). Live status comes from BattleMetrics and refreshes every couple of minutes.</p>
+                                <p class="srv-help-tip">Search with the server number or part of the name (e.g. <code>5326</code> or <code>TheIsland5326</code>). Live status comes from Wildcard's official server list (official + Nitrado servers) and refreshes every couple of minutes.</p>
                             </div>
                         {/if}
                     </div>
@@ -1507,7 +1507,7 @@
                             </div>
                         </div>
                         <div class="rcon-desc">
-                            Used for the rich Server feed (chat, admin announcements, boss spawns, taming events). Enter your host, port, and admin password — they're stored on your account so the live RCON connector can use them once it ships. Without RCON, TekOS still shows server status and player count via BattleMetrics; you just won't get the event stream.
+                            Used for the rich Server feed (chat, admin announcements, boss spawns, taming events). Enter your host, port, and admin password — they're stored on your account so the live RCON connector can use them once it ships. Without RCON, TekOS still shows server status and player count for official and Nitrado servers; you just won't get the event stream.
                         </div>
                         <div class="rcon-inputs">
                             <input class="input" bind:value={rconHost} oninput={markDirty} placeholder="Host or IP (e.g. server.example.com)" />
@@ -1526,7 +1526,7 @@
 
                 <div class="group" style="margin-top: 22px;">
                     <div class="group-label">Server status</div>
-                    <div class="row-hint" style="padding: 4px 0;">Status, player count and map come from BattleMetrics and refresh about every 2 minutes for everyone. Nothing to configure.</div>
+                    <div class="row-hint" style="padding: 4px 0;">Status, player count and map come from Wildcard's official server list and refresh about every 2 minutes. Official and Nitrado servers only — self-hosted servers show "no live status".</div>
                 </div>
 
                 <div class="row">

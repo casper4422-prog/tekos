@@ -468,7 +468,7 @@
                                 <div class="server-card">
                                     <div class="server-card-top">
                                         <span class="server-card-name">{sv.name ?? sv.code ?? 'Unknown'}</span>
-                                        {#if !sv.battlemetricsId}
+                                        {#if !sv.live}
                                             <span class="server-card-status offline"><span class="pip"></span>No live status</span>
                                         {:else if sv.online}
                                             <span class="server-card-status online"><span class="pip"></span>Online</span>
@@ -478,7 +478,7 @@
                                     </div>
                                     <div class="server-card-meta">
                                         <div><div class="lbl">Map</div><div class="val">{sv.map ?? '—'}</div></div>
-                                        <div><div class="lbl">Players</div><div class="val players">{sv.battlemetricsId && sv.maxPlayers ? `${sv.players ?? 0} / ${sv.maxPlayers}` : '—'}</div></div>
+                                        <div><div class="lbl">Players</div><div class="val players">{sv.live && sv.maxPlayers ? `${sv.players ?? 0} / ${sv.maxPlayers}` : '—'}</div></div>
                                     </div>
                                 </div>
                             {/each}

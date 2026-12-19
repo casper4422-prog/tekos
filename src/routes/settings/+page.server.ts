@@ -1,7 +1,7 @@
 import type { PageServerLoad } from './$types';
 import { db } from '$lib/db';
 import { redactRconPassword } from '$lib/settingsRedact';
-import { withLiveStatus } from '$lib/battlemetrics';
+import { withLiveStatus } from '$lib/arkServers';
 
 export const load: PageServerLoad = async ({ locals }) => {
 	if (!locals.user) {
@@ -23,7 +23,7 @@ export const load: PageServerLoad = async ({ locals }) => {
 		}
 	});
 	const settings = redactRconPassword((user?.settings as Record<string, unknown> | null) ?? {});
-	// Live online/players for saved servers (shared 2-min BattleMetrics cache).
+	// Live online/players for saved servers (Wildcard's server lists, shared 2-min cache).
 	const cluster = settings.cluster as Record<string, unknown> | undefined;
 	if (cluster && Array.isArray(cluster.servers)) {
 		settings.cluster = { ...cluster, servers: await withLiveStatus(cluster.servers as Record<string, unknown>[]) };

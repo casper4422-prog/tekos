@@ -1,6 +1,6 @@
 import type { PageServerLoad } from './$types';
 import { db } from '$lib/db';
-import { withLiveStatus } from '$lib/battlemetrics';
+import { withLiveStatus } from '$lib/arkServers';
 
 type Json = Record<string, unknown>;
 

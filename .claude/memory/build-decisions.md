@@ -4,7 +4,7 @@ Technical decisions made during design that should carry over to the real Svelte
 
 ## Server data ingest (Feed → Server tab)
 
-> **UPDATE 2026-12-19 — Option A replaced by BattleMetrics.** ASA servers register on Epic Online Services and do NOT answer Steam A2S queries, so an A2S poller can't work for ASA. Live status (name, map, players, online) now comes from the free BattleMetrics API: `src/lib/battlemetrics.ts` batches every saved server id into one call, cached 2 min server-wide (BattleMetrics allows 60 req/min). Settings → Cluster searches by name/IP via `/api/cluster/search`. Option B (RCON) below is unchanged.
+> **UPDATE 2026-12-19 — Option A replaced by Wildcard's server lists.** ASA servers register on Epic Online Services and do NOT answer Steam A2S queries, so an A2S poller can't work for ASA. BattleMetrics was tried the same day but its API now returns 403 "A subscription is required" — rejected (cost). Live status now comes from Wildcard's public lists the in-game browser uses: `cdn2.arkdedicated.com/servers/asa/officialserverlist.json` + `unofficialserverlist.json` (Nitrado-hosted only). `src/lib/arkServers.ts` downloads both at most every 2 min server-wide and matches saved servers by name. Self-hosted servers get "no live status" (only fix would be EOS matchmaking with credentials we don't own — not done). Settings → Cluster searches via `/api/cluster/search`. Option B (RCON) below is unchanged.
 
 
 **Decision: Use BOTH Option A and Option B together.**
