@@ -1,6 +1,7 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
+import { syncDiscordRoles } from '$lib/discordRoles';
 import bcrypt from 'bcryptjs';
 
 export const GET: RequestHandler = async ({ locals }) => {
@@ -67,6 +68,7 @@ export const DELETE: RequestHandler = async ({ request, locals }) => {
 		const ok = await bcrypt.compare(password, user.passwordHash);
 		if (!ok) return json({ error: 'Incorrect password' }, { status: 403 });
 	}
+	await syncDiscordRoles(locals.user.id, { strip: true }).catch(() => {});
 	await db.user.delete({ where: { id: locals.user.id } });
 	return json({ ok: true });
 };

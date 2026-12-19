@@ -1,6 +1,7 @@
 import type { PageServerLoad } from './$types';
 import { db } from '$lib/db';
 import { aggregateBadgesByCategory } from '$lib/badges';
+import { autoSyncDiscordRoles } from '$lib/discordRoles';
 
 export type DossierBreedingProject = {
     id: number;
@@ -25,6 +26,7 @@ export const load: PageServerLoad = async ({ locals }) => {
         };
     }
     const userId = locals.user.id;
+    autoSyncDiscordRoles(userId);
 
     const [
         user, creatureRows, friendCount, membership, bossRecords, tradeRatings,

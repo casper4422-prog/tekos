@@ -76,6 +76,26 @@
         }
     }
 
+    // Discord role sync
+    let roleSyncing = $state(false);
+    let roleSyncMsg = $state('');
+    let roleSyncErr = $state(false);
+    async function syncRoles() {
+        roleSyncing = true; roleSyncMsg = ''; roleSyncErr = false;
+        try {
+            const res = await fetch('/api/discord/sync-roles', { method: 'POST' });
+            const body = await res.json().catch(() => ({}));
+            if (!res.ok) { roleSyncMsg = body.error ?? 'Sync failed'; roleSyncErr = true; }
+            else {
+                const parts: string[] = [];
+                if (body.added?.length) parts.push(`Added: ${body.added.join(', ')}`);
+                if (body.removed?.length) parts.push(`Removed: ${body.removed.join(', ')}`);
+                roleSyncMsg = parts.length ? parts.join(' · ') : 'Your Discord roles are already up to date.';
+            }
+        } catch { roleSyncMsg = 'Network error'; roleSyncErr = true; }
+        roleSyncing = false;
+    }
+
     // Typed-confirm dialog for destructive actions (Clear Vault / Leave All Tribes / Delete Account)
     type ConfirmKind = 'clear-vault' | 'leave-tribes' | 'delete-account';
     let confirmOpen     = $state<ConfirmKind | null>(null);
@@ -1093,11 +1113,17 @@
                         </div>
                         {#if data.profile?.discordName}
                             <div class="linked-status"><span class="dot"></span>LINKED</div>
+                            <button class="btn ghost" onclick={syncRoles} disabled={roleSyncing}>{roleSyncing ? 'Syncing…' : 'Sync roles'}</button>
                             <button class="btn ghost" onclick={unlinkDiscord}>Unlink</button>
                         {:else}
                             <a class="btn" href="/api/auth/discord/start">LINK DISCORD</a>
                         {/if}
                     </div>
+                    {#if data.profile?.discordName}
+                        <div class="role-sync-note" class:err={roleSyncErr}>
+                            {roleSyncMsg || 'Your Breeder Rank and Boss Ready tier show up as roles in the community Discord. They update on their own when you open your Dossier or Badges.'}
+                        </div>
+                    {/if}
                     <div class="linked-row">
                         <div class="linked-icon email">@</div>
                         <div class="linked-info">
@@ -2248,6 +2274,8 @@
     font-weight: 700;
     flex-shrink: 0;
 }
+.role-sync-note { font-size: 12px; opacity: 0.75; margin: -4px 0 10px 52px; line-height: 1.4; }
+.role-sync-note.err { color: #ff6b6b; opacity: 1; }
 .linked-icon.discord { background: rgba(88,101,242,0.15); color: #5865f2; border: 1px solid rgba(88,101,242,0.4); }
 .linked-icon.email { background: rgba(0,180,255,0.10); color: var(--tek-blue); border: 1px solid var(--tek-blue-border); }
 .linked-info { flex: 1; min-width: 0; }

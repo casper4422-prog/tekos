@@ -1,6 +1,7 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
+import { syncDiscordRoles } from '$lib/discordRoles';
 import { requireUser } from '$lib/auth';
 
 // DELETE /api/account/discord — unlink Discord from the signed-in user.
@@ -14,6 +15,7 @@ export const DELETE: RequestHandler = async ({ locals }) => {
 		return json({ error: 'Set a password first — Discord is currently your only sign-in method.' }, { status: 400 });
 	}
 
+	await syncDiscordRoles(uid, { strip: true, discordId: user.discordId }).catch(() => {});
 	await db.user.update({ where: { id: uid }, data: { discordId: null, discordName: null } });
 	return json({ ok: true });
 };

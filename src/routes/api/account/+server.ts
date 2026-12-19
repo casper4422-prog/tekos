@@ -1,6 +1,7 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
+import { syncDiscordRoles } from '$lib/discordRoles';
 import { requireUser } from '$lib/auth';
 import bcrypt from 'bcryptjs';
 
@@ -31,6 +32,7 @@ export const DELETE: RequestHandler = async ({ request, locals, cookies }) => {
 	}
 
 	// Cascade deletes on related tables handle most cleanup. Trash the user row.
+	await syncDiscordRoles(uid, { strip: true }).catch(() => {});
 	await db.user.delete({ where: { id: uid } });
 
 	// Clear the auth cookie so the client sees us logged out.
