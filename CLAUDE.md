@@ -84,7 +84,7 @@ When working on these areas, read the relevant detail file:
 Full scope doc: https://claude.ai/artifact/6Lxg6vNr6UsgLrw2xLCtFy (built / half-built / planned / decisions).
 
 - **Launch:** everything built so far ships; small test group first, then the whole Discord (~10k). No donations for now. Stay on Render Free until busy.
-- **Finish, don't cut:** RCON server events, boss timer reminders (24h/1h/15m), personal Discord webhook posts for badge/trade/war room.
+- **Finish, don't cut:** RCON server events, boss timer reminders (24h/1h/15m). Personal Discord webhook — DONE 2026-12-19: Settings → Integrations has the webhook field + per-event switches; posts on badge tier-ups (`announceBadgeGains` on creature create/PUT/PATCH), marketplace listings, war room opened, boss fight logged. Only real Discord webhook URLs accepted (save + send); `allowed_mentions` off.
 - **Build next:** spreadsheet bulk import; Discord slash-command lookups, trade cards with buttons, `/link`; extra roles Verified Survivor + Tribe Leader; badge progress bars + badges on trade listings.
 - **Deleted 2026-12-19:** old `static/*-preview.html` pages (~1 MB) and the six unused tables (BossTimer, BossPlanner, BossInvite, ArenaCollection, Reaction, AllianceChat).
 - **Not doing:** phone app (mobile site is enough), Discord activity channels, monthly Champion role, chat mirroring.
@@ -102,7 +102,7 @@ Full scope doc: https://claude.ai/artifact/6Lxg6vNr6UsgLrw2xLCtFy (built / half-
 
 ## Mobile layout check (sandbox)
 
-Phones are a primary target. To check layouts without a DB: copy the repo to /tmp, replace `src/lib/db.ts` with a Proxy mock (findMany → [], user lookups → a fake user), run `vite dev` with `JWT_SECRET` set in the shell env (not .env), mint a JWT with `jose`, and drive `/usr/bin/google-chrome` via Playwright (`/opt/npm-tools/node_modules/playwright`) at 390px and 360px. Flag elements whose right edge passes the viewport — html/body are `overflow-x: hidden`, so overflow is silently CUT OFF rather than scrollable. Also look at screenshots: in scoped Svelte styles, phone `@media` rules must come AFTER the desktop rules they override.
+Phones are a primary target. To check layouts without a DB: copy the repo to /tmp, replace `src/lib/db.ts` with a Proxy mock (findMany → [], user lookups → a fake user), run `vite dev` with `JWT_SECRET` set in the shell env (not .env), mint a JWT with `jose`, and drive `/usr/bin/google-chrome` via Playwright (`/opt/npm-tools/node_modules/playwright`) at 390px and 360px. Flag elements whose right edge passes the viewport — html/body are `overflow-x: hidden`, so overflow is silently CUT OFF rather than scrollable. Also look at screenshots: in scoped Svelte styles, phone `@media` rules must come AFTER the desktop rules they override. **If `node_modules` is a symlink, add `server: { fs: { allow: ['/tmp/<copy>', '<repo>/node_modules'] } }` to the copy's vite.config** — otherwise the client JS fails to load, pages render only their first view, and clicks (tabs, modals) silently do nothing. Verify by checking which section is actually shown after a click.
 
 ## Type-checking in a sandbox without Prisma engine downloads
 

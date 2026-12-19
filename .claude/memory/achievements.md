@@ -206,3 +206,7 @@ Every "X on 5 species" milestone is now uniform (old ladder mixed 5/3/2).
 **Collection (owned species):** Drathorak's Chosen, Eclipsar (Umbra + Lumina), Elemental Court (Nanuqo, Pyraxus, Vitryon, Silvanor), Dragon Hoard (all 11 Dragontopia dragons; S-Gargantar counts).
 
 New badges use exact boss-name matching (`bossMatch`) instead of the legacy loose id/first-word match.
+
+## Underdog species names — fixed 2026-12-19
+
+`UNDERDOG_CATEGORIES` in `src/lib/badges.ts` matched on exact names but used short forms (Carno, Sarco), so Carnotaurus/Sarcosuchus could never earn Underdog. Lists now use exact species-database names for every species in the spec above (plus Kaprosuchus, Ravager, Arthropluera, Ichthyosaurus, Pachycephalosaurus, and Ember/Tropical/Blood Crystal Wyverns), keeping the short names for older saves.

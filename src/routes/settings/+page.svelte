@@ -606,7 +606,23 @@
         twitchKey?: string; youtubeChannel?: string;
         kickChannel?: string; rumbleChannel?: string;
         tiktokHandle?: string; twitterHandle?: string;
+        discordWebhook?: string;
+        discordEvents?: Partial<Record<'tribeAnnounce' | 'warRoom' | 'badge' | 'trade', boolean>>;
     };
+    let discordWebhook = $state(initialIntegrations.discordWebhook ?? '');
+    // Each event defaults ON once a webhook is set (matches the server's rule).
+    let discordEvents = $state({
+        tribeAnnounce: initialIntegrations.discordEvents?.tribeAnnounce !== false,
+        warRoom:       initialIntegrations.discordEvents?.warRoom !== false,
+        badge:         initialIntegrations.discordEvents?.badge !== false,
+        trade:         initialIntegrations.discordEvents?.trade !== false
+    });
+    const DISCORD_EVENT_ROWS = [
+        { key: 'badge',         label: 'Badges',               hint: 'A tame hits a new Boss Ready, Bloodline or Underdog tier' },
+        { key: 'trade',         label: 'Marketplace listings', hint: 'You list a tame or item, or post a want' },
+        { key: 'warRoom',       label: 'War rooms',            hint: 'You open a war room or log a boss fight' },
+        { key: 'tribeAnnounce', label: 'Tribe announcements',  hint: 'Your tribe leaders post an announcement' }
+    ] as const;
     let twitchKey      = $state(initialIntegrations.twitchKey ?? '');
     let youtubeChannel = $state(initialIntegrations.youtubeChannel ?? '');
     let kickChannel    = $state(initialIntegrations.kickChannel ?? '');
@@ -629,7 +645,9 @@
                     kickChannel: kickChannel.trim(),
                     rumbleChannel: rumbleChannel.trim(),
                     tiktokHandle: tiktokHandle.trim(),
-                    twitterHandle: twitterHandle.trim()
+                    twitterHandle: twitterHandle.trim(),
+                    discordWebhook: discordWebhook.trim(),
+                    discordEvents
                 }
             })
         });
@@ -638,7 +656,8 @@
             dirty = false;
             setTimeout(() => intMsg = '', 2500);
         } else {
-            intMsg = 'Failed to save'; intErr = true;
+            const b = await res.json().catch(() => ({}));
+            intMsg = b.error ?? 'Failed to save'; intErr = true;
         }
         intSaving = false;
     }
@@ -1652,6 +1671,33 @@
                 <div class="section-header">
                     <div class="section-title">Integrations</div>
                     <div class="section-desc">Link your streaming and social channels — they'll show on your Dossier</div>
+                </div>
+
+                <div class="group">
+                    <div class="group-label">Discord channel</div>
+                    <div class="row-hint" style="padding: 0 0 10px;">Post your TekOS moments to a Discord channel. In Discord: channel settings → Integrations → Webhooks → New Webhook → Copy Webhook URL, then paste it here.</div>
+                    <div class="action-card" style="flex-direction:column; align-items:stretch; gap:10px;">
+                        <div class="action-info">
+                            <div class="action-title" style="display:flex;align-items:center;gap:8px;">
+                                <span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#5865f2;font-size:0.65rem;font-weight:700;color:#fff;">Dc</span>
+                                Discord webhook
+                                {#if discordWebhook}<span class="chip purple">SAVED</span>{:else}<span class="chip">NOT SET</span>{/if}
+                            </div>
+                        </div>
+                        <input class="input wide" bind:value={discordWebhook} oninput={markDirty} placeholder="https://discord.com/api/webhooks/…" autocomplete="off" spellcheck="false" />
+                    </div>
+                    {#if discordWebhook.trim()}
+                        {#each DISCORD_EVENT_ROWS as ev (ev.key)}
+                            <div class="row">
+                                <div class="row-info">
+                                    <div class="row-label">{ev.label}</div>
+                                    <div class="row-hint">{ev.hint}</div>
+                                </div>
+                                <button type="button" class="toggle" class:on={discordEvents[ev.key]} role="switch" aria-checked={discordEvents[ev.key]} aria-label={`Post ${ev.label} to Discord`}
+                                     onclick={() => { discordEvents[ev.key] = !discordEvents[ev.key]; markDirty(); }}></button>
+                            </div>
+                        {/each}
+                    {/if}
                 </div>
 
                 <div class="group">

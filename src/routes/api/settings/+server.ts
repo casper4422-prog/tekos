@@ -4,6 +4,7 @@ import type { Prisma } from '@prisma/client';
 import { db } from '$lib/db';
 import { encrypt, isEncrypted } from '$lib/crypto';
 import { redactRconPassword } from '$lib/settingsRedact';
+import { isValidDiscordWebhookUrl } from '$lib/discordTribeWebhook';
 
 function encryptRconPassword(settings: Record<string, unknown>): Record<string, unknown> {
 	const cluster = settings.cluster as Record<string, unknown> | null | undefined;
@@ -57,6 +58,19 @@ export const PUT: RequestHandler = async ({ request, locals }) => {
 
 	for (const [key, value] of Object.entries(body)) {
 		if (!ALLOWED_KEYS.has(key)) continue;
+		if (key === 'integrations') {
+			if (typeof value !== 'object' || value === null || Array.isArray(value)) continue;
+			const hook = (value as Record<string, unknown>).discordWebhook;
+			if (typeof hook === 'string' && hook.trim() && !isValidDiscordWebhookUrl(hook)) {
+				return json({ error: 'That isn\'t a Discord webhook link. In Discord: channel settings → Integrations → Webhooks → Copy Webhook URL.' }, { status: 400 });
+			}
+			const ev = (value as Record<string, unknown>).discordEvents;
+			if (ev !== undefined) {
+				const ok = typeof ev === 'object' && ev !== null && !Array.isArray(ev)
+					&& Object.entries(ev).every(([k, v]) => ['tribeAnnounce', 'warRoom', 'badge', 'trade'].includes(k) && typeof v === 'boolean');
+				if (!ok) return json({ error: 'Invalid Discord event settings' }, { status: 400 });
+			}
+		}
 		if (key === 'theme') {
 			if (typeof value !== 'object' || value === null || Array.isArray(value)) continue;
 			const t = value as Record<string, unknown>;

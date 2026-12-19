@@ -2,6 +2,7 @@ import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import type { Prisma } from '@prisma/client';
 import { db } from '$lib/db';
+import { postToUserDiscord, plain } from '$lib/discordWebhook';
 import { requireUser } from '$lib/auth';
 
 export const GET: RequestHandler = async ({ url, locals }) => {
@@ -15,7 +16,7 @@ export const GET: RequestHandler = async ({ url, locals }) => {
 	return json(trades);
 };
 
-export const POST: RequestHandler = async ({ request, locals }) => {
+export const POST: RequestHandler = async ({ request, locals, url }) => {
 	if (!locals.user) return json({ error: 'Unauthorized' }, { status: 401 });
 	const uid = locals.user.id;
 	const { creatureId, creatureData, wanted, price, listingType, metadata, direction } = await request.json();
@@ -39,5 +40,12 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 	} });
 	const cd = creatureData as Record<string,unknown> | null;
 	await db.activityEvent.create({ data: { userId: uid, type: 'trade_list', data: { listingType: validType, direction: validDirection, species: cd?.species ?? finalMeta.wantedSpecies ?? null, name: cd?.name ?? null, item: finalMeta.item ?? null } } }).catch(() => {});
+	{
+		const what = cd?.species
+			? (cd.name ? `"${plain(cd.name)}" (${plain(cd.species)})` : plain(cd.species))
+			: plain(finalMeta.item ?? finalMeta.wantedSpecies ?? validType);
+		const verb = isBuy ? 'is looking for' : 'listed';
+		postToUserDiscord(uid, 'trade', `💱 ${verb} ${what} on the TekOS Marketplace${price ? ` · ${plain(price, 40)}` : ''}\n${url.origin}/marketplace`).catch(() => {});
+	}
 	return json(trade, { status: 201 });
 };

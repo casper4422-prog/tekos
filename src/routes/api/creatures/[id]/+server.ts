@@ -3,14 +3,16 @@ import type { RequestHandler } from './$types';
 import type { Prisma } from '@prisma/client';
 import { db } from '$lib/db';
 import { intParam } from '$lib/params';
+import { announceBadgeGains } from '$lib/discordWebhook';
 
-export const PUT: RequestHandler = async ({ params, request, locals }) => {
+export const PUT: RequestHandler = async ({ params, request, locals, url }) => {
 	if (!locals.user) return json({ error: 'Unauthorized' }, { status: 401 });
 	const id = intParam(params.id);
 	const existing = await db.creature.findFirst({ where: { id, userId: locals.user.id } });
 	if (!existing) return json({ error: 'Not found' }, { status: 404 });
 	const data = await request.json();
 	await db.creature.update({ where: { id }, data: { data } });
+	announceBadgeGains(locals.user.id, id, existing.data as Record<string, unknown>, data, url.origin);
 	return json({ ...data, id });
 };
 
@@ -18,7 +20,7 @@ export const PUT: RequestHandler = async ({ params, request, locals }) => {
 // dossier's mutation bumper can write {mutations:{HP:12}} without clobbering
 // the other stat keys. Used wherever a caller needs to update one field on
 // creature.data without holding the full data blob.
-export const PATCH: RequestHandler = async ({ params, request, locals }) => {
+export const PATCH: RequestHandler = async ({ params, request, locals, url }) => {
 	if (!locals.user) return json({ error: 'Unauthorized' }, { status: 401 });
 	const id = intParam(params.id);
 	const existing = await db.creature.findFirst({ where: { id, userId: locals.user.id } });
@@ -36,6 +38,7 @@ export const PATCH: RequestHandler = async ({ params, request, locals }) => {
 			: value;
 	}
 	await db.creature.update({ where: { id }, data: { data: merged as Prisma.InputJsonValue } });
+	announceBadgeGains(locals.user.id, id, existingData, merged, url.origin);
 	return json({ ...merged, id });
 };
 

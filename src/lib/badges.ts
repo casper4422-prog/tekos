@@ -58,22 +58,27 @@ export const UNDERDOG_CATEGORIES: Record<UnderdogCategory & string, { label: str
     heavy: {
         label: 'Heavy Hitters',
         icon: '⚔',
-        species: ['Carno','Sarco','Direwolf','Sabertooth','Thylacoleo','Raptor','Terror Bird','Megalania','Mantis','Pachyrhinosaurus','Pachyrhino','Stego','Stegosaurus','Kentro','Kentrosaurus']
+        species: ['Carnotaurus','Sarcosuchus','Kaprosuchus','Direwolf','Sabertooth','Thylacoleo','Ravager','Raptor','Terror Bird','Megalania','Arthropluera','Mantis','Pachyrhinosaurus','Stegosaurus','Kentrosaurus',
+                  // legacy short names (older saves)
+                  'Carno','Sarco','Kapro','Pachyrhino','Stego','Kentro']
     },
     tank: {
         label: 'Tank Surprises',
         icon: '🛡',
-        species: ['Diplo','Diplodocus','Bronto','Brontosaurus','Paracer','Paraceratherium','Carbonemys','Doedicurus','Ankylo','Ankylosaurus','Trike','Triceratops','Mammoth','Chalico','Chalicotherium','Gigantopithecus','Dire Bear','Direbear']
+        species: ['Diplodocus','Brontosaurus','Paraceratherium','Carbonemys','Doedicurus','Ankylosaurus','Pachycephalosaurus','Triceratops','Mammoth','Chalicotherium','Gigantopithecus','Dire Bear',
+                  'Diplo','Bronto','Paracer','Ankylo','Pachy','Trike','Chalico','Direbear']
     },
     aerial: {
         label: 'Aerial Underdogs',
         icon: '✈',
-        species: ['Argent','Argentavis','Pteranodon','Tapejara','Griffin','Snow Owl','Tropeognathus','Phoenix','Wyvern','Lightning Wyvern','Fire Wyvern','Poison Wyvern','Ice Wyvern','Crystal Wyvern']
+        species: ['Argentavis','Pteranodon','Tapejara','Griffin','Snow Owl','Tropeognathus','Phoenix','Fire Wyvern','Lightning Wyvern','Poison Wyvern','Ice Wyvern','Crystal Wyvern','Ember Crystal Wyvern','Tropical Crystal Wyvern','Blood Crystal Wyvern',
+                  'Argent','Wyvern']
     },
     aquatic: {
         label: 'Aquatic Warriors',
         icon: '≋',
-        species: ['Dunkleosteus','Anglerfish','Electrophorus','Megalodon','Plesiosaur','Plesiosaurus','Diplocaulus','Beelzebufo']
+        species: ['Dunkleosteus','Anglerfish','Electrophorus','Ichthyosaurus','Megalodon','Plesiosaur','Diplocaulus','Beelzebufo',
+                  'Plesiosaurus']
     }
 };
 
