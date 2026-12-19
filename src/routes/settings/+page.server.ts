@@ -1,5 +1,7 @@
 import type { PageServerLoad } from './$types';
 import { db } from '$lib/db';
+import { redactRconPassword } from '$lib/settingsRedact';
+import { withLiveStatus } from '$lib/battlemetrics';
 
 export const load: PageServerLoad = async ({ locals }) => {
 	if (!locals.user) {
@@ -20,7 +22,12 @@ export const load: PageServerLoad = async ({ locals }) => {
 			createdAt: true
 		}
 	});
-	const settings = (user?.settings as Record<string, unknown> | null) ?? {};
+	const settings = redactRconPassword((user?.settings as Record<string, unknown> | null) ?? {});
+	// Live online/players for saved servers (shared 2-min BattleMetrics cache).
+	const cluster = settings.cluster as Record<string, unknown> | undefined;
+	if (cluster && Array.isArray(cluster.servers)) {
+		settings.cluster = { ...cluster, servers: await withLiveStatus(cluster.servers as Record<string, unknown>[]) };
+	}
 	return {
 		profile: user
 			? {

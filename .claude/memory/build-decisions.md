@@ -4,6 +4,9 @@ Technical decisions made during design that should carry over to the real Svelte
 
 ## Server data ingest (Feed → Server tab)
 
+> **UPDATE 2026-12-19 — Option A replaced by BattleMetrics.** ASA servers register on Epic Online Services and do NOT answer Steam A2S queries, so an A2S poller can't work for ASA. Live status (name, map, players, online) now comes from the free BattleMetrics API: `src/lib/battlemetrics.ts` batches every saved server id into one call, cached 2 min server-wide (BattleMetrics allows 60 req/min). Settings → Cluster searches by name/IP via `/api/cluster/search`. Option B (RCON) below is unchanged.
+
+
 **Decision: Use BOTH Option A and Option B together.**
 
 - **Option A — Steam A2S query (read-only, always-on):**

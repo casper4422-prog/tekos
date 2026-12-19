@@ -2,7 +2,8 @@ import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import type { Prisma } from '@prisma/client';
 import { db } from '$lib/db';
-import { encrypt, decrypt, isEncrypted } from '$lib/crypto';
+import { encrypt, isEncrypted } from '$lib/crypto';
+import { redactRconPassword } from '$lib/settingsRedact';
 
 function encryptRconPassword(settings: Record<string, unknown>): Record<string, unknown> {
 	const cluster = settings.cluster as Record<string, unknown> | null | undefined;
@@ -11,17 +12,6 @@ function encryptRconPassword(settings: Record<string, unknown>): Record<string, 
 	if (!rcon?.password || typeof rcon.password !== 'string' || rcon.password === '') return settings;
 	if (isEncrypted(rcon.password)) return settings;
 	return { ...settings, cluster: { ...cluster, rcon: { ...rcon, password: encrypt(rcon.password) } } };
-}
-
-function redactRconPassword(settings: Record<string, unknown>): Record<string, unknown> {
-	const cluster = settings.cluster as Record<string, unknown> | null | undefined;
-	if (!cluster) return settings;
-	const rcon = cluster.rcon as Record<string, unknown> | null | undefined;
-	if (!rcon?.password) return settings;
-	let decrypted: string | undefined;
-	try { decrypted = decrypt(rcon.password as string); } catch { /* not encrypted yet or key changed */ }
-	const placeholder = decrypted !== undefined ? '<saved>' : null;
-	return { ...settings, cluster: { ...cluster, rcon: { ...rcon, password: placeholder } } };
 }
 
 const ALLOWED_KEYS = new Set([
@@ -79,12 +69,19 @@ export const PUT: RequestHandler = async ({ request, locals }) => {
 			// The UI deliberately sends no password field when the user hasn't re-typed it.
 			const existingCluster = (existing.cluster ?? {}) as Record<string, unknown>;
 			const existingRcon = (existingCluster.rcon ?? {}) as Record<string, unknown>;
-			const incomingCluster = (value ?? {}) as Record<string, unknown>;
+			const incomingCluster = { ...((value ?? {}) as Record<string, unknown>) };
+			// Cap the server list and drop the per-load live overlay before it's stored.
+			if (Array.isArray(incomingCluster.servers)) {
+				incomingCluster.servers = (incomingCluster.servers as unknown[])
+					.filter((x): x is Record<string, unknown> => !!x && typeof x === 'object')
+					.slice(0, 25)
+					.map(({ live: _live, ...rest }) => rest);
+			}
 			const incomingRcon = (incomingCluster.rcon ?? {}) as Record<string, unknown>;
 			if (!incomingRcon.password && existingRcon.password) {
 				next[key] = { ...incomingCluster, rcon: { ...incomingRcon, password: existingRcon.password } };
 			} else {
-				next[key] = value;
+				next[key] = incomingCluster;
 			}
 			continue;
 		}

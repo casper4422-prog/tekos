@@ -435,10 +435,10 @@
 
     const seededServers = (SERVER_SETTINGS.cluster?.servers ?? SERVER_SETTINGS.servers ?? []) as ServerEntry[];
     let servers = $state<ServerEntry[]>(Array.isArray(seededServers) ? seededServers : []);
-    let newServerName      = $state('');
-    let newServerPass      = $state('');
-    let newServerHost      = $state('');
-    let newServerPort      = $state('27015');
+    type SearchHit = { battlemetricsId: string; name: string; map: string | null; players: number; maxPlayers: number; online: boolean; ip: string | null; port: number | null };
+    const MAX_SERVERS = 25;
+    let serverQuery        = $state('');
+    let serverHits         = $state<SearchHit[] | null>(null);
     let serverLookupMsg    = $state<{ kind: 'ok' | 'warn' | 'err'; text: string } | null>(null);
     let serverLookupBusy   = $state(false);
     let clusterSaving      = $state(false);
@@ -460,74 +460,40 @@
     let pollInterval  = $state(String(initialPoll.interval ?? '60'));
     let pollPauseIdle = $state(initialPoll.pauseWhenIdle ?? true);
 
-    async function addServer() {
+    async function searchServers() {
+        const q = serverQuery.trim();
         if (serverLookupBusy) return;
-        const typedName = newServerName.trim();
-        const host = newServerHost.trim();
-        const portRaw = newServerPort.trim();
-        const port = portRaw ? Number(portRaw) : 27015;
-
-        // No host typed → manual entry only, online flag stays false until a lookup
-        // succeeds (no more fake-green pips for arbitrary strings).
-        if (!host && !typedName) {
-            serverLookupMsg = { kind: 'err', text: 'Enter a server name or IP:port to add.' };
-            return;
-        }
-        if (host && (!Number.isFinite(port) || port < 1 || port > 65535)) {
-            serverLookupMsg = { kind: 'err', text: 'Port must be 1–65535.' };
-            return;
-        }
-
-        if (host) {
-            serverLookupBusy = true;
-            serverLookupMsg = { kind: 'ok', text: 'Looking up via BattleMetrics…' };
-            try {
-                const res = await fetch(`/api/cluster/lookup?host=${encodeURIComponent(host)}&port=${port}`);
-                if (res.ok) {
-                    const r = await res.json();
-                    if (r.found) {
-                        servers = [...servers, {
-                            id: crypto.randomUUID(),
-                            name: typedName || r.name,
-                            map: r.map ?? undefined,
-                            role: 'member',
-                            online: !!r.online,
-                            password: newServerPass.trim() || undefined,
-                            host, port,
-                            battlemetricsId: r.battlemetricsId,
-                            players: r.players,
-                            maxPlayers: r.maxPlayers
-                        }];
-                        serverLookupMsg = { kind: 'ok', text: `✓ Added ${r.name} (${r.players}/${r.maxPlayers})` };
-                        newServerName = ''; newServerPass = ''; newServerHost = ''; newServerPort = '27015';
-                        markDirty();
-                        return;
-                    }
-                    // 200 but found:false — BattleMetrics didn't recognize the address. Fall through
-                    // so the entry still saves with online:false instead of fake-green.
-                    serverLookupMsg = { kind: 'warn', text: 'No BattleMetrics match — saved as offline. Verify IP:port.' };
-                } else {
-                    serverLookupMsg = { kind: 'warn', text: 'Lookup failed — saved as offline.' };
-                }
-            } catch {
-                serverLookupMsg = { kind: 'warn', text: 'Lookup error — saved as offline.' };
-            } finally {
-                serverLookupBusy = false;
+        if (q.length < 3) { serverLookupMsg = { kind: 'err', text: 'Type at least 3 characters of the server name or IP.' }; return; }
+        serverLookupBusy = true; serverLookupMsg = null; serverHits = null;
+        try {
+            const res = await fetch(`/api/cluster/search?q=${encodeURIComponent(q)}`);
+            const body = await res.json().catch(() => ({}));
+            if (!res.ok) serverLookupMsg = { kind: 'err', text: body.error ?? 'Search failed.' };
+            else {
+                serverHits = body.results ?? [];
+                if (!serverHits!.length) serverLookupMsg = { kind: 'warn', text: 'No ASA servers on BattleMetrics match that. Check the spelling, or add it by name without live status.' };
             }
-        }
-
-        // Fallback path: manual entry, or lookup didn't resolve.
-        const fallbackName = typedName || `${host}:${port}`;
+        } catch { serverLookupMsg = { kind: 'err', text: 'Network error — try again.' }; }
+        serverLookupBusy = false;
+    }
+    function addServerHit(h: SearchHit) {
+        if (servers.length >= MAX_SERVERS) { serverLookupMsg = { kind: 'err', text: `Max ${MAX_SERVERS} servers.` }; return; }
+        if (servers.some(s => s.battlemetricsId === h.battlemetricsId)) return;
         servers = [...servers, {
-            id: crypto.randomUUID(),
-            name: fallbackName,
-            role: 'member',
-            online: false,
-            password: newServerPass.trim() || undefined,
-            host: host || undefined,
-            port: host ? port : undefined
+            id: crypto.randomUUID(), name: h.name, map: h.map ?? undefined, role: 'member', online: h.online,
+            host: h.ip ?? undefined, port: h.port ?? undefined, battlemetricsId: h.battlemetricsId,
+            players: h.players, maxPlayers: h.maxPlayers
         }];
-        newServerName = ''; newServerPass = ''; newServerHost = ''; newServerPort = '27015';
+        serverLookupMsg = { kind: 'ok', text: `✓ Added ${h.name} — press Save to keep it.` };
+        markDirty();
+    }
+    function addServerManual() {
+        const name = serverQuery.trim();
+        if (!name) return;
+        if (servers.length >= MAX_SERVERS) { serverLookupMsg = { kind: 'err', text: `Max ${MAX_SERVERS} servers.` }; return; }
+        servers = [...servers, { id: crypto.randomUUID(), name: name.slice(0, 100), role: 'member', online: false }];
+        serverLookupMsg = { kind: 'warn', text: `Added "${name}" without live status — press Save to keep it.` };
+        serverHits = null; serverQuery = '';
         markDirty();
     }
     function removeServer(id: string) {
@@ -1456,7 +1422,7 @@
                             {#each servers as s}
                                 <div class="server-chip" class:offline={!s.online}>
                                     <span class="pip"></span>
-                                    <span class="name">{s.name}{#if s.map || s.role === 'admin'} <span style="color:var(--tek-text-faint);font-size:0.7em;">{s.map ? `· ${s.map}` : ''}{s.role === 'admin' ? ' · ADMIN' : ''}</span>{/if}</span>
+                                    <span class="name">{s.name}{#if s.map || s.role === 'admin' || s.maxPlayers} <span style="color:var(--tek-text-faint);font-size:0.7em;">{s.map ? `· ${s.map}` : ''}{s.battlemetricsId && s.maxPlayers ? ` · ${s.players ?? 0}/${s.maxPlayers}` : ''}{!s.battlemetricsId ? ' · no live status' : ''}{s.role === 'admin' ? ' · ADMIN' : ''}</span>{/if}</span>
                                     <button type="button" class="x" onclick={() => removeServer(s.id)} title="Remove" aria-label="Remove server">✕</button>
                                 </div>
                             {/each}
@@ -1467,17 +1433,31 @@
                         </div>
                     {/if}
 
-                    <div class="add-server-row" style="flex-wrap:wrap; gap:8px;">
-                        <input class="input" bind:value={newServerHost} placeholder="IP / hostname (e.g. 192.168.0.42)" style="flex:1; min-width:180px;" />
-                        <input class="input" bind:value={newServerPort} placeholder="Port" type="text" inputmode="numeric" style="width:90px;" />
-                        <input class="input" bind:value={newServerName} oninput={markDirty} placeholder="Custom label (optional — auto-filled from BattleMetrics)" style="flex:1; min-width:200px;" />
-                        <input class="input" bind:value={newServerPass} placeholder="Password (optional)" type="password" style="min-width:160px;" />
-                        <button class="btn" onclick={addServer} disabled={serverLookupBusy}>
-                            {serverLookupBusy ? '… looking up' : '＋ ADD SERVER'}
+                    <form class="add-server-row" style="flex-wrap:wrap; gap:8px;" onsubmit={(e) => { e.preventDefault(); searchServers(); }}>
+                        <input class="input" bind:value={serverQuery} placeholder="Search by server name or IP (e.g. TheIsland5326)" style="flex:1; min-width:240px;" maxlength="100" />
+                        <button class="btn" type="submit" disabled={serverLookupBusy}>
+                            {serverLookupBusy ? '… searching' : '⌕ FIND SERVER'}
                         </button>
-                    </div>
+                    </form>
                     {#if serverLookupMsg}
                         <div class="server-lookup-msg {serverLookupMsg.kind}">{serverLookupMsg.text}</div>
+                    {/if}
+                    {#if serverHits && serverHits.length}
+                        <div class="server-hits">
+                            {#each serverHits as h (h.battlemetricsId)}
+                                {@const added = servers.some(s => s.battlemetricsId === h.battlemetricsId)}
+                                <div class="server-hit" class:offline={!h.online}>
+                                    <span class="pip"></span>
+                                    <div class="hit-info">
+                                        <div class="hit-name">{h.name}</div>
+                                        <div class="hit-meta">{h.map ?? 'Unknown map'} · {h.players}/{h.maxPlayers} players{h.online ? '' : ' · OFFLINE'}</div>
+                                    </div>
+                                    <button class="btn ghost" type="button" onclick={() => addServerHit(h)} disabled={added}>{added ? 'Added' : '＋ Add'}</button>
+                                </div>
+                            {/each}
+                        </div>
+                    {:else if serverHits && !serverHits.length && serverQuery.trim()}
+                        <button class="btn ghost" type="button" onclick={addServerManual} style="margin-top:6px;">Add "{serverQuery.trim()}" without live status</button>
                     {/if}
 
                     <!-- Server-name helper -->
@@ -1499,7 +1479,7 @@
                                         <strong>In-game (easiest):</strong> When you're at the join screen, the server appears in the list with its full name shown. On a connected server, open the pause menu → <em>Show MOTD</em> or <em>Server Info</em>.
                                     </li>
                                     <li>
-                                        <strong>Steam server browser:</strong> Open Steam → <em>View → Servers</em> → <em>LAN</em> or <em>Internet</em>. Filter by game "ARK: Survival Ascended" and find your server. The "Name" column is what you want.
+                                        <strong>Server number:</strong> Official servers end in a number (e.g. <em>NA-PVP-TheIsland<strong>5326</strong></em>). Searching just that number usually finds it.
                                     </li>
                                     <li>
                                         <strong>Battlemetrics:</strong> Search the server on
@@ -1513,7 +1493,7 @@
                                         <strong>Dedicated/self-hosted:</strong> Check your <code>GameUserSettings.ini</code> — the <code>SessionName</code> line is the broadcast name.
                                     </li>
                                 </ol>
-                                <p class="srv-help-tip">Paste the full name exactly as shown — TekOS uses it as the lookup key when polling status.</p>
+                                <p class="srv-help-tip">Search with the server number or part of the name (e.g. <code>5326</code> or <code>TheIsland5326</code>). Live status comes from BattleMetrics and refreshes every couple of minutes.</p>
                             </div>
                         {/if}
                     </div>
@@ -1527,7 +1507,7 @@
                             </div>
                         </div>
                         <div class="rcon-desc">
-                            Used for the rich Server feed (chat, admin announcements, boss spawns, taming events). Enter your host, port, and admin password — they're stored on your account so the live RCON connector can use them once it ships. Without RCON, TekOS still polls server status and player count via Steam A2S; you just won't get the event stream.
+                            Used for the rich Server feed (chat, admin announcements, boss spawns, taming events). Enter your host, port, and admin password — they're stored on your account so the live RCON connector can use them once it ships. Without RCON, TekOS still shows server status and player count via BattleMetrics; you just won't get the event stream.
                         </div>
                         <div class="rcon-inputs">
                             <input class="input" bind:value={rconHost} oninput={markDirty} placeholder="Host or IP (e.g. server.example.com)" />
@@ -1545,27 +1525,8 @@
                 </div>
 
                 <div class="group" style="margin-top: 22px;">
-                    <div class="group-label">Polling preferences</div>
-                    <div class="row">
-                        <div class="row-info">
-                            <div class="row-label">A2S poll interval</div>
-                            <div class="row-hint">How often we ping each server for status, player count, current map.</div>
-                        </div>
-                        <select class="select" bind:value={pollInterval} onchange={markDirty}>
-                            <option value="30">Every 30 seconds</option>
-                            <option value="60">Every 60 seconds</option>
-                            <option value="120">Every 2 minutes</option>
-                            <option value="300">Every 5 minutes</option>
-                        </select>
-                    </div>
-                    <div class="row">
-                        <div class="row-info">
-                            <div class="row-label">Auto-pause when you're offline</div>
-                            <div class="row-hint">Stop polling your subscribed servers when you haven't been active for 24h.</div>
-                        </div>
-                        <button type="button" class="toggle" class:on={pollPauseIdle} role="switch" aria-checked={pollPauseIdle} aria-label="Pause polling when idle"
-                             onclick={() => { pollPauseIdle = !pollPauseIdle; markDirty(); }}></button>
-                    </div>
+                    <div class="group-label">Server status</div>
+                    <div class="row-hint" style="padding: 4px 0;">Status, player count and map come from BattleMetrics and refresh about every 2 minutes for everyone. Nothing to configure.</div>
                 </div>
 
                 <div class="row">
@@ -2618,6 +2579,13 @@
     padding-top: 12px;
     border-top: 1px solid rgba(0,180,255,0.10);
 }
+.server-hits { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; max-height: 360px; overflow-y: auto; }
+.server-hit { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid rgba(103,232,249,0.18); border-radius: 6px; background: rgba(6,182,212,0.04); }
+.server-hit .pip { width: 8px; height: 8px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 6px #4ade80; flex: none; }
+.server-hit.offline .pip { background: #6b7280; box-shadow: none; }
+.server-hit .hit-info { flex: 1; min-width: 0; }
+.server-hit .hit-name { font-size: 0.85rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.server-hit .hit-meta { font-family: var(--tek-mono); font-size: 0.7rem; color: var(--tek-text-dim); }
 .server-lookup-msg {
     margin-top: 8px;
     padding: 6px 10px;

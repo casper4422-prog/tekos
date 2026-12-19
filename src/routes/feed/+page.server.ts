@@ -1,5 +1,6 @@
 import type { PageServerLoad } from './$types';
 import { db } from '$lib/db';
+import { withLiveStatus } from '$lib/battlemetrics';
 
 type Json = Record<string, unknown>;
 
@@ -39,7 +40,7 @@ export const load: PageServerLoad = async ({ locals, fetch }) => {
 		? (settingsObj.cluster as Record<string, unknown>)
 		: {};
 	const clusterServers = Array.isArray(clusterObj.servers) ? (clusterObj.servers as Json[]) : [];
-	const joinedServers = clusterServers.length > 0 ? clusterServers : pickServers(me?.pinnedCreatures);
+	const joinedServers = await withLiveStatus(clusterServers.length > 0 ? clusterServers : pickServers(me?.pinnedCreatures));
 	// derive a primary serverCode (first server) for scope=server filtering
 	const myServerCode = (joinedServers[0]?.code ?? joinedServers[0]?.name ?? null) as string | null;
 

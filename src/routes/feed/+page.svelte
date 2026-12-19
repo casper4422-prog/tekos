@@ -456,7 +456,7 @@
                                 <div class="cluster-name">{cluster.name}</div>
                                 <div class="cluster-stats">
                                     <span class="live-pip"></span>
-                                    <span class="stat">{cluster.servers.length} servers</span>
+                                    <span class="stat">{cluster.servers.length} servers · {cluster.servers.filter(x => x.online).length} online · {cluster.servers.reduce((n, x) => n + (Number(x.players) || 0), 0)} players</span>
                                 </div>
                             </div>
                             <div class="cluster-actions">
@@ -468,11 +468,17 @@
                                 <div class="server-card">
                                     <div class="server-card-top">
                                         <span class="server-card-name">{sv.name ?? sv.code ?? 'Unknown'}</span>
-                                        <span class="server-card-status online"><span class="pip"></span>Online</span>
+                                        {#if !sv.battlemetricsId}
+                                            <span class="server-card-status offline"><span class="pip"></span>No live status</span>
+                                        {:else if sv.online}
+                                            <span class="server-card-status online"><span class="pip"></span>Online</span>
+                                        {:else}
+                                            <span class="server-card-status offline"><span class="pip"></span>Offline</span>
+                                        {/if}
                                     </div>
                                     <div class="server-card-meta">
                                         <div><div class="lbl">Map</div><div class="val">{sv.map ?? '—'}</div></div>
-                                        <div><div class="lbl">Code</div><div class="val players">{sv.code ?? sv.name ?? '—'}</div></div>
+                                        <div><div class="lbl">Players</div><div class="val players">{sv.battlemetricsId && sv.maxPlayers ? `${sv.players ?? 0} / ${sv.maxPlayers}` : '—'}</div></div>
                                     </div>
                                 </div>
                             {/each}
@@ -982,6 +988,8 @@
     letter-spacing: 0.18em; text-transform: uppercase;
 }
 .server-card-status.online  { color: #86efac; }
+.server-card-status.offline { color: #6b7280; }
+.server-card-status.offline .pip { box-shadow: none; }
 .server-card-status .pip { width: 6px; height: 6px; border-radius: 50%; background: currentColor; box-shadow: 0 0 4px currentColor; }
 .server-card-meta {
     display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
