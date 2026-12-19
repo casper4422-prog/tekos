@@ -88,6 +88,10 @@ When working on these areas, read the relevant detail file:
 - Stats for Xeranox, Khoron, Zuffin, Vitryon, Silvanor, Nanuqo, Pyraxus, Qilin, Tidepup are wiki-only until ARK Smart Breeding updates.
 - Never seen live: Notifications Accept/Decline, war-room start time, Domestic column, new badge sections, OCR level read from a real photo.
 
+## Mobile layout check (sandbox)
+
+Phones are a primary target. To check layouts without a DB: copy the repo to /tmp, replace `src/lib/db.ts` with a Proxy mock (findMany → [], user lookups → a fake user), run `vite dev` with `JWT_SECRET` set in the shell env (not .env), mint a JWT with `jose`, and drive `/usr/bin/google-chrome` via Playwright (`/opt/npm-tools/node_modules/playwright`) at 390px and 360px. Flag elements whose right edge passes the viewport — html/body are `overflow-x: hidden`, so overflow is silently CUT OFF rather than scrollable. Also look at screenshots: in scoped Svelte styles, phone `@media` rules must come AFTER the desktop rules they override.
+
 ## Type-checking in a sandbox without Prisma engine downloads
 
 If `binaries.prisma.sh` is blocked, generate types only:

@@ -3010,6 +3010,11 @@
     gap: 8px 10px;
     align-items: center;
 }
+/* Small phones: let the number columns shrink instead of pushing Total off-screen */
+@media (max-width: 420px) {
+    .stats-grid { grid-template-columns: 48px repeat(3, minmax(0, 1fr)) 40px; gap: 6px; }
+    .stats-grid input { min-width: 0; width: 100%; }
+}
 .ocr-edit-grid {
     display: grid;
     grid-template-columns: 70px 1fr;

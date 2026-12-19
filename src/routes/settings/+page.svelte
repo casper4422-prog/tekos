@@ -1882,9 +1882,6 @@
     gap: 28px;
     align-items: start;
 }
-@media (max-width: 880px) {
-    .settings-shell { grid-template-columns: 1fr; }
-}
 
 /* Left nav */
 .side-nav {
@@ -2962,4 +2959,29 @@
     clip-path: polygon(3px 0%, 100% 0%, calc(100% - 3px) 100%, 0% 100%);
 }
 
+
+/* ── Phone layout — kept LAST so it overrides the desktop rules above ── */
+@media (max-width: 880px) {
+    /* minmax(0,…) lets the column shrink to the screen instead of growing to fit its widest row */
+    .settings-shell { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+    /* Section menu → one sideways-scrolling strip instead of a full screen of buttons */
+    .side-nav { position: static; display: flex; gap: 4px; overflow-x: auto; padding: 6px; scrollbar-width: none; }
+    .side-nav::-webkit-scrollbar { display: none; }
+    .side-nav-label { display: none; }
+    .side-nav .nav-item { flex: none; width: auto; white-space: nowrap; padding: 9px 12px; }
+}
+@media (max-width: 600px) {
+    .panel { padding: 20px 16px 22px; min-height: 0; }
+    /* Label on top, control underneath */
+    .row { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+    .row > :last-child { justify-self: start; max-width: 100%; }
+    .row .input.wide, .panel .input.wide { min-width: 0; width: 100%; }
+    .identity-strip { flex-wrap: wrap; }
+    .identity-strip > * { min-width: 0; }
+    .identity-strip .id-info { flex: 1 1 160px; }
+    .identity-strip .id-name, .identity-strip h2, .identity-strip h3 { overflow-wrap: anywhere; }
+    .identity-strip .id-actions { flex-wrap: wrap; max-width: 100%; }
+    .row .input, .row .select, .row textarea { max-width: 100%; }
+    .save-bar { margin: 20px -16px -22px; padding: 12px 16px; flex-wrap: wrap; }
+}
 </style>

@@ -702,6 +702,20 @@ body::before {
 }
 @media (min-width: 769px) { .tek-mobile-menu { display: none; } }
 
+/* Footer note ("ARK SURVIVAL ASCENDED · COMMUNITY PROJECT …") is pinned + nowrap on 11 pages;
+   on phones it was 610px wide and sat on top of content. Let it flow at the end of the page. */
+@media (max-width: 768px) {
+    .bottom-note {
+        position: static !important;
+        transform: none !important;
+        white-space: normal !important;
+        text-align: center;
+        margin: 28px auto 4px !important;
+        padding: 0 12px;
+        line-height: 1.6;
+    }
+}
+
 /* ═══════════════════════════════════════════════════════════════════════════
    TekOS POLISH — Animations · Depth · Typography · Interactions
    ═══════════════════════════════════════════════════════════════════════════ */
