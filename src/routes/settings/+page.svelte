@@ -2979,9 +2979,9 @@
     .identity-strip { flex-wrap: wrap; }
     .identity-strip > * { min-width: 0; }
     .identity-strip .id-info { flex: 1 1 160px; }
-    .identity-strip .id-name, .identity-strip h2, .identity-strip h3 { overflow-wrap: anywhere; }
+    .identity-strip .id-name { overflow-wrap: anywhere; }
     .identity-strip .id-actions { flex-wrap: wrap; max-width: 100%; }
-    .row .input, .row .select, .row textarea { max-width: 100%; }
+    .row .input, .row .select { max-width: 100%; }
     .save-bar { margin: 20px -16px -22px; padding: 12px 16px; flex-wrap: wrap; }
 }
 </style>
