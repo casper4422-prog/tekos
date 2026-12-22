@@ -11,7 +11,10 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 | Polar Bear | The Island, Extinction | wild? | ice cave. Removed earlier today as not a separate creature; old entry in `.claude/audit/removed-species.json`. Check tameability |
 | Yeti | The Island, The Center, Extinction | wild | ice cave; wiki: untameable |
 | Light Bug | Aberration (also Astraeos, Dragontopia, Genesis 1, Ragnarok, Valguero) | wild | = Glowbug, removed earlier; Casper wants it back. Old entry in `removed-species.json` |
+| 15 Corrupted creatures (Arthropluera, Carnotaurus, Chalicotherium, Dilophosaur, Giganotosaurus, Paraceratherium, Pteranodon, Raptor, Reaper King, Rex, Rock Drake, Spino, Stegosaurus, Triceratops, Wyvern) | Extinction | wild | Casper reversed the earlier "leave out": untameable → Wild & Bosses |
 | S-Titanoscorpius | every map, near mountains | tame | S-Dino Variants; numbers in Obelisk `912815-SDinoVariants.json`; knockout |
+
+**Rule (Casper): untameable creatures belong on the Wild & Bosses side, not left out.**
 
 ## Found, waiting for Casper
 - Moro Rex: his server has Gen 1 AND Gen 2; TekOS has one entry. Split or not?
@@ -52,7 +55,7 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
   Phiomia, Plesiosaur, Pteranodon, Troodon, Woolly Rhino, Yutyrannus.
 - **Extinction** (table 2026-12-14): 175 incl. mods (140 game + 35 mod). Missing: Polar Bear, Yeti, S-Titanoscorpius + 15 Corrupted creatures
   (Arthropluera, Carnotaurus, Chalicotherium, Dilophosaur, Giganotosaurus, Paraceratherium, Pteranodon, Raptor, Reaper King, Rex, Rock Drake, Spino,
-  Stegosaurus, Triceratops, Wyvern): Casper said leave Corrupted out. Assumed to spawn: S-Fenrir (snow areas named differently here).
+  Stegosaurus, Triceratops, Wyvern): now going into Wild & Bosses (Casper). Assumed to spawn: S-Fenrir (snow areas named differently here).
   Fixes: add Extinction to Minotaurus and S-Allosaurus, S-Andrewsarchus, S-Ankylo, S-Araneo, S-Cat, S-Ceratosaurus, S-Daeodon, S-Deinosuchus, S-Dire Bear,
   S-Doedicurus, S-Dreadmare, S-Fenrir, S-Giganotosaurus, S-Hesperornis, S-Mantis, S-Megalosaurus, S-Otter, S-Queen Bee, S-Rex, S-Spinosaurus,
   S-Therizinosaurus, S-Thylacoleo, S-Triceratops. Remove Extinction from S-Fasolasuchus (normal one doesn't spawn here).
