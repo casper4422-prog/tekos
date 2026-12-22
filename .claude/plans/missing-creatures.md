@@ -1,0 +1,31 @@
+# Missing creatures tracker (started 2026-12-22)
+
+Working map by map with Casper. **Do not build from this list until he says so.** Maps in scope (Loaded Crysis cluster): The Island ✔ ·
+Scorched Earth · The Center · Aberration · Extinction · Ragnarok · Valguero · Lost Colony · Genesis 1 · Astraeos · Dragontopia.
+Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
+
+## To add (Casper: "they will need to be added")
+| Creature | Found on | Owned? | Notes |
+|---|---|---|---|
+| Diseased Leech | The Island | wild | swamp + swamp cave water. Replaces the earlier "not adding" ruling |
+| Polar Bear | The Island | wild? | ice cave. Removed earlier today as not a separate creature; old entry in `.claude/audit/removed-species.json`. Check tameability |
+| Yeti | The Island | wild | ice cave; wiki: untameable |
+| S-Titanoscorpius | every map, near mountains | tame | S-Dino Variants; numbers in Obelisk `912815-SDinoVariants.json`; knockout |
+
+## Found, waiting for Casper
+- Moro Rex: his server has Gen 1 AND Gen 2; TekOS has one entry. Split or not?
+- X-Acrocanthosaurus, X-Cryolophosaurus, X-Deinosuchus (Genesis 1 + Dragontopia, ASB tame flags on); Alpha Palaeoctopus (wild).
+- S-Khoron, S-Lumina, S-Umbra, S-Qilin, S-Xeranox, S-Zuffin: on the S-Dino Variants official list, not in TekOS.
+
+## Fixes to existing entries (not done yet)
+- Remove The Island from: Mantis Shrimp, Monodon, Qarmoutus, Tiktaalik, Takifugu, Pygocentrus.
+- Broodmother: put The Island back (map pass dropped it; bosses aren't in spawn tables). Check The Center too.
+- Add The Island to: S-Rhyniognatha, S-Maewing, S-Andrewsarchus, Cyclops, Minotaurus, Seahorse.
+- S-Pyromane, S-Dreadmare: no maps listed. S-Pyromane says Knockout; mod page says it tames like the normal one (Passive).
+
+## Mod rules (CurseForge pages, read 2026-12-22). Go by the official creature list; described-but-unlisted = leave out
+- **S-Dino Variants (912815)** and **Fantastic Tames (1177331):** 10% chance to replace the normal version, so S- maps = normal version's maps.
+  50%: S-Giganotosaurus, S-Unicorn, S-Carcharodontosaurus. Own spawn areas: S-Fenrir snow · S-Maewing jungle · S-Andrewsarchus + S-Ceratosaurus grassland ·
+  S-Megalodon ocean · S-Titanoscorpius mountains. Leave out S-Dunkleosteus + S-Mammoth (not on the official list).
+- **Astraeos Mythological (1122696):** any map. Minotaurus grassland · Seahorse ocean · Cyclops Giga spawns. All knockout, breedable.
+- **Moro's Indomitable Duo (928824):** both spawn everywhere on all maps by default (admin can change).

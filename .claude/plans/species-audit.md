@@ -174,3 +174,4 @@ Rhyniognatha Drone, Giant Worker Bee, Diseased Leech, Skeleton Warden, Pirate Fl
   Admiral Trireme, Stag. Also left out as untameable: Yeti, Stone Juggernaut, Skeleton Warden.
 - **Thrall Marauder:** not tameable in the wild; outpost vaults give a RANDOM Thrall type (wiki) → covered by the existing `Thrall` entry unless Casper wants types split.
 - **Still missing, awaiting Casper:** X-Acrocanthosaurus, X-Cryolophosaurus, X-Deinosuchus (Genesis 1 + Dragontopia, ASB tame flags on); Alpha Palaeoctopus (wild).
+- **Update (Casper, later 2026-12-22):** Diseased Leech, Polar Bear and Yeti WILL be added after all. Live list: `.claude/plans/missing-creatures.md`.
