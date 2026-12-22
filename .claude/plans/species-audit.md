@@ -142,3 +142,6 @@ Malwyn HP/melee, Gloon torpor, Gigadesmodus HP/stamina, Cryolophosaurus HP/stami
 not on Dododex: SIR-5rM8, Titans, King Titan, Alpha Basilisk.
 
 - Casper 2026-12-22: per-level disputes for Rhyniognatha, Oasisaur, Cosmo, Pyromane, Malwyn, Gloon, Gigadesmodus, Cryolophosaurus → ASB values (wiki tables use template defaults/typos), no flag in the data. Achatina weight 600 (wiki ASA table + Dododex). Umbra/Lumina stay parked.
+
+- SIR-5rM8 dropped (Casper: crafted and always the same level — nothing to track). Backup in removed-species.json.
+  **Other crafted tames stay** (Mek, Mega Mek, Enforcer, Exo-Mek, Scout…): their level depends on the blueprint they're crafted from, so each one is different.
