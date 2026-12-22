@@ -35,12 +35,11 @@
 	];
 
 	let sidebarOpen = $state(false);
-	let isGuest     = $state(false);
 
 	function isActive(p: string) { return $page.url.pathname.startsWith(`/${p}`); }
 
 	onMount(async () => {
-		isGuest = localStorage.getItem('tekos_guest') === '1';
+		try { localStorage.removeItem('tekos_guest'); } catch {} // guest mode removed 2026-12-22
 		if (!data.user) return;
 		const res = await fetch('/api/settings');
 		if (!res.ok) return;
@@ -68,10 +67,9 @@
 
 	const SOCIAL_OPS = ['feed','network','tribe','settings','marketplace','overseer','notifications','badges'];
 	function isLocked(p: string) { return !data.user && SOCIAL_OPS.includes(p); }
-	function exitGuest() { localStorage.removeItem('tekos_guest'); window.location.href = '/login'; }
 </script>
 
-{#if !data.user && !isGuest}
+{#if !data.user}
 	{@render children()}
 {:else}
 	<button class="tek-mobile-menu" onclick={() => sidebarOpen = !sidebarOpen} aria-label="Menu">
@@ -85,13 +83,10 @@
 			<div class="tek-logo-mark"><Hexagon size={26} strokeWidth={1.5} /></div>
 			<div>
 				<div class="tek-logo-name">TekOS</div>
-				<span class="tek-logo-ver">{isGuest ? '⚠ Guest Mode' : 'v3.0 · Online'}</span>
+				<span class="tek-logo-ver">v3.0 · Online</span>
 			</div>
 		</a>
 
-		{#if isGuest}
-			<div class="guest-banner">Guest access — <a href="/login" onclick={() => localStorage.removeItem('tekos_guest')}>Sign in</a> for full features</div>
-		{/if}
 
 		<div class="tek-nav">
 			<!-- Feedback trigger — opens in-app modal that fires a Discord webhook -->
@@ -146,11 +141,6 @@
 							<span class="tek-nav-label-text">Disconnect</span>
 						</button>
 					</form>
-				{:else}
-					<button class="tek-nav-item disconnect-item" onclick={exitGuest} style="width:100%;text-align:left;font-family:inherit">
-						<span class="nav-icon-wrap"><Power size={15} strokeWidth={1.75} /></span>
-						<span class="tek-nav-label-text">Exit Guest Mode</span>
-					</button>
 				{/if}
 			</div>
 		</div>
@@ -162,7 +152,7 @@
 
 	<!-- SNTO guide drone — visible on every authed page (and to guests browsing
 	     the app). Hidden on the pre-auth landing/login flow per the outer
-	     {#if !data.user && !isGuest} branch above. -->
+	     {#if !data.user} branch above. -->
 	<SNTO />
 
 	<!-- Feedback modal — opened from the "Report Issue" button in the sidebar.
@@ -174,8 +164,6 @@
 {/if}
 
 <style>
-.guest-banner { margin:6px 10px 2px; padding:8px 12px; background:rgba(245,158,11,0.07); border-left:2px solid #f59e0b; font-size:0.71rem; color:#fbbf24; clip-path:polygon(4px 0%,100% 0%,calc(100% - 4px) 100%,0% 100%); }
-.guest-banner a { color:#fcd34d; }
 
 :global(.tek-nav-label.beta)     { color:#60a5fa; border-left:2px solid #3b82f6; background:rgba(59,130,246,0.08); padding-left:8px; border-radius:3px; }
 :global(.tek-nav-label.gamma)    { color:#4ade80; border-left:2px solid #22c55e; background:rgba(34,197,94,0.08);  padding-left:8px; border-radius:3px; }

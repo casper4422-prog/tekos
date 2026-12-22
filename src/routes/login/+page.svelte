@@ -97,10 +97,6 @@
         }
     }
 
-    function browseAsGuest() {
-        try { localStorage.setItem('tekos_guest', '1'); } catch {}
-        window.location.href = '/dossier';
-    }
 
 </script>
 
@@ -201,13 +197,6 @@
             {:else}
                 <span class="prefix">›</span>{statusText}
             {/if}
-        </div>
-
-        <!-- Guest link -->
-        <div class="cta-alts">
-            <button class="cta-alt" type="button" onclick={browseAsGuest}>
-                Browse as guest <span class="arrow">▸</span>
-            </button>
         </div>
     </div>
 
@@ -551,27 +540,6 @@
 }
 
 /* Guest link */
-.cta-alts {
-    display: flex;
-    justify-content: center;
-    margin-top: 14px;
-    padding-top: 14px;
-    border-top: 1px solid rgba(255,255,255,0.04);
-}
-.cta-alt {
-    background: transparent;
-    color: var(--tek-text-dim);
-    font-family: inherit;
-    font-size: 0.80rem;
-    letter-spacing: 0.04em;
-    padding: 6px 4px;
-    text-decoration: none;
-    border: none;
-    cursor: pointer;
-    transition: color 0.18s;
-}
-.cta-alt:hover { color: var(--tek-text); }
-.cta-alt .arrow { color: var(--tek-blue); margin-left: 3px; }
 
 /* ── TELEMETRY ─────────────────────────────────────────────────── */
 .telemetry {

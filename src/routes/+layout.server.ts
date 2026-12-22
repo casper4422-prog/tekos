@@ -4,15 +4,12 @@ import { db } from '$lib/db';
 
 const lastSeenCache = new Map<number, number>();
 
-// These routes are accessible without a full account (guest/offline mode)
-const GUEST_PATHS = ['/dex', '/login', '/api/auth', '/dossier'];
 
 export const load: LayoutServerLoad = async ({ locals, url }) => {
 	const isLanding = url.pathname === '/';
 	const isPublic = isLanding || url.pathname.startsWith('/login') || url.pathname.startsWith('/api/auth');
-	const isGuest  = GUEST_PATHS.some(p => url.pathname.startsWith(p));
-
-	if (!locals.user && !isPublic && !isGuest) redirect(302, '/login');
+	// Guest mode was removed 2026-12-22 (Casper) — everything but the landing + sign-in needs an account.
+	if (!locals.user && !isPublic) redirect(302, '/login');
 
 	const unreadCount = locals.user
 		? await db.notification.count({ where: { userId: locals.user.id, read: false } }).catch(() => 0)

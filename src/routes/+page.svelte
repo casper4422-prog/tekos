@@ -24,10 +24,6 @@
         setTimeout(() => { heroVisible = true; }, 400);
     }
 
-    function browseAsGuest() {
-        try { localStorage.setItem('tekos_guest', '1'); } catch {}
-        goto('/dossier');
-    }
 
     onMount(() => {
         // Boot sequence
@@ -109,10 +105,6 @@
                     <a class="cta-alt" href="/login">
                         Sign in with email <span class="arrow">▸</span>
                     </a>
-                    <span class="cta-alt-sep">·</span>
-                    <button class="cta-alt" type="button" onclick={browseAsGuest}>
-                        Browse as guest <span class="arrow">▸</span>
-                    </button>
                 </div>
             </div>
 
@@ -396,7 +388,6 @@
 }
 .cta-alt:hover { color: var(--tek-text); }
 .cta-alt .arrow { color: var(--tek-blue); margin-left: 3px; }
-.cta-alt-sep { color: var(--tek-text-faint); font-size: 0.8rem; }
 
 /* Live system telemetry strip */
 .telemetry {
