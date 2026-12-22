@@ -108,7 +108,7 @@ level (giga 304, mororex 528, lightning-wyvern 334, 4wolf 345, alap 287).
 `static/ocr-samples/egg-sgargantar-407-phone.png`: the same tooltip type, female egg (♀), Spoils in 7:18:50:5x, right edge cropped.
 
 - Colour tiles visible: 72 (cut off), 245, 18, 30, 128 (cut off).
-- Left parent: `S-Gargantar - Lvl 407 (S-Gargantar)` (name cut off on the left), with a mutation counter showing junk: `838340352 mutations`. Right parent: `S-Gargantar - Lvl 407`, counter `1228313472…` (cut off). **The game's own mutation counter can show garbage for S-dinos**, so the reader must ignore that line and trust the bracket numbers instead.
+- Left parent: `S-Gargantar - Lvl 407 (S-Gargantar)` (name cut off on the left), `838340352 mutations`. Right parent: `S-Gargantar - Lvl 407`, `1228313472…` (cut off). **These are real, not junk** (Casper, 2026-12-22): it's the lineage **mutation counter**, which every generation adds up from BOTH parents, so long-bred lines reach huge numbers. It is NOT the number of mutation levels the tame carries; those are the bracket numbers per stat. Read and store it as a separate field; never derive stat mutations from it.
 - Stats (wild + mutation levels):
   - Health 52 (18) · Stamina 42 (18)
   - Weight 44 (32) · Melee 51 (16)

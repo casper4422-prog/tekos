@@ -62,6 +62,8 @@ Color change accompanies every mutation (random region). ~10% chance of dye colo
 Mutations CANNOT be transferred between creatures.
 
 Matrilineal/Patrilineal counters do NOT show mutations ON the creature — they track ancestry lineage.
+- **Casper's explanation (2026-12-22):** the counter always carries over and adds up. A mother with 30 and a father with 30 give a baby with 60 on the counter, but each STAT'S mutation levels come from whichever parent's stat the baby inherited, and they do NOT stack. Example: both parents have 15 mutation levels in Stamina, so the baby gets 15 in Stamina, not 30. Long-bred lines show counters in the hundreds of millions (seen 838,340,352 on an S-Gargantar). That's real, not a glitch. In the tooltip, a stat shown as "52 (18)" means 52 wild points plus 18 mutation levels (9 mutations).
+- Casper says there's a lot more to mutations; ask him before building mutation logic on assumptions.
 
 ## Traits System (NEW to ASA — Does Not Exist in ASE)
 
