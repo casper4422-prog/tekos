@@ -1,18 +1,19 @@
 # Missing creatures tracker (started 2026-12-22)
 
 Working map by map with Casper. **Do not build from this list until he says so.** Maps in scope (Loaded Crysis cluster): The Island ✔ ·
-Scorched Earth ✔ · The Center ✔ · Aberration ✔ · Extinction ✔ · Ragnarok ✔ · Valguero ✔ · Lost Colony · Genesis 1 · Astraeos · Dragontopia.
+Scorched Earth ✔ · The Center ✔ · Aberration ✔ · Extinction ✔ · Ragnarok ✔ · Valguero ✔ · Lost Colony ✔ · Genesis 1 · Astraeos · Dragontopia.
 Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 
 ## To add (Casper: "they will need to be added")
 | Creature | Found on | Owned? | Notes |
 |---|---|---|---|
 | Diseased Leech | The Island, The Center, Ragnarok, Valguero | wild | swamp + swamp cave water. Replaces the earlier "not adding" ruling |
-| Polar Bear | The Island, Extinction, Valguero | wild | CONFIRMED (Casper + wiki): untameable high-level bear in the Snow Cave / Ice Cave, 800 base HP. Old entry in `removed-species.json` |
+| Polar Bear | The Island, Extinction, Valguero, Lost Colony | wild | CONFIRMED (Casper + wiki): untameable high-level bear in the Snow Cave / Ice Cave, 800 base HP. Old entry in `removed-species.json` |
 | Dire Polar Bear | Ragnarok, Valguero | tame (Casper: yes, separate) | SEPARATE from Polar Bear: white Dire Bear, tameable per wiki + ASB knockout flag |
 | Yeti | The Island, The Center, Extinction, Valguero | wild | ice cave; wiki: untameable |
 | Light Bug | Aberration (also Astraeos, Dragontopia, Genesis 1, Ragnarok, Valguero) | wild | = Glowbug, removed earlier; Casper wants it back. Old entry in `removed-species.json` |
 | 15 Corrupted creatures (Arthropluera, Carnotaurus, Chalicotherium, Dilophosaur, Giganotosaurus, Paraceratherium, Pteranodon, Raptor, Reaper King, Rex, Rock Drake, Spino, Stegosaurus, Triceratops, Wyvern) | Extinction | wild | Casper reversed the earlier "leave out": untameable → Wild & Bosses |
+| 22 Revenants: Bloated, Hulking, Brontosaurus, Carnotaurus, Dilophosaur, Dimorphodon, Direwolf, Iguanodon, Malwyn, Mammoth, Ossidon, Parasaur, Pteranodon, Raptor, Rex, Sabertooth, Spino, Stegosaurus, Therizinosaur, Troodon, Veilwyn, Yutyrannus | Lost Colony | wild | wiki: not tameable in any way → Wild & Bosses by Casper's rule |
 | S-Titanoscorpius | every map, near mountains | tame | S-Dino Variants; numbers in Obelisk `912815-SDinoVariants.json`; knockout |
 
 **Rule (Casper): untameable creatures belong on the Wild & Bosses side, not left out.**
@@ -21,6 +22,8 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 - Moro Rex: his server has Gen 1 AND Gen 2; TekOS has one entry. Split or not?
 - X-Acrocanthosaurus, X-Cryolophosaurus, X-Deinosuchus (Genesis 1 + Dragontopia, ASB tame flags on); Alpha Palaeoctopus (wild).
 - S-Khoron, S-Lumina, S-Umbra, S-Qilin, S-Xeranox, S-Zuffin: on the S-Dino Variants official list, not in TekOS.
+
+- Thrall Marauder, Thrall Warden, Thrall Gunslinger (Lost Colony city): vault Thralls are a random type (wiki). Separate entries or keep the single Thrall?
 
 ## Fixes to existing entries (not done yet)
 - Remove The Island from: Mantis Shrimp, Monodon, Qarmoutus, Tiktaalik, Takifugu, Pygocentrus.
@@ -70,3 +73,7 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
   Fixes: add Valguero to Cyclops, Minotaurus, Seahorse, Ice Golem, S-Andrewsarchus, S-Deinonychus, S-Dreadmare, S-Helicoprion, S-Maewing, S-Pyromane,
   S-Rhyniognatha, S-Rock Drake. Ice Golem also spawns on Dragontopia + Genesis 1. Remove Valguero from S-Fasolasuchus, S-Griffin, S-Megalosaurus,
   S-Ossidon, S-Lightning Wyvern, S-Poison Wyvern (normal ones don't spawn here).
+- **Lost Colony** (table 2026-12-14): 166 incl. mods (135 game + 31 mod). Missing: 22 Revenants, 3 Thrall types, Polar Bear, S-Titanoscorpius.
+  Table's "Stag" = Megaloceros. No grassland/jungle/ocean/Giga areas → no Minotaurus, Seahorse, Cyclops, S-Maewing, S-Andrewsarchus. S-Fenrir assumed (snow valley).
+  Fixes: add Lost Colony to S-Allosaurus, S-Ankylo, S-Araneo, S-Ceratosaurus, S-Daeodon, S-Dire Bear, S-Doedicurus, S-Dreadmare, S-Fenrir, S-Managarmr,
+  S-Megalosaurus, S-Otter, S-Queen Bee, S-Rex, S-Snow Owl, S-Spinosaurus, S-Therizinosaurus, S-Thylacoleo, S-Triceratops, S-Yutyrannus.
