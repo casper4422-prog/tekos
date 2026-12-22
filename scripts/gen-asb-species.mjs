@@ -11,7 +11,7 @@ const asb = [...load('ASA-values.json'), ...load('values.json')].filter(s => s.b
 
 // Only creatures a player can own (the vault list) — wild-only/boss creatures can't be imported.
 const tekos = new Set(Object.entries(JSON.parse(fs.readFileSync('data/species.json', 'utf8')))
-	.filter(([, e]) => e.obtain !== 'wild').map(([k]) => k));
+	.filter(([, e]) => e.obtain !== 'wild' && e.obtain !== 'hidden').map(([k]) => k));
 
 // ASB short names → TekOS names. Only add pairs that are certainly the same creature.
 const ALIASES = {
@@ -30,6 +30,8 @@ for (const s of asb) {
 	if (tekos.has(s.name)) names[s.name] = s.name;
 	else if (ALIASES[s.name] && tekos.has(ALIASES[s.name])) names[s.name] = ALIASES[s.name];
 }
+// Old TekOS / in-game names people may still have in a sheet.
+for (const [from, to] of [['Moro Rex', 'Moro Rex Gen 1'], ['Moro Raptor', 'Moro Raptor Gen 1'], ['MoroRex Gen2', 'Moro Rex Gen 2']]) if (tekos.has(to)) names[from] = to;
 const bp = {};      // blueprint path → ASB name (all of them, so unknowns can still show ASB's name)
 for (const s of asb) if (!(s.blueprintPath in bp)) bp[s.blueprintPath] = s.name;
 

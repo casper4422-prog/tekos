@@ -44,3 +44,4 @@ S=set(sd)|{k for k,t in OWN.items() if any(t.lower() in c.lower().replace('gigan
 print('MOD TOTAL',len(S),sorted(S)); print('MOD NOT IN TEKOS OR MAP NOT LISTED',[(k,'no entry' if k not in d else 'add map') for k in sorted(S) if k not in d or mapname not in (d[k].get('spawnMaps') or [])])
 print('NUMBERED'); print(chr(10).join(f'{i}. {n}' for i,n in enumerate(sorted([*have,*miss])+sorted(S,key=lambda k:(not k.startswith('S-'),k)),1)))
 print('S- WHOSE NORMAL IS ONLY HERE AS X-/R-/TEK',[k for k in d if k.startswith('S-') and k not in S and any(f'{q}{B.get(k,k[2:])}' in have for q in ('X-','R-','Tek '))])
+if sys.argv[3:]: json.dump({'map':mapname,'have':sorted(have),'miss':sorted(miss),'mod':sorted(S)},open(sys.argv[3],'w'))   # optional: save the result

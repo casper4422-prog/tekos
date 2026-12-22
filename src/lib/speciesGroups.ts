@@ -3,12 +3,7 @@
 
 /** Every tameable flyer (category 'flyer'). Used by flyer-only boss badges. */
 export const TAMEABLE_FLYERS: readonly string[] = [
-	"Aberrant Archaeopteryx",
-	"Aberrant Argentavis",
 	"Aberrant Dimorphodon",
-	"Aberrant Microraptor",
-	"Aberrant Pelagornis",
-	"Aberrant Pteranodon",
 	"Archaeopteryx",
 	"Argentavis",
 	"Astrocetus",

@@ -6,7 +6,7 @@ MAP={'Aberration':'Aberration','Astraeos':'Astraeos','Crystal Isles':'Crystal Is
  'Genesis: Part 1 Ocean':'Genesis Part 1','Genesis: Part 2':'Genesis Part 2','Lost Colony':'Lost Colony','Lost Island':'Lost Island',
  'Ragnarok':'Ragnarok','Scorched Earth':'Scorched Earth','The Center':'The Center','The Island':'The Island','Valguero':'Valguero'}
 def key(s): return re.sub(r'[^a-z0-9]','',s.lower())
-ALIAS={'cerato':'ceratosaurus','pulmonoscorpiusqueen':'pulmonoscorpiusmonarch','astralpulmonoscorpiusqueen':'astralpulmonoscorpiusmonarch','stag':'megaloceros','sarco':'sarcosuchus','spino':'spinosaurus','pachy':'pachycephalosaurus','aberrantsarco':'aberrantsarcosuchus','aberrantspino':'aberrantspinosaurus',
+ALIAS={'firelion':'pyromane','cerato':'ceratosaurus','pulmonoscorpiusqueen':'pulmonoscorpiusmonarch','astralpulmonoscorpiusqueen':'astralpulmonoscorpiusmonarch','stag':'megaloceros','sarco':'sarcosuchus','spino':'spinosaurus','pachy':'pachycephalosaurus','aberrantsarco':'aberrantsarcosuchus','aberrantspino':'aberrantspinosaurus',
  'xspino':'xspinosaurus','trex':'rex','alpharex':'alphatrex','paracer':'paraceratherium','quetzalcoatlus':'quetzal','procoptodon':'procoptodon',
  'bronto':'brontosaurus','stego':'stegosaurus','trike':'triceratops','anky':'ankylosaurus','theriz':'therizinosaur','therizino':'therizinosaur',
  'therizinosaurus':'therizinosaur','compsognathus':'compy','dimetrodon':'dimetrodon','dilo':'dilophosaur','raptor':'raptor','titanomyrmadrone':'titanomyrma','titanomyrmasoldier':'titanomyrma',

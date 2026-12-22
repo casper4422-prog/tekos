@@ -28690,9 +28690,9 @@
    "combat",
    "boss"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -29430,9 +29430,9 @@
   "badgeCategories": [
    "utility"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -29607,9 +29607,9 @@
    "transport",
    "combat"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -30163,9 +30163,9 @@
    "utility",
    "transport"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -31282,9 +31282,9 @@
    "boss",
    "support"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -31459,9 +31459,9 @@
    "combat",
    "boss"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -33517,9 +33517,9 @@
   "badgeCategories": [
    "transport"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -34078,9 +34078,9 @@
    "combat",
    "pvp"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -34808,9 +34808,9 @@
    "combat",
    "boss"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -35179,9 +35179,9 @@
    "combat",
    "boss"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -35354,9 +35354,9 @@
   "badgeCategories": [
    "utility"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -35531,9 +35531,9 @@
    "combat",
    "pvp"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -36451,9 +36451,9 @@
    "combat",
    "boss"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -37009,9 +37009,9 @@
    "utility",
    "harvesting"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -37181,9 +37181,9 @@
    "utility",
    "harvesting"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -37545,9 +37545,9 @@
    "boss",
    "scout"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -37720,9 +37720,9 @@
   "badgeCategories": [
    "transport"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -39602,7 +39602,9 @@
    "arena-based combat"
   ],
   "spawnMaps": [
-   "Valguero"
+   "Valguero",
+   "The Island",
+   "The Center"
   ],
   "spawnZones": [
    "Broodmother Arena (summoned only)"
@@ -47441,9 +47443,9 @@
    "boss",
    "scout"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -47621,9 +47623,9 @@
    "combat",
    "boss"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -48705,9 +48707,9 @@
    "combat",
    "support"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)",
+  "tameable": null,
+  "obtain": "hidden",
+  "obtainNote": "HIDDEN (Casper): no source has this Aberrant in ASA yet; switch on when a map adds it",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -49789,9 +49791,9 @@
    "Acrocanthosaurus Egg"
   ]
  },
- "Moro Rex": {
+ "Moro Rex Gen 1": {
   "id": "MORO_REX_220",
-  "name": "Moro Rex",
+  "name": "Moro Rex Gen 1",
   "icon": "🦖",
   "category": "combat",
   "rarity": "legendary",
@@ -49937,7 +49939,8 @@
    "Genesis Part 2",
    "Fjordur",
    "Crystal Isles",
-   "Lost Island"
+   "Lost Island",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Everywhere dangerous, limited spawns due to power"
@@ -49986,13 +49989,13 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
- "Moro Raptor": {
+ "Moro Raptor Gen 1": {
   "id": "MORO_RAPTOR_221",
-  "name": "Moro Raptor",
+  "name": "Moro Raptor Gen 1",
   "icon": "🦖",
   "category": "combat",
   "rarity": "rare",
@@ -50137,7 +50140,8 @@
    "Genesis Part 2",
    "Fjordur",
    "Crystal Isles",
-   "Lost Island"
+   "Lost Island",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Forests",
@@ -50189,7 +50193,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -50733,7 +50737,12 @@
    "warrior coordination"
   ],
   "spawnMaps": [
-   "Astraeos"
+   "Astraeos",
+   "The Center",
+   "Valguero",
+   "Ragnarok",
+   "The Island",
+   "Extinction"
   ],
   "spawnZones": [
    "Grasslands",
@@ -50784,7 +50793,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -50919,7 +50928,12 @@
    "gentle creature coordination"
   ],
   "spawnMaps": [
-   "Astraeos"
+   "Astraeos",
+   "The Center",
+   "Valguero",
+   "Ragnarok",
+   "The Island",
+   "Genesis Part 1"
   ],
   "spawnZones": [
    "Deep ocean",
@@ -50988,7 +51002,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   },
   "equipment": [
@@ -51137,7 +51151,12 @@
    "enhanced stamina over Giganotosaurus"
   ],
   "spawnMaps": [
-   "Astraeos"
+   "Astraeos",
+   "The Center",
+   "Valguero",
+   "Ragnarok",
+   "The Island",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Mountainous regions",
@@ -51188,7 +51207,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -51330,7 +51349,11 @@
    "Crystal Isles",
    "Lost Island",
    "Fjordur",
-   "Aberration"
+   "Astraeos",
+   "Genesis Part 1",
+   "Extinction",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Forests, grasslands, redwood forests. Has a 10% chance to spawn in place of a standard Allosaurus."
@@ -51379,7 +51402,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -51528,7 +51551,13 @@
    "Crystal Isles",
    "Lost Island",
    "Fjordur",
-   "Aberration"
+   "Aberration",
+   "Astraeos",
+   "Scorched Earth",
+   "Genesis Part 1",
+   "Extinction",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Mountains, rocky highlands, metal-rich areas. Has a 10% chance to spawn in place of a standard Ankylosaurus."
@@ -51576,7 +51605,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -51722,7 +51751,8 @@
    "Crystal Isles",
    "Lost Island",
    "Fjordur",
-   "Aberration"
+   "Astraeos",
+   "Genesis Part 1"
   ],
   "spawnZones": [
    "Deep ocean areas, arctic waters, underwater caves. Has a 10% chance to spawn in place of a standard Basilosaurus."
@@ -51771,7 +51801,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -51953,7 +51983,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -52092,7 +52122,12 @@
    "Fjordur",
    "Lost Island",
    "Genesis Part 2",
-   "Astraeos"
+   "Astraeos",
+   "Scorched Earth",
+   "Genesis Part 1",
+   "Extinction",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Uses \"DinoSpawnEntriesGrassland\" & \"DinoSpawnEntriesGrassland_Astraeos\" spawn containers. Has a 10% chance to spawn in place of a standard Ceratosaurus."
@@ -52141,7 +52176,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -52282,7 +52317,12 @@
    "Crystal Isles",
    "Lost Island",
    "Fjordur",
-   "Aberration"
+   "Astraeos",
+   "Scorched Earth",
+   "Genesis Part 1",
+   "Extinction",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Forests, plains, areas with diverse food sources. Has a 10% chance to spawn in place of a standard Daeodon."
@@ -52331,7 +52371,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -52465,7 +52505,10 @@
   "uniqueMechanics": [
    "Knockout tame, Breedable, does not gain bonus levels from taming effectiveness. S-Dinos can crossbreed with non-S-Dinos."
   ],
-  "spawnMaps": [],
+  "spawnMaps": [
+   "Valguero",
+   "Dragontopia"
+  ],
   "spawnZones": [
    "Has a 10% chance to spawn in place of a Raptor."
   ],
@@ -52513,7 +52556,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -52650,7 +52693,12 @@
    "Ragnarok",
    "Valguero",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos",
+   "Scorched Earth",
+   "Genesis Part 1",
+   "Extinction",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Swamps and rivers. Has a 10% chance to spawn in place of a standard Deinosuchus."
@@ -52698,7 +52746,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -52846,7 +52894,13 @@
    "Valguero",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos",
+   "Genesis Part 1",
+   "Aberration",
+   "Extinction",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Forests, mountains, rivers, polar regions (Polar variant). Has a 10% chance to spawn in place of a standard Direbear."
@@ -52897,7 +52951,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -53040,7 +53094,14 @@
    "Valguero",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos",
+   "Scorched Earth",
+   "Genesis Part 1",
+   "Aberration",
+   "Extinction",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Mountains, rocky highlands, stone-rich areas. Has a 10% chance to spawn in place of a standard Doedicurus."
@@ -53089,7 +53150,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -53226,12 +53287,12 @@
   "spawnMaps": [
    "Scorched Earth",
    "Ragnarok",
-   "Extinction",
-   "Valguero",
-   "Genesis Part 1",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos",
+   "Aberration",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Deserts and arid areas. Has a 10% chance to spawn in place of a standard Fasolasuchus."
@@ -53280,7 +53341,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -53418,7 +53479,10 @@
    "Valguero",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos",
+   "Extinction",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Uses \"DinoSpawnEntriesSnow\" spawn container. Has a 10% chance to spawn in place of its vanilla variant's normal spawns."
@@ -53467,7 +53531,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -53608,7 +53672,8 @@
    "Valguero",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos"
   ],
   "spawnZones": [
    "Wyvern trenches, volcanic areas, high altitude nesting sites. Has a 10% chance to spawn in place of a standard Fire Wyvern."
@@ -53657,7 +53722,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -53793,11 +53858,11 @@
   ],
   "spawnMaps": [
    "Ragnarok",
-   "Valguero",
    "Crystal Isles",
    "Lost Island",
    "Fjordur",
-   "The Center"
+   "The Center",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Mountainous regions, highlands, cliff areas, elevated terrain. Has a 10% chance to spawn in place of a standard Griffin."
@@ -53847,7 +53912,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -54036,7 +54101,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -54173,10 +54238,10 @@
   "spawnMaps": [
    "Scorched Earth",
    "Ragnarok",
-   "Valguero",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos"
   ],
   "spawnZones": [
    "Wyvern trenches, storm-prone areas, high altitude nesting sites. Has a 10% chance to spawn in place of a standard Lightning Wyvern."
@@ -54225,7 +54290,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -54409,7 +54474,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -54543,7 +54608,13 @@
   "spawnMaps": [
    "Genesis Part 2",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "The Center",
+   "Valguero",
+   "Astraeos",
+   "Ragnarok",
+   "The Island",
+   "Genesis Part 1"
   ],
   "spawnZones": [
    "Jungles. Has a 10% chance to spawn in place of a standard Maewing."
@@ -54593,7 +54664,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -54733,7 +54804,10 @@
    "Valguero",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos",
+   "Extinction",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Deserts, caves, areas with rocky terrain. Has a 10% chance to spawn in place of a standard Mantis."
@@ -54783,7 +54857,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -54925,7 +54999,9 @@
    "Valguero",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos",
+   "Genesis Part 1"
   ],
   "spawnZones": [
    "Deep ocean, open water areas, underwater trenches. Uses \"DinoSpawnEntries_Ocean\" spawner. Has a 10% chance to spawn in place of a standard Megalodon."
@@ -54973,7 +55049,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -55115,11 +55191,16 @@
    "The Island",
    "The Center",
    "Ragnarok",
-   "Valguero",
    "Crystal Isles",
    "Lost Island",
    "Fjordur",
-   "Aberration"
+   "Aberration",
+   "Astraeos",
+   "Scorched Earth",
+   "Genesis Part 1",
+   "Extinction",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Caves, underground areas, dark forest depths.",
@@ -55170,7 +55251,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -55319,7 +55400,9 @@
    "Valguero",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos",
+   "Genesis Part 1"
   ],
   "spawnZones": [
    "Deep ocean, underwater trenches, very deep water only.",
@@ -55369,7 +55452,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -55513,7 +55596,12 @@
    "Crystal Isles",
    "Lost Island",
    "Fjordur",
-   "Aberration"
+   "Aberration",
+   "Astraeos",
+   "Genesis Part 1",
+   "Extinction",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Rivers, coastal areas, freshwater sources, near water.",
@@ -55562,7 +55650,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -55708,7 +55796,9 @@
    "Valguero",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos",
+   "Genesis Part 1"
   ],
   "spawnZones": [
    "Deep ocean, underwater trenches, very deep water only.",
@@ -55758,7 +55848,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -55898,10 +55988,10 @@
   "spawnMaps": [
    "Scorched Earth",
    "Ragnarok",
-   "Valguero",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos"
   ],
   "spawnZones": [
    "Wyvern trenches, swampy areas, high altitude nesting sites.",
@@ -55951,7 +56041,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -56084,7 +56174,14 @@
    "Valguero",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos",
+   "Scorched Earth",
+   "Genesis Part 1",
+   "Aberration",
+   "Extinction",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Redwood forests, areas with natural bee hives.",
@@ -56135,7 +56232,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -56330,7 +56427,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -56472,7 +56569,12 @@
    "Crystal Isles",
    "Lost Island",
    "Fjordur",
-   "Aberration"
+   "Astraeos",
+   "Scorched Earth",
+   "Genesis Part 1",
+   "Extinction",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Inland areas, mountain regions, dangerous zones.",
@@ -56522,7 +56624,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -56666,7 +56768,12 @@
   ],
   "spawnMaps": [
    "Fjordur",
-   "Lost Island"
+   "Lost Island",
+   "Valguero",
+   "Astraeos",
+   "Ragnarok",
+   "The Island",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Ancient forests, bio-diverse areas, primordial regions.",
@@ -56718,7 +56825,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -56862,7 +56969,10 @@
    "Aberration",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Valguero",
+   "Astraeos",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Deep underground areas, Element regions, dangerous caverns with nests.",
@@ -56913,7 +57023,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -57050,7 +57160,10 @@
    "Valguero",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Ragnarok",
+   "Genesis Part 1",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Underground areas, bioluminescent zones, cave pastures.",
@@ -57099,7 +57212,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -57246,10 +57359,12 @@
   ],
   "spawnMaps": [
    "Extinction",
-   "Genesis Part 1",
    "Genesis Part 2",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Snow Dome (Extinction), frozen biomes, tundra areas.",
@@ -57302,7 +57417,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -57450,7 +57565,12 @@
    "Crystal Isles",
    "Lost Island",
    "Fjordur",
-   "Aberration"
+   "Aberration",
+   "Astraeos",
+   "Genesis Part 1",
+   "Extinction",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Rivers, lakes, coastal areas, anywhere near water.",
@@ -57500,7 +57620,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -57651,7 +57771,11 @@
    "Crystal Isles",
    "Lost Island",
    "Fjordur",
-   "Aberration"
+   "Astraeos",
+   "Genesis Part 1",
+   "Extinction",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Forests, jungles, areas with dense vegetation.",
@@ -57702,7 +57826,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -57847,7 +57971,12 @@
    "Crystal Isles",
    "Lost Island",
    "Fjordur",
-   "Aberration"
+   "Astraeos",
+   "Scorched Earth",
+   "Genesis Part 1",
+   "Extinction",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Redwood forests, caves, cliffs, anywhere with vertical surfaces.",
@@ -57898,7 +58027,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -58046,7 +58175,12 @@
    "Crystal Isles",
    "Lost Island",
    "Fjordur",
-   "Aberration"
+   "Aberration",
+   "Astraeos",
+   "Genesis Part 1",
+   "Extinction",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Plains, forests, grasslands, beaches, areas with vegetation.",
@@ -58096,7 +58230,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -58239,7 +58373,9 @@
    "Valguero",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Plains, grasslands, open areas.",
@@ -58289,7 +58425,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -58433,7 +58569,8 @@
    "Extinction",
    "Genesis Part 2",
    "Fjordur",
-   "Astraeos"
+   "Astraeos",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Desert Dome (Extinction), wasteland areas, rocky terrain.",
@@ -58483,7 +58620,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -62169,7 +62306,10 @@
    "unique damage resistances"
   ],
   "spawnMaps": [
-   "Lost Colony"
+   "Lost Colony",
+   "Valguero",
+   "Genesis Part 1",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Snow Desert biome on Valguero"
@@ -65619,194 +65759,6 @@
    null,
    "Patterning",
    null
-  ]
- },
- "Mantis Shrimp": {
-  "id": "MANTIS_SHRIMP_352",
-  "name": "Mantis Shrimp",
-  "icon": "🦐",
-  "category": "aquatic",
-  "rarity": "rare",
-  "source": "ARK Additions Mod",
-  "variants": [
-   "Standard"
-  ],
-  "dossierText": "A colossal version of its real-world namesake, the Mantis Shrimp is one of the ocean's most formidable brawlers. It is an aggressive, territorial crustacean that patrols the seabed. Its most terrifying weapon is its pair of club-like appendages, which it can use to deliver a 'Power Punch'. This attack must be charged, but when unleashed, it deals devastating damage and torpor, capable of knocking out even powerful sea creatures in a single blow. This makes the Mantis Shrimp both a dangerous foe and an invaluable taming assistant. Its hardened shell provides excellent protection, making it a true underwater tank.",
-  "temperament": "Territorial",
-  "diet": "piscivore",
-  "habitat": "Ocean floor, underwater caves",
-  "realWorldBasis": "Mantis shrimp",
-  "sizeClass": "Medium",
-  "tamingMethod": "Knockout",
-  "tamingType": "Violent taming with tranquilizers",
-  "preferredKibble": "Exceptional Kibble",
-  "favoriteFood": "Exceptional Kibble",
-  "tamingSpeed": "Slow",
-  "torpor": {
-   "baseValue": 1000.0,
-   "depleteRate": "Slow"
-  },
-  "specialRequirements": "Power Punch deals high torpor, making it dangerous to fight directly. It has high natural armor.",
-  "baseStats": {
-   "health": 40.0,
-   "stamina": 180.0,
-   "oxygen": 600.0,
-   "food": 350.0,
-   "weight": 45.0,
-   "melee": 28.0,
-   "speed": 100,
-   "torpor": 1000.0
-  },
-  "statScaling": {
-   "health": 8.0,
-   "stamina": 18.0,
-   "oxygen": 60.0,
-   "food": 35.0,
-   "weight": 0.9,
-   "melee": 1.12,
-   "speed": 1
-  },
-  "saddleLevel": 76,
-  "saddleType": "Mantis Shrimp Saddle",
-  "saddleArmor": 25,
-  "platformLimit": 0,
-  "specialAbilities": [
-   "Power Punch (high damage and torpor)",
-   "natural armor"
-  ],
-  "attackTypes": [
-   "Claw Jab",
-   "Power Punch"
-  ],
-  "canCarry": [
-   "None"
-  ],
-  "primaryRole": "Underwater brawler and taming assistant",
-  "secondaryRoles": [
-   "Ocean floor combat",
-   "knockout specialist"
-  ],
-  "gatheringResources": [
-   "Chitin",
-   "Meat",
-   "Pearls",
-   "Oil"
-  ],
-  "gatheringEfficiency": {
-   "Chitin": 8,
-   "Pearls": 7
-  },
-  "ratings": {
-   "combat": 9,
-   "transport": 5,
-   "speed": 5,
-   "survivability": 8
-  },
-  "environmentalResistances": [
-   "High natural armor, pressure immunity"
-  ],
-  "preferredBiome": "Ocean floor",
-  "temperatureRange": {
-   "min": 0,
-   "max": 30
-  },
-  "oxygenRequirement": "Water breathing only",
-  "breeding": {
-   "cooldown": "18-48 hours",
-   "gestationTime": "4 hours",
-   "babyFoodConsumption": "High",
-   "maturationTime": "2 days",
-   "colorRegions": 6,
-   "colorRegionNames": [
-    "Body",
-    "Carapace",
-    "Legs",
-    "Claws",
-    "Eyes",
-    "Markings"
-   ],
-   "mutationChance": 7.31,
-   "breedingDifficulty": "Hard"
-  },
-  "workstation": null,
-  "resourceProduction": null,
-  "structureFunctions": null,
-  "buffAuras": [
-   "None"
-  ],
-  "debuffAbilities": [
-   "Power Punch inflicts massive torpor"
-  ],
-  "uniqueMechanics": [
-   "Charged punch ability"
-  ],
-  "spawnMaps": [
-   "The Island",
-   "The Center",
-   "Ragnarok"
-  ],
-  "spawnZones": [
-   "Ocean floor",
-   "underwater caves"
-  ],
-  "rarityRating": "Rare",
-  "levelRange": "1-150",
-  "packBehavior": "Solitary",
-  "territorialBehavior": "Aggressive",
-  "difficultyRating": "Hard",
-  "beginnerFriendly": false,
-  "endGameViable": true,
-  "bossFightCapable": true,
-  "pvpMeta": "Medium",
-  "resourceInvestment": "High",
-  "maintenanceLevel": "Medium",
-  "badgeCategories": [
-   "combat",
-   "boss",
-   "mod"
-  ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "infobox yes",
-  "statScalingTamed": {
-   "health": 0.27,
-   "stamina": 0.1,
-   "oxygen": 0.1,
-   "food": 0.1,
-   "weight": 0.04,
-   "melee": 0.1
-  },
-  "speedsCmPerSec": {
-   "walk": 100.0
-  },
-  "audit": {
-   "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "wiki",
-    "disputes": [],
-    "resolved": [],
-    "stillOpen": null
-   },
-   "facts": {
-    "checkedAt": "2026-12-22",
-    "sources": [
-     "page"
-    ],
-    "fields": [
-     "diet",
-     "eggs",
-     "rideable",
-     "temperament"
-    ]
-   },
-   "maps": {
-    "checkedAt": "2026-12-22",
-    "source": null
-   }
-  },
-  "rideable": false,
-  "eggs": [
-   "Mantis Shrimp Egg"
   ]
  },
  "Megalania": {
@@ -79911,14 +79863,14 @@
   "variants": [
    "Wyvern Variant"
   ],
-  "dossierText": "An undead horror spawned by the Dodo Wyvern, the Zombie Fire Wyvern is a terrifying sight. It is the reanimated corpse of a Fire Wyvern, its flesh rotting and its eyes glowing with malevolent energy. It retains the powerful fire breath of its living form and is relentlessly aggressive. These creatures serve as the Dodo Wyvern's elite guards, attacking any survivors who dare to challenge their master. They cannot be tamed and will turn to dust once their creator is vanquished.",
+  "dossierText": "An undead Fire Wyvern raised by the Dodo Wyvern during Fear Evolved. Beat the Dodo Wyvern and you can claim one of its Zombie Wyverns for yourself. It cannot be bred.",
   "temperament": "Aggressive",
   "diet": "carnivore",
   "habitat": "Spawns during Dodo Wyvern boss fight",
   "realWorldBasis": "Zombie Dragon",
   "sizeClass": "Colossal",
-  "tamingMethod": "Cannot be tamed",
-  "tamingType": null,
+  "tamingMethod": "Special",
+  "tamingType": "Claimed after defeating the Dodo Wyvern (Fear Evolved)",
   "preferredKibble": null,
   "favoriteFood": null,
   "tamingSpeed": null,
@@ -79926,7 +79878,7 @@
    "baseValue": 725,
    "depleteRate": "N/A"
   },
-  "specialRequirements": "Event boss minion, untameable.",
+  "specialRequirements": "Cannot be bred.",
   "baseStats": {
    "health": 1295,
    "stamina": 315,
@@ -79960,7 +79912,7 @@
   "canCarry": [
    "N/A"
   ],
-  "primaryRole": "Boss Minion",
+  "primaryRole": "Event wyvern mount",
   "secondaryRoles": [
    "Area denial"
   ],
@@ -79991,9 +79943,9 @@
    "eggTempMax": null,
    "incubationSeconds": null,
    "gestationSeconds": null,
-   "maturationSeconds": 333333.3,
-   "matingCooldownMin": 64800,
-   "matingCooldownMax": 172800,
+   "maturationSeconds": null,
+   "matingCooldownMin": null,
+   "matingCooldownMax": null,
    "colorRegionNames": [
     "Body",
     "Wings"
@@ -80010,7 +79962,8 @@
    "Fire breath causes burning"
   ],
   "uniqueMechanics": [
-   "Boss minion AI"
+   "Claimed after the Dodo Wyvern fight",
+   "Cannot be bred"
   ],
   "spawnMaps": [
    "Scorched Earth"
@@ -80033,9 +79986,9 @@
    "combat",
    "boss"
   ],
-  "tameable": false,
-  "obtain": "wild",
-  "obtainNote": "ASB asb-asa",
+  "tameable": true,
+  "obtain": "other",
+  "obtainNote": "wiki: claimable after defeating the Dodo Wyvern; Casper owns them",
   "statScalingTamed": {
    "health": 0.162,
    "stamina": 0.05,
@@ -80122,14 +80075,14 @@
   "variants": [
    "Wyvern Variant"
   ],
-  "dossierText": "An undead horror spawned by the Dodo Wyvern, the Zombie Lightning Wyvern is a terrifying sight. It is the reanimated corpse of a Lightning Wyvern, its flesh rotting and its eyes glowing with malevolent energy. It retains the powerful lightning breath of its living form and is relentlessly aggressive. These creatures serve as the Dodo Wyvern's elite guards, attacking any survivors who dare to challenge their master. They cannot be tamed and will turn to dust once their creator is vanquished.",
+  "dossierText": "An undead Lightning Wyvern raised by the Dodo Wyvern during Fear Evolved. Beat the Dodo Wyvern and you can claim one of its Zombie Wyverns for yourself. It cannot be bred.",
   "temperament": "Aggressive",
   "diet": "carnivore",
   "habitat": "Spawns during Dodo Wyvern boss fight",
   "realWorldBasis": "Zombie Dragon",
   "sizeClass": "Colossal",
-  "tamingMethod": "Cannot be tamed",
-  "tamingType": null,
+  "tamingMethod": "Special",
+  "tamingType": "Claimed after defeating the Dodo Wyvern (Fear Evolved)",
   "preferredKibble": null,
   "favoriteFood": null,
   "tamingSpeed": null,
@@ -80137,7 +80090,7 @@
    "baseValue": 725,
    "depleteRate": "N/A"
   },
-  "specialRequirements": "Event boss minion, untameable.",
+  "specialRequirements": "Cannot be bred.",
   "baseStats": {
    "health": 1295,
    "stamina": 315,
@@ -80171,7 +80124,7 @@
   "canCarry": [
    "N/A"
   ],
-  "primaryRole": "Boss Minion",
+  "primaryRole": "Event wyvern mount",
   "secondaryRoles": [
    "Area denial"
   ],
@@ -80202,9 +80155,9 @@
    "eggTempMax": null,
    "incubationSeconds": null,
    "gestationSeconds": null,
-   "maturationSeconds": 333333.3,
-   "matingCooldownMin": 64800,
-   "matingCooldownMax": 172800,
+   "maturationSeconds": null,
+   "matingCooldownMin": null,
+   "matingCooldownMax": null,
    "colorRegionNames": [
     "Body",
     "Wings"
@@ -80221,7 +80174,8 @@
    "Lightning breath causes high damage"
   ],
   "uniqueMechanics": [
-   "Boss minion AI"
+   "Claimed after the Dodo Wyvern fight",
+   "Cannot be bred"
   ],
   "spawnMaps": [
    "Scorched Earth"
@@ -80244,9 +80198,9 @@
    "combat",
    "boss"
   ],
-  "tameable": false,
-  "obtain": "wild",
-  "obtainNote": "ASB asb-asa",
+  "tameable": true,
+  "obtain": "other",
+  "obtainNote": "wiki: claimable after defeating the Dodo Wyvern; Casper owns them",
   "statScalingTamed": {
    "health": 0.162,
    "stamina": 0.05,
@@ -80333,14 +80287,14 @@
   "variants": [
    "Wyvern Variant"
   ],
-  "dossierText": "An undead horror spawned by the Dodo Wyvern, the Zombie Poison Wyvern is a terrifying sight. It is the reanimated corpse of a Poison Wyvern, its flesh rotting and its eyes glowing with malevolent energy. It retains the powerful poison breath of its living form, launching toxic projectiles that explode into a noxious cloud. These creatures serve as the Dodo Wyvern's elite guards, attacking any survivors who dare to challenge their master. They cannot be tamed and will turn to dust once their creator is vanquished.",
+  "dossierText": "An undead Poison Wyvern raised by the Dodo Wyvern during Fear Evolved. Beat the Dodo Wyvern and you can claim one of its Zombie Wyverns for yourself. It cannot be bred.",
   "temperament": "Aggressive",
   "diet": "carnivore",
   "habitat": "Spawns during Dodo Wyvern boss fight",
   "realWorldBasis": "Zombie Dragon",
   "sizeClass": "Colossal",
-  "tamingMethod": "Cannot be tamed",
-  "tamingType": null,
+  "tamingMethod": "Special",
+  "tamingType": "Claimed after defeating the Dodo Wyvern (Fear Evolved)",
   "preferredKibble": null,
   "favoriteFood": null,
   "tamingSpeed": null,
@@ -80348,7 +80302,7 @@
    "baseValue": 725,
    "depleteRate": "N/A"
   },
-  "specialRequirements": "Event boss minion, untameable.",
+  "specialRequirements": "Cannot be bred.",
   "baseStats": {
    "health": 1295,
    "stamina": 315,
@@ -80382,7 +80336,7 @@
   "canCarry": [
    "N/A"
   ],
-  "primaryRole": "Boss Minion",
+  "primaryRole": "Event wyvern mount",
   "secondaryRoles": [
    "Area denial"
   ],
@@ -80413,9 +80367,9 @@
    "eggTempMax": null,
    "incubationSeconds": null,
    "gestationSeconds": null,
-   "maturationSeconds": 333333.3,
-   "matingCooldownMin": 64800,
-   "matingCooldownMax": 172800,
+   "maturationSeconds": null,
+   "matingCooldownMin": null,
+   "matingCooldownMax": null,
    "colorRegionNames": [
     "Body",
     "Wings"
@@ -80432,7 +80386,8 @@
    "Poison breath ignores armor"
   ],
   "uniqueMechanics": [
-   "Boss minion AI"
+   "Claimed after the Dodo Wyvern fight",
+   "Cannot be bred"
   ],
   "spawnMaps": [
    "Scorched Earth"
@@ -80455,9 +80410,9 @@
    "combat",
    "boss"
   ],
-  "tameable": false,
-  "obtain": "wild",
-  "obtainNote": "ASB asb-asa",
+  "tameable": true,
+  "obtain": "other",
+  "obtainNote": "wiki: claimable after defeating the Dodo Wyvern; Casper owns them",
   "statScalingTamed": {
    "health": 0.162,
    "stamina": 0.05,
@@ -85095,7 +85050,6 @@
    "minion summoning"
   ],
   "spawnMaps": [
-   "Scorched Earth",
    "Ragnarok"
   ],
   "spawnZones": [
@@ -89921,914 +89875,6 @@
   },
   "rideable": false
  },
- "Monodon": {
-  "id": "MONODON_477",
-  "name": "Monodon",
-  "icon": "🐋",
-  "category": "aquatic",
-  "rarity": "uncommon",
-  "source": "ARK Additions Mod",
-  "variants": [
-   "Standard"
-  ],
-  "dossierText": "The Monodon, more commonly known as the Narwhal, is a medium-sized whale that travels the frigid arctic waters. Its most famous feature is its long, spiraled tusk, which is not just for show. The Monodon can use this tusk to impale its foes, causing a deep, bleeding wound. It can also emit a sonar pulse from its head, detecting nearby creatures through the murky depths. They are social animals, and a pack of these tusked whales can be a formidable force in their icy domain.",
-  "temperament": "Defensive",
-  "diet": "piscivore",
-  "habitat": "Arctic oceans",
-  "realWorldBasis": "Monodon monoceros (Narwhal)",
-  "sizeClass": "Large",
-  "tamingMethod": "Knockout",
-  "tamingType": "Violent taming with tranquilizers",
-  "preferredKibble": "Superior Kibble",
-  "favoriteFood": "Superior Kibble",
-  "tamingSpeed": "Slow",
-  "torpor": {
-   "baseValue": 1000.0,
-   "depleteRate": "Slow"
-  },
-  "specialRequirements": "Neutral but will defend its pod if attacked.",
-  "baseStats": {
-   "health": 2300.0,
-   "stamina": 275.0,
-   "oxygen": 150.0,
-   "food": 1700.0,
-   "weight": 300.0,
-   "melee": 40.0,
-   "speed": 100,
-   "torpor": 1000.0
-  },
-  "statScaling": {
-   "health": 460.0,
-   "stamina": 27.5,
-   "oxygen": 15.0,
-   "food": 170.0,
-   "weight": 6.0,
-   "melee": 2.0,
-   "speed": 1
-  },
-  "saddleLevel": 58,
-  "saddleType": "Monodon Saddle",
-  "saddleArmor": 25,
-  "platformLimit": 0,
-  "specialAbilities": [
-   "Bleeding tusk attack",
-   "echolocation"
-  ],
-  "attackTypes": [
-   "Tusk Impale (bleed)",
-   "Bite",
-   "Sonar Pulse"
-  ],
-  "canCarry": [
-   "None"
-  ],
-  "primaryRole": "Arctic combat and scout",
-  "secondaryRoles": [
-   "Bleed damage specialist",
-   "creature finder"
-  ],
-  "gatheringResources": [
-   "Meat",
-   "Fish Meat",
-   "Hide"
-  ],
-  "gatheringEfficiency": {
-   "Fish Meat": 8
-  },
-  "ratings": {
-   "combat": 7,
-   "transport": 6,
-   "speed": 7,
-   "survivability": 8
-  },
-  "environmentalResistances": [
-   "Cold immunity"
-  ],
-  "preferredBiome": "Arctic oceans",
-  "temperatureRange": {
-   "min": -100,
-   "max": 10
-  },
-  "oxygenRequirement": "Air breathing",
-  "breeding": {
-   "cooldown": "18-48 hours",
-   "gestationTime": "8 hours",
-   "babyFoodConsumption": "High",
-   "maturationTime": "3 days",
-   "colorRegions": 4,
-   "colorRegionNames": [
-    "Body",
-    "Belly",
-    "Spots",
-    "Tusk"
-   ],
-   "mutationChance": 7.31,
-   "breedingDifficulty": "Hard"
-  },
-  "workstation": null,
-  "resourceProduction": null,
-  "structureFunctions": null,
-  "buffAuras": [
-   "None"
-  ],
-  "debuffAbilities": [
-   "Tusk attack inflicts a bleed effect."
-  ],
-  "uniqueMechanics": [
-   "Echolocation ability"
-  ],
-  "spawnMaps": [
-   "The Island",
-   "The Center",
-   "Ragnarok"
-  ],
-  "spawnZones": [
-   "Snow/Arctic Ocean"
-  ],
-  "rarityRating": "Uncommon",
-  "levelRange": "1-150",
-  "packBehavior": "Pods (3-5)",
-  "territorialBehavior": "Neutral",
-  "difficultyRating": "Medium",
-  "beginnerFriendly": false,
-  "endGameViable": true,
-  "bossFightCapable": false,
-  "pvpMeta": "Medium",
-  "resourceInvestment": "Medium",
-  "maintenanceLevel": "Medium",
-  "badgeCategories": [
-   "combat",
-   "utility",
-   "mod",
-   "scout"
-  ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "infobox yes",
-  "statScalingTamed": {
-   "health": 0.27,
-   "stamina": 0.1,
-   "oxygen": 0.1,
-   "food": 0.1,
-   "weight": 0.04,
-   "melee": 0.1
-  },
-  "speedsCmPerSec": {
-   "walk": 300.0,
-   "swim": 300.0
-  },
-  "audit": {
-   "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "wiki",
-    "disputes": [],
-    "resolved": [],
-    "stillOpen": null
-   },
-   "facts": {
-    "checkedAt": "2026-12-22",
-    "sources": [
-     "page"
-    ],
-    "fields": [
-     "diet",
-     "equipment",
-     "rideable",
-     "saddle",
-     "temperament"
-    ]
-   },
-   "maps": {
-    "checkedAt": "2026-12-22",
-    "source": null
-   }
-  },
-  "equipment": [
-   "Monodon Saddle"
-  ],
-  "saddle": {
-   "items": [
-    "Monodon Saddle"
-   ],
-   "level": null
-  },
-  "rideable": true
- },
- "Pygocentrus": {
-  "id": "PYGOCENTRUS_479",
-  "name": "Pygocentrus",
-  "icon": "🐟",
-  "category": "aquatic",
-  "rarity": "common",
-  "source": "ARK Additions Mod",
-  "variants": [
-   "Standard"
-  ],
-  "dossierText": "A more robust and dangerous version of the common Piranha, the Pygocentrus is a true terror of the inland waterways. It is slightly larger and its bite is more powerful, capable of inflicting a bleeding wound that drains the life from its victims. They hunt in frenzied schools, and a swarm of these 'Mega-Piranhas' can strip a survivor to the bone in seconds. They are an ever-present danger in the swamps and rivers, a clear sign that one should never travel the waters alone or unprepared.",
-  "temperament": "Aggressive",
-  "diet": "carnivore",
-  "habitat": "Rivers, swamps, lakes",
-  "realWorldBasis": "Pygocentrus (Piranha)",
-  "sizeClass": "Small",
-  "tamingMethod": "Cannot be tamed",
-  "tamingType": null,
-  "preferredKibble": null,
-  "favoriteFood": null,
-  "tamingSpeed": null,
-  "torpor": {
-   "baseValue": 100.0,
-   "depleteRate": "N/A"
-  },
-  "specialRequirements": "Hostile environmental hazard, cannot be tamed.",
-  "baseStats": {
-   "health": 250000.0,
-   "stamina": 100.0,
-   "oxygen": 150.0,
-   "food": 100.0,
-   "weight": 100.0,
-   "melee": 200.0,
-   "speed": 100,
-   "torpor": 100.0
-  },
-  "statScaling": {
-   "health": 50000.0,
-   "stamina": 10.0,
-   "oxygen": 15.0,
-   "food": 10.0,
-   "weight": 2.0,
-   "melee": 10.0,
-   "speed": 0.0
-  },
-  "saddleLevel": 0,
-  "saddleType": null,
-  "saddleArmor": 0,
-  "platformLimit": 0,
-  "specialAbilities": [
-   "Swarm tactics",
-   "bleeding bite"
-  ],
-  "attackTypes": [
-   "Bite (inflicts bleed)"
-  ],
-  "canCarry": [
-   "N/A"
-  ],
-  "primaryRole": "Environmental hazard",
-  "secondaryRoles": [
-   "Source of fish meat"
-  ],
-  "gatheringResources": [
-   "Raw Fish Meat"
-  ],
-  "gatheringEfficiency": {
-   "Raw Fish Meat": 7
-  },
-  "ratings": {
-   "combat": 4,
-   "transport": 0,
-   "speed": 5,
-   "survivability": 2
-  },
-  "speeds": {
-   "land": 0,
-   "flying": 0,
-   "swimming": 30,
-   "climbing": 0
-  },
-  "environmentalResistances": [
-   "None"
-  ],
-  "preferredBiome": "Rivers, swamps",
-  "temperatureRange": {
-   "min": 10,
-   "max": 40
-  },
-  "oxygenRequirement": "Water breathing only",
-  "breeding": {
-   "cooldown": "Cannot breed",
-   "gestationTime": "N/A",
-   "babyFoodConsumption": "N/A",
-   "maturationTime": "N/A",
-   "colorRegions": 2,
-   "colorRegionNames": [
-    "Body",
-    "Fins"
-   ],
-   "mutationChance": 0,
-   "breedingDifficulty": "Cannot breed"
-  },
-  "workstation": null,
-  "resourceProduction": null,
-  "structureFunctions": null,
-  "buffAuras": [
-   "None"
-  ],
-  "debuffAbilities": [
-   "Bite causes a bleeding effect."
-  ],
-  "uniqueMechanics": [
-   "Swarm AI",
-   "Bleed attack"
-  ],
-  "spawnMaps": [
-   "The Island",
-   "The Center",
-   "Ragnarok"
-  ],
-  "spawnZones": [
-   "Rivers",
-   "Swamps"
-  ],
-  "rarityRating": "Common",
-  "levelRange": "1-150",
-  "packBehavior": "Large schools",
-  "territorialBehavior": "Aggressive",
-  "difficultyRating": null,
-  "beginnerFriendly": false,
-  "endGameViable": false,
-  "bossFightCapable": false,
-  "pvpMeta": null,
-  "resourceInvestment": null,
-  "maintenanceLevel": null,
-  "badgeCategories": [
-   "combat",
-   "mod"
-  ],
-  "tameable": false,
-  "obtain": "wild",
-  "obtainNote": "infobox no ",
-  "statScalingTamed": {
-   "stamina": 0.0,
-   "oxygen": 0.0,
-   "food": 0.0,
-   "weight": 0.0,
-   "melee": 0.0,
-   "speed": 0.0
-  },
-  "audit": {
-   "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "wiki",
-    "disputes": [],
-    "resolved": [],
-    "stillOpen": null
-   },
-   "facts": {
-    "checkedAt": "2026-12-22",
-    "sources": [
-     "page"
-    ],
-    "fields": [
-     "rideable",
-     "temperament"
-    ]
-   },
-   "maps": {
-    "checkedAt": "2026-12-22",
-    "source": null
-   }
-  },
-  "rideable": false
- },
- "Qarmoutus": {
-  "id": "QARMOUTUS_480",
-  "name": "Qarmoutus",
-  "icon": "🐟",
-  "category": "aquatic",
-  "rarity": "uncommon",
-  "source": "ARK Additions Mod",
-  "variants": [
-   "Standard"
-  ],
-  "dossierText": "The Qarmoutus is a large, heavily armored catfish that patrols the bottoms of swamps and rivers. It is a territorial bottom-feeder, using the sharp spines on its fins to defend itself. When threatened, it can inject a potent venom that weakens its attacker, reducing their damage output. Its armored hide provides excellent protection, making it a surprisingly durable creature. A tamed Qarmoutus is a solid amphibious mount, capable of defending its rider with both its armored body and debilitating venom.",
-  "temperament": "Skittish",
-  "diet": "carrion",
-  "habitat": "Swamps, rivers",
-  "realWorldBasis": "Qarmoutus (extinct catfish)",
-  "sizeClass": "Medium",
-  "tamingMethod": "Knockout",
-  "tamingType": "Violent taming with tranquilizers",
-  "preferredKibble": "Regular Kibble",
-  "favoriteFood": "Regular Kibble",
-  "tamingSpeed": "Medium",
-  "torpor": {
-   "baseValue": 15.0,
-   "depleteRate": "Medium"
-  },
-  "specialRequirements": "Venomous spines can be a danger during taming.",
-  "baseStats": {
-   "health": 45.0,
-   "stamina": 100.0,
-   "oxygen": 150.0,
-   "food": 100.0,
-   "weight": 14.0,
-   "melee": 4.0,
-   "speed": 100,
-   "torpor": 15.0
-  },
-  "statScaling": {
-   "health": 9.0,
-   "stamina": 10.0,
-   "oxygen": 15.0,
-   "food": 10.0,
-   "weight": 0.28,
-   "melee": 0.2,
-   "speed": 1
-  },
-  "saddleLevel": 34,
-  "saddleType": "Qarmoutus Saddle",
-  "saddleArmor": 25,
-  "platformLimit": 0,
-  "specialAbilities": [
-   "Venomous spines (damage reduction debuff)",
-   "natural armor"
-  ],
-  "attackTypes": [
-   "Bite",
-   "Spine Jab"
-  ],
-  "canCarry": [
-   "None"
-  ],
-  "primaryRole": "Amphibious combat mount",
-  "secondaryRoles": [
-   "Swamp exploration",
-   "debuff support"
-  ],
-  "gatheringResources": [
-   "Meat",
-   "Fish Meat"
-  ],
-  "gatheringEfficiency": {
-   "Fish Meat": 8
-  },
-  "ratings": {
-   "combat": 6,
-   "transport": 5,
-   "speed": 5,
-   "survivability": 7
-  },
-  "speeds": {
-   "land": 15,
-   "flying": 0,
-   "swimming": 25,
-   "climbing": 0
-  },
-  "environmentalResistances": [
-   "Natural armor"
-  ],
-  "preferredBiome": "Swamps, rivers",
-  "temperatureRange": {
-   "min": 15,
-   "max": 40
-  },
-  "oxygenRequirement": "Water and air breathing",
-  "breeding": {
-   "cooldown": "18-48 hours",
-   "gestationTime": "3 hours",
-   "babyFoodConsumption": "Medium",
-   "maturationTime": "1 day, 12 hours",
-   "colorRegions": 4,
-   "colorRegionNames": [
-    "Body",
-    "Spines",
-    "Belly",
-    "Fins"
-   ],
-   "mutationChance": 7.31,
-   "breedingDifficulty": "Medium"
-  },
-  "workstation": null,
-  "resourceProduction": null,
-  "structureFunctions": null,
-  "buffAuras": [
-   "None"
-  ],
-  "debuffAbilities": [
-   "Spine attack inflicts a debuff that reduces the target's damage output."
-  ],
-  "uniqueMechanics": [
-   "Damage reduction debuff"
-  ],
-  "spawnMaps": [
-   "The Island",
-   "The Center",
-   "Ragnarok"
-  ],
-  "spawnZones": [
-   "Swamps",
-   "Rivers"
-  ],
-  "rarityRating": "Uncommon",
-  "levelRange": "1-150",
-  "packBehavior": "Solitary",
-  "territorialBehavior": "Territorial",
-  "difficultyRating": "Medium",
-  "beginnerFriendly": false,
-  "endGameViable": true,
-  "bossFightCapable": false,
-  "pvpMeta": "Low",
-  "resourceInvestment": "Low",
-  "maintenanceLevel": "Low",
-  "badgeCategories": [
-   "combat",
-   "utility",
-   "mod"
-  ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "infobox yes",
-  "statScalingTamed": {
-   "health": 0.27,
-   "stamina": 0.1,
-   "oxygen": 0.1,
-   "food": 0.1,
-   "weight": 0.04,
-   "melee": 0.1
-  },
-  "audit": {
-   "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "wiki",
-    "disputes": [],
-    "resolved": [],
-    "stillOpen": null
-   },
-   "facts": {
-    "checkedAt": "2026-12-22",
-    "sources": [
-     "page"
-    ],
-    "fields": [
-     "diet",
-     "rideable",
-     "temperament"
-    ]
-   },
-   "maps": {
-    "checkedAt": "2026-12-22",
-    "source": null
-   }
-  },
-  "rideable": false
- },
- "Takifugu": {
-  "id": "TAKIFUGU_482",
-  "name": "Takifugu",
-  "icon": "🐡",
-  "category": "aquatic",
-  "rarity": "uncommon",
-  "source": "ARK Additions Mod",
-  "variants": [
-   "Standard"
-  ],
-  "dossierText": "The Takifugu, or Pufferfish, is a small and seemingly harmless fish with a potent defense mechanism. When threatened, it inflates its body, exposing sharp, venomous spines. This venom is a powerful narcotic, and the Takifugu can also release it as a cloud into the water, tranquilizing any creature caught within it. While it cannot be tamed, its venom sacs can be harvested. These sacs can be used as a primitive grenade, releasing a cloud of tranquilizing gas on impact.",
-  "temperament": "Defensive",
-  "diet": "piscivore",
-  "habitat": "Shallow waters, coral reefs",
-  "realWorldBasis": "Takifugu (Pufferfish)",
-  "sizeClass": "Small",
-  "tamingMethod": "Cannot be tamed",
-  "tamingType": null,
-  "preferredKibble": null,
-  "favoriteFood": null,
-  "tamingSpeed": null,
-  "torpor": {
-   "baseValue": 15.0,
-   "depleteRate": "N/A"
-  },
-  "specialRequirements": "Harvestable for its venom sac.",
-  "baseStats": {
-   "health": 250.0,
-   "stamina": 100.0,
-   "oxygen": 900.0,
-   "food": 1250.0,
-   "weight": 120.0,
-   "melee": 5.0,
-   "speed": 100,
-   "torpor": 15.0
-  },
-  "statScaling": {
-   "health": 50.0,
-   "stamina": 10.0,
-   "oxygen": 90.0,
-   "food": 125.0,
-   "weight": 2.4,
-   "melee": 0.25,
-   "speed": 1
-  },
-  "saddleLevel": 0,
-  "saddleType": null,
-  "saddleArmor": 0,
-  "platformLimit": 0,
-  "specialAbilities": [
-   "Inflation",
-   "venom cloud"
-  ],
-  "attackTypes": [
-   "Venom Cloud (AoE torpor)"
-  ],
-  "canCarry": [
-   "N/A"
-  ],
-  "primaryRole": "Resource source (venom sacs)",
-  "secondaryRoles": [
-   "Environmental hazard"
-  ],
-  "gatheringResources": [
-   "Takifugu Venom Sac",
-   "Raw Fish Meat"
-  ],
-  "gatheringEfficiency": {
-   "Takifugu Venom Sac": 10
-  },
-  "ratings": {
-   "combat": 3,
-   "transport": 0,
-   "speed": 4,
-   "survivability": 2
-  },
-  "speeds": {
-   "land": 0,
-   "flying": 0,
-   "swimming": 20,
-   "climbing": 0
-  },
-  "environmentalResistances": [
-   "None"
-  ],
-  "preferredBiome": "Shallow ocean, coral reefs",
-  "temperatureRange": {
-   "min": 15,
-   "max": 35
-  },
-  "oxygenRequirement": "Water breathing only",
-  "breeding": {
-   "cooldown": "Cannot breed",
-   "gestationTime": "N/A",
-   "babyFoodConsumption": "N/A",
-   "maturationTime": "N/A",
-   "colorRegions": 3,
-   "colorRegionNames": [
-    "Body",
-    "Spines",
-    "Belly"
-   ],
-   "mutationChance": 0,
-   "breedingDifficulty": "Cannot breed"
-  },
-  "workstation": null,
-  "resourceProduction": null,
-  "structureFunctions": null,
-  "buffAuras": [
-   "None"
-  ],
-  "debuffAbilities": [
-   "Venom cloud inflicts torpor."
-  ],
-  "uniqueMechanics": [
-   "Inflation defense",
-   "venom cloud attack"
-  ],
-  "spawnMaps": [
-   "The Island",
-   "The Center",
-   "Ragnarok"
-  ],
-  "spawnZones": [
-   "Shallow Ocean",
-   "Coral Reefs"
-  ],
-  "rarityRating": "Uncommon",
-  "levelRange": "1-150",
-  "packBehavior": "Schools",
-  "territorialBehavior": "Defensive",
-  "difficultyRating": null,
-  "beginnerFriendly": true,
-  "endGameViable": true,
-  "bossFightCapable": false,
-  "pvpMeta": null,
-  "resourceInvestment": null,
-  "maintenanceLevel": null,
-  "badgeCategories": [
-   "utility",
-   "harvesting",
-   "mod"
-  ],
-  "tameable": false,
-  "obtain": "wild",
-  "obtainNote": "infobox no Adults cannot be tamed, but   can be hatched.",
-  "statScalingTamed": {
-   "health": 0.27,
-   "stamina": 0.1,
-   "oxygen": 0.1,
-   "food": 0.1,
-   "weight": 0.04,
-   "melee": 0.1
-  },
-  "audit": {
-   "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "wiki",
-    "disputes": [],
-    "resolved": [],
-    "stillOpen": null
-   },
-   "facts": {
-    "checkedAt": "2026-12-22",
-    "sources": [
-     "page"
-    ],
-    "fields": [
-     "diet",
-     "eggs",
-     "temperament"
-    ]
-   },
-   "maps": {
-    "checkedAt": "2026-12-22",
-    "source": null
-   }
-  },
-  "eggs": [
-   "Takifugu Egg"
-  ]
- },
- "Tiktaalik": {
-  "id": "TIKTAALIK_484",
-  "name": "Tiktaalik",
-  "icon": "🐟",
-  "category": "utility",
-  "rarity": "common",
-  "source": "ARK Additions Mod",
-  "variants": [
-   "Standard"
-  ],
-  "dossierText": "The Tiktaalik is a fascinating 'fishapod' that represents a key evolutionary step between aquatic and terrestrial life. It is a small, passive amphibian found in the island's swamps. While it cannot be tamed, it is a valuable source of resources. Its primitive, fleshy fins can be harvested for a surprising amount of Raw Meat, and its body contains a decent amount of Chitin. It is a living fossil, a harmless creature that provides a safe and easy meal for any survivor exploring the swamps.",
-  "temperament": "Skittish",
-  "diet": "piscivore",
-  "habitat": "Swamps, shallow water",
-  "realWorldBasis": "Tiktaalik roseae",
-  "sizeClass": "Small",
-  "tamingMethod": "Fish Basket",
-  "tamingType": null,
-  "preferredKibble": null,
-  "favoriteFood": null,
-  "tamingSpeed": null,
-  "torpor": {
-   "baseValue": 150.0,
-   "depleteRate": "N/A"
-  },
-  "specialRequirements": "Harvestable for resources.",
-  "baseStats": {
-   "health": 300.0,
-   "stamina": 175.0,
-   "oxygen": 150.0,
-   "food": 1000.0,
-   "weight": 150.0,
-   "melee": 9.0,
-   "speed": 100,
-   "torpor": 150.0
-  },
-  "statScaling": {
-   "health": 60.0,
-   "stamina": 17.5,
-   "oxygen": 15.0,
-   "food": 100.0,
-   "weight": 3.0,
-   "melee": 0.45,
-   "speed": 1
-  },
-  "saddleLevel": 0,
-  "saddleType": null,
-  "saddleArmor": 0,
-  "platformLimit": 0,
-  "specialAbilities": [
-   "Amphibious"
-  ],
-  "attackTypes": [
-   "None"
-  ],
-  "canCarry": [
-   "N/A"
-  ],
-  "primaryRole": "Resource source",
-  "secondaryRoles": [
-   "Easy meat source"
-  ],
-  "gatheringResources": [
-   "Raw Meat",
-   "Chitin"
-  ],
-  "gatheringEfficiency": {
-   "Raw Meat": 8,
-   "Chitin": 6
-  },
-  "ratings": {
-   "combat": 0,
-   "transport": 0,
-   "speed": 2,
-   "survivability": 1
-  },
-  "environmentalResistances": [
-   "None"
-  ],
-  "preferredBiome": "Swamps",
-  "temperatureRange": {
-   "min": 15,
-   "max": 40
-  },
-  "oxygenRequirement": "Water and air breathing",
-  "breeding": {
-   "cooldown": "Cannot breed",
-   "gestationTime": "N/A",
-   "babyFoodConsumption": "N/A",
-   "maturationTime": "N/A",
-   "colorRegions": 3,
-   "colorRegionNames": [
-    "Body",
-    "Fins",
-    "Belly"
-   ],
-   "mutationChance": 0,
-   "breedingDifficulty": "Cannot breed"
-  },
-  "workstation": null,
-  "resourceProduction": null,
-  "structureFunctions": null,
-  "buffAuras": [
-   "None"
-  ],
-  "debuffAbilities": [
-   "None"
-  ],
-  "uniqueMechanics": [
-   "None"
-  ],
-  "spawnMaps": [
-   "The Island",
-   "The Center",
-   "Ragnarok"
-  ],
-  "spawnZones": [
-   "Swamps"
-  ],
-  "rarityRating": "Common",
-  "levelRange": "1-150",
-  "packBehavior": "Solitary",
-  "territorialBehavior": "Passive",
-  "difficultyRating": null,
-  "beginnerFriendly": true,
-  "endGameViable": true,
-  "bossFightCapable": false,
-  "pvpMeta": null,
-  "resourceInvestment": null,
-  "maintenanceLevel": null,
-  "badgeCategories": [
-   "utility",
-   "mod"
-  ],
-  "tameable": true,
-  "obtain": "basket",
-  "obtainNote": "Fish Basket (wiki) — vault per Casper",
-  "statScalingTamed": {
-   "health": 0.27,
-   "stamina": 0.1,
-   "oxygen": 0.1,
-   "food": 0.1,
-   "weight": 0.04,
-   "melee": 0.1
-  },
-  "speedsCmPerSec": {
-   "walk": 150.0,
-   "swim": 500.0
-  },
-  "audit": {
-   "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "wiki",
-    "disputes": [],
-    "resolved": [],
-    "stillOpen": null
-   },
-   "facts": {
-    "checkedAt": "2026-12-22",
-    "sources": [
-     "page"
-    ],
-    "fields": [
-     "diet",
-     "rideable",
-     "temperament"
-    ]
-   },
-   "maps": {
-    "checkedAt": "2026-12-22",
-    "source": null
-   }
-  },
-  "rideable": true
- },
  "Solwyn": {
   "id": "SOLWYN_502",
   "name": "Solwyn",
@@ -93120,8 +92166,8 @@
   "habitat": "Volcanic biomes (same spawns as base Pyromane)",
   "realWorldBasis": "Lion (fire-based fantastical variant)",
   "sizeClass": "Large",
-  "tamingMethod": "Knockout",
-  "tamingType": "Standard violent taming. Requires owning the Pyromane Fantastic Tame DLC. 10% spawn rate replacing standard Pyromane.",
+  "tamingMethod": "Passive",
+  "tamingType": "Same as the normal Pyromane",
   "preferredKibble": "Exceptional Kibble",
   "favoriteFood": "Exceptional Kibble",
   "tamingSpeed": "Moderate",
@@ -93238,7 +92284,16 @@
    "10% wild spawn rate replacing Pyromane",
    "requires Fantastic Tame DLC ownership"
   ],
-  "spawnMaps": [],
+  "spawnMaps": [
+   "The Center",
+   "Valguero",
+   "Astraeos",
+   "Ragnarok",
+   "Scorched Earth",
+   "Genesis Part 1",
+   "Aberration",
+   "Dragontopia"
+  ],
   "spawnZones": [
    "Volcanic regions, lava fields — 10% chance replacing standard Pyromane"
   ],
@@ -93260,7 +92315,7 @@
   ],
   "tameable": true,
   "obtain": "tame",
-  "obtainNote": "ASB asb-mod:1177331",
+  "obtainNote": "Fantastic Tames mod page: tamed like the vanilla one",
   "statScalingTamed": {
    "health": 0.27,
    "stamina": 0.1,
@@ -93286,7 +92341,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -93308,7 +92363,7 @@
   "realWorldBasis": "Dark horse / nightmare (mythological)",
   "sizeClass": "Large",
   "tamingMethod": "Knockout",
-  "tamingType": "Standard violent taming. Requires owning the Dreadmare Fantastic Tame DLC. 10% spawn rate replacing standard Dreadmare.",
+  "tamingType": "Knockout, with its own custom kibble (unlocked at level 30)",
   "preferredKibble": "Exceptional Kibble",
   "favoriteFood": "Exceptional Kibble",
   "tamingSpeed": "Moderate",
@@ -93420,7 +92475,16 @@
    "requires Fantastic Tame DLC ownership",
    "phase-through-obstacle during charge"
   ],
-  "spawnMaps": [],
+  "spawnMaps": [
+   "The Center",
+   "Valguero",
+   "Astraeos",
+   "Ragnarok",
+   "Scorched Earth",
+   "Extinction",
+   "Dragontopia",
+   "Lost Colony"
+  ],
   "spawnZones": [
    "Replacing standard Dreadmare at 10% spawn rate"
   ],
@@ -93469,7 +92533,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -93611,7 +92675,6 @@
    "Scorched Earth",
    "Ragnarok",
    "Valguero",
-   "Aberration",
    "Extinction",
    "Genesis Part 1",
    "Crystal Isles",
@@ -93619,7 +92682,8 @@
    "Lost Island",
    "Fjordur",
    "Astraeos",
-   "Lost Colony"
+   "Lost Colony",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Redwoods",
@@ -93669,7 +92733,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -93808,7 +92872,13 @@
    "radiation immunity"
   ],
   "spawnMaps": [
-   "Fjordur"
+   "Fjordur",
+   "The Center",
+   "Valguero",
+   "Astraeos",
+   "Ragnarok",
+   "The Island",
+   "Extinction"
   ],
   "spawnZones": [
    "Cold regions, snowy tundra, coastal zones on Fjordur — 10% chance replacing standard Andrewsarchus"
@@ -93857,7 +92927,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -94000,7 +93070,6 @@
    "Scorched Earth",
    "Ragnarok",
    "Valguero",
-   "Aberration",
    "Extinction",
    "Genesis Part 1",
    "Crystal Isles",
@@ -94008,7 +93077,8 @@
    "Lost Island",
    "Fjordur",
    "Astraeos",
-   "Lost Colony"
+   "Lost Colony",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Mountains, highlands, elevated terrain — 10% chance replacing standard Argentavis"
@@ -94057,7 +93127,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -94208,7 +93278,8 @@
    "Lost Island",
    "Fjordur",
    "Astraeos",
-   "Lost Colony"
+   "Lost Colony",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Rivers, swamps, lakesides — 10% chance replacing standard Castoroides"
@@ -94257,7 +93328,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -94395,7 +93466,9 @@
    "Ragnarok",
    "Valguero",
    "Astraeos",
-   "Lost Colony"
+   "Lost Colony",
+   "Extinction",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Forests, ruins, grasslands — 10% chance replacing standard Cat"
@@ -94443,7 +93516,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -94584,7 +93657,6 @@
    "Scorched Earth",
    "Ragnarok",
    "Valguero",
-   "Aberration",
    "Extinction",
    "Genesis Part 1",
    "Crystal Isles",
@@ -94592,7 +93664,8 @@
    "Lost Island",
    "Fjordur",
    "Astraeos",
-   "Lost Colony"
+   "Lost Colony",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Snow biomes, tundra, cold highlands — 10% chance replacing standard Direwolf"
@@ -94641,7 +93714,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -94786,7 +93859,9 @@
   ],
   "spawnMaps": [
    "Fjordur",
-   "Lost Colony"
+   "Lost Colony",
+   "Astraeos",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Caves, dark zones, swamp islands on Fjordur, dark biomes on Lost Colony — 10% chance replacing standard Desmodus"
@@ -94836,7 +93911,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -94978,7 +94053,10 @@
   "spawnMaps": [
    "Extinction",
    "Lost Island",
-   "Genesis Part 2"
+   "Genesis Part 2",
+   "Astraeos",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Snow dome and frozen zones on Extinction, cold areas on Lost Island and Genesis 2 — 10% chance replacing standard Managarmr"
@@ -95027,7 +94105,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -95172,7 +94250,9 @@
   "spawnMaps": [
    "Valguero",
    "Astraeos",
-   "Lost Colony"
+   "Lost Colony",
+   "Genesis Part 1",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Chalk hills, grasslands, jungles on Valguero and Astraeos, canyon areas on Lost Colony — 10% chance replacing standard Megaraptor"
@@ -95221,7 +94301,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -95364,9 +94444,8 @@
   ],
   "spawnMaps": [
    "Lost Colony",
-   "Ragnarok",
-   "Valguero",
-   "The Center"
+   "The Center",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Arctic tundra, frozen wastelands — 10% chance replacing standard Ossidon"
@@ -95415,7 +94494,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -108122,7 +107201,13 @@
    "Crystal Isles",
    "Lost Island",
    "Fjordur",
-   "Aberration"
+   "Aberration",
+   "Astraeos",
+   "Scorched Earth",
+   "Genesis Part 1",
+   "Extinction",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Caves (primarily)",
@@ -108173,7 +107258,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -108312,7 +107397,10 @@
    "Valguero",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos",
+   "Extinction",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Isolated mountain areas",
@@ -108362,7 +107450,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -108494,7 +107582,10 @@
   "spawnMaps": [
    "The Island",
    "The Center",
-   "Ragnarok"
+   "Ragnarok",
+   "Valguero",
+   "Astraeos",
+   "Genesis Part 1"
   ],
   "spawnZones": [
    "Ocean"
@@ -108542,7 +107633,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -108682,7 +107773,11 @@
    "Valguero",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos",
+   "Genesis Part 1",
+   "Extinction",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Rivers",
@@ -108734,7 +107829,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -108877,7 +107972,8 @@
    "Genesis Part 1",
    "Genesis Part 2",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Dragontopia"
   ],
   "spawnZones": [
    "Volcanic biome (Genesis 1)",
@@ -108929,7 +108025,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -109064,7 +108160,12 @@
    "Extinction",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Astraeos",
+   "Scorched Earth",
+   "Genesis Part 1",
+   "Dragontopia",
+   "Lost Colony"
   ],
   "spawnZones": [
    "Snow",
@@ -109115,7 +108216,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },
@@ -109279,7 +108380,7 @@
    },
    "maps": {
     "checkedAt": "2026-12-22",
-    "source": null
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
    }
   }
  },

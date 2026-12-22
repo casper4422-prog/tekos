@@ -1119,5 +1119,1101 @@
     "stillOpen": "not on Dododex"
    }
   }
+ },
+ "Mantis Shrimp": {
+  "id": "MANTIS_SHRIMP_352",
+  "name": "Mantis Shrimp",
+  "icon": "🦐",
+  "category": "aquatic",
+  "rarity": "rare",
+  "source": "ARK Additions Mod",
+  "variants": [
+   "Standard"
+  ],
+  "dossierText": "A colossal version of its real-world namesake, the Mantis Shrimp is one of the ocean's most formidable brawlers. It is an aggressive, territorial crustacean that patrols the seabed. Its most terrifying weapon is its pair of club-like appendages, which it can use to deliver a 'Power Punch'. This attack must be charged, but when unleashed, it deals devastating damage and torpor, capable of knocking out even powerful sea creatures in a single blow. This makes the Mantis Shrimp both a dangerous foe and an invaluable taming assistant. Its hardened shell provides excellent protection, making it a true underwater tank.",
+  "temperament": "Territorial",
+  "diet": "piscivore",
+  "habitat": "Ocean floor, underwater caves",
+  "realWorldBasis": "Mantis shrimp",
+  "sizeClass": "Medium",
+  "tamingMethod": "Knockout",
+  "tamingType": "Violent taming with tranquilizers",
+  "preferredKibble": "Exceptional Kibble",
+  "favoriteFood": "Exceptional Kibble",
+  "tamingSpeed": "Slow",
+  "torpor": {
+   "baseValue": 1000.0,
+   "depleteRate": "Slow"
+  },
+  "specialRequirements": "Power Punch deals high torpor, making it dangerous to fight directly. It has high natural armor.",
+  "baseStats": {
+   "health": 40.0,
+   "stamina": 180.0,
+   "oxygen": 600.0,
+   "food": 350.0,
+   "weight": 45.0,
+   "melee": 28.0,
+   "speed": 100,
+   "torpor": 1000.0
+  },
+  "statScaling": {
+   "health": 8.0,
+   "stamina": 18.0,
+   "oxygen": 60.0,
+   "food": 35.0,
+   "weight": 0.9,
+   "melee": 1.12,
+   "speed": 1
+  },
+  "saddleLevel": 76,
+  "saddleType": "Mantis Shrimp Saddle",
+  "saddleArmor": 25,
+  "platformLimit": 0,
+  "specialAbilities": [
+   "Power Punch (high damage and torpor)",
+   "natural armor"
+  ],
+  "attackTypes": [
+   "Claw Jab",
+   "Power Punch"
+  ],
+  "canCarry": [
+   "None"
+  ],
+  "primaryRole": "Underwater brawler and taming assistant",
+  "secondaryRoles": [
+   "Ocean floor combat",
+   "knockout specialist"
+  ],
+  "gatheringResources": [
+   "Chitin",
+   "Meat",
+   "Pearls",
+   "Oil"
+  ],
+  "gatheringEfficiency": {
+   "Chitin": 8,
+   "Pearls": 7
+  },
+  "ratings": {
+   "combat": 9,
+   "transport": 5,
+   "speed": 5,
+   "survivability": 8
+  },
+  "environmentalResistances": [
+   "High natural armor, pressure immunity"
+  ],
+  "preferredBiome": "Ocean floor",
+  "temperatureRange": {
+   "min": 0,
+   "max": 30
+  },
+  "oxygenRequirement": "Water breathing only",
+  "breeding": {
+   "cooldown": "18-48 hours",
+   "gestationTime": "4 hours",
+   "babyFoodConsumption": "High",
+   "maturationTime": "2 days",
+   "colorRegions": 6,
+   "colorRegionNames": [
+    "Body",
+    "Carapace",
+    "Legs",
+    "Claws",
+    "Eyes",
+    "Markings"
+   ],
+   "mutationChance": 7.31,
+   "breedingDifficulty": "Hard"
+  },
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "buffAuras": [
+   "None"
+  ],
+  "debuffAbilities": [
+   "Power Punch inflicts massive torpor"
+  ],
+  "uniqueMechanics": [
+   "Charged punch ability"
+  ],
+  "spawnMaps": [
+   "The Island",
+   "The Center",
+   "Ragnarok"
+  ],
+  "spawnZones": [
+   "Ocean floor",
+   "underwater caves"
+  ],
+  "rarityRating": "Rare",
+  "levelRange": "1-150",
+  "packBehavior": "Solitary",
+  "territorialBehavior": "Aggressive",
+  "difficultyRating": "Hard",
+  "beginnerFriendly": false,
+  "endGameViable": true,
+  "bossFightCapable": true,
+  "pvpMeta": "Medium",
+  "resourceInvestment": "High",
+  "maintenanceLevel": "Medium",
+  "badgeCategories": [
+   "combat",
+   "boss",
+   "mod"
+  ],
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "infobox yes",
+  "statScalingTamed": {
+   "health": 0.27,
+   "stamina": 0.1,
+   "oxygen": 0.1,
+   "food": 0.1,
+   "weight": 0.04,
+   "melee": 0.1
+  },
+  "speedsCmPerSec": {
+   "walk": 100.0
+  },
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-22",
+    "sources": "wiki",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
+   },
+   "facts": {
+    "checkedAt": "2026-12-22",
+    "sources": [
+     "page"
+    ],
+    "fields": [
+     "diet",
+     "eggs",
+     "rideable",
+     "temperament"
+    ]
+   },
+   "maps": {
+    "checkedAt": "2026-12-22",
+    "source": null
+   }
+  },
+  "rideable": false,
+  "eggs": [
+   "Mantis Shrimp Egg"
+  ]
+ },
+ "Monodon": {
+  "id": "MONODON_477",
+  "name": "Monodon",
+  "icon": "🐋",
+  "category": "aquatic",
+  "rarity": "uncommon",
+  "source": "ARK Additions Mod",
+  "variants": [
+   "Standard"
+  ],
+  "dossierText": "The Monodon, more commonly known as the Narwhal, is a medium-sized whale that travels the frigid arctic waters. Its most famous feature is its long, spiraled tusk, which is not just for show. The Monodon can use this tusk to impale its foes, causing a deep, bleeding wound. It can also emit a sonar pulse from its head, detecting nearby creatures through the murky depths. They are social animals, and a pack of these tusked whales can be a formidable force in their icy domain.",
+  "temperament": "Defensive",
+  "diet": "piscivore",
+  "habitat": "Arctic oceans",
+  "realWorldBasis": "Monodon monoceros (Narwhal)",
+  "sizeClass": "Large",
+  "tamingMethod": "Knockout",
+  "tamingType": "Violent taming with tranquilizers",
+  "preferredKibble": "Superior Kibble",
+  "favoriteFood": "Superior Kibble",
+  "tamingSpeed": "Slow",
+  "torpor": {
+   "baseValue": 1000.0,
+   "depleteRate": "Slow"
+  },
+  "specialRequirements": "Neutral but will defend its pod if attacked.",
+  "baseStats": {
+   "health": 2300.0,
+   "stamina": 275.0,
+   "oxygen": 150.0,
+   "food": 1700.0,
+   "weight": 300.0,
+   "melee": 40.0,
+   "speed": 100,
+   "torpor": 1000.0
+  },
+  "statScaling": {
+   "health": 460.0,
+   "stamina": 27.5,
+   "oxygen": 15.0,
+   "food": 170.0,
+   "weight": 6.0,
+   "melee": 2.0,
+   "speed": 1
+  },
+  "saddleLevel": 58,
+  "saddleType": "Monodon Saddle",
+  "saddleArmor": 25,
+  "platformLimit": 0,
+  "specialAbilities": [
+   "Bleeding tusk attack",
+   "echolocation"
+  ],
+  "attackTypes": [
+   "Tusk Impale (bleed)",
+   "Bite",
+   "Sonar Pulse"
+  ],
+  "canCarry": [
+   "None"
+  ],
+  "primaryRole": "Arctic combat and scout",
+  "secondaryRoles": [
+   "Bleed damage specialist",
+   "creature finder"
+  ],
+  "gatheringResources": [
+   "Meat",
+   "Fish Meat",
+   "Hide"
+  ],
+  "gatheringEfficiency": {
+   "Fish Meat": 8
+  },
+  "ratings": {
+   "combat": 7,
+   "transport": 6,
+   "speed": 7,
+   "survivability": 8
+  },
+  "environmentalResistances": [
+   "Cold immunity"
+  ],
+  "preferredBiome": "Arctic oceans",
+  "temperatureRange": {
+   "min": -100,
+   "max": 10
+  },
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+   "cooldown": "18-48 hours",
+   "gestationTime": "8 hours",
+   "babyFoodConsumption": "High",
+   "maturationTime": "3 days",
+   "colorRegions": 4,
+   "colorRegionNames": [
+    "Body",
+    "Belly",
+    "Spots",
+    "Tusk"
+   ],
+   "mutationChance": 7.31,
+   "breedingDifficulty": "Hard"
+  },
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "buffAuras": [
+   "None"
+  ],
+  "debuffAbilities": [
+   "Tusk attack inflicts a bleed effect."
+  ],
+  "uniqueMechanics": [
+   "Echolocation ability"
+  ],
+  "spawnMaps": [
+   "The Island",
+   "The Center",
+   "Ragnarok"
+  ],
+  "spawnZones": [
+   "Snow/Arctic Ocean"
+  ],
+  "rarityRating": "Uncommon",
+  "levelRange": "1-150",
+  "packBehavior": "Pods (3-5)",
+  "territorialBehavior": "Neutral",
+  "difficultyRating": "Medium",
+  "beginnerFriendly": false,
+  "endGameViable": true,
+  "bossFightCapable": false,
+  "pvpMeta": "Medium",
+  "resourceInvestment": "Medium",
+  "maintenanceLevel": "Medium",
+  "badgeCategories": [
+   "combat",
+   "utility",
+   "mod",
+   "scout"
+  ],
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "infobox yes",
+  "statScalingTamed": {
+   "health": 0.27,
+   "stamina": 0.1,
+   "oxygen": 0.1,
+   "food": 0.1,
+   "weight": 0.04,
+   "melee": 0.1
+  },
+  "speedsCmPerSec": {
+   "walk": 300.0,
+   "swim": 300.0
+  },
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-22",
+    "sources": "wiki",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
+   },
+   "facts": {
+    "checkedAt": "2026-12-22",
+    "sources": [
+     "page"
+    ],
+    "fields": [
+     "diet",
+     "equipment",
+     "rideable",
+     "saddle",
+     "temperament"
+    ]
+   },
+   "maps": {
+    "checkedAt": "2026-12-22",
+    "source": null
+   }
+  },
+  "equipment": [
+   "Monodon Saddle"
+  ],
+  "saddle": {
+   "items": [
+    "Monodon Saddle"
+   ],
+   "level": null
+  },
+  "rideable": true
+ },
+ "Qarmoutus": {
+  "id": "QARMOUTUS_480",
+  "name": "Qarmoutus",
+  "icon": "🐟",
+  "category": "aquatic",
+  "rarity": "uncommon",
+  "source": "ARK Additions Mod",
+  "variants": [
+   "Standard"
+  ],
+  "dossierText": "The Qarmoutus is a large, heavily armored catfish that patrols the bottoms of swamps and rivers. It is a territorial bottom-feeder, using the sharp spines on its fins to defend itself. When threatened, it can inject a potent venom that weakens its attacker, reducing their damage output. Its armored hide provides excellent protection, making it a surprisingly durable creature. A tamed Qarmoutus is a solid amphibious mount, capable of defending its rider with both its armored body and debilitating venom.",
+  "temperament": "Skittish",
+  "diet": "carrion",
+  "habitat": "Swamps, rivers",
+  "realWorldBasis": "Qarmoutus (extinct catfish)",
+  "sizeClass": "Medium",
+  "tamingMethod": "Knockout",
+  "tamingType": "Violent taming with tranquilizers",
+  "preferredKibble": "Regular Kibble",
+  "favoriteFood": "Regular Kibble",
+  "tamingSpeed": "Medium",
+  "torpor": {
+   "baseValue": 15.0,
+   "depleteRate": "Medium"
+  },
+  "specialRequirements": "Venomous spines can be a danger during taming.",
+  "baseStats": {
+   "health": 45.0,
+   "stamina": 100.0,
+   "oxygen": 150.0,
+   "food": 100.0,
+   "weight": 14.0,
+   "melee": 4.0,
+   "speed": 100,
+   "torpor": 15.0
+  },
+  "statScaling": {
+   "health": 9.0,
+   "stamina": 10.0,
+   "oxygen": 15.0,
+   "food": 10.0,
+   "weight": 0.28,
+   "melee": 0.2,
+   "speed": 1
+  },
+  "saddleLevel": 34,
+  "saddleType": "Qarmoutus Saddle",
+  "saddleArmor": 25,
+  "platformLimit": 0,
+  "specialAbilities": [
+   "Venomous spines (damage reduction debuff)",
+   "natural armor"
+  ],
+  "attackTypes": [
+   "Bite",
+   "Spine Jab"
+  ],
+  "canCarry": [
+   "None"
+  ],
+  "primaryRole": "Amphibious combat mount",
+  "secondaryRoles": [
+   "Swamp exploration",
+   "debuff support"
+  ],
+  "gatheringResources": [
+   "Meat",
+   "Fish Meat"
+  ],
+  "gatheringEfficiency": {
+   "Fish Meat": 8
+  },
+  "ratings": {
+   "combat": 6,
+   "transport": 5,
+   "speed": 5,
+   "survivability": 7
+  },
+  "speeds": {
+   "land": 15,
+   "flying": 0,
+   "swimming": 25,
+   "climbing": 0
+  },
+  "environmentalResistances": [
+   "Natural armor"
+  ],
+  "preferredBiome": "Swamps, rivers",
+  "temperatureRange": {
+   "min": 15,
+   "max": 40
+  },
+  "oxygenRequirement": "Water and air breathing",
+  "breeding": {
+   "cooldown": "18-48 hours",
+   "gestationTime": "3 hours",
+   "babyFoodConsumption": "Medium",
+   "maturationTime": "1 day, 12 hours",
+   "colorRegions": 4,
+   "colorRegionNames": [
+    "Body",
+    "Spines",
+    "Belly",
+    "Fins"
+   ],
+   "mutationChance": 7.31,
+   "breedingDifficulty": "Medium"
+  },
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "buffAuras": [
+   "None"
+  ],
+  "debuffAbilities": [
+   "Spine attack inflicts a debuff that reduces the target's damage output."
+  ],
+  "uniqueMechanics": [
+   "Damage reduction debuff"
+  ],
+  "spawnMaps": [
+   "The Island",
+   "The Center",
+   "Ragnarok"
+  ],
+  "spawnZones": [
+   "Swamps",
+   "Rivers"
+  ],
+  "rarityRating": "Uncommon",
+  "levelRange": "1-150",
+  "packBehavior": "Solitary",
+  "territorialBehavior": "Territorial",
+  "difficultyRating": "Medium",
+  "beginnerFriendly": false,
+  "endGameViable": true,
+  "bossFightCapable": false,
+  "pvpMeta": "Low",
+  "resourceInvestment": "Low",
+  "maintenanceLevel": "Low",
+  "badgeCategories": [
+   "combat",
+   "utility",
+   "mod"
+  ],
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "infobox yes",
+  "statScalingTamed": {
+   "health": 0.27,
+   "stamina": 0.1,
+   "oxygen": 0.1,
+   "food": 0.1,
+   "weight": 0.04,
+   "melee": 0.1
+  },
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-22",
+    "sources": "wiki",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
+   },
+   "facts": {
+    "checkedAt": "2026-12-22",
+    "sources": [
+     "page"
+    ],
+    "fields": [
+     "diet",
+     "rideable",
+     "temperament"
+    ]
+   },
+   "maps": {
+    "checkedAt": "2026-12-22",
+    "source": null
+   }
+  },
+  "rideable": false
+ },
+ "Tiktaalik": {
+  "id": "TIKTAALIK_484",
+  "name": "Tiktaalik",
+  "icon": "🐟",
+  "category": "utility",
+  "rarity": "common",
+  "source": "ARK Additions Mod",
+  "variants": [
+   "Standard"
+  ],
+  "dossierText": "The Tiktaalik is a fascinating 'fishapod' that represents a key evolutionary step between aquatic and terrestrial life. It is a small, passive amphibian found in the island's swamps. While it cannot be tamed, it is a valuable source of resources. Its primitive, fleshy fins can be harvested for a surprising amount of Raw Meat, and its body contains a decent amount of Chitin. It is a living fossil, a harmless creature that provides a safe and easy meal for any survivor exploring the swamps.",
+  "temperament": "Skittish",
+  "diet": "piscivore",
+  "habitat": "Swamps, shallow water",
+  "realWorldBasis": "Tiktaalik roseae",
+  "sizeClass": "Small",
+  "tamingMethod": "Fish Basket",
+  "tamingType": null,
+  "preferredKibble": null,
+  "favoriteFood": null,
+  "tamingSpeed": null,
+  "torpor": {
+   "baseValue": 150.0,
+   "depleteRate": "N/A"
+  },
+  "specialRequirements": "Harvestable for resources.",
+  "baseStats": {
+   "health": 300.0,
+   "stamina": 175.0,
+   "oxygen": 150.0,
+   "food": 1000.0,
+   "weight": 150.0,
+   "melee": 9.0,
+   "speed": 100,
+   "torpor": 150.0
+  },
+  "statScaling": {
+   "health": 60.0,
+   "stamina": 17.5,
+   "oxygen": 15.0,
+   "food": 100.0,
+   "weight": 3.0,
+   "melee": 0.45,
+   "speed": 1
+  },
+  "saddleLevel": 0,
+  "saddleType": null,
+  "saddleArmor": 0,
+  "platformLimit": 0,
+  "specialAbilities": [
+   "Amphibious"
+  ],
+  "attackTypes": [
+   "None"
+  ],
+  "canCarry": [
+   "N/A"
+  ],
+  "primaryRole": "Resource source",
+  "secondaryRoles": [
+   "Easy meat source"
+  ],
+  "gatheringResources": [
+   "Raw Meat",
+   "Chitin"
+  ],
+  "gatheringEfficiency": {
+   "Raw Meat": 8,
+   "Chitin": 6
+  },
+  "ratings": {
+   "combat": 0,
+   "transport": 0,
+   "speed": 2,
+   "survivability": 1
+  },
+  "environmentalResistances": [
+   "None"
+  ],
+  "preferredBiome": "Swamps",
+  "temperatureRange": {
+   "min": 15,
+   "max": 40
+  },
+  "oxygenRequirement": "Water and air breathing",
+  "breeding": {
+   "cooldown": "Cannot breed",
+   "gestationTime": "N/A",
+   "babyFoodConsumption": "N/A",
+   "maturationTime": "N/A",
+   "colorRegions": 3,
+   "colorRegionNames": [
+    "Body",
+    "Fins",
+    "Belly"
+   ],
+   "mutationChance": 0,
+   "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "buffAuras": [
+   "None"
+  ],
+  "debuffAbilities": [
+   "None"
+  ],
+  "uniqueMechanics": [
+   "None"
+  ],
+  "spawnMaps": [
+   "The Island",
+   "The Center",
+   "Ragnarok"
+  ],
+  "spawnZones": [
+   "Swamps"
+  ],
+  "rarityRating": "Common",
+  "levelRange": "1-150",
+  "packBehavior": "Solitary",
+  "territorialBehavior": "Passive",
+  "difficultyRating": null,
+  "beginnerFriendly": true,
+  "endGameViable": true,
+  "bossFightCapable": false,
+  "pvpMeta": null,
+  "resourceInvestment": null,
+  "maintenanceLevel": null,
+  "badgeCategories": [
+   "utility",
+   "mod"
+  ],
+  "tameable": true,
+  "obtain": "basket",
+  "obtainNote": "Fish Basket (wiki) — vault per Casper",
+  "statScalingTamed": {
+   "health": 0.27,
+   "stamina": 0.1,
+   "oxygen": 0.1,
+   "food": 0.1,
+   "weight": 0.04,
+   "melee": 0.1
+  },
+  "speedsCmPerSec": {
+   "walk": 150.0,
+   "swim": 500.0
+  },
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-22",
+    "sources": "wiki",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
+   },
+   "facts": {
+    "checkedAt": "2026-12-22",
+    "sources": [
+     "page"
+    ],
+    "fields": [
+     "diet",
+     "rideable",
+     "temperament"
+    ]
+   },
+   "maps": {
+    "checkedAt": "2026-12-22",
+    "source": null
+   }
+  },
+  "rideable": true
+ },
+ "Takifugu": {
+  "id": "TAKIFUGU_482",
+  "name": "Takifugu",
+  "icon": "🐡",
+  "category": "aquatic",
+  "rarity": "uncommon",
+  "source": "ARK Additions Mod",
+  "variants": [
+   "Standard"
+  ],
+  "dossierText": "The Takifugu, or Pufferfish, is a small and seemingly harmless fish with a potent defense mechanism. When threatened, it inflates its body, exposing sharp, venomous spines. This venom is a powerful narcotic, and the Takifugu can also release it as a cloud into the water, tranquilizing any creature caught within it. While it cannot be tamed, its venom sacs can be harvested. These sacs can be used as a primitive grenade, releasing a cloud of tranquilizing gas on impact.",
+  "temperament": "Defensive",
+  "diet": "piscivore",
+  "habitat": "Shallow waters, coral reefs",
+  "realWorldBasis": "Takifugu (Pufferfish)",
+  "sizeClass": "Small",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": null,
+  "preferredKibble": null,
+  "favoriteFood": null,
+  "tamingSpeed": null,
+  "torpor": {
+   "baseValue": 15.0,
+   "depleteRate": "N/A"
+  },
+  "specialRequirements": "Harvestable for its venom sac.",
+  "baseStats": {
+   "health": 250.0,
+   "stamina": 100.0,
+   "oxygen": 900.0,
+   "food": 1250.0,
+   "weight": 120.0,
+   "melee": 5.0,
+   "speed": 100,
+   "torpor": 15.0
+  },
+  "statScaling": {
+   "health": 50.0,
+   "stamina": 10.0,
+   "oxygen": 90.0,
+   "food": 125.0,
+   "weight": 2.4,
+   "melee": 0.25,
+   "speed": 1
+  },
+  "saddleLevel": 0,
+  "saddleType": null,
+  "saddleArmor": 0,
+  "platformLimit": 0,
+  "specialAbilities": [
+   "Inflation",
+   "venom cloud"
+  ],
+  "attackTypes": [
+   "Venom Cloud (AoE torpor)"
+  ],
+  "canCarry": [
+   "N/A"
+  ],
+  "primaryRole": "Resource source (venom sacs)",
+  "secondaryRoles": [
+   "Environmental hazard"
+  ],
+  "gatheringResources": [
+   "Takifugu Venom Sac",
+   "Raw Fish Meat"
+  ],
+  "gatheringEfficiency": {
+   "Takifugu Venom Sac": 10
+  },
+  "ratings": {
+   "combat": 3,
+   "transport": 0,
+   "speed": 4,
+   "survivability": 2
+  },
+  "speeds": {
+   "land": 0,
+   "flying": 0,
+   "swimming": 20,
+   "climbing": 0
+  },
+  "environmentalResistances": [
+   "None"
+  ],
+  "preferredBiome": "Shallow ocean, coral reefs",
+  "temperatureRange": {
+   "min": 15,
+   "max": 35
+  },
+  "oxygenRequirement": "Water breathing only",
+  "breeding": {
+   "cooldown": "Cannot breed",
+   "gestationTime": "N/A",
+   "babyFoodConsumption": "N/A",
+   "maturationTime": "N/A",
+   "colorRegions": 3,
+   "colorRegionNames": [
+    "Body",
+    "Spines",
+    "Belly"
+   ],
+   "mutationChance": 0,
+   "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "buffAuras": [
+   "None"
+  ],
+  "debuffAbilities": [
+   "Venom cloud inflicts torpor."
+  ],
+  "uniqueMechanics": [
+   "Inflation defense",
+   "venom cloud attack"
+  ],
+  "spawnMaps": [
+   "The Island",
+   "The Center",
+   "Ragnarok"
+  ],
+  "spawnZones": [
+   "Shallow Ocean",
+   "Coral Reefs"
+  ],
+  "rarityRating": "Uncommon",
+  "levelRange": "1-150",
+  "packBehavior": "Schools",
+  "territorialBehavior": "Defensive",
+  "difficultyRating": null,
+  "beginnerFriendly": true,
+  "endGameViable": true,
+  "bossFightCapable": false,
+  "pvpMeta": null,
+  "resourceInvestment": null,
+  "maintenanceLevel": null,
+  "badgeCategories": [
+   "utility",
+   "harvesting",
+   "mod"
+  ],
+  "tameable": false,
+  "obtain": "wild",
+  "obtainNote": "infobox no Adults cannot be tamed, but   can be hatched.",
+  "statScalingTamed": {
+   "health": 0.27,
+   "stamina": 0.1,
+   "oxygen": 0.1,
+   "food": 0.1,
+   "weight": 0.04,
+   "melee": 0.1
+  },
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-22",
+    "sources": "wiki",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
+   },
+   "facts": {
+    "checkedAt": "2026-12-22",
+    "sources": [
+     "page"
+    ],
+    "fields": [
+     "diet",
+     "eggs",
+     "temperament"
+    ]
+   },
+   "maps": {
+    "checkedAt": "2026-12-22",
+    "source": null
+   }
+  },
+  "eggs": [
+   "Takifugu Egg"
+  ]
+ },
+ "Pygocentrus": {
+  "id": "PYGOCENTRUS_479",
+  "name": "Pygocentrus",
+  "icon": "🐟",
+  "category": "aquatic",
+  "rarity": "common",
+  "source": "ARK Additions Mod",
+  "variants": [
+   "Standard"
+  ],
+  "dossierText": "A more robust and dangerous version of the common Piranha, the Pygocentrus is a true terror of the inland waterways. It is slightly larger and its bite is more powerful, capable of inflicting a bleeding wound that drains the life from its victims. They hunt in frenzied schools, and a swarm of these 'Mega-Piranhas' can strip a survivor to the bone in seconds. They are an ever-present danger in the swamps and rivers, a clear sign that one should never travel the waters alone or unprepared.",
+  "temperament": "Aggressive",
+  "diet": "carnivore",
+  "habitat": "Rivers, swamps, lakes",
+  "realWorldBasis": "Pygocentrus (Piranha)",
+  "sizeClass": "Small",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": null,
+  "preferredKibble": null,
+  "favoriteFood": null,
+  "tamingSpeed": null,
+  "torpor": {
+   "baseValue": 100.0,
+   "depleteRate": "N/A"
+  },
+  "specialRequirements": "Hostile environmental hazard, cannot be tamed.",
+  "baseStats": {
+   "health": 250000.0,
+   "stamina": 100.0,
+   "oxygen": 150.0,
+   "food": 100.0,
+   "weight": 100.0,
+   "melee": 200.0,
+   "speed": 100,
+   "torpor": 100.0
+  },
+  "statScaling": {
+   "health": 50000.0,
+   "stamina": 10.0,
+   "oxygen": 15.0,
+   "food": 10.0,
+   "weight": 2.0,
+   "melee": 10.0,
+   "speed": 0.0
+  },
+  "saddleLevel": 0,
+  "saddleType": null,
+  "saddleArmor": 0,
+  "platformLimit": 0,
+  "specialAbilities": [
+   "Swarm tactics",
+   "bleeding bite"
+  ],
+  "attackTypes": [
+   "Bite (inflicts bleed)"
+  ],
+  "canCarry": [
+   "N/A"
+  ],
+  "primaryRole": "Environmental hazard",
+  "secondaryRoles": [
+   "Source of fish meat"
+  ],
+  "gatheringResources": [
+   "Raw Fish Meat"
+  ],
+  "gatheringEfficiency": {
+   "Raw Fish Meat": 7
+  },
+  "ratings": {
+   "combat": 4,
+   "transport": 0,
+   "speed": 5,
+   "survivability": 2
+  },
+  "speeds": {
+   "land": 0,
+   "flying": 0,
+   "swimming": 30,
+   "climbing": 0
+  },
+  "environmentalResistances": [
+   "None"
+  ],
+  "preferredBiome": "Rivers, swamps",
+  "temperatureRange": {
+   "min": 10,
+   "max": 40
+  },
+  "oxygenRequirement": "Water breathing only",
+  "breeding": {
+   "cooldown": "Cannot breed",
+   "gestationTime": "N/A",
+   "babyFoodConsumption": "N/A",
+   "maturationTime": "N/A",
+   "colorRegions": 2,
+   "colorRegionNames": [
+    "Body",
+    "Fins"
+   ],
+   "mutationChance": 0,
+   "breedingDifficulty": "Cannot breed"
+  },
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "buffAuras": [
+   "None"
+  ],
+  "debuffAbilities": [
+   "Bite causes a bleeding effect."
+  ],
+  "uniqueMechanics": [
+   "Swarm AI",
+   "Bleed attack"
+  ],
+  "spawnMaps": [
+   "The Island",
+   "The Center",
+   "Ragnarok"
+  ],
+  "spawnZones": [
+   "Rivers",
+   "Swamps"
+  ],
+  "rarityRating": "Common",
+  "levelRange": "1-150",
+  "packBehavior": "Large schools",
+  "territorialBehavior": "Aggressive",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": false,
+  "bossFightCapable": false,
+  "pvpMeta": null,
+  "resourceInvestment": null,
+  "maintenanceLevel": null,
+  "badgeCategories": [
+   "combat",
+   "mod"
+  ],
+  "tameable": false,
+  "obtain": "wild",
+  "obtainNote": "infobox no ",
+  "statScalingTamed": {
+   "stamina": 0.0,
+   "oxygen": 0.0,
+   "food": 0.0,
+   "weight": 0.0,
+   "melee": 0.0,
+   "speed": 0.0
+  },
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-22",
+    "sources": "wiki",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
+   },
+   "facts": {
+    "checkedAt": "2026-12-22",
+    "sources": [
+     "page"
+    ],
+    "fields": [
+     "rideable",
+     "temperament"
+    ]
+   },
+   "maps": {
+    "checkedAt": "2026-12-22",
+    "source": null
+   }
+  },
+  "rideable": false
  }
 }
