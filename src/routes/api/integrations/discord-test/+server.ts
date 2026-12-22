@@ -5,6 +5,7 @@ import { rateLimit } from '$lib/rateLimit';
 import { db } from '$lib/db';
 import { isValidDiscordWebhookUrl } from '$lib/discordTribeWebhook';
 import { discordFetch } from '$lib/discordFetch';
+import { env } from '$env/dynamic/private';
 
 /**
  * POST /api/integrations/discord-test — send one test message to the SAVED personal webhook.
@@ -28,6 +29,9 @@ export const POST: RequestHandler = async ({ locals, url }) => {
 			signal: AbortSignal.timeout(8000)
 		});
 		if (res.ok) return json({ ok: true });
+		if (res.status === 403 && (await res.clone().text().catch(() => '')) === 'Forbidden') {
+			return json({ error: 'The TekOS relay refused the key — DISCORD_PROXY_SECRET in Render must match TEKOS_KEY in Cloudflare exactly.' }, { status: 502 });
+		}
 		if (res.status === 429) {
 			const text = await res.text().catch(() => '');
 			let detail: { retry_after?: number; global?: boolean; message?: string } = {};
@@ -41,7 +45,13 @@ export const POST: RequestHandler = async ({ locals, url }) => {
 		}
 		if (res.status === 404 || res.status === 401) return json({ error: 'Discord says this webhook no longer exists. Make a new one and paste it again.' }, { status: 400 });
 		return json({ error: `Discord refused the post (${res.status}).` }, { status: 502 });
-	} catch {
-		return json({ error: 'Could not reach Discord — try again shortly.' }, { status: 502 });
+	} catch (e) {
+		const err = e as { name?: string; message?: string; cause?: { code?: string; hostname?: string } };
+		const code = err.cause?.code ?? err.name ?? 'error';
+		const viaRelay = !!(env.DISCORD_PROXY_URL && env.DISCORD_PROXY_SECRET);
+		console.error('[discord-test] fetch failed', code, err.cause?.hostname ?? '', err.message);
+		const where = viaRelay ? 'the TekOS relay (check DISCORD_PROXY_URL in Render)' : 'Discord';
+		const why = code === 'ENOTFOUND' ? 'address not found' : code === 'TimeoutError' ? 'timed out' : code;
+		return json({ error: `Could not reach ${where}: ${why}.` }, { status: 502 });
 	}
 };
