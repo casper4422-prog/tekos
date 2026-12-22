@@ -1,7 +1,7 @@
 # Missing creatures tracker (started 2026-12-22)
 
 Working map by map with Casper. **Do not build from this list until he says so.** Maps in scope (Loaded Crysis cluster): The Island ✔ ·
-Scorched Earth · The Center · Aberration · Extinction · Ragnarok · Valguero · Lost Colony · Genesis 1 · Astraeos · Dragontopia.
+Scorched Earth ✔ · The Center · Aberration · Extinction · Ragnarok · Valguero · Lost Colony · Genesis 1 · Astraeos · Dragontopia.
 Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 
 ## To add (Casper: "they will need to be added")
@@ -29,3 +29,11 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
   S-Megalodon ocean · S-Titanoscorpius mountains. Leave out S-Dunkleosteus + S-Mammoth (not on the official list).
 - **Astraeos Mythological (1122696):** any map. Minotaurus grassland · Seahorse ocean · Cyclops Giga spawns. All knockout, breedable.
 - **Moro's Indomitable Duo (928824):** both spawn everywhere on all maps by default (admin can change).
+
+## Per-map results (`scripts/audit/map_check.py "<wiki table>" "<map name>"`, read-only)
+- **The Island** (table 2026-10-01): 163 creatures incl. mods; 4 missing (top table).
+- **Scorched Earth** (table 2026-12-14): 97 incl. mods (74 game + 21 S- + 2 Moro); 1 missing: S-Titanoscorpius. "FireLion" in the table = Pyromane's
+  internal name, not a new creature. No grassland/ocean/snow/jungle/Giga spawn areas → no Minotaurus, Seahorse, Cyclops, S-Fenrir, S-Maewing,
+  S-Andrewsarchus. S-Ceratosaurus: normal one spawns there but the mod page ties the S- to grassland → left off, ask Casper.
+  Fixes: add Scorched Earth to S-Ankylo, S-Araneo, S-Daeodon, S-Deinosuchus, S-Doedicurus, S-Dreadmare, S-Megalosaurus, S-Pyromane, S-Queen Bee,
+  S-Rex, S-Thylacoleo, S-Yutyrannus. Check Iceworm Queen (listed here; probably Ragnarok only).
