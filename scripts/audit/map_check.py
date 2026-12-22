@@ -9,7 +9,7 @@ def raw(n):
 R='/home/claude/tekos/'; src=open(R+'scripts/audit/maps.py').read(); ns={}
 exec('import re\n'+src[src.index('MAP='):src.index('where=')],ns); key,A=ns['key'],ns['ALIAS']
 d=json.load(open(R+'data/species.json')); K={key(k):k for k in d}
-ts,x=raw('Data:Spawn Map/'+page); s=collections.defaultdict(set); conts=set()
+s=collections.defaultdict(set); conts=set()
 def w(o,g):
     if isinstance(o,dict):
         if isinstance(o.get('n'),str) and 'e' in o: g=o['n']; conts.add(g)
@@ -17,7 +17,8 @@ def w(o,g):
         for v in o.values(): w(v,g)
     elif isinstance(o,list):
         for v in o: w(v,g)
-w(json.loads(x),None)
+for pg in page.split('|'):   # several tables for one map: "A/ASA|B/ASA"
+    ts,x=raw('Data:Spawn Map/'+pg); w(json.loads(x),None)
 have=collections.defaultdict(set); miss={}
 for n,g in s.items():
     k=key(re.sub(r'\s*\(.*?\)','',n)); k=A.get(k,k)
@@ -41,3 +42,4 @@ print('S- with map not listed',[k for k in sd if mapname not in (d[k].get('spawn
 S=set(sd)|{k for k,t in OWN.items() if any(t.lower() in c.lower().replace('gigantoraptor','') for c in conts)}|({'S-Titanoscorpius'} if any('mountain' in c.lower() for c in conts) else set())|{'Moro Rex','Moro Raptor'}
 print('MOD TOTAL',len(S),sorted(S)); print('MOD NOT IN TEKOS OR MAP NOT LISTED',[(k,'no entry' if k not in d else 'add map') for k in sorted(S) if k not in d or mapname not in (d[k].get('spawnMaps') or [])])
 print('NUMBERED'); print(chr(10).join(f'{i}. {n}' for i,n in enumerate(sorted([*have,*miss])+sorted(S),1)))
+print('S- WHOSE NORMAL IS ONLY HERE AS X-/R-/TEK',[k for k in d if k.startswith('S-') and k not in S and any(f'{q}{B.get(k,k[2:])}' in have for q in ('X-','R-','Tek '))])

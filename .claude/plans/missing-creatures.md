@@ -1,14 +1,14 @@
 # Missing creatures tracker (started 2026-12-22)
 
 Working map by map with Casper. **Do not build from this list until he says so.** Maps in scope (Loaded Crysis cluster): The Island ✔ ·
-Scorched Earth ✔ · The Center ✔ · Aberration ✔ · Extinction ✔ · Ragnarok ✔ · Valguero ✔ · Lost Colony ✔ · Genesis 1 · Astraeos · Dragontopia.
+Scorched Earth ✔ · The Center ✔ · Aberration ✔ · Extinction ✔ · Ragnarok ✔ · Valguero ✔ · Lost Colony ✔ · Genesis 1 ✔ · Astraeos · Dragontopia.
 Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 
 ## To add (Casper: "they will need to be added")
 | Creature | Found on | Owned? | Notes |
 |---|---|---|---|
 | Diseased Leech | The Island, The Center, Ragnarok, Valguero | wild | swamp + swamp cave water. Replaces the earlier "not adding" ruling |
-| Polar Bear | The Island, Extinction, Valguero, Lost Colony | wild | CONFIRMED (Casper + wiki): untameable high-level bear in the Snow Cave / Ice Cave, 800 base HP. Old entry in `removed-species.json` |
+| Polar Bear | The Island, Extinction, Valguero, Lost Colony, Genesis 1 | wild | CONFIRMED (Casper + wiki): untameable high-level bear in the Snow Cave / Ice Cave, 800 base HP. Old entry in `removed-species.json` |
 | Dire Polar Bear | Ragnarok, Valguero | tame (Casper: yes, separate) | SEPARATE from Polar Bear: white Dire Bear, tameable per wiki + ASB knockout flag |
 | Yeti | The Island, The Center, Extinction, Valguero | wild | ice cave; wiki: untameable |
 | Light Bug | Aberration (also Astraeos, Dragontopia, Genesis 1, Ragnarok, Valguero) | wild | = Glowbug, removed earlier; Casper wants it back. Old entry in `removed-species.json` |
@@ -79,3 +79,10 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
   Table's "Stag" = Megaloceros. No grassland/jungle/ocean/Giga areas → no Minotaurus, Seahorse, Cyclops, S-Maewing, S-Andrewsarchus. S-Fenrir assumed (snow valley).
   Fixes: add Lost Colony to S-Allosaurus, S-Ankylo, S-Araneo, S-Ceratosaurus, S-Daeodon, S-Dire Bear, S-Doedicurus, S-Dreadmare, S-Fenrir, S-Managarmr,
   S-Megalosaurus, S-Otter, S-Queen Bee, S-Rex, S-Snow Owl, S-Spinosaurus, S-Therizinosaurus, S-Thylacoleo, S-Triceratops, S-Yutyrannus.
+- **Genesis 1** (land + ocean tables; ocean 2026-08-28): 214 incl. mods (183 game + 31 mod). Missing: X-Acrocanthosaurus, X-Cryolophosaurus, X-Deinosuchus,
+  Alpha Palaeoctopus, Light Bug, Polar Bear, Parakeet Fish School, Pirate Sloop, Pirate Brigantine, Pirate Fleet Admiral Brigantine, S-Titanoscorpius.
+  Ask Casper: add the 3 X- tames? pirate ships + Parakeet Fish School in or out? do S- replace X- too (S-Basilosaurus, S-Deinosuchus, S-Helicoprion,
+  S-Mosasaurus, S-Spinosaurus: normal version only here as X-)? Assumed: S-Maewing, S-Megalodon, Seahorse (area names differ).
+  Fixes: add Genesis Part 1 to Seahorse, S-Allosaurus, S-Ankylo, S-Araneo, S-Ceratosaurus, S-Daeodon, S-Dire Bear, S-Doedicurus, S-Hesperornis, S-Maewing,
+  S-Megalodon, S-Megalosaurus, S-Megaraptor, S-Otter, S-Plesiosaur, S-Pyromane, S-Queen Bee, S-Rex, S-Shinehorn, S-Therizinosaurus, S-Thylacoleo,
+  S-Triceratops, S-Yutyrannus. Remove from S-Fasolasuchus, S-Snow Owl (normal ones don't spawn here).
