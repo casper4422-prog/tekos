@@ -46,6 +46,7 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
   only here as an Aberrant (S-Ankylo, S-Araneo, S-Dire Bear, S-Doedicurus, S-Fasolasuchus, S-Megalosaurus, S-Otter, S-Spinosaurus, S-Triceratops).
   Fixes: add Aberration to S-Pyromane, S-Queen Bee. S- listed here with no normal/Aberrant version spawning: S-Allosaurus, S-Basilosaurus, S-Daeodon,
   S-Rex, S-Therizinosaurus, S-Thylacoleo, S-Acrocanthosaurus, S-Argentavis, S-Direwolf → probably remove.
-  **20 Aberrant entries look invented** (not in ASB, not in any spawn table checked), ask Casper before removing: Allosaurus, Archaeopteryx, Argentavis,
+  **20 Aberrant entries have no source** (not in ASB or any spawn table checked, Genesis 2's ASE table included). Casper: KEEP the data but HIDE it from the public
+  (he thinks they come with a later map). Build: new `obtain: 'hidden'` that build-species-files.mjs leaves out of both public files + import list; first check no saved tame uses them: Allosaurus, Archaeopteryx, Argentavis,
   Basilosaurus, Daeodon, Dilophosaur, Gallimimus, Kaprosuchus, Megalodon, Megatherium, Mesopithecus, Microraptor, Pachyrhinosaurus, Pelagornis,
   Phiomia, Plesiosaur, Pteranodon, Troodon, Woolly Rhino, Yutyrannus.
