@@ -2,6 +2,7 @@ import { error } from '@sveltejs/kit';
 import type { PageServerLoad } from './$types';
 import { db } from '$lib/db';
 import type { Stats } from '$lib/badges';
+import { canViewVault } from '$lib/privacy';
 
 export type SpecimenDetail = {
     id: number;
@@ -95,6 +96,17 @@ export const load: PageServerLoad = async ({ params, locals }) => {
         include: { user: { select: { id: true, nickname: true, discordName: true } } }
     });
     if (!row) throw error(404, 'Specimen not found');
+    // Respect the owner's Settings → Privacy → Vault visibility.
+    if (!(await canViewVault(locals.user?.id ?? null, row.userId))) {
+        // Exception: a tame its owner sent to a Tribe Vault is visible to members of that tribe.
+        const sharedWithMyTribe = locals.user
+            ? await db.tribeCreature.findFirst({
+                where: { creatureId: id, tribe: { members: { some: { userId: locals.user.id, role: { not: 'pending' } } } } },
+                select: { id: true }
+            })
+            : null;
+        if (!sharedWithMyTribe) throw error(403, 'This survivor keeps their vault private.');
+    }
 
     const d = row.data as Record<string, unknown>;
     const creature: SpecimenDetail = {

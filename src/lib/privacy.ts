@@ -104,7 +104,8 @@ async function hasMutualFriend(a: number, b: number): Promise<boolean> {
 export async function canViewProfile(viewerId: number | null, targetId: number): Promise<boolean> {
 	if (viewerId === targetId) return true;
 	const p = await loadPrivacy(targetId);
-	const level = p.profileVisibility ?? 'public';
+	// Defaults must match what Settings → Privacy shows for someone who never changed it.
+	const level = p.profileVisibility ?? 'survivors';
 	if (level === 'public') return true;
 	if (!viewerId) return false; // any non-public level requires sign-in
 	if (level === 'survivors') return true;
@@ -120,7 +121,7 @@ export async function canViewProfile(viewerId: number | null, targetId: number):
 export async function canViewVault(viewerId: number | null, targetId: number): Promise<boolean> {
 	if (viewerId === targetId) return true;
 	const p = await loadPrivacy(targetId);
-	const level = p.vaultVisibility ?? 'public';
+	const level = p.vaultVisibility ?? 'tribe_friends';
 	if (level === 'public') return true;
 	if (!viewerId) return false;
 	if (level === 'private') return false;
