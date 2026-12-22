@@ -1,14 +1,15 @@
 # Missing creatures tracker (started 2026-12-22)
 
 Working map by map with Casper. **Do not build from this list until he says so.** Maps in scope (Loaded Crysis cluster): The Island ✔ ·
-Scorched Earth ✔ · The Center ✔ · Aberration ✔ · Extinction ✔ · Ragnarok · Valguero · Lost Colony · Genesis 1 · Astraeos · Dragontopia.
+Scorched Earth ✔ · The Center ✔ · Aberration ✔ · Extinction ✔ · Ragnarok ✔ · Valguero · Lost Colony · Genesis 1 · Astraeos · Dragontopia.
 Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 
 ## To add (Casper: "they will need to be added")
 | Creature | Found on | Owned? | Notes |
 |---|---|---|---|
-| Diseased Leech | The Island, The Center | wild | swamp + swamp cave water. Replaces the earlier "not adding" ruling |
-| Polar Bear | The Island, Extinction | wild? | ice cave. Removed earlier today as not a separate creature; old entry in `.claude/audit/removed-species.json`. Check tameability |
+| Diseased Leech | The Island, The Center, Ragnarok | wild | swamp + swamp cave water. Replaces the earlier "not adding" ruling |
+| Polar Bear | The Island, Extinction | wild | CONFIRMED (Casper + wiki): untameable high-level bear in the Snow Cave / Ice Cave, 800 base HP. Old entry in `removed-species.json` |
+| Dire Polar Bear | Ragnarok, Valguero | tame (awaiting Casper OK) | SEPARATE from Polar Bear: white Dire Bear, tameable per wiki + ASB knockout flag |
 | Yeti | The Island, The Center, Extinction | wild | ice cave; wiki: untameable |
 | Light Bug | Aberration (also Astraeos, Dragontopia, Genesis 1, Ragnarok, Valguero) | wild | = Glowbug, removed earlier; Casper wants it back. Old entry in `removed-species.json` |
 | 15 Corrupted creatures (Arthropluera, Carnotaurus, Chalicotherium, Dilophosaur, Giganotosaurus, Paraceratherium, Pteranodon, Raptor, Reaper King, Rex, Rock Drake, Spino, Stegosaurus, Triceratops, Wyvern) | Extinction | wild | Casper reversed the earlier "leave out": untameable → Wild & Bosses |
@@ -59,3 +60,7 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
   Fixes: add Extinction to Minotaurus and S-Allosaurus, S-Andrewsarchus, S-Ankylo, S-Araneo, S-Cat, S-Ceratosaurus, S-Daeodon, S-Deinosuchus, S-Dire Bear,
   S-Doedicurus, S-Dreadmare, S-Fenrir, S-Giganotosaurus, S-Hesperornis, S-Mantis, S-Megalosaurus, S-Otter, S-Queen Bee, S-Rex, S-Spinosaurus,
   S-Therizinosaurus, S-Thylacoleo, S-Triceratops. Remove Extinction from S-Fasolasuchus (normal one doesn't spawn here).
+- **Ragnarok** (table 2026-12-14): 203 incl. mods (153 game + 50 mod). Missing: Dire Polar Bear, Diseased Leech, Light Bug, S-Titanoscorpius.
+  Assumed to spawn (area names differ): S-Fenrir, S-Maewing, S-Andrewsarchus, Minotaurus, Seahorse.
+  Fixes: add Ragnarok to Cyclops, Minotaurus, Seahorse, S-Andrewsarchus, S-Dreadmare, S-Maewing, S-Pyromane, S-Rhyniognatha, S-Shinehorn.
+  Remove Ragnarok from Mantis Shrimp, Monodon, Qarmoutus, Tiktaalik, Takifugu, Pygocentrus, S-Ossidon (normal one doesn't spawn here).
