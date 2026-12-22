@@ -31,7 +31,8 @@ export const handle: Handle = async ({ event, resolve }) => {
 		// All Tesseract assets are served from /static/tesseract — no third-party CDN allowed.
 		"script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; " +
 		"worker-src 'self' blob:; " +
-		"connect-src 'self' blob: https://discord.com;"
+		// cdn.jsdelivr.net: the stat reader's model files (data only — see src/lib/ocr/engine.ts)
+		"connect-src 'self' blob: https://discord.com https://cdn.jsdelivr.net;"
 	);
 	return response;
 };

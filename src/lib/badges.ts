@@ -71,7 +71,7 @@ export const UNDERDOG_CATEGORIES: Record<UnderdogCategory & string, { label: str
     aerial: {
         label: 'Aerial Underdogs',
         icon: '✈',
-        species: ['Argentavis','Pteranodon','Tapejara','Griffin','Snow Owl','Tropeognathus','Phoenix','Fire Wyvern','Lightning Wyvern','Poison Wyvern','Ice Wyvern','Crystal Wyvern','Ember Crystal Wyvern','Tropical Crystal Wyvern','Blood Crystal Wyvern',
+        species: ['Argentavis','Pteranodon','Tapejara','Griffin','Snow Owl','Tropeognathus','Phoenix','Fire Wyvern','Lightning Wyvern','Poison Wyvern','Ice Wyvern','Crystal Wyvern','Ember Crystal Wyvern','Tropical Crystal Wyvern','Blood Crystal Wyvern','Crystal Wyvern Ember','Crystal Wyvern Tropical','Crystal Wyvern Blood',
                   'Argent','Wyvern']
     },
     aquatic: {

@@ -10,14 +10,15 @@ const load = f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).species
 const asb = [...load('ASA-values.json'), ...load('values.json')].filter(s => s.blueprintPath && s.name);
 
 const src = fs.readFileSync('static/species-database.js', 'utf8');
-const tekos = new Set([...src.matchAll(/\bname: ?'([^']+)'/g)].map(m => m[1]));
+// Every species is a top-level key: 'Rex': {  (entries mix name: '…' and "name": "…" styles, so don't read those)
+const tekos = new Set([...src.matchAll(/^'((?:[^'\\]|\\.)+)': \{/gm)].map(m => m[1].replace(/\\'/g, "'")));
 
 // ASB short names → TekOS names. Only add pairs that are certainly the same creature.
 const ALIASES = {
 	'Sarco': 'Sarcosuchus', 'Aberrant Sarco': 'Aberrant Sarcosuchus',
 	'Spino': 'Spinosaurus', 'Aberrant Spino': 'Aberrant Spinosaurus', 'X-Spino': 'X-Spinosaurus',
-	'Quetzal': 'Quetzalcoatlus', 'Pachy': 'Pachycephalosaurus', 'Parasaur': 'Parasaurolophus',
-	'Compy': 'Compsognathus (Compy)', 'Exo-Mek': 'Exo-mek',
+	'Pachy': 'Pachycephalosaurus',
+	'Exo-Mek': 'Exo-mek',
 	'Skeletal Bronto': 'Skeletal Brontosaurus', 'Skeletal Stego': 'Skeletal Stegosaurus', 'Skeletal Trike': 'Skeletal Triceratops',
 	'Titanomyrma Drone': 'Titanomyrma', 'Titanomyrma Soldier': 'Titanomyrma',
 	'Drakeling (Autumn)': 'Autumn Drakeling', 'Drakeling (Spring)': 'Spring Drakeling',

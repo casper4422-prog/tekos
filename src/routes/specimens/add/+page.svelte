@@ -2,6 +2,7 @@
     import { onMount, tick } from 'svelte';
     import { goto } from '$app/navigation';
     import MutationCounterInput from '$lib/components/MutationCounterInput.svelte';
+    import PhotoStatReader, { type PhotoApply } from '$lib/components/PhotoStatReader.svelte';
     import { counterFields } from '$lib/mutationCounter';
     import { page } from '$app/stores';
     import { computeBadges } from '$lib/badges';
@@ -2121,6 +2122,24 @@
         return g === 'M' ? '♂' : g === 'F' ? '♀' : '?';
     }
 
+    // Photo reader → form. Speed isn't a form field; everything else maps 1:1.
+    function applyPhoto(r: PhotoApply) {
+        const MAP: Record<string, StatKey> = { Health: 'HP', Stamina: 'STA', Oxygen: 'OXY', Food: 'FOOD', Weight: 'WGT', Melee: 'MEL', Crafting: 'CRA' };
+        const s = { ...fStats }, m = { ...fMuts }, d = { ...fDom };
+        for (const [k, t] of Object.entries(r.stats)) {
+            const key = MAP[k];
+            if (!key || !t) continue;
+            s[key] = t[0]; m[key] = t[1]; d[key] = t[2];
+        }
+        fStats = s; fMuts = m; fDom = d;
+        if (r.species) fSpecies = r.species;
+        if (r.name) fName = r.name;
+        if (r.level) fLevel = r.level;
+        if (r.gender) fGender = r.gender === 'Male' ? 'M' : 'F';
+        mode = 'manual';
+        tick().then(() => document.getElementById('manualArea')?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+    }
+
     async function save(saveAndAddAnother = false) {
         if (!fName.trim()) { error = 'Specimen name required.'; return; }
         if (!fSpecies.trim()) { error = 'Species required.'; return; }
@@ -2224,244 +2243,10 @@
         <!-- ═══════════════ FORM COLUMN ═══════════════ -->
         <div class="form-col">
 
-            <!-- Photo / screenshot OCR — Tek Binoculars / u+Binoculars only -->
+            <!-- Photo / screenshot reader (rebuilt 2026-12-22: PaddleOCR on-device, src/lib/ocr/).
+                 The old Tesseract pipeline below in <script> is unused now — remove once the new one is confirmed live. -->
             <div class="dropzone" class:visible={mode === 'screenshot'} id="dropzoneShot" style={mode === 'screenshot' ? 'min-height:auto; padding:24px' : ''}>
-                {#if !shotFile}
-                    <div class="dropzone-icon">⊡</div>
-                    <div class="dropzone-title">Add a photo of the stat panel</div>
-                    <div class="shot-sources">
-                        <div class="ss-col">
-                            <div class="ss-head ok">Supported</div>
-                            <div class="ss-row"><span class="ss-mark ok">✓</span> Tek Binoculars</div>
-                            <div class="ss-row"><span class="ss-mark ok">✓</span> u+Binoculars</div>
-                        </div>
-                        <div class="ss-col">
-                            <div class="ss-head no">Not Supported</div>
-                            <div class="ss-row"><span class="ss-mark no">✕</span> Cryopod (Vanilla or Mod)</div>
-                        </div>
-                    </div>
-                    <div class="dropzone-desc" style="margin-top:14px">
-                        Snap a photo of the panel with your phone — walk close so the digits are big, and include the
-                        <strong>name/species title at the top</strong> down through the stat block. It reads automatically the
-                        moment you pick it (no cropping), fills the fields below, and you can fix anything that's off.
-                        Runs entirely in your browser — nothing uploads.
-                    </div>
-                    <label class="btn" style="cursor:pointer; display:inline-block">
-                        CHOOSE PHOTO
-                        <input type="file" accept="image/*" onchange={pickScreenshot} style="display:none" />
-                    </label>
-                {:else}
-                    <div class="shot-flow">
-                        <!-- Top action strip — always visible regardless of cropper state.
-                             Lets the user swap the image without diving into manual crop. -->
-                        <div class="shot-top-actions">
-                            <label class="ghost-btn" style="cursor:pointer">
-                                ↻ Replace image
-                                <input type="file" accept="image/*" onchange={pickScreenshot} style="display:none" />
-                            </label>
-                            {#if !cropperVisible}
-                                <button type="button" class="ghost-btn" onclick={showCropperManual} title="Auto-detect missed the panel? Adjust the crop yourself">
-                                    ✂ Adjust crop manually
-                                </button>
-                            {/if}
-                        </div>
-
-                        {#if cropperVisible}
-                        <!-- ░░░ Cropper — only shown if auto-detect was low-confidence or user explicitly opened it ░░░ -->
-                        <div class="shot-pane">
-                            <div class="shot-step-label">Crop to the stat panel</div>
-                            <div class="shot-actions">
-                                <button type="button" class="ghost-btn" onclick={reAutoDetect} title="Re-snap the box to the detected panel">⊕ Auto-detect</button>
-                                <button type="button" class="ghost-btn" onclick={resetCrop}>↺ Reset</button>
-                                <span class="zoom-bar">
-                                    <button type="button" class="ghost-btn" onclick={zoomOut} title="Zoom out">−</button>
-                                    <span class="zoom-val">{Math.round(imgZoom * 100)}%</span>
-                                    <button type="button" class="ghost-btn" onclick={zoomIn} title="Zoom in">+</button>
-                                    <button type="button" class="ghost-btn" onclick={zoomFit} title="Fit width">⤢</button>
-                                    <button type="button" class="ghost-btn" onclick={zoomActual} title="Actual size (100%)">1:1</button>
-                                </span>
-                            </div>
-                            <!-- svelte-ignore a11y_no_static_element_interactions -->
-                            <div
-                                class="cropper-scroll"
-                                bind:this={stageContainerEl}
-                                onwheel={onStageWheel}
-                                onpointerdown={onStagePointerDown}
-                                onpointermove={onStagePointerMove}
-                                onpointerup={onStagePointerUp}
-                                onpointercancel={onStagePointerUp}
-                            >
-                                {#if shotImage && shotImageUrl && cropBox}
-                                    {@const sw = shotImage.width  * imgZoom}
-                                    {@const sh = shotImage.height * imgZoom}
-                                    {@const cx = cropBox.x * imgZoom}
-                                    {@const cy = cropBox.y * imgZoom}
-                                    {@const cw = cropBox.w * imgZoom}
-                                    {@const ch = cropBox.h * imgZoom}
-                                    <div
-                                        class="cropper-stage"
-                                        bind:this={stageEl}
-                                        style="width: {sw}px; height: {sh}px"
-                                    >
-                                        <img
-                                            class="cropper-img"
-                                            src={shotImageUrl}
-                                            alt=""
-                                            draggable="false"
-                                            style="width: {sw}px; height: {sh}px"
-                                        />
-                                        <!-- Four dimmed-mask quadrants outside the crop. pointer-events
-                                             disabled so clicks pass through to handles below. -->
-                                        <div class="cmask" style="left:0; top:0; width:{sw}px; height:{cy}px"></div>
-                                        <div class="cmask" style="left:0; top:{cy + ch}px; width:{sw}px; height:{sh - cy - ch}px"></div>
-                                        <div class="cmask" style="left:0; top:{cy}px; width:{cx}px; height:{ch}px"></div>
-                                        <div class="cmask" style="left:{cx + cw}px; top:{cy}px; width:{sw - cx - cw}px; height:{ch}px"></div>
-
-                                        <!-- The crop box itself: border + rule-of-thirds + handles.
-                                             pointerdown on the box (not a handle) = move.
-                                             svelte-ignore a11y_no_static_element_interactions: cropper is
-                                             inherently pointer-only; keyboard adjustment isn't supported. -->
-                                        <!-- svelte-ignore a11y_no_static_element_interactions -->
-                                        <div
-                                            class="crop-box"
-                                            style="left:{cx}px; top:{cy}px; width:{cw}px; height:{ch}px"
-                                            onpointerdown={(e) => startCropDrag(e, 'move')}
-                                        >
-                                            <div class="rule v" style="left:33.333%"></div>
-                                            <div class="rule v" style="left:66.667%"></div>
-                                            <div class="rule h" style="top:33.333%"></div>
-                                            <div class="rule h" style="top:66.667%"></div>
-
-                                            <!-- Edge handles: whole edge is the hit zone (CSS handles this) -->
-                                            <!-- svelte-ignore a11y_no_static_element_interactions -->
-                                            <div class="edge edge-t" onpointerdown={(e) => startCropDrag(e, 'resize-t')}></div>
-                                            <!-- svelte-ignore a11y_no_static_element_interactions -->
-                                            <div class="edge edge-b" onpointerdown={(e) => startCropDrag(e, 'resize-b')}></div>
-                                            <!-- svelte-ignore a11y_no_static_element_interactions -->
-                                            <div class="edge edge-l" onpointerdown={(e) => startCropDrag(e, 'resize-l')}></div>
-                                            <!-- svelte-ignore a11y_no_static_element_interactions -->
-                                            <div class="edge edge-r" onpointerdown={(e) => startCropDrag(e, 'resize-r')}></div>
-
-                                            <!-- Corner handles -->
-                                            <!-- svelte-ignore a11y_no_static_element_interactions -->
-                                            <div class="corner corner-tl" onpointerdown={(e) => startCropDrag(e, 'resize-tl')}></div>
-                                            <!-- svelte-ignore a11y_no_static_element_interactions -->
-                                            <div class="corner corner-tr" onpointerdown={(e) => startCropDrag(e, 'resize-tr')}></div>
-                                            <!-- svelte-ignore a11y_no_static_element_interactions -->
-                                            <div class="corner corner-bl" onpointerdown={(e) => startCropDrag(e, 'resize-bl')}></div>
-                                            <!-- svelte-ignore a11y_no_static_element_interactions -->
-                                            <div class="corner corner-br" onpointerdown={(e) => startCropDrag(e, 'resize-br')}></div>
-                                        </div>
-                                    </div>
-                                {/if}
-                            </div>
-                            <div class="shot-hint">
-                                {#if shotAutoDetected}
-                                    ⊕ Auto-snapped to the detected panel. Drag a corner / edge / inside the box to adjust. Ctrl+scroll or pinch to zoom; the bar above also has +/−/fit/1:1.
-                                {:else}
-                                    Drag a corner / edge / inside the box to adjust. Ctrl+scroll or pinch to zoom; the bar above also has +/−/fit/1:1.
-                                {/if}
-                            </div>
-                            <button class="btn shot-run-btn" disabled={shotRunning} onclick={runCloseupOcr}>
-                                {#if shotRunning}Reading… {shotProgress}%
-                                {:else}📷 Read photo ➜{/if}
-                            </button>
-                            <div class="shot-hint" style="margin-top:6px">
-                                Frame from the <em>name/species title at the top</em> down through the
-                                <em>2-column stats block</em> (HP/STA/OXY/FOOD on the left, WGT/MEL/Speed/Craft on
-                                the right). Including the title fills name, species and level too. Hold the phone flat
-                                to avoid skew, crop tight, then tap <strong>Read photo</strong>.
-                            </div>
-                            <button class="btn shot-run-btn closeup" disabled={shotRunning} onclick={runOcr} title="For a full in-game screenshot of the tall vertical Tek/u+ panel">
-                                {#if shotRunning && shotPhase === 'preprocessing'}Preparing…
-                                {:else if shotRunning}Reading… {shotProgress}%
-                                {:else}Full vertical-panel screenshot? Use the old reader{/if}
-                            </button>
-                        </div>
-                        {/if}
-
-                        <!-- ░░░ BELOW: review ░░░ -->
-                        <div class="shot-pane review">
-                            <div class="shot-step-label">Review &amp; correct</div>
-
-                            {#if shotError}
-                                <div class="form-error">{shotError}</div>
-                            {/if}
-
-                            {#if shotRunning}
-                                <div class="shot-hint">
-                                    {shotPhase === 'preprocessing' ? 'Preparing image…' : `Reading text… ${shotProgress}%`}
-                                </div>
-                            {:else if !shotRawText && !shotError}
-                                <div class="shot-hint">
-                                    {#if cropperVisible}
-                                        Adjust the crop above, then click <strong>Run OCR</strong>.
-                                    {:else}
-                                        Reading the panel automatically — results will appear here.
-                                    {/if}
-                                </div>
-                            {/if}
-
-                            {#if Object.keys(shotParsed).length > 0 && shotSource}
-                                <div class="shot-source-banner">
-                                    <span class="ss-mark ok">✓</span>
-                                    Detected as <strong>Tek Binoculars / u+Binoculars</strong>
-                                    · Adjust anything OCR got wrong below, then apply to the form.
-                                </div>
-                                {#if shotCheck && shotCheck.status !== 'unchecked'}
-                                    {@const statLabel = (n: string) => ({ HP: 'Health', STA: 'Stamina', OXY: 'Oxygen', FOOD: 'Food', WGT: 'Weight', MEL: 'Melee', CRA: 'Crafting', Speed: 'Speed' } as Record<string, string>)[n] ?? n}
-                                    <div class="shot-check-banner {shotCheck.status === 'mismatch' ? 'warn' : 'ok'}">
-                                        {#if shotCheck.status === 'verified'}
-                                            <span class="ss-mark ok">✓</span>
-                                            <span><strong>Verified</strong> · every stat adds up to the creature's level.</span>
-                                        {:else if shotCheck.status === 'corrected'}
-                                            <span class="ss-mark ok">✓</span>
-                                            <span><strong>Verified</strong> · auto-fixed a misread on {shotCheck.fixed.map(statLabel).join(', ')} so every stat adds up to the level.</span>
-                                        {:else}
-                                            <span class="ss-mark warn">!</span>
-                                            <span><strong>Doesn't add up</strong> · the stats don't total the level.
-                                                {#if shotCheck.suspect}Check <strong>{statLabel(shotCheck.suspect)}</strong> first, then the level.{:else}Double-check the level and any odd-looking numbers.{/if}</span>
-                                        {/if}
-                                    </div>
-                                {/if}
-                                <div class="ocr-edit-grid">
-                                    <div class="stats-stat-label">Name</div>
-                                    <input class="ocr-edit-input" type="text" bind:value={shotParsed.name} placeholder="—" />
-                                    <div class="stats-stat-label">Species</div>
-                                    <input class="ocr-edit-input" type="text" bind:value={shotParsed.species} placeholder="(pick from dropdown)" list="speciesList" />
-                                    <div class="stats-stat-label">Level</div>
-                                    <input class="ocr-edit-input" type="number" min="1" max="9999" bind:value={shotParsed.level} />
-                                    {#each STATS as s}
-                                        <div class="stats-stat-label">{s}</div>
-                                        <input class="ocr-edit-input" class:suspect={shotCheck?.status === 'mismatch' && shotCheck.suspect === s} type="number" min="0" max="999" bind:value={shotParsed[s]} placeholder="0" />
-                                    {/each}
-                                </div>
-                                <button class="btn shot-apply-btn" onclick={applyOcrToForm}>
-                                    ✓ Apply to form
-                                </button>
-                            {/if}
-
-                            <!-- Debug surface — ALWAYS visible after OCR runs (success OR failure)
-                                 so the user can see exactly what Tesseract read and adjust crop -->
-                            {#if shotRawText || shotProcUrl}
-                                <div class="shot-preview-stack">
-                                    {#if shotProcUrl}
-                                        <details open={!shotSource}>
-                                            <summary class="shot-details-summary">Preprocessed image (what Tesseract sees)</summary>
-                                            <img src={shotProcUrl} alt="Preprocessed" style="width:100%; max-height:700px; object-fit:contain; margin-top:6px; border:1px solid rgba(245,158,11,0.30); background:#fff" />
-                                        </details>
-                                    {/if}
-                                    {#if shotRawText}
-                                        <details open={!shotSource} style="margin-top:10px">
-                                            <summary class="shot-details-summary">Raw OCR text</summary>
-                                            <pre class="shot-raw-text">{shotRawText}</pre>
-                                        </details>
-                                    {/if}
-                                </div>
-                            {/if}
-                        </div>
-                    </div>
-                {/if}
+                <PhotoStatReader onapply={applyPhoto} />
             </div>
 
             <!-- Manual form -->
