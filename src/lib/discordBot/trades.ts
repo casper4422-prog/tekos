@@ -99,7 +99,7 @@ export async function dmSellerAboutOffer(offerId: number): Promise<void> {
 			color: COLORS.blue,
 			footer: { text: 'Turn these DMs off in TekOS → Settings → Integrations' }
 		}],
-		components: [row(button('Accept', `oa:${o.id}`, 3), button('Decline', `od:${o.id}`, 4), linkButton('Open on TekOS', `${siteUrl()}/notifications`))]
+		components: [row(button('Accept', `oa:${o.id}`, 3), button('Decline', `od:${o.id}`, 4), linkButton('Open on TekOS', `${siteUrl()}/marketplace?tab=offers`))]
 	});
 }
 

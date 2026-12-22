@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { page } from '$app/state';
 	import { onMount } from 'svelte';
 	import { computeBadges } from '$lib/badges';
 	import type { PageData } from './$types';
@@ -9,7 +10,11 @@
 	type Creature = Record<string,unknown> & { id:number };
 	type Wishlist = Record<string,unknown>;
 
-	let tab        = $state<'browse'|'mine'|'offers'|'sentOffers'|'completed'|'wishlist'>('browse');
+	type Tab = 'browse'|'mine'|'offers'|'sentOffers'|'completed'|'wishlist';
+	// ?tab=offers etc. — Dossier "Active Trades" rows and the Discord bot link straight to a tab
+	const TABS: Tab[] = ['browse', 'mine', 'offers', 'sentOffers', 'completed', 'wishlist'];
+	const startTab = page.url.searchParams.get('tab') as Tab | null;
+	let tab        = $state<Tab>(startTab && TABS.includes(startTab) ? startTab : 'browse');
 	let trades     = $state<Trade[]>(data.trades as Trade[]);
 	let myTrades   = $state<Trade[]>(data.myTrades as Trade[]);
 	let offers     = $state<Trade[]>(data.offers as Trade[]);

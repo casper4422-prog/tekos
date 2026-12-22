@@ -557,7 +557,7 @@
             <div class="trades-block">
                 <div class="trades-block-label">Offers waiting on you <span class="trades-block-count">{data.activeTrades.pendingOffers.length}</span></div>
                 {#each data.activeTrades.pendingOffers as o (o.id)}
-                    <a class="trade-row pending" href="/marketplace?offer={o.id}">
+                    <a class="trade-row pending" href="/marketplace?tab=offers">
                         <span class="trade-icon">⇆</span>
                         <div class="trade-info">
                             <div class="trade-title">{o.fromName} <span class="trade-dim">on your {o.listingType}</span></div>
@@ -572,7 +572,7 @@
             <div class="trades-block">
                 <div class="trades-block-label">Your open listings <span class="trades-block-count">{data.activeTrades.myListings.length}</span></div>
                 {#each data.activeTrades.myListings as t (t.id)}
-                    <a class="trade-row" href="/marketplace?trade={t.id}">
+                    <a class="trade-row" href="/marketplace?tab=mine">
                         <span class="trade-icon">{t.direction === 'buy' ? '◈' : '⬡'}</span>
                         <div class="trade-info">
                             <div class="trade-title">
@@ -621,7 +621,7 @@
                 <div class="stat-cell-lbl">Friends</div>
             </a>
             <a class="stat-cell" href="/overseer">
-                <div class="stat-cell-val unread">{data.recentBoss.length}</div>
+                <div class="stat-cell-val unread">{data.stats.bossRuns}</div>
                 <div class="stat-cell-lbl">Boss Runs</div>
             </a>
         </div>
@@ -936,6 +936,7 @@
     background: linear-gradient(90deg, rgba(0,180,255,0.18), transparent);
 }
 .section-header .action {
+    white-space: nowrap;
     font-family: var(--tek-mono);
     font-size: 0.66rem;
     font-weight: 600;
@@ -1952,4 +1953,13 @@ a.stat-cell:hover { box-shadow: 0 6px 18px rgba(0,180,255,0.10); }
 .notif-row.unread .notif-icon { color: var(--tek-amber); }
 .notif-text { font-family: var(--tek-mono); font-size: 0.72rem; color: var(--tek-text-dim); letter-spacing: 0.04em; }
 .notif-time { font-family: var(--tek-mono); font-size: 0.6rem; letter-spacing: 0.08em; color: var(--tek-text-faint); white-space: nowrap; }
+
+/* Phone: no dangling "·" when the identity line wraps; odd last stat tile spans the row */
+@media (max-width: 600px) {
+    .identity-meta .sep { display: none; }
+    .identity-meta { gap: 4px 12px; }
+}
+@media (max-width: 780px) {
+    .stats-grid > .stat-cell:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
 </style>

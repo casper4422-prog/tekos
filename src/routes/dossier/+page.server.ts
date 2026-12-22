@@ -15,7 +15,7 @@ export const load: PageServerLoad = async ({ locals }) => {
         return {
             profile: null,
             creatures: [],
-            stats: { specimens: 0, badges: 0, friends: 0, tradeRep: null as number | null },
+            stats: { specimens: 0, badges: 0, friends: 0, bossRuns: 0, tradeRep: null as number | null },
             tribe: null,
             recentBoss: [],
             badgeWall: { bloodline: [], bossReady: [], roles: [], underdog: [] },
@@ -29,7 +29,7 @@ export const load: PageServerLoad = async ({ locals }) => {
     autoSyncDiscordRoles(userId);
 
     const [
-        user, creatureRows, friendCount, membership, bossRecords, tradeRatings,
+        user, creatureRows, friendCount, membership, bossRecords, bossTotal, tradeRatings,
         myListings, pendingOffers, recentActivity, unreadNotifsCount, latestNotifs
     ] = await Promise.all([
         db.user.findUnique({
@@ -64,6 +64,8 @@ export const load: PageServerLoad = async ({ locals }) => {
             orderBy: { createdAt: 'desc' },
             take: 6
         }),
+        // total for the Statistics tile (the list above is only the latest 6)
+        db.bossRecord.count({ where: { userId } }),
         db.tradeRating.findMany({ where: { ratedUserId: userId }, select: { rating: true } }),
         // My open listings on the marketplace
         db.trade.findMany({
@@ -246,6 +248,7 @@ export const load: PageServerLoad = async ({ locals }) => {
             specimens: creatures.length,
             badges:    totalBadges,
             friends:   friendCount,
+            bossRuns:  bossTotal,
             tradeRep
         },
         tribe,

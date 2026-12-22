@@ -222,7 +222,7 @@ async function onComponent(i: Interaction): Promise<Reply> {
 		const r = await respondToOffer(me.id, num, kind === 'oa' ? 'accept' : 'decline');
 		const note = r.ok ? (r.status === 'accepted' ? '✅ **Accepted.** The buyer has been told. Message them on TekOS to set up the trade.' : '**Declined.** The buyer has been told.') : r.error;
 		// update the DM in place and remove the buttons
-		return { type: 7, data: { content: note, components: [row(linkButton('Open on TekOS', `${siteUrl()}/notifications`))] } };
+		return { type: 7, data: { content: note, components: [row(linkButton('Open on TekOS', `${siteUrl()}/marketplace?tab=offers`))] } };
 	}
 	return say('That button is out of date.');
 }
