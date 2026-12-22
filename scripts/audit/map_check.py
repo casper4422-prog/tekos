@@ -23,7 +23,8 @@ have=collections.defaultdict(set); miss={}
 for n,g in s.items():
     k=key(re.sub(r'\s*\(.*?\)','',n)); k=A.get(k,k)
     if k in K: have[K[k]].add(n)
-    else: miss[n]=sorted(map(str,g))
+    elif re.match(r'Pirate |Parakeet Fish',n): continue   # Casper: stay out
+    elif n.strip(): miss[n]=sorted(map(str,g))
 # Casper 2026-12-22: OWN areas are IN ADDITION to the normal 10% replacement, not instead of it.
 B={'S-Ankylo':'Ankylosaurus','S-Queen Bee':'Giant Bee','S-Therizinosaurus':'Therizinosaur'}
 OWN={'S-Fenrir':'Snow','S-Maewing':'Jungle','S-Andrewsarchus':'Grassland','S-Ceratosaurus':'Grassland','S-Megalodon':'_Ocean','Minotaurus':'Grassland','Seahorse':'_Ocean','Cyclops':'Gigant'}
@@ -31,7 +32,7 @@ print('table date',ts,'names',len(s))
 print('BASE',len(have)); 
 for o in ['tame','other','basket','ask','wild']: print(' ',o,sorted(h for h in have if d[h]['obtain']==o))
 print('MISSING FROM TEKOS',json.dumps(miss))
-sd=sorted(k for k in d if k.startswith('S-') and (B.get(k,k[2:]) in have or 'Aberrant '+B.get(k,k[2:]) in have)); print('S- FOLLOW',len(sd),sd)
+sd=sorted(k for k in d if k.startswith('S-') and (B.get(k,k[2:]) in have or any(q+B.get(k,k[2:]) in {*have,*miss} for q in ('Aberrant ','X-')))); print('S- FOLLOW',len(sd),sd)
 for k,t in OWN.items(): print('OWN',k,'base here:',k[2:] in have,'| containers:',[c for c in sorted(conts) if t.lower() in c.lower()])
 for n in ['Khoron','Lumina','Umbra','Qilin','Xeranox','Zuffin','Pyromane','Dreadmare','Unicorn']: print('  base',n,n in have)
 print('MOUNTAIN',[c for c in conts if 'mountain' in c.lower()])
@@ -41,5 +42,5 @@ for o in ['tame','other','basket','ask','wild']: print('LISTED, NOT IN TABLE',o,
 print('S- with map not listed',[k for k in sd if mapname not in (d[k].get('spawnMaps') or [])])
 S=set(sd)|{k for k,t in OWN.items() if any(t.lower() in c.lower().replace('gigantoraptor','') for c in conts)}|({'S-Titanoscorpius'} if any('mountain' in c.lower() for c in conts) else set())|{'Moro Rex','Moro Raptor'}
 print('MOD TOTAL',len(S),sorted(S)); print('MOD NOT IN TEKOS OR MAP NOT LISTED',[(k,'no entry' if k not in d else 'add map') for k in sorted(S) if k not in d or mapname not in (d[k].get('spawnMaps') or [])])
-print('NUMBERED'); print(chr(10).join(f'{i}. {n}' for i,n in enumerate(sorted([*have,*miss])+sorted(S),1)))
+print('NUMBERED'); print(chr(10).join(f'{i}. {n}' for i,n in enumerate(sorted([*have,*miss])+sorted(S,key=lambda k:(not k.startswith('S-'),k)),1)))
 print('S- WHOSE NORMAL IS ONLY HERE AS X-/R-/TEK',[k for k in d if k.startswith('S-') and k not in S and any(f'{q}{B.get(k,k[2:])}' in have for q in ('X-','R-','Tek '))])
