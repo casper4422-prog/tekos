@@ -2,6 +2,7 @@
     import type { PageData } from './$types';
     import { onMount } from 'svelte';
     import { readCounter } from '$lib/mutationCounter';
+    import { newMutations, capNotes } from '$lib/mutationInsights';
     import { computeBadges, getStat, badgeProgress, type Stats } from '$lib/badges';
     import BadgeProgressPanel from '$lib/components/BadgeProgress.svelte';
     import { copyCreatureLink, shareCreatureToDiscord } from '$lib/discordShare';
@@ -16,6 +17,9 @@
 
     const badges = $derived(computeBadges(c.baseStats, c.mutations, c.species, c.domestic));
     const progress = $derived(badgeProgress(c.baseStats, c.mutations, c.species, c.domestic));
+    const fresh = $derived(newMutations(c, data.parents.paternal, data.parents.maternal));
+    const caps = $derived(capNotes(c));
+    const fromLabel = (f: 'father' | 'mother' | 'either') => f === 'either' ? '' : ` (the ${f})`;
 
     function totalLevel(s: StatKey) {
         return getStat(c.baseStats, s) + getStat(c.mutations, s) + getStat(c.domestic, s);
@@ -551,6 +555,26 @@
                         </div>
                     {/if}
                     <a class="project-open-btn" href="/dossier">Open ▸</a>
+                </div>
+            {/if}
+
+            <!-- MUTATION WATCH — new mutations vs parents, closeness to the 255 cap -->
+            {#if fresh.length || caps.length}
+                <div class="mut-watch">
+                    <div class="section-head">
+                        <span class="pip"></span>
+                        Mutation Watch
+                        <span class="rule"></span>
+                    </div>
+                    {#each fresh as m}
+                        <div class="mw-row new">🧬 <b>{m.stat} mutated:</b> +{m.levels} {m.stat} levels = {m.mutations} new mutation{m.mutations > 1 ? 's' : ''}, more than the parent it got {m.stat} from{fromLabel(m.from)}.</div>
+                    {/each}
+                    {#each caps as cp}
+                        <div class="mw-row" class:cap={cp.atCap}>
+                            {#if cp.atCap}⛔ <b>{cp.stat} is at the cap:</b> {cp.levels}/255 mutation levels. It can't take another mutation.
+                            {:else}⚠️ <b>{cp.stat} is close to the cap:</b> {cp.levels}/255. About {Math.floor(cp.left / 2)} more mutation{Math.floor(cp.left / 2) === 1 ? '' : 's'} fit.{/if}
+                        </div>
+                    {/each}
                 </div>
             {/if}
 
@@ -1830,6 +1854,10 @@
 .prov-grid .val.accent { color: rgb(var(--cat-rgb)); font-weight: 700; text-decoration: none; }
 .prov-grid .val.tribe  { color: var(--tek-amber); font-weight: 600; }
 
+.mut-watch { margin-bottom: 32px; }
+.mw-row { margin-top: 8px; padding: 10px 14px; border-left: 3px solid #f59e0b; background: rgba(245,158,11,0.07); font-size: 0.86rem; line-height: 1.5; color: #e2e8f0; }
+.mw-row.new { border-left-color: #c084fc; background: rgba(192,132,252,0.08); }
+.mw-row.cap { border-left-color: #ef4444; background: rgba(239,68,68,0.08); }
 .mono-val { font-family: 'JetBrains Mono', 'Consolas', monospace; word-break: break-word; }
 .mono-val b { color: #c084fc; }
 .mc-line { display: block; }

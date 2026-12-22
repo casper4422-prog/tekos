@@ -74,7 +74,12 @@ Matrilineal/Patrilineal counters do NOT show mutations ON the creature — they 
 - **Cap:** ASA caps MUTATED levels at 255 per stat (ASE capped wild+mutated). The wiki advises stopping at 253–254. Official servers also have a creature level cap (wiki: 450 for most, 500 for X-/R-; level-ups stop at 88). Unofficial and singleplayer servers have no cap.
 - **Stacking:** standard method is one mutated male + many CLEAN females (counter under 20). Breed, keep a baby (gender-swap if needed) that kept the male's mutations AND gained a new one in the target stat, and swap it in as the male. Only the father's side grows, so the clean females always keep a roll open. Most players run one line per stat and merge lines at the end (vs a combined line). A baby 2 levels above the old male's level, from females at the same level, is a quick sign of a new mutation.
 - **Colours:** every mutation also re-rolls one of 6 colour regions to any colour ID (~10% dye IDs >100). It can be invisible (unused region or a near-identical colour). ID 255 = white in ASA.
-- **Open, ask Casper:** Mutable % per tier; whether the 20 check really uses the parent's counter on Official ASA; what breaks at 255; how Mutagen/Mutagel works in ASA (not researched).
+- **Casper's answers (2026-12-22):**
+  - He doesn't think the 20 limit exists in ASA (unsure). TekOS must NOT enforce or warn based on a 20 limit.
+  - Stacking style is personal preference; he mutates one line (one stat) at a time and combines at the end. Support both.
+  - Mutable trait only raises the chance of a mutation during breeding.
+  - Mutagen: he asked whether it's in ASA. Searches only found the ASE Genesis Part 2 version; not confirmed in ASA.
+- Still open: Mutable % per tier; what exactly happens at 255.
 
 ## Traits System (NEW to ASA — Does Not Exist in ASE)
 
