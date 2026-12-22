@@ -1,6 +1,7 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
+import { syncRolesSoon } from '$lib/discordRoles';
 import { requireUser } from '$lib/auth';
 import { intParam } from '$lib/params';
 import { notify } from '$lib/notify';
@@ -28,5 +29,7 @@ export const POST: RequestHandler = async ({ params, request, locals }) => {
 	]);
 
 	await notify(newOwnerUserId, uid, 'tribe_ownership_transferred', { tribeName: tribe.name });
+	syncRolesSoon(uid);            // old owner loses TekOS Tribe Leader
+	syncRolesSoon(newOwnerUserId); // new owner gains it
 	return json({ ok: true });
 };

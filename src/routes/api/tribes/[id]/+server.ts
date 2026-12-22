@@ -1,6 +1,7 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
+import { syncRolesSoon } from '$lib/discordRoles';
 import { TRIBE_PUBLIC_SELECT } from '$lib/tribePublic';
 import { notify } from '$lib/notify';
 import { requireUser } from '$lib/auth';
@@ -121,6 +122,7 @@ export const DELETE: RequestHandler = async ({ params, locals }) => {
 		const memberCount = await db.tribeMembership.count({ where: { tribeId: id } });
 		if (memberCount > 1) return json({ error: 'Transfer ownership before leaving' }, { status: 400 });
 		await db.tribe.delete({ where: { id } });
+		syncRolesSoon(uid); // no longer a tribe leader
 		return json({ ok: true });
 	}
 	await db.tribeMembership.delete({ where: { id: membership.id } });

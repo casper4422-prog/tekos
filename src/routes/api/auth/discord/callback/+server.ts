@@ -3,6 +3,7 @@ import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
 import { signToken } from '$lib/auth';
 import { discordFetch } from '$lib/discordFetch';
+import { syncRolesSoon } from '$lib/discordRoles';
 
 export const GET: RequestHandler = async ({ url, cookies }) => {
 	const code = url.searchParams.get('code');
@@ -60,5 +61,7 @@ export const GET: RequestHandler = async ({ url, cookies }) => {
 	const token = await signToken({ userId: user.id, email: user.email });
 	cookies.set('tek_session', token, { path: '/', httpOnly: true, sameSite: 'lax', maxAge: 60 * 60 * 24 * 7, secure: process.env.NODE_ENV === 'production' });
 
+	// Hand out the Verified Survivor role (and anything else earned) right away.
+	syncRolesSoon(user.id);
 	redirect(302, '/dossier');
 };

@@ -1132,7 +1132,7 @@
                     </div>
                     {#if data.profile?.discordName}
                         <div class="role-sync-note" class:err={roleSyncErr}>
-                            {roleSyncMsg || 'Your Breeder Rank and Boss Ready tier show up as roles in the community Discord. They update on their own when you open your Dossier or Badges.'}
+                            {roleSyncMsg || 'You get TekOS Verified Survivor, your Breeder Rank, your Boss Ready tier, and TekOS Tribe Leader if you own a tribe, as roles in the community Discord. They update on their own when you open your Dossier or Badges.'}
                         </div>
                     {/if}
                     <div class="linked-row">

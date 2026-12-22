@@ -34,13 +34,19 @@ export const BOSS_READY_ROLES: Record<string, string> = {
 	alpha: 'Boss Ready: Alpha',
 	titan: 'Boss Ready: Titan'
 };
+// Standalone roles (not ladders). Prefixed "TekOS" so they can never collide with a
+// hand-made server role of the same name — TekOS adds AND removes managed roles.
+export const VERIFIED_ROLE = 'TekOS Verified Survivor';
+export const TRIBE_LEADER_ROLE = 'TekOS Tribe Leader';
+
 const ROLE_COLORS: Record<string, number> = {
+	[VERIFIED_ROLE]: 0x22d3ee, [TRIBE_LEADER_ROLE]: 0xf97316,
 	'Breeder: Beach Bob': 0xc2a878, 'Breeder: Primitive Tamer': 0xb08d57, 'Breeder: Bloodline Keeper': 0xa8b3bd,
 	'Breeder: Mutation Hunter': 0x8fd3ff, 'Breeder: Alpha Line': 0xf2c14e, 'Breeder: Element Forged': 0xff7a45,
 	'Breeder: Ascendant': 0x7df9ff, 'Breeder: Homo Deus': 0xd36bff,
 	'Boss Ready: Gamma': 0x57d977, 'Boss Ready: Beta': 0x4aa3ff, 'Boss Ready: Alpha': 0xff4d4d, 'Boss Ready: Titan': 0xffd700
 };
-export const MANAGED_ROLES = [...Object.values(RANK_ROLES), ...Object.values(BOSS_READY_ROLES)];
+export const MANAGED_ROLES = [...Object.values(RANK_ROLES), ...Object.values(BOSS_READY_ROLES), VERIFIED_ROLE, TRIBE_LEADER_ROLE];
 
 export function roleSyncEnabled(): boolean {
 	return !!(env.DISCORD_BOT_TOKEN && env.DISCORD_GUILD_ID);
@@ -105,7 +111,11 @@ export async function earnedRoleNames(userId: number): Promise<string[]> {
 		};
 	});
 
-	const out: string[] = [];
+	// Everyone who links Discord and syncs is a verified TekOS survivor.
+	const out: string[] = [VERIFIED_ROLE];
+	const leads = await db.tribe.findFirst({ where: { ownerUserId: userId }, select: { id: true } });
+	if (leads) out.push(TRIBE_LEADER_ROLE);
+
 	const wall = aggregateBadgesByCategory(creatures);
 	const rank = computeBreederRank(wall.bloodline as Array<{ species: string; tier: 'bronze' | 'silver' | 'gold' | 'diamond' }>);
 	if (rank.current) out.push(RANK_ROLES[rank.current.id]);
@@ -163,6 +173,13 @@ export async function syncDiscordRoles(userId: number, opts: { strip?: boolean; 
 	} catch (e) {
 		return { ok: false, reason: 'discord_error', message: (e as Error).message || 'Discord request failed.' };
 	}
+}
+
+/** Sync now, skipping the 10-minute throttle — for events that change roles (login, tribe owner changes). Never blocks. */
+export function syncRolesSoon(userId: number): void {
+	if (!roleSyncEnabled()) return;
+	lastAuto.set(userId, Date.now());
+	syncDiscordRoles(userId).catch(() => {});
 }
 
 // Background sync from page loads: at most once per 10 minutes per survivor, never blocks the page.

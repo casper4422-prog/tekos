@@ -1,6 +1,7 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
+import { syncRolesSoon } from '$lib/discordRoles';
 import { TRIBE_PUBLIC_SELECT } from '$lib/tribePublic';
 import { requireUser } from '$lib/auth';
 
@@ -24,6 +25,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 	try {
 		const tribe = await db.tribe.create({ data: { name: name.trim(), description: description?.trim() || null, mainMap: mainMap?.trim() || null, ownerUserId: uid } });
 		await db.tribeMembership.create({ data: { tribeId: tribe.id, userId: uid, role: 'owner' } });
+		syncRolesSoon(uid); // → TekOS Tribe Leader
 		return json(tribe, { status: 201 });
 	} catch (e: any) {
 		if (e?.code === 'P2002') return json({ error: 'Tribe name already taken' }, { status: 409 });
