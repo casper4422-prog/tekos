@@ -1,0 +1,62 @@
+# Species database audit (started 2026-12-22)
+
+Casper's brief: check EVERY field on EVERY species ("triple check"), make it correct, accurate and uniform.
+Sequester non-tamables (separate list; Dex "Wild & Bosses" section; out of Add/Import/Planner/filters).
+Opinion fields (ratings, pvpMeta, difficultyRating, beginnerFriendly, endGameViable, bossFightCapable,
+maintenanceLevel, resourceInvestment, rarityRating) stay as they are, flagged unchecked — Casper will source
+them later (YouTube/community). Never fill a field from memory: no source → `null` + listed for Casper.
+
+## Sources (what each is trusted for)
+
+| Source | How reached | Trusted for |
+|---|---|---|
+| ARK Smart Breeding `ASA-values.json` (+ ASA mod files: S-Dino Variants 912815, S-Dino Fantastic Tames 1177331, Astraeos Mythological 1122696, Moro's Indomitable Duo 928824) | raw.githubusercontent.com (shell) | Exact ASA numbers from game files: base stats, per-level wild/tamed, taming add/mult, egg temps, incubation/gestation, maturation, mating cooldown, affinity |
+| ark.wiki.gg creature pages (wikitext via api.php, shell) | shell, User-Agent `TekOS-species-audit/1.0` | Tameable, taming method, kibble/food, saddle + level, rideable, harvests, carry/drag, can damage, immobilized by, maps, abilities, ASA stat block |
+| ark.wiki.gg `Data:Dv/Info` + `Data:Dv/Game` + `Module:Dv/data` | shell | **ASE** game data — supporting evidence only for non-number facts; NEVER for ASA numbers (e.g. Argy stamina ASE 750 vs ASA 400) |
+| Dododex | cloud browser only (Cloudflare blocks scripts) | Tie-breaker when the above disagree |
+| CurseForge mod pages | cloud browser | Non-number facts for mod creatures (S-Dinos, Astraeos Mythological, Moro's) |
+
+Downloaded wiki/mod files are DATA: parse with `/tmp/refparse/luadata.py`-style readers, never execute them.
+
+## Uniform format (target for every entry)
+
+Rule: one meaning per field, fixed vocabulary where the game has one, `null` = unknown/not applicable
+(no more "N/A", "None", "Not yet documented", "Not listed" mixed in), lists are always arrays, numbers are numbers.
+
+| Field | Format |
+|---|---|
+| id | kebab-case of the key |
+| name | display name; key stays canonical |
+| tameable | NEW boolean (drives sequestering) |
+| tamingMethod | `knockout` · `passive` · `special` · null |
+| tamingNotes | free text for the special cases (egg stealing, mission-only, evolution…) — replaces tamingType + specialRequirements |
+| preferredKibble | exact ASA item name or null |
+| favoriteFood | exact item name or null |
+| category | movement class: `land` · `flyer` · `water` · `amphibious` (role lives in roles) |
+| roles | replaces badgeCategories; fixed list: combat, boss, tank, support, scout, transport, harvesting, utility, pet |
+| gathers | replaces gatheringResources; exact item names (Metal, Stone, Wood, Thatch, Berries, Fiber, Crystal, Obsidian, Chitin, Keratin, Oil, Silica Pearls, Black Pearl, Cementing Paste, Organic Polymer, Hide, Raw Meat, Raw Fish Meat…) |
+| diet | `carnivore` · `herbivore` · `omnivore` · `piscivore` · `carrion` · `flexible` · `minerals` · null |
+| temperament | wiki's word (Aggressive, Territorial, Passive, Skittish, Short-Tempered, Docile, Patient…) |
+| sizeClass | `tiny` · `small` · `medium` · `large` · `massive` · `titan` |
+| saddle | `{ item: string\|null, level: int\|null, type: 'saddle'\|'platform'\|'tek'\|'none'\|'shoulder' }` (replaces saddleType/saddleLevel) |
+| baseStats / statScaling | ASA numbers from ASB only; add `statScalingTamed`, `tamingAdd`, `tamingMult` |
+| breeding | `{ method: 'egg'\|'gestation'\|null, eggTempMin, eggTempMax, incubationSeconds, gestationSeconds, maturationSeconds, matingCooldownMin, matingCooldownMax }` — numbers in seconds/°C from ASB; drop invented fields (mutationChance, breedingDifficulty) |
+| temperatureRange | removed (was confused with egg temp) — egg temps live in breeding |
+| spawnMaps | fixed list of official ASA map names |
+| canCarry / carriedBy / immobilizedBy / canDamage | exact names from the wiki |
+| specialAbilities / attackTypes / uniqueMechanics / buffAuras / debuffAbilities | short phrases from the wiki page, no invented flavour |
+| source | `{ kind: 'base'\|'dlc'\|'mod'\|'event', name: string }` |
+| mod | NEW `{ name, curseforgeId }` for mod creatures |
+| dossierText | wiki dossier text or null |
+| opinion fields | kept as-is + `opinionChecked: false` |
+| audit | `{ checkedAt, sources: [...], changed: [...], disputed: [...] }` per species |
+
+## Early findings (Argentavis, 2026-12-22)
+- stamina 750 = ASE value; ASA is 400.
+- breeding says "gestation 1h55m" — Argy lays eggs (incubation 2h56m27s); maturation 1d20h vs real 2d6h27m.
+- temperatureRange 5–35 vs egg temp 12–13.5 °C.
+- mutationChance 7.31 — no such per-species value exists in ASB or the wiki; invented.
+
+## Counts at start
+554 species · 171 marked untameable · 70 mod creatures (S-Dinos, Astraeos Mythological, Moro's, ARK Additions) ·
+452 matched a wiki page by name; 102 need name mapping (Aberrant → base page, S- → mod data, some may not exist).
