@@ -10,6 +10,7 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 | Diseased Leech | The Island, The Center | wild | swamp + swamp cave water. Replaces the earlier "not adding" ruling |
 | Polar Bear | The Island | wild? | ice cave. Removed earlier today as not a separate creature; old entry in `.claude/audit/removed-species.json`. Check tameability |
 | Yeti | The Island, The Center | wild | ice cave; wiki: untameable |
+| Light Bug | Aberration (also Astraeos, Dragontopia, Genesis 1, Ragnarok, Valguero) | wild | = Glowbug, removed earlier; Casper wants it back. Old entry in `removed-species.json` |
 | S-Titanoscorpius | every map, near mountains | tame | S-Dino Variants; numbers in Obelisk `912815-SDinoVariants.json`; knockout |
 
 ## Found, waiting for Casper
@@ -41,12 +42,11 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
   Casper: ASSUME they spawn: S-Fenrir, S-Maewing, S-Andrewsarchus, Minotaurus (this map's snow/jungle/grassland areas have different names than the mod pages use).
   Fixes: add The Center to S-Pyromane, S-Dreadmare, Seahorse, Cyclops (+ S-Maewing, S-Andrewsarchus, Minotaurus) and Broodmother (boss; wiki).
   Remove The Center from Mantis Shrimp, Monodon, Qarmoutus, Tiktaalik, Takifugu, Pygocentrus. Leave S-Unicorn, S-Griffin, S-Ossidon listed (assumed).
-- **Aberration** (table 2026-11-07): 79 incl. mods (73 game + S-Pyromane, S-Queen Bee, S-Rock Drake, S-Shinehorn, both Moros). Missing: Light Bug
-  (= Glowbug, which Casper had removed earlier; ask again). Unsure: S-Titanoscorpius (no mountain area here) and the 9 S- whose normal version is
-  only here as an Aberrant (S-Ankylo, S-Araneo, S-Dire Bear, S-Doedicurus, S-Fasolasuchus, S-Megalosaurus, S-Otter, S-Spinosaurus, S-Triceratops).
+- **Aberration** (table 2026-11-07): 88 incl. mods (73 game + 13 S- + both Moros). Missing: Light Bug
+  (= Glowbug). S-Titanoscorpius left off (no mountain area here). **S- versions DO replace Aberrants (Casper)**, so these 9 spawn here too (S-Ankylo, S-Araneo, S-Dire Bear, S-Doedicurus, S-Fasolasuchus, S-Megalosaurus, S-Otter, S-Spinosaurus, S-Triceratops).
   Fixes: add Aberration to S-Pyromane, S-Queen Bee. S- listed here with no normal/Aberrant version spawning: S-Allosaurus, S-Basilosaurus, S-Daeodon,
   S-Rex, S-Therizinosaurus, S-Thylacoleo, S-Acrocanthosaurus, S-Argentavis, S-Direwolf → probably remove.
   **20 Aberrant entries have no source** (not in ASB or any spawn table checked, Genesis 2's ASE table included). Casper: KEEP the data but HIDE it from the public
-  (he thinks they come with a later map). Build: new `obtain: 'hidden'` that build-species-files.mjs leaves out of both public files + import list; first check no saved tame uses them: Allosaurus, Archaeopteryx, Argentavis,
+  (he thinks they come with a later map). Build: new `obtain: 'hidden'` that build-species-files.mjs leaves out of both public files + import list; no saved-tame check needed (only Casper's own test data): Allosaurus, Archaeopteryx, Argentavis,
   Basilosaurus, Daeodon, Dilophosaur, Gallimimus, Kaprosuchus, Megalodon, Megatherium, Mesopithecus, Microraptor, Pachyrhinosaurus, Pelagornis,
   Phiomia, Plesiosaur, Pteranodon, Troodon, Woolly Rhino, Yutyrannus.
