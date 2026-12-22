@@ -113,6 +113,8 @@ Full scope doc: https://claude.ai/artifact/6Lxg6vNr6UsgLrw2xLCtFy (built / half-
 
 Phones are a primary target. To check layouts without a DB: copy the repo to /tmp, replace `src/lib/db.ts` with a Proxy mock (findMany → [], user lookups → a fake user), run `vite dev` with `JWT_SECRET` set in the shell env (not .env), mint a JWT with `jose`, and drive `/usr/bin/google-chrome` via Playwright (`/opt/npm-tools/node_modules/playwright`) at 390px and 360px. Flag elements whose right edge passes the viewport — html/body are `overflow-x: hidden`, so overflow is silently CUT OFF rather than scrollable. Also look at screenshots: in scoped Svelte styles, phone `@media` rules must come AFTER the desktop rules they override. **If `node_modules` is a symlink, add `server: { fs: { allow: ['/tmp/<copy>', '<repo>/node_modules'] } }` to the copy's vite.config** — otherwise the client JS fails to load, pages render only their first view, and clicks (tabs, modals) silently do nothing. Verify by checking which section is actually shown after a click.
 
+**Whole-site sweep (2026-12-22):** `node scripts/mobile-sweep.mjs` (with the mock server on :5199) checks every page + tab at 412/360 for off-screen, clipped and overlapping elements. Fixed in the first sweep: Add/Edit identity + save bar + Edit stat boxes, Settings linked-account rows, survivor profile header, Dex grid width + species card (fixed height hid the last stat row; lowercase stat keys showed as HEAL/MELE), Network tabs, long search placeholders.
+
 ## Type-checking in a sandbox without Prisma engine downloads
 
 If `binaries.prisma.sh` is blocked, generate types only:

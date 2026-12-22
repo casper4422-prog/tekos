@@ -210,4 +210,10 @@
     .stage { padding: 60px 14px 80px; }
     .tab { padding: 10px 12px 12px; font-size: 0.7rem; letter-spacing: 0.14em; }
 }
+
+/* Phone: three tabs fit — tighter spacing, glyphs dropped */
+@media (max-width: 480px) {
+    .tab-strip .tab { flex: 1 1 0; justify-content: center; gap: 5px; padding-left: 4px; padding-right: 4px; letter-spacing: 0.08em; font-size: 0.72rem; }
+    .tab-strip .tab-glyph { display: none; }
+}
 </style>

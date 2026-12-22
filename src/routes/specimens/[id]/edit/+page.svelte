@@ -436,7 +436,7 @@
 }
 .gender-opt.active { background: rgba(0,180,255,0.15); color: var(--tek-blue); }
 
-.stats-grid { display: grid; grid-template-columns: 62px 1fr 1fr 1fr 52px; gap: 8px 10px; align-items: center; }
+.stats-grid { display: grid; grid-template-columns: 62px repeat(3, minmax(0, 1fr)) 52px; gap: 8px 10px; align-items: center; }
 .stats-head {
     font-family: var(--tek-mono);
     font-size: 0.58rem;
@@ -670,5 +670,21 @@
     .gender-opt { padding-left: 2px; padding-right: 2px; letter-spacing: 0.04em; white-space: nowrap; }
     .stats-hint-long { display: none; }
     .stats-hint-short { display: block; }
+}
+
+/* Phone: save bar stacks — main save full width on top, others share the row below */
+@media (max-width: 600px) {
+    .action-bar { flex-wrap: wrap; padding: 12px; gap: 8px; }
+    .action-bar .spacer { display: none; }
+    .action-bar .tek-btn-v2 { flex: 1 1 0; justify-content: center; text-align: center; white-space: nowrap; padding-left: 10px; padding-right: 10px; }
+    .action-bar .tek-btn-v2.solid { order: -1; flex: 1 1 100%; }
+}
+
+/* Phone: same stat-box fix as Add — narrower label/total columns, no side padding or spinners */
+@media (max-width: 600px) {
+    .stats-grid { grid-template-columns: 44px repeat(3, minmax(0, 1fr)) 40px; gap: 6px; }
+    .stats-grid input { min-width: 0; width: 100%; }
+    .stats-input { padding: 7px 2px; text-align: center; -moz-appearance: textfield; appearance: textfield; }
+    .stats-input::-webkit-outer-spin-button, .stats-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
 }
 </style>

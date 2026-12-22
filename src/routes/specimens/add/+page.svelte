@@ -2417,7 +2417,7 @@
                 <div class="action-bar">
                     <a class="btn ghost" href="/specimens">Cancel</a>
                     <div class="spacer"></div>
-                    <button class="btn" onclick={() => save(true)} disabled={saving}>Save & Add Another</button>
+                    <button class="btn" onclick={() => save(true)} disabled={saving}><span class="long">Save & Add Another</span><span class="short">Save + New</span></button>
                     <button class="btn solid" onclick={() => save(false)} disabled={saving}>{saving ? 'SAVING…' : 'Save Specimen'}</button>
                 </div>
 
@@ -3777,5 +3777,16 @@
     .gender-opt { padding-left: 2px; padding-right: 2px; letter-spacing: 0.04em; white-space: nowrap; }
     .stats-hint-long { display: none; }
     .stats-hint-short { display: block; }
+}
+
+.action-bar .btn .short { display: none; }
+/* Phone: save bar stacks — main save full width on top, others share the row below */
+@media (max-width: 600px) {
+    .action-bar { flex-wrap: wrap; padding: 12px; gap: 8px; }
+    .action-bar .spacer { display: none; }
+    .action-bar .btn { flex: 1 1 0; justify-content: center; text-align: center; white-space: nowrap; padding-left: 8px; padding-right: 8px; letter-spacing: 0.06em; font-size: 0.72rem; }
+    .action-bar .btn.solid { order: -1; flex: 1 1 100%; }
+    .action-bar .btn .long { display: none; }
+    .action-bar .btn .short { display: inline; }
 }
 </style>

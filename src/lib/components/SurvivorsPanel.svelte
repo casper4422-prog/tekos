@@ -111,7 +111,7 @@
     <input type="text" class="search-input"
         bind:value={q}
         oninput={onSearchInput}
-        placeholder="Search by name, handle, tribe, or bio…" />
+        placeholder="Search name, tribe, bio…" />
     <button type="button" class="filter-chip" class:on={activeFilter === 'all'} onclick={() => setFilter('all')}>All <span class="num">{total.toLocaleString()}</span></button>
     <button type="button" class="filter-chip" class:on={activeFilter === 'online'} onclick={() => setFilter('online')}><span class="dot"></span>Online <span class="num">{onlineCount.toLocaleString()}</span></button>
     <button type="button" class="filter-chip" class:on={activeFilter === 'tribe'} onclick={() => setFilter('tribe')}>In a tribe <span class="num">{tribeCount.toLocaleString()}</span></button>

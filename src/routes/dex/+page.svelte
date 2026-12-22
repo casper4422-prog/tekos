@@ -482,11 +482,11 @@
 /* ── Grid ───────────────────────────────────────────────────────────────── */
 .dex-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
 }
 @media (max-width: 720px) {
-    .dex-grid { grid-template-columns: 1fr; }
+    .dex-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* ═════════════════════════════════════════════════════════════════════════
@@ -505,6 +505,7 @@
     transition: transform 0.22s ease;
 }
 .dex-card-wrap {
+    min-width: 0;
     filter:
         drop-shadow(0 0 1px rgba(var(--cat-rgb), 0.30))
         drop-shadow(0 0 24px rgba(var(--cat-rgb), 0.06))

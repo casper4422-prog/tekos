@@ -161,7 +161,7 @@
     {:else}
         <!-- Toolbar -->
         <div class="toolbar">
-            <input class="search" type="search" placeholder="Search by name, species, or creator…" bind:value={search} />
+            <input class="search" type="search" placeholder="Search name, species, creator…" bind:value={search} />
 
             <select class="sort" bind:value={sortMode}>
                 <option>Newest first</option>

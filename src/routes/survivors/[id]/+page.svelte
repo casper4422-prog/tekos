@@ -537,4 +537,11 @@
     line-height: 1.6;
     clip-path: polygon(10px 0%, 100% 0%, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0% 100%, 0% 10px);
 }
+
+/* Phone: avatar above the text, full-width bio, buttons on their own row */
+@media (max-width: 600px) {
+    .identity-card { flex-wrap: wrap; margin: -68px 0 0; padding: 18px 16px; gap: 14px; }
+    .identity-info { flex: 1 1 100%; }
+    .identity-actions { flex: 1 1 100%; }
+}
 </style>

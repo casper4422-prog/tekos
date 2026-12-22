@@ -3051,4 +3051,13 @@
     .row .input, .row .select { max-width: 100%; }
     .save-bar { margin: 20px -16px -22px; padding: 12px 16px; flex-wrap: wrap; }
 }
+
+/* Phone: linked-account rows wrap — name on top, status + buttons on the next line */
+@media (max-width: 600px) {
+    .linked-row { flex-wrap: wrap; gap: 10px 12px; }
+    .linked-info { flex: 1 1 calc(100% - 52px); }
+    .linked-row .linked-status { margin-left: 48px; }
+    .linked-row .btn { flex: 0 0 auto; white-space: nowrap; }
+    .role-sync-note { margin-left: 0; }
+}
 </style>

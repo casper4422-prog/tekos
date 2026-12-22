@@ -21,7 +21,10 @@
 		SpeedMultiplier: 'SPD',
 		TorpidityBase: 'TRP',
 		Torpidity: 'TRP',
-		CraftingSpeedMultiplier: 'CRA'
+		CraftingSpeedMultiplier: 'CRA',
+		// species-database.js uses lowercase keys (health, melee, torpor…)
+		health: 'HP', stamina: 'STA', oxygen: 'OXY', food: 'FOOD', weight: 'WGT',
+		melee: 'MEL', speed: 'SPD', torpor: 'TRP', crafting: 'CRA'
 	};
 
 	const CAT_CLASS: Record<string,string> = {
@@ -413,7 +416,9 @@
 	--mouse-y: 50%;
 	position: relative;
 	width: 380px;
-	height: 580px;
+	min-height: 580px;   /* grows if a species has more stat rows (was a fixed height that hid the last row) */
+	display: flex;
+	flex-direction: column;
 	cursor: pointer;
 	transform-style: preserve-3d;
 	transform: rotateX(var(--tilt-x)) rotateY(var(--tilt-y));
@@ -528,7 +533,7 @@
 .artifact-content {
 	position: relative;
 	z-index: 3;
-	height: 100%;
+	flex: 1;
 	padding: 28px 24px 22px;
 	display: flex;
 	flex-direction: column;
@@ -936,7 +941,7 @@
 	.compact { grid-template-columns: 44px auto 1fr auto; gap: 12px; padding: 12px 16px 12px 20px; }
 }
 @media (max-width: 500px) {
-	.artifact { width: 100%; max-width: 360px; height: 560px; }
+	.artifact { width: 100%; max-width: 360px; min-height: 560px; }
 	.stage { padding: 80px 14px 80px; }
 	.identity-species { font-size: 2.2rem; }
 	.mut-number { font-size: 1.4rem; }

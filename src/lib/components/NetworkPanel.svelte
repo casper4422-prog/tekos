@@ -105,7 +105,7 @@
     <div class="discover-panel">
         <div class="discover-search">
             <svg class="discover-search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-            <input type="text" class="discover-search-input" bind:value={searchQ} placeholder="Search by callsign — e.g. Specter, Hera, Crimson…" />
+            <input type="text" class="discover-search-input" bind:value={searchQ} placeholder="Search by callsign…" />
         </div>
         {#if searchQ.trim().length >= 2}
             <div class="suggest-label">Search results{searching ? ' · searching…' : ''}</div>
