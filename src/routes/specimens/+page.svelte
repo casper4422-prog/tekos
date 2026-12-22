@@ -271,6 +271,7 @@
         <span class="stat-num">{enriched.length}</span> SAVED · <span class="stat-num">{speciesCount}</span> SPECIES · <span class="stat-num">{totalMutationsAll}</span> MUTATIONS
     {/snippet}
     {#snippet specimensActions()}
+        <a class="btn-import" href="/specimens/import">Import</a>
         <a class="btn-add" href="/specimens/add"><span class="glyph">⬡</span> Log Specimen</a>
     {/snippet}
     <PageHeader title="Specimens" subContent={specimensSub} actions={specimensActions} />
@@ -523,6 +524,14 @@
     transition: filter 0.18s, transform 0.18s;
     text-decoration: none;
 }
+.btn-import {
+    display: inline-flex; align-items: center;
+    font-family: inherit; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+    padding: 10px 18px; margin-right: 8px;
+    color: var(--tek-blue); border: 1px solid var(--tek-blue-border); border-radius: 4px;
+    text-decoration: none; background: transparent;
+}
+.btn-import:hover { background: var(--tek-blue-dim); }
 .btn-add:hover { filter: drop-shadow(0 0 22px rgba(0,180,255,0.85)); transform: translateY(-1px); }
 .btn-add .glyph { color: #001a2e; font-size: 0.9rem; }
 

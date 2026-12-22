@@ -85,3 +85,18 @@ level (giga 304, mororex 528, lightning-wyvern 334, 4wolf 345, alap 287).
   the player is pointed at that cell instead.
 - Harness: `node --experimental-strip-types scripts/ocr-harness.mjs <file> <level>`
   → giga, mororex, lightning-wyvern, 4wolf all come out 100% (base + mut + dom).
+
+## Phone photo of an EGG tooltip (saved 2026-12-22, for the future phone picture reader)
+
+`static/ocr-samples/egg-gargantar-310-phone.png`: a phone camera photo of a monitor (angled, glare, moiré), not a screenshot. This is a **different panel** from the Tek/u+ binocular panel: the egg inventory tooltip, which shows the egg's two parents side by side. The egg's own stats are **not** listed.
+
+- Title: `CS Male Gargantar (310)`. Egg is male (♂), Incubation 100%, Health 100%, Spoils in 4:13:59:06.
+- Colour tiles: 0, 60, 60, 0, 78, 28.
+- Left parent: `Gargantar - Lvl 280 (Gargantar)`, 0 mutations.
+- Right parent: `Gargantar - Lvl 310 (Gargantar)`, 15 mutations.
+- Stat grid, read as two columns of icon + value + (bracket):
+  - Health 52 (4) · Stamina 40 (2)
+  - Weight 44 (10) · Melee 50 (12)
+  - Oxygen 48 · Food 45 (2)
+  - Speed 0 · bottom-right hand/arrow icon 100%
+- **Unconfirmed, ask Casper before relying on it:** whether these values belong to the egg's inherited picks or to one parent; what the bracket number is (mutation count vs levels); and what the 100% icon is.
