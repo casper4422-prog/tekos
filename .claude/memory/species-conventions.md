@@ -16,7 +16,7 @@ File: `static/species-database.js`. Single JS object literal `SPECIES_DATABASE` 
 
 **Out of scope — do NOT add:**
 - **ASE Aquatica creatures** — Aquatica is an ARK Survival Evolved DLC, NOT in ASA. Filter out: Homarus, Istiophorus, Cymathoa, Kathreptis, Chrysaora, Dakosaurus, Malleocephalus, Fractalis, Alpha Chrysaora, Alpha Dakosaurus, Alpha Malleocephalus, Alpha Tridacna, Alpha Water Wyvern, Abyssal Alpha T-Rex
-- Unreleased creatures — skip until they release in ASA (Palaeoctopus still unreleased as of 2026-12-18; Tidepup, Burrowbuck and Boaratos have since released and are in)
+- Unreleased creatures — skip until they release in ASA (Palaeoctopus, Tidepup, Burrowbuck and Boaratos have since released and are in)
 - Untameable boss minions / NPCs (Astraeos Shark, Squid, Skeleton, Rhyniognatha Drone; Tides of Fortune pirate crews, Ghost Anglerfish summons) — not loggable, left out on purpose
 
 **Why:** User wants the database to reflect what players can actually access in ASA today, plus announced-but-coming ASA content. ASE Aquatica was a 2025 release for the OLD game (Survival Evolved), not ASA.

@@ -164,3 +164,13 @@ list — `audit.maps.source = null`.
 Corrupted creatures (Rex, Raptor, Dilo, Stego, Ptera, Trike, Carno, Chalico, Spino, Giga, Para, Arthro, Rock Drake…), X-Archelon,
 X-Helicoprion, X-Xiphactinus, Reaper Queen, Surface Reaper King, Lightning Triceratops, Stone Juggernaut, Thrall Marauder,
 Rhyniognatha Drone, Giant Worker Bee, Diseased Leech, Skeleton Warden, Pirate Fleet Admiral Trireme, Stag → Casper to decide.
+
+## Missing creatures added (Casper, 2026-12-22) — `scripts/audit/add_missing.py`
+- **Vault:** Concavenator, Aberrant Concavenator, X-Concavenator, Palaeoctopus, X-Archelon, X-Helicoprion, X-Xiphactinus.
+  Saddle levels from the wiki item pages: Conca 67, Palaeoctopus 65, Archelon 45, Helicoprion 91, Xiphactinus 55.
+- **X-Concavenator is `obtain: ask`:** ASB has both tame flags off on its blueprint (base + Aberrant have it on) → confirm in-game.
+- **Wild & Bosses:** Reaper Queen, Surface Reaper King (only the King can be owned, by impregnation).
+- **Not adding (Casper):** Corrupted creatures, Lightning Triceratops, Giant Worker Bee, Diseased Leech, Rhyniognatha Drone, Pirate Fleet
+  Admiral Trireme, Stag. Also left out as untameable: Yeti, Stone Juggernaut, Skeleton Warden.
+- **Thrall Marauder:** not tameable in the wild; outpost vaults give a RANDOM Thrall type (wiki) → covered by the existing `Thrall` entry unless Casper wants types split.
+- **Still missing, awaiting Casper:** X-Acrocanthosaurus, X-Cryolophosaurus, X-Deinosuchus (Genesis 1 + Dragontopia, ASB tame flags on); Alpha Palaeoctopus (wild).

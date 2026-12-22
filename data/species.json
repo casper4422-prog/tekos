@@ -109282,5 +109282,1602 @@
     "source": null
    }
   }
+ },
+ "Concavenator": {
+  "id": "CONCAVENATOR_2300",
+  "name": "Concavenator",
+  "tamingSpeed": null,
+  "realWorldBasis": null,
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "rarityRating": null,
+  "levelRange": null,
+  "packBehavior": null,
+  "territorialBehavior": null,
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": null,
+  "maintenanceLevel": null,
+  "saddleArmor": null,
+  "preferredBiome": null,
+  "rarity": null,
+  "oxygenRequirement": null,
+  "icon": "🦖",
+  "category": "combat",
+  "source": "Base Game",
+  "variants": [
+   "Standard"
+  ],
+  "dossierText": "Concavenator swims through sand the way a shark swims through water. It hunts in packs, circling under the dunes and bursting out to strike. Stunning one with an explosive and riding out its aerial tricks is the only way to win it over.",
+  "temperament": "Territorial",
+  "diet": "carnivore",
+  "habitat": "Desert dunes",
+  "sizeClass": "Medium",
+  "tamingMethod": "Passive",
+  "tamingType": "Stun it with an explosive (C4, rocket launcher or grenade), climb on, then match the arrow sequence in mid-air. Repeat until the bar fills.",
+  "preferredKibble": null,
+  "favoriteFood": null,
+  "torpor": {
+   "baseValue": 800,
+   "depleteRate": null
+  },
+  "specialRequirements": null,
+  "baseStats": {
+   "health": 425,
+   "stamina": 350,
+   "oxygen": 150,
+   "food": 2500,
+   "weight": 325,
+   "melee": 27,
+   "speed": 100,
+   "torpor": 800
+  },
+  "statScaling": {
+   "health": 85.0,
+   "stamina": 35.0,
+   "oxygen": 15.0,
+   "food": 250.0,
+   "weight": 6.5,
+   "melee": 1.35,
+   "speed": 0
+  },
+  "saddleLevel": 67,
+  "saddleType": "Conca Saddle",
+  "platformLimit": null,
+  "specialAbilities": [
+   "Sand swimming",
+   "Dust cloud (slows and suffocates)",
+   "Tail uppercut from underground",
+   "Mid-air tail smash (grounds the target)",
+   "Air tricks that boost damage and resistance"
+  ],
+  "attackTypes": [
+   "Bite",
+   "Tail Uppercut",
+   "Tail Smash"
+  ],
+  "canCarry": [],
+  "primaryRole": "Fast sand-swimming mount",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+   "combat": null,
+   "transport": null,
+   "speed": null,
+   "survivability": null
+  },
+  "environmentalResistances": [],
+  "breeding": {
+   "method": "egg",
+   "eggTempMin": 50,
+   "eggTempMax": 53,
+   "incubationSeconds": 17998.6,
+   "gestationSeconds": null,
+   "maturationSeconds": 166666.7,
+   "matingCooldownMin": 64800,
+   "matingCooldownMax": 172800,
+   "colorRegionNames": [
+    "Body Highlights",
+    null,
+    "Underbelly/Fur",
+    null,
+    null,
+    "Main Body"
+   ],
+   "colorRegions": 3
+  },
+  "buffAuras": [
+   "Pack Leader (highest-level pack member)"
+  ],
+  "debuffAbilities": [
+   "Dust Cloud (slow, oxygen drain)"
+  ],
+  "uniqueMechanics": [
+   "Air-trick taming minigame",
+   "Shields its rider from sandstorms"
+  ],
+  "spawnMaps": [
+   "Astraeos",
+   "Extinction",
+   "Ragnarok",
+   "Scorched Earth"
+  ],
+  "spawnZones": [],
+  "badgeCategories": [
+   "combat"
+  ],
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "wiki infobox yes + ASB non-violent flag",
+  "colorRegionNames": [
+   "Body Highlights",
+   null,
+   "Underbelly/Fur",
+   null,
+   null,
+   "Main Body"
+  ],
+  "rideable": true,
+  "speedsCmPerSec": {
+   "walk": 299.99,
+   "walkSprintTamed": 1199.99,
+   "swim": 501.02
+  },
+  "statScalingTamed": {
+   "health": 0.27,
+   "stamina": 0.1,
+   "oxygen": 0.1,
+   "food": 0.1,
+   "weight": 0.04,
+   "torpor": 0,
+   "melee": 0.1,
+   "speed": 0.01
+  },
+  "equipment": [
+   "Conca Saddle"
+  ],
+  "saddle": {
+   "items": [
+    "Conca Saddle"
+   ],
+   "level": 67
+  },
+  "eggs": [
+   "Concavenator Egg"
+  ],
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-22",
+    "sources": "ASB+wiki",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
+   },
+   "facts": {
+    "checkedAt": "2026-12-22",
+    "sources": [
+     "page"
+    ],
+    "fields": [
+     "diet",
+     "temperament",
+     "tamingMethod",
+     "saddle"
+    ]
+   },
+   "maps": {
+    "checkedAt": "2026-12-22",
+    "source": "wiki Data:Spawn Map (game spawn tables, ASA where available)"
+   }
+  }
+ },
+ "Aberrant Concavenator": {
+  "id": "ABERRANT_CONCAVENATOR_2301",
+  "name": "Aberrant Concavenator",
+  "tamingSpeed": null,
+  "realWorldBasis": null,
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "rarityRating": null,
+  "levelRange": null,
+  "packBehavior": null,
+  "territorialBehavior": null,
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": null,
+  "maintenanceLevel": null,
+  "saddleArmor": null,
+  "preferredBiome": null,
+  "rarity": null,
+  "oxygenRequirement": null,
+  "icon": "🦖",
+  "category": "combat",
+  "source": "Aberration DLC",
+  "variants": [
+   "Aberrant Variant"
+  ],
+  "dossierText": "The Aberration form of the Concavenator: the same sand-swimming pack hunter with its own set of colors.",
+  "temperament": "Territorial",
+  "diet": "carnivore",
+  "habitat": "Aberration",
+  "sizeClass": "Medium",
+  "tamingMethod": "Passive",
+  "tamingType": "Stun it with an explosive (C4, rocket launcher or grenade), climb on, then match the arrow sequence in mid-air. Repeat until the bar fills.",
+  "preferredKibble": null,
+  "favoriteFood": null,
+  "torpor": {
+   "baseValue": 800,
+   "depleteRate": null
+  },
+  "specialRequirements": null,
+  "baseStats": {
+   "health": 425,
+   "stamina": 350,
+   "oxygen": 150,
+   "food": 2500,
+   "weight": 325,
+   "melee": 27,
+   "speed": 100,
+   "torpor": 800
+  },
+  "statScaling": {
+   "health": 85.0,
+   "stamina": 35.0,
+   "oxygen": 15.0,
+   "food": 250.0,
+   "weight": 6.5,
+   "melee": 1.35,
+   "speed": 0
+  },
+  "saddleLevel": 67,
+  "saddleType": "Conca Saddle",
+  "platformLimit": null,
+  "specialAbilities": [
+   "Sand swimming",
+   "Dust cloud (slows and suffocates)",
+   "Tail uppercut from underground",
+   "Mid-air tail smash (grounds the target)",
+   "Air tricks that boost damage and resistance"
+  ],
+  "attackTypes": [
+   "Bite",
+   "Tail Uppercut",
+   "Tail Smash"
+  ],
+  "canCarry": [],
+  "primaryRole": "Fast sand-swimming mount",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+   "combat": null,
+   "transport": null,
+   "speed": null,
+   "survivability": null
+  },
+  "environmentalResistances": [],
+  "breeding": {
+   "method": "egg",
+   "eggTempMin": 50,
+   "eggTempMax": 53,
+   "incubationSeconds": 17998.6,
+   "gestationSeconds": null,
+   "maturationSeconds": 166666.7,
+   "matingCooldownMin": 64800,
+   "matingCooldownMax": 172800,
+   "colorRegionNames": [
+    "Body Highlights",
+    null,
+    "Underbelly/Fur",
+    null,
+    null,
+    "Main Body"
+   ],
+   "colorRegions": 3
+  },
+  "buffAuras": [
+   "Pack Leader (highest-level pack member)"
+  ],
+  "debuffAbilities": [
+   "Dust Cloud (slow, oxygen drain)"
+  ],
+  "uniqueMechanics": [
+   "Air-trick taming minigame",
+   "Shields its rider from sandstorms"
+  ],
+  "spawnMaps": [
+   "Aberration"
+  ],
+  "spawnZones": [],
+  "badgeCategories": [
+   "combat"
+  ],
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "ASB non-violent flag on the Aberrant blueprint",
+  "colorRegionNames": [
+   "Body Highlights",
+   null,
+   "Underbelly/Fur",
+   null,
+   null,
+   "Main Body"
+  ],
+  "rideable": true,
+  "speedsCmPerSec": {
+   "walk": 299.99,
+   "walkSprintTamed": 1199.99,
+   "swim": 501.02
+  },
+  "statScalingTamed": {
+   "health": 0.27,
+   "stamina": 0.1,
+   "oxygen": 0.1,
+   "food": 0.1,
+   "weight": 0.04,
+   "torpor": 0,
+   "melee": 0.1,
+   "speed": 0.01
+  },
+  "equipment": [
+   "Conca Saddle"
+  ],
+  "saddle": {
+   "items": [
+    "Conca Saddle"
+   ],
+   "level": 67
+  },
+  "eggs": [
+   "Concavenator Egg"
+  ],
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-22",
+    "sources": "ASB+wiki",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
+   },
+   "facts": {
+    "checkedAt": "2026-12-22",
+    "sources": [
+     "page"
+    ],
+    "fields": [
+     "diet",
+     "temperament",
+     "tamingMethod",
+     "saddle"
+    ]
+   },
+   "maps": {
+    "checkedAt": "2026-12-22",
+    "source": "wiki Data:Spawn Map (game spawn tables, ASA where available)"
+   }
+  }
+ },
+ "X-Concavenator": {
+  "id": "X_CONCAVENATOR_2302",
+  "name": "X-Concavenator",
+  "tamingSpeed": null,
+  "realWorldBasis": null,
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "rarityRating": null,
+  "levelRange": null,
+  "packBehavior": null,
+  "territorialBehavior": null,
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": null,
+  "maintenanceLevel": null,
+  "saddleArmor": null,
+  "preferredBiome": null,
+  "rarity": null,
+  "oxygenRequirement": null,
+  "icon": "🦖",
+  "category": "combat",
+  "source": "Genesis Part 1 DLC",
+  "variants": [
+   "Concavenator Variant"
+  ],
+  "dossierText": "The Genesis volcano form of the Concavenator, with its own set of lava-toned colors.",
+  "temperament": "Territorial",
+  "diet": "carnivore",
+  "habitat": "Volcanic Biome (Genesis 1)",
+  "sizeClass": "Medium",
+  "tamingMethod": "Passive",
+  "tamingType": "Stun it with an explosive (C4, rocket launcher or grenade), climb on, then match the arrow sequence in mid-air. Repeat until the bar fills.",
+  "preferredKibble": null,
+  "favoriteFood": null,
+  "torpor": {
+   "baseValue": 800,
+   "depleteRate": null
+  },
+  "specialRequirements": "On Genesis Part 1, wild X-creatures take 60% less damage from players and tames and deal 250% more.",
+  "baseStats": {
+   "health": 425,
+   "stamina": 350,
+   "oxygen": 150,
+   "food": 2500,
+   "weight": 325,
+   "melee": 27,
+   "speed": 100,
+   "torpor": 800
+  },
+  "statScaling": {
+   "health": 85.0,
+   "stamina": 35.0,
+   "oxygen": 15.0,
+   "food": 250.0,
+   "weight": 6.5,
+   "melee": 1.35,
+   "speed": 0
+  },
+  "saddleLevel": 67,
+  "saddleType": "Conca Saddle",
+  "platformLimit": null,
+  "specialAbilities": [
+   "Sand swimming",
+   "Dust cloud (slows and suffocates)",
+   "Tail uppercut from underground",
+   "Mid-air tail smash (grounds the target)",
+   "Air tricks that boost damage and resistance"
+  ],
+  "attackTypes": [
+   "Bite",
+   "Tail Uppercut",
+   "Tail Smash"
+  ],
+  "canCarry": [],
+  "primaryRole": "Fast sand-swimming mount",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+   "combat": null,
+   "transport": null,
+   "speed": null,
+   "survivability": null
+  },
+  "environmentalResistances": [],
+  "breeding": {
+   "method": "egg",
+   "eggTempMin": 50,
+   "eggTempMax": 53,
+   "incubationSeconds": 17998.6,
+   "gestationSeconds": null,
+   "maturationSeconds": 166666.7,
+   "matingCooldownMin": 64800,
+   "matingCooldownMax": 172800,
+   "colorRegionNames": [
+    "Body Highlights",
+    null,
+    "Underbelly/Fur",
+    null,
+    null,
+    "Main Body"
+   ],
+   "colorRegions": 3
+  },
+  "buffAuras": [
+   "Pack Leader (highest-level pack member)"
+  ],
+  "debuffAbilities": [
+   "Dust Cloud (slow, oxygen drain)"
+  ],
+  "uniqueMechanics": [
+   "Air-trick taming minigame",
+   "Shields its rider from sandstorms"
+  ],
+  "spawnMaps": [
+   "Genesis Part 1"
+  ],
+  "spawnZones": [],
+  "badgeCategories": [
+   "combat"
+  ],
+  "tameable": true,
+  "obtain": "ask",
+  "obtainNote": "Added on Casper's OK, taming UNCONFIRMED: ASB has both tame flags off on this blueprint (base + Aberrant have it on). Check in-game.",
+  "colorRegionNames": [
+   "Body Highlights",
+   null,
+   "Underbelly/Fur",
+   null,
+   null,
+   "Main Body"
+  ],
+  "rideable": true,
+  "speedsCmPerSec": {
+   "walk": 299.99,
+   "walkSprintTamed": 1199.99,
+   "swim": 501.02
+  },
+  "statScalingTamed": {
+   "health": 0.27,
+   "stamina": 0.1,
+   "oxygen": 0.1,
+   "food": 0.1,
+   "weight": 0.04,
+   "torpor": 0,
+   "melee": 0.1,
+   "speed": 0.01
+  },
+  "equipment": [
+   "Conca Saddle"
+  ],
+  "saddle": {
+   "items": [
+    "Conca Saddle"
+   ],
+   "level": 67
+  },
+  "eggs": [
+   "Concavenator Egg"
+  ],
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-22",
+    "sources": "ASB+wiki",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": "X- variant: base melee is the normal creature's; the wiki gives X-creatures +5% damage and -3% health once tamed."
+   },
+   "facts": {
+    "checkedAt": "2026-12-22",
+    "sources": [
+     "page"
+    ],
+    "fields": [
+     "diet",
+     "temperament",
+     "tamingMethod",
+     "saddle"
+    ]
+   },
+   "maps": {
+    "checkedAt": "2026-12-22",
+    "source": "wiki Data:Spawn Map (game spawn tables, ASA where available)"
+   }
+  }
+ },
+ "Palaeoctopus": {
+  "id": "PALAEOCTOPUS_2303",
+  "name": "Palaeoctopus",
+  "tamingSpeed": null,
+  "realWorldBasis": null,
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "rarityRating": null,
+  "levelRange": null,
+  "packBehavior": null,
+  "territorialBehavior": null,
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": null,
+  "maintenanceLevel": null,
+  "saddleArmor": null,
+  "preferredBiome": null,
+  "rarity": null,
+  "oxygenRequirement": null,
+  "icon": "🐙",
+  "category": "aquatic",
+  "source": "Tides of Fortune",
+  "variants": [
+   "Standard"
+  ],
+  "dossierText": "A giant octopus that hides in plain sight on the seabed until something swims too close. It can grab a target in each arm, haul itself onto land, climb walls and jet away underwater. Tamed, it makes Prismatic Ink on its own.",
+  "temperament": "Patient",
+  "diet": "carnivore",
+  "habitat": "Ocean Biome (Genesis 1), Astraeos Sea",
+  "sizeClass": "Massive",
+  "tamingMethod": "Knockout",
+  "tamingType": "Let it grab you on the seabed, then feed it Bio Toxin or Narcotics at each real bite until it passes out.",
+  "preferredKibble": "Exceptional Kibble",
+  "favoriteFood": "Raw Prime Fish Meat",
+  "torpor": {
+   "baseValue": 2000,
+   "depleteRate": null
+  },
+  "specialRequirements": null,
+  "baseStats": {
+   "health": 1050,
+   "stamina": 400,
+   "oxygen": null,
+   "food": 2500,
+   "weight": 1000,
+   "melee": 60,
+   "speed": 100,
+   "torpor": 2000
+  },
+  "statScaling": {
+   "health": 210.0,
+   "stamina": 40.0,
+   "oxygen": null,
+   "food": 250.0,
+   "weight": 20.0,
+   "melee": 3.0,
+   "speed": 0
+  },
+  "saddleLevel": 65,
+  "saddleType": "Palaeoctopus Saddle",
+  "platformLimit": null,
+  "specialAbilities": [
+   "Two-arm grab and throw",
+   "Suffocate (land only)",
+   "Pressure Pulse (swimming only)",
+   "Super Swim",
+   "Camouflage",
+   "Climbing"
+  ],
+  "attackTypes": [
+   "Left/Right Arm Swipe",
+   "Pressure Pulse"
+  ],
+  "canCarry": [],
+  "primaryRole": "Grabbing, climbing ocean mount",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+   "combat": null,
+   "transport": null,
+   "speed": null,
+   "survivability": null
+  },
+  "environmentalResistances": [],
+  "breeding": {
+   "method": "egg",
+   "eggTempMin": -75,
+   "eggTempMax": 75,
+   "incubationSeconds": 17998.6,
+   "gestationSeconds": null,
+   "maturationSeconds": 133333.3,
+   "matingCooldownMin": 64800,
+   "matingCooldownMax": 172800,
+   "colorRegionNames": [
+    "Main Body",
+    "Tentacle Underside",
+    "Glow",
+    "Around Beak",
+    "Tips",
+    "Stripes"
+   ],
+   "colorRegions": 6
+  },
+  "buffAuras": [],
+  "debuffAbilities": [
+   "Suffocation",
+   "Slowed (Pressure Pulse)"
+  ],
+  "uniqueMechanics": [
+   "Produces Prismatic Ink",
+   "Taming by feeding narcotics while grabbed"
+  ],
+  "spawnMaps": [
+   "Astraeos",
+   "Dragontopia",
+   "Genesis Part 1"
+  ],
+  "spawnZones": [],
+  "badgeCategories": [
+   "combat",
+   "utility"
+  ],
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "wiki infobox yes + ASB knockout flag",
+  "colorRegionNames": [
+   "Main Body",
+   "Tentacle Underside",
+   "Glow",
+   "Around Beak",
+   "Tips",
+   "Stripes"
+  ],
+  "rideable": true,
+  "speedsCmPerSec": {
+   "walk": 750,
+   "walkSprintTamed": 1312.5,
+   "swim": 1200
+  },
+  "statScalingTamed": {
+   "health": 0.27,
+   "stamina": 0.1,
+   "food": 0.1,
+   "weight": 0.04,
+   "torpor": 0,
+   "melee": 0.1,
+   "speed": 0.01
+  },
+  "equipment": [
+   "Palaeoctopus Saddle"
+  ],
+  "saddle": {
+   "items": [
+    "Palaeoctopus Saddle"
+   ],
+   "level": 65
+  },
+  "eggs": [
+   "Palaeoctopus Egg"
+  ],
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-22",
+    "sources": "ASB+wiki",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
+   },
+   "facts": {
+    "checkedAt": "2026-12-22",
+    "sources": [
+     "page"
+    ],
+    "fields": [
+     "diet",
+     "temperament",
+     "tamingMethod",
+     "saddle"
+    ]
+   },
+   "maps": {
+    "checkedAt": "2026-12-22",
+    "source": "wiki Data:Spawn Map (game spawn tables, ASA where available)"
+   }
+  }
+ },
+ "X-Archelon": {
+  "id": "X_ARCHELON_2304",
+  "name": "X-Archelon",
+  "tamingSpeed": null,
+  "realWorldBasis": null,
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "rarityRating": null,
+  "levelRange": null,
+  "packBehavior": null,
+  "territorialBehavior": null,
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": null,
+  "maintenanceLevel": null,
+  "saddleArmor": null,
+  "preferredBiome": null,
+  "rarity": null,
+  "oxygenRequirement": null,
+  "icon": "🐢",
+  "category": "aquatic",
+  "source": "Genesis Part 1 DLC",
+  "variants": [
+   "Archelon Variant"
+  ],
+  "dossierText": "The Genesis ocean form of the Archelon, a giant sea turtle marked with glowing spots.",
+  "temperament": "Docile",
+  "diet": "omnivore",
+  "habitat": "Ocean Biome (Genesis 1)",
+  "sizeClass": "Massive",
+  "tamingMethod": "Passive",
+  "tamingType": null,
+  "preferredKibble": "Superior Kibble",
+  "favoriteFood": "Bio Toxin",
+  "torpor": {
+   "baseValue": 2000,
+   "depleteRate": null
+  },
+  "specialRequirements": "On Genesis Part 1, wild X-creatures take 60% less damage from players and tames and deal 250% more.",
+  "baseStats": {
+   "health": 1400,
+   "stamina": 775,
+   "oxygen": null,
+   "food": 3500,
+   "weight": 1000,
+   "melee": 28,
+   "speed": 100,
+   "torpor": 2000
+  },
+  "statScaling": {
+   "health": 280.0,
+   "stamina": 77.5,
+   "oxygen": null,
+   "food": 350.0,
+   "weight": 20.0,
+   "melee": 1.4,
+   "speed": 0
+  },
+  "saddleLevel": 45,
+  "saddleType": "Archelon Saddle",
+  "platformLimit": null,
+  "specialAbilities": [],
+  "attackTypes": [],
+  "canCarry": [],
+  "primaryRole": null,
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+   "combat": null,
+   "transport": null,
+   "speed": null,
+   "survivability": null
+  },
+  "environmentalResistances": [],
+  "breeding": {
+   "method": "egg",
+   "eggTempMin": 26,
+   "eggTempMax": 29,
+   "incubationSeconds": 17998.6,
+   "gestationSeconds": null,
+   "maturationSeconds": 666666.7,
+   "matingCooldownMin": 64800,
+   "matingCooldownMax": 172800,
+   "colorRegionNames": [
+    "Main Patterning",
+    null,
+    "Spots",
+    null,
+    "Underside",
+    "Secondary Patterning"
+   ],
+   "colorRegions": 4
+  },
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [],
+  "spawnMaps": [
+   "Dragontopia",
+   "Genesis Part 1"
+  ],
+  "spawnZones": [],
+  "badgeCategories": [
+   "utility",
+   "transport"
+  ],
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "ASB non-violent flag on the X- blueprint",
+  "colorRegionNames": [
+   "Main Patterning",
+   null,
+   "Spots",
+   null,
+   "Underside",
+   "Secondary Patterning"
+  ],
+  "rideable": true,
+  "speedsCmPerSec": {
+   "walk": 165.0,
+   "swim": 400.0
+  },
+  "statScalingTamed": {
+   "health": 0.1254,
+   "stamina": 0.1,
+   "food": 0.1,
+   "weight": 0.04,
+   "torpor": 0,
+   "melee": 0.1,
+   "speed": 0.02
+  },
+  "equipment": [
+   "Archelon Saddle"
+  ],
+  "saddle": {
+   "items": [
+    "Archelon Saddle"
+   ],
+   "level": 45
+  },
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-22",
+    "sources": "ASB+wiki",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": "X- variant: base melee is the normal creature's; the wiki gives X-creatures +5% damage and -3% health once tamed."
+   },
+   "facts": {
+    "checkedAt": "2026-12-22",
+    "sources": [
+     "page"
+    ],
+    "fields": [
+     "diet",
+     "temperament",
+     "tamingMethod",
+     "saddle"
+    ]
+   },
+   "maps": {
+    "checkedAt": "2026-12-22",
+    "source": "wiki Data:Spawn Map (game spawn tables, ASA where available)"
+   }
+  }
+ },
+ "X-Helicoprion": {
+  "id": "X_HELICOPRION_2305",
+  "name": "X-Helicoprion",
+  "tamingSpeed": null,
+  "realWorldBasis": null,
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "rarityRating": null,
+  "levelRange": null,
+  "packBehavior": null,
+  "territorialBehavior": null,
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": null,
+  "maintenanceLevel": null,
+  "saddleArmor": null,
+  "preferredBiome": null,
+  "rarity": null,
+  "oxygenRequirement": null,
+  "icon": "🦈",
+  "category": "aquatic",
+  "source": "Genesis Part 1 DLC",
+  "variants": [
+   "Helicoprion Variant"
+  ],
+  "dossierText": "The Genesis ocean form of the Helicoprion, the saw-jawed fish, marked with glowing spots.",
+  "temperament": "Docile",
+  "diet": "carnivore",
+  "habitat": "Ocean Biome (Genesis 1)",
+  "sizeClass": "Medium",
+  "tamingMethod": "Passive",
+  "tamingType": null,
+  "preferredKibble": null,
+  "favoriteFood": "Little Ratfish Treats",
+  "torpor": {
+   "baseValue": 800,
+   "depleteRate": null
+  },
+  "specialRequirements": "On Genesis Part 1, wild X-creatures take 60% less damage from players and tames and deal 250% more.",
+  "baseStats": {
+   "health": 1300,
+   "stamina": 500,
+   "oxygen": null,
+   "food": 2000,
+   "weight": 500,
+   "melee": 50,
+   "speed": 100,
+   "torpor": 800
+  },
+  "statScaling": {
+   "health": 260.0,
+   "stamina": 50.0,
+   "oxygen": null,
+   "food": 200.0,
+   "weight": 12.5,
+   "melee": 2.5,
+   "speed": 0
+  },
+  "saddleLevel": 91,
+  "saddleType": "Helicoprion Saddle",
+  "platformLimit": null,
+  "specialAbilities": [],
+  "attackTypes": [],
+  "canCarry": [],
+  "primaryRole": null,
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+   "combat": null,
+   "transport": null,
+   "speed": null,
+   "survivability": null
+  },
+  "environmentalResistances": [],
+  "breeding": {
+   "method": "egg",
+   "eggTempMin": -75,
+   "eggTempMax": 75,
+   "incubationSeconds": 17998.6,
+   "gestationSeconds": null,
+   "maturationSeconds": 370370.4,
+   "matingCooldownMin": 64800,
+   "matingCooldownMax": 172800,
+   "colorRegionNames": [
+    "Stripes and Belly",
+    null,
+    null,
+    null,
+    "Back and Fins",
+    null
+   ],
+   "colorRegions": 2
+  },
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [],
+  "spawnMaps": [
+   "Genesis Part 1"
+  ],
+  "spawnZones": [],
+  "badgeCategories": [
+   "utility",
+   "harvesting"
+  ],
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "ASB non-violent flag on the X- blueprint",
+  "colorRegionNames": [
+   "Stripes and Belly",
+   null,
+   null,
+   null,
+   "Back and Fins",
+   null
+  ],
+  "rideable": true,
+  "statScalingTamed": {
+   "health": 0.30375,
+   "stamina": 0.1,
+   "food": 0.1,
+   "weight": 0.055,
+   "torpor": 0,
+   "melee": 0.1,
+   "speed": 0.01
+  },
+  "equipment": [
+   "Helicoprion Saddle"
+  ],
+  "saddle": {
+   "items": [
+    "Helicoprion Saddle"
+   ],
+   "level": 91
+  },
+  "eggs": [
+   "Helicoprion Egg"
+  ],
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-22",
+    "sources": "ASB+wiki",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": "X- variant: base melee is the normal creature's; the wiki gives X-creatures +5% damage and -3% health once tamed."
+   },
+   "facts": {
+    "checkedAt": "2026-12-22",
+    "sources": [
+     "page"
+    ],
+    "fields": [
+     "diet",
+     "temperament",
+     "tamingMethod",
+     "saddle"
+    ]
+   },
+   "maps": {
+    "checkedAt": "2026-12-22",
+    "source": "wiki Data:Spawn Map (game spawn tables, ASA where available)"
+   }
+  }
+ },
+ "X-Xiphactinus": {
+  "id": "X_XIPHACTINUS_2306",
+  "name": "X-Xiphactinus",
+  "tamingSpeed": null,
+  "realWorldBasis": null,
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "rarityRating": null,
+  "levelRange": null,
+  "packBehavior": null,
+  "territorialBehavior": null,
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": null,
+  "maintenanceLevel": null,
+  "saddleArmor": null,
+  "preferredBiome": null,
+  "rarity": null,
+  "oxygenRequirement": null,
+  "icon": "🐟",
+  "category": "aquatic",
+  "source": "Genesis Part 1 DLC",
+  "variants": [
+   "Xiphactinus Variant"
+  ],
+  "dossierText": "The Genesis ocean form of the Xiphactinus, a fast predatory fish marked with glowing spots.",
+  "temperament": "Frenzied",
+  "diet": "carnivore",
+  "habitat": "Ocean Biome (Genesis 1)",
+  "sizeClass": "Large",
+  "tamingMethod": "Knockout",
+  "tamingType": null,
+  "preferredKibble": "Superior Kibble",
+  "favoriteFood": null,
+  "torpor": {
+   "baseValue": 1100,
+   "depleteRate": null
+  },
+  "specialRequirements": "On Genesis Part 1, wild X-creatures take 60% less damage from players and tames and deal 250% more.",
+  "baseStats": {
+   "health": 450,
+   "stamina": 420,
+   "oxygen": null,
+   "food": 2000,
+   "weight": 300,
+   "melee": 23,
+   "speed": 100,
+   "torpor": 1100
+  },
+  "statScaling": {
+   "health": 90.0,
+   "stamina": 42.0,
+   "oxygen": null,
+   "food": 200.0,
+   "weight": 6.0,
+   "melee": 1.15,
+   "speed": 0
+  },
+  "saddleLevel": 55,
+  "saddleType": "Xiphactinus Saddle",
+  "platformLimit": null,
+  "specialAbilities": [],
+  "attackTypes": [],
+  "canCarry": [],
+  "primaryRole": null,
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+   "combat": null,
+   "transport": null,
+   "speed": null,
+   "survivability": null
+  },
+  "environmentalResistances": [],
+  "breeding": {
+   "method": "egg",
+   "eggTempMin": -75,
+   "eggTempMax": 75,
+   "incubationSeconds": 17998.6,
+   "gestationSeconds": null,
+   "maturationSeconds": 333333.3,
+   "matingCooldownMin": 64800,
+   "matingCooldownMax": 172800,
+   "colorRegionNames": [
+    "Main Body",
+    "Base of the Fins",
+    "Top and Bottom Stripes",
+    "Edge of the Fins",
+    null,
+    "Body Stripes"
+   ],
+   "colorRegions": 5
+  },
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [],
+  "spawnMaps": [
+   "Genesis Part 1"
+  ],
+  "spawnZones": [],
+  "badgeCategories": [
+   "combat"
+  ],
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "ASB knockout flag on the X- blueprint",
+  "colorRegionNames": [
+   "Main Body",
+   "Base of the Fins",
+   "Top and Bottom Stripes",
+   "Edge of the Fins",
+   null,
+   "Body Stripes"
+  ],
+  "rideable": true,
+  "speedsCmPerSec": {
+   "walk": 59.999985,
+   "swim": 900.0
+  },
+  "statScalingTamed": {
+   "health": 0.27,
+   "stamina": 0.1,
+   "food": 0.1,
+   "weight": 0.04,
+   "torpor": 0,
+   "melee": 0.1,
+   "speed": 0.01
+  },
+  "equipment": [
+   "Xiphactinus Saddle"
+  ],
+  "saddle": {
+   "items": [
+    "Xiphactinus Saddle"
+   ],
+   "level": 55
+  },
+  "eggs": [
+   "Xiphactinus Egg"
+  ],
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-22",
+    "sources": "ASB+wiki",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": "X- variant: base melee is the normal creature's; the wiki gives X-creatures +5% damage and -3% health once tamed."
+   },
+   "facts": {
+    "checkedAt": "2026-12-22",
+    "sources": [
+     "page"
+    ],
+    "fields": [
+     "diet",
+     "temperament",
+     "tamingMethod",
+     "saddle"
+    ]
+   },
+   "maps": {
+    "checkedAt": "2026-12-22",
+    "source": "wiki Data:Spawn Map (game spawn tables, ASA where available)"
+   }
+  }
+ },
+ "Reaper Queen": {
+  "id": "REAPER_QUEEN_2307",
+  "name": "Reaper Queen",
+  "tamingSpeed": null,
+  "realWorldBasis": null,
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "rarityRating": null,
+  "levelRange": null,
+  "packBehavior": null,
+  "territorialBehavior": null,
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": null,
+  "maintenanceLevel": null,
+  "saddleArmor": null,
+  "preferredBiome": null,
+  "rarity": null,
+  "oxygenRequirement": null,
+  "icon": "👹",
+  "category": "combat",
+  "source": "Aberration DLC",
+  "variants": [
+   "Reaper Variant"
+  ],
+  "dossierText": "The only way to get a Reaper of your own. Weaken a wild Queen and she will impregnate a survivor, who later gives birth to a baby Reaper King. The Queen herself can never be tamed.",
+  "temperament": "Aggressive",
+  "diet": "carnivore",
+  "habitat": "Element Region (Aberration)",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": null,
+  "preferredKibble": null,
+  "favoriteFood": null,
+  "torpor": {
+   "baseValue": 925,
+   "depleteRate": null
+  },
+  "specialRequirements": "Cannot be tamed. Impregnates survivors when very low on health; the baby is a Reaper King.",
+  "baseStats": {
+   "health": 45000,
+   "stamina": 480,
+   "oxygen": 150,
+   "food": 3000,
+   "weight": 415,
+   "melee": 75,
+   "speed": 100,
+   "torpor": 925
+  },
+  "statScaling": {
+   "health": 234.0,
+   "stamina": 48.0,
+   "oxygen": 15.0,
+   "food": 300.0,
+   "weight": 8.3,
+   "melee": 3.75,
+   "speed": 0
+  },
+  "saddleLevel": 0,
+  "saddleType": null,
+  "platformLimit": null,
+  "specialAbilities": [
+   "Impregnation",
+   "Burrowing",
+   "Fast health regeneration"
+  ],
+  "attackTypes": [
+   "Bite",
+   "Narcotic tail spikes",
+   "Impregnation"
+  ],
+  "canCarry": [],
+  "primaryRole": "Source of ownable Reaper Kings",
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+   "combat": null,
+   "transport": null,
+   "speed": null,
+   "survivability": null
+  },
+  "environmentalResistances": [
+   "Radiation immune"
+  ],
+  "breeding": {
+   "method": null,
+   "eggTempMin": null,
+   "eggTempMax": null,
+   "incubationSeconds": null,
+   "gestationSeconds": null,
+   "maturationSeconds": null,
+   "matingCooldownMin": null,
+   "matingCooldownMax": null,
+   "colorRegionNames": [
+    "Middle Region",
+    null,
+    null,
+    null,
+    "Belly",
+    "Outer Region"
+   ],
+   "colorRegions": 3
+  },
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [
+   "Weak to charge light",
+   "Drops Reaper Pheromone Gland"
+  ],
+  "spawnMaps": [
+   "Aberration",
+   "Dragontopia",
+   "Lost Colony",
+   "Valguero"
+  ],
+  "spawnZones": [],
+  "badgeCategories": [
+   "combat"
+  ],
+  "tameable": false,
+  "obtain": "wild",
+  "obtainNote": "wiki: only the King can be owned, by impregnation from a Queen (+ Casper)",
+  "colorRegionNames": [
+   "Middle Region",
+   null,
+   null,
+   null,
+   "Belly",
+   "Outer Region"
+  ],
+  "rideable": false,
+  "speedsCmPerSec": {
+   "walk": 900,
+   "swim": 300
+  },
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-22",
+    "sources": "ASB+wiki",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
+   },
+   "facts": {
+    "checkedAt": "2026-12-22",
+    "sources": [
+     "page"
+    ],
+    "fields": [
+     "diet",
+     "temperament",
+     "tamingMethod",
+     "saddle"
+    ]
+   },
+   "maps": {
+    "checkedAt": "2026-12-22",
+    "source": "wiki Data:Spawn Map (game spawn tables, ASA where available)"
+   }
+  }
+ },
+ "Surface Reaper King": {
+  "id": "SURFACE_REAPER_KING_2308",
+  "name": "Surface Reaper King",
+  "tamingSpeed": null,
+  "realWorldBasis": null,
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "rarityRating": null,
+  "levelRange": null,
+  "packBehavior": null,
+  "territorialBehavior": null,
+  "difficultyRating": null,
+  "beginnerFriendly": null,
+  "endGameViable": null,
+  "bossFightCapable": null,
+  "pvpMeta": null,
+  "resourceInvestment": null,
+  "maintenanceLevel": null,
+  "saddleArmor": null,
+  "preferredBiome": null,
+  "rarity": null,
+  "oxygenRequirement": null,
+  "icon": "👹",
+  "category": "combat",
+  "source": "Aberration DLC",
+  "variants": [
+   "Reaper Variant"
+  ],
+  "dossierText": "A wild Reaper King that stays buried on the surface of Aberration through the heat of the day. It cannot be tamed.",
+  "temperament": "Aggressive",
+  "diet": "carnivore",
+  "habitat": "The Surface (Aberration)",
+  "sizeClass": "Large",
+  "tamingMethod": "Cannot be tamed",
+  "tamingType": null,
+  "preferredKibble": null,
+  "favoriteFood": null,
+  "torpor": {
+   "baseValue": 925,
+   "depleteRate": null
+  },
+  "specialRequirements": "Cannot be tamed.",
+  "baseStats": {
+   "health": 2500,
+   "stamina": 480,
+   "oxygen": 150,
+   "food": 3000,
+   "weight": 415,
+   "melee": 85,
+   "speed": 100,
+   "torpor": 925
+  },
+  "statScaling": {
+   "health": 500.0,
+   "stamina": 48.0,
+   "oxygen": 15.0,
+   "food": 300.0,
+   "weight": 8.3,
+   "melee": 4.25,
+   "speed": 0
+  },
+  "saddleLevel": 0,
+  "saddleType": null,
+  "platformLimit": null,
+  "specialAbilities": [
+   "Burrowing"
+  ],
+  "attackTypes": [
+   "Bite"
+  ],
+  "canCarry": [],
+  "primaryRole": null,
+  "secondaryRoles": [],
+  "gatheringResources": [],
+  "gatheringEfficiency": {},
+  "ratings": {
+   "combat": null,
+   "transport": null,
+   "speed": null,
+   "survivability": null
+  },
+  "environmentalResistances": [
+   "Radiation immune"
+  ],
+  "breeding": {
+   "method": null,
+   "eggTempMin": null,
+   "eggTempMax": null,
+   "incubationSeconds": null,
+   "gestationSeconds": null,
+   "maturationSeconds": null,
+   "matingCooldownMin": null,
+   "matingCooldownMax": null,
+   "colorRegionNames": [
+    "Middle Region",
+    null,
+    null,
+    null,
+    "Belly",
+    "Outer Region"
+   ],
+   "colorRegions": 3
+  },
+  "buffAuras": [],
+  "debuffAbilities": [],
+  "uniqueMechanics": [],
+  "spawnMaps": [
+   "Aberration",
+   "Dragontopia",
+   "Genesis Part 1"
+  ],
+  "spawnZones": [],
+  "badgeCategories": [
+   "combat"
+  ],
+  "tameable": false,
+  "obtain": "wild",
+  "obtainNote": "wiki: wild Reapers cannot be tamed (+ Casper)",
+  "colorRegionNames": [
+   "Middle Region",
+   null,
+   null,
+   null,
+   "Belly",
+   "Outer Region"
+  ],
+  "rideable": false,
+  "speedsCmPerSec": {
+   "walk": 466,
+   "swim": 300
+  },
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-22",
+    "sources": "ASB+wiki",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
+   },
+   "facts": {
+    "checkedAt": "2026-12-22",
+    "sources": [
+     "page"
+    ],
+    "fields": [
+     "diet",
+     "temperament",
+     "tamingMethod",
+     "saddle"
+    ]
+   },
+   "maps": {
+    "checkedAt": "2026-12-22",
+    "source": "wiki Data:Spawn Map (game spawn tables, ASA where available)"
+   }
+  }
  }
 }
