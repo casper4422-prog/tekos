@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { speciesGroup } from '$lib/speciesCategory';
 	import { page } from '$app/state';
 	import { onMount } from 'svelte';
 	import { computeBadges } from '$lib/badges';
@@ -107,16 +108,7 @@
 	function display(u: Record<string,unknown>) { return (u.nickname ?? u.discordName ?? 'Unknown') as string; }
 	function creatureName(c: Creature) { return `${String((c as Record<string,unknown>).species ?? '?')} — ${String((c as Record<string,unknown>).name ?? 'Unnamed')} (Lvl ${Number((c as Record<string,unknown>).level ?? 1)})`; }
 
-	function dexCategory(species: string | undefined): string {
-		if (!species) return 'utility';
-		const entry = speciesDB[species];
-		const cat = String(entry?.category ?? '').toLowerCase();
-		if (cat === 'aquatic')  return 'water';
-		if (cat === 'transport') return 'mount';
-		if (cat === 'harvesting') return 'resource';
-		if (cat === 'titan')    return 'boss';
-		return cat || 'utility';
-	}
+	const dexCategory = (species: string | undefined) => speciesGroup(species);
 
 	// Stat keys vary in saved creatures — fall back across short/long/upper forms.
 	const STAT_KEYS = ['health','stamina','melee','weight','oxygen','food','crafting'];

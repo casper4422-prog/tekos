@@ -14,6 +14,7 @@
     original static preview (since removed).
 -->
 <script lang="ts">
+    import { speciesGroup } from '$lib/speciesCategory';
     import { onMount } from 'svelte';
     import HexAvatar from './HexAvatar.svelte';
     import type { CreatureRow } from '$lib/types';
@@ -157,15 +158,7 @@
     });
 
     // ────────────────────────── Helpers ──────────────────────────
-    function rowClass(c: CreatureRow): string {
-        const sp = (c.data.species || '').toLowerCase();
-        if (/wyvern|argent|ptera|quetzal|griffin|tropeo|tapejara/.test(sp)) return 'flyer';
-        if (/megalo|mosa|tuso|baryo|sarco|basilo|ichthyo|manta/.test(sp)) return 'water';
-        if (/rex|yuty|giga|theri|allo|spino|carno|raptor|deinon|carcha/.test(sp)) return 'combat';
-        if (/anky|doed|beaver|mammoth|thorny|moscho|gacha/.test(sp)) return 'resource';
-        if (/equus|paracer|para|stego|trike/.test(sp)) return 'mount';
-        return 'utility';
-    }
+    const rowClass = (c: CreatureRow) => speciesGroup(c.data.species);
     function sexGlyph(g: string | undefined): string {
         if (!g) return '';
         const lower = g.toLowerCase();

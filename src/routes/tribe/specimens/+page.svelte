@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { speciesGroup } from '$lib/speciesCategory';
     import type { PageData } from './$types';
     import { computeBadges, getStat, badgeCountForCreature, type Stats } from '$lib/badges';
     import { invalidateAll } from '$app/navigation';
@@ -17,26 +18,7 @@
 
     // Same category map as personal Specimens — kept close so the two pages stay visually
     // consistent. Worth lifting into $lib eventually if a third surface grows the need.
-    const CATEGORY_MAP: Record<string, string> = {
-        'wyvern':'flyer','argentavis':'flyer','pteranodon':'flyer','quetzal':'flyer','tropeognathus':'flyer',
-        'tapejara':'flyer','griffin':'flyer','snow owl':'flyer','managarmr':'flyer','desmodus':'flyer',
-        'rex':'combat','tyrannosaurus':'combat','yutyrannus':'combat','allosaurus':'combat','carnotaurus':'combat',
-        'giganotosaurus':'combat','spino':'combat','spinosaurus':'combat','megalosaurus':'combat',
-        'thylacoleo':'combat','sabertooth':'combat','direwolf':'combat','baryonyx':'combat',
-        'basilosaurus':'water','megalodon':'water','mosasaurus':'water','plesiosaurus':'water',
-        'tusoteuthis':'water','manta':'water','ichthyosaurus':'water','sarco':'water',
-        'carcharodontosaurus':'mount','paraceratherium':'mount','brontosaurus':'mount','diplodocus':'mount',
-        'rhinoceros':'mount','woolly rhino':'mount','mammoth':'mount','megaloceros':'mount',
-        'therizinosaurus':'resource','doedicurus':'resource','ankylosaurus':'resource','castoroides':'resource',
-        'beaver':'resource','mantis':'resource','gacha':'resource',
-        'broodmother':'boss','megapithecus':'boss','dragon':'boss','manticore':'boss','overseer':'boss'
-    };
-    function categoryFor(species: string): string {
-        const low = (species || '').toLowerCase();
-        if (CATEGORY_MAP[low]) return CATEGORY_MAP[low];
-        for (const k of Object.keys(CATEGORY_MAP)) if (low.includes(k)) return CATEGORY_MAP[k];
-        return 'utility';
-    }
+    const categoryFor = (species: string) => speciesGroup(species); // shared list from the species database
     function totalLevel(base: Stats | undefined, mut: Stats | undefined, dom?: Stats): number {
         return STAT_KEYS.reduce((s, k) => s + getStat(base, k) + getStat(mut, k) + getStat(dom, k), 0);
     }

@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { speciesGroup } from '$lib/speciesCategory';
     import { goto } from '$app/navigation';
     import { computeBadges } from '$lib/badges';
     import PinModal from '$lib/components/PinModal.svelte';
@@ -180,15 +181,7 @@
     }
 
     // Category color class for pin-card from species heuristics (combat / flyer / utility / etc.)
-    function categoryForSpecies(species: string): string {
-        const s = species.toLowerCase();
-        if (/(wyvern|argentavis|pteranodon|griffin|quetz|tapejara|tropeognathus)/.test(s)) return 'flyer';
-        if (/(basilosaurus|mosasaur|tusoteuthis|megalodon|ichthyosaur)/.test(s)) return 'water';
-        if (/(rex|yutyrannus|carcha|allosaurus|spino|giga|theriz|carno|raptor|sabertooth)/.test(s)) return 'combat';
-        if (/(doedicurus|ankylo|beaver|mammoth)/.test(s)) return 'resource';
-        if (/(direwolf|ravager|equus|paraceratherium|stego|trike)/.test(s)) return 'mount';
-        return 'utility';
-    }
+    const categoryForSpecies = (species: string) => speciesGroup(species); // shared list from the species database
 
     function categoryLabel(c: string): string {
         return c.charAt(0).toUpperCase() + c.slice(1);

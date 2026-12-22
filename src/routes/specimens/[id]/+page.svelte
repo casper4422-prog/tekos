@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { speciesGroup } from '$lib/speciesCategory';
     import type { PageData } from './$types';
     import { onMount } from 'svelte';
     import { readCounter } from '$lib/mutationCounter';
@@ -35,32 +36,7 @@
     const loggedDateLong = $derived(new Date(c.createdAt).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }));
 
     // ── Species → category mapping (mirrors the vault list page) ────────
-    const CATEGORY_MAP: Record<string, string> = {
-        'wyvern': 'flyer', 'argentavis': 'flyer', 'pteranodon': 'flyer', 'quetzal': 'flyer',
-        'tropeognathus': 'flyer', 'tapejara': 'flyer', 'griffin': 'flyer', 'snow owl': 'flyer',
-        'managarmr': 'flyer', 'desmodus': 'flyer',
-        'rex': 'combat', 'tyrannosaurus': 'combat', 'yutyrannus': 'combat', 'allosaurus': 'combat',
-        'carnotaurus': 'combat', 'giganotosaurus': 'combat', 'spino': 'combat', 'spinosaurus': 'combat',
-        'megalosaurus': 'combat', 'thylacoleo': 'combat', 'sabertooth': 'combat', 'direwolf': 'combat',
-        'baryonyx': 'combat',
-        'basilosaurus': 'water', 'megalodon': 'water', 'mosasaurus': 'water', 'plesiosaurus': 'water',
-        'tusoteuthis': 'water', 'manta': 'water', 'ichthyosaurus': 'water', 'sarco': 'water',
-        'carcharodontosaurus': 'mount', 'paraceratherium': 'mount', 'brontosaurus': 'mount',
-        'diplodocus': 'mount', 'rhinoceros': 'mount', 'woolly rhino': 'mount', 'mammoth': 'mount',
-        'megaloceros': 'mount',
-        'therizinosaurus': 'resource', 'doedicurus': 'resource', 'ankylosaurus': 'resource',
-        'castoroides': 'resource', 'beaver': 'resource', 'mantis': 'resource', 'gacha': 'resource',
-        'broodmother': 'boss', 'megapithecus': 'boss', 'dragon': 'boss', 'manticore': 'boss',
-        'overseer': 'boss'
-    };
-    function categoryFor(species: string): string {
-        const low = (species || '').toLowerCase();
-        if (CATEGORY_MAP[low]) return CATEGORY_MAP[low];
-        for (const key of Object.keys(CATEGORY_MAP)) {
-            if (low.includes(key)) return CATEGORY_MAP[key];
-        }
-        return 'utility';
-    }
+    const categoryFor = (species: string) => speciesGroup(species); // shared list from the species database
     // Cat-rgb mapping per the design spec
     const CAT_RGB: Record<string, string> = {
         combat:   '239,68,68',

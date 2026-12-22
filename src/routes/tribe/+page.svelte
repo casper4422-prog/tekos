@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { speciesGroup } from '$lib/speciesCategory';
 	import type { PageData } from './$types';
 	import { onMount, onDestroy } from 'svelte';
 	import { computeBadges, badgeCountForCreature } from '$lib/badges';
@@ -11,15 +12,7 @@
 	onMount(() => { nowTimer = setInterval(() => { now = Date.now(); }, 1000); });
 	onDestroy(() => clearInterval(nowTimer));
 
-	function categoryForSpecies(species: string): string {
-		const s = species.toLowerCase();
-		if (/(wyvern|argentavis|pteranodon|griffin|quetz|tapejara|tropeognathus)/.test(s)) return 'flyer';
-		if (/(basilosaurus|mosasaur|tusoteuthis|megalodon|ichthyosaur)/.test(s)) return 'water';
-		if (/(rex|yutyrannus|carcha|allosaurus|spino|giga|theriz|carno|raptor|sabertooth)/.test(s)) return 'combat';
-		if (/(doedicurus|ankylo|beaver|mammoth)/.test(s)) return 'resource';
-		if (/(direwolf|ravager|equus|paraceratherium|stego|trike)/.test(s)) return 'mount';
-		return 'utility';
-	}
+	const categoryForSpecies = (species: string) => speciesGroup(species); // shared list from the species database
 	function tierLabelFor(baseStats: Record<string,number>|undefined, mutations: Record<string,number>|undefined, domestic?: Record<string,number>): string {
 		const b = computeBadges(baseStats, mutations, undefined, domestic);
 		if (b.bossReady) return `Boss · ${b.bossReady}`;

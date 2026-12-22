@@ -4,6 +4,7 @@
     import { computeBadges, getStat } from '$lib/badges';
     import { copyCreatureLink, shareCreatureToDiscord, type ShareableCreature } from '$lib/discordShare';
     import PinModal from '$lib/components/PinModal.svelte';
+    import { speciesGroup } from '$lib/speciesCategory';
     import { newMutations } from '$lib/mutationInsights';
     import PageHeader from '$lib/components/PageHeader.svelte';
 
@@ -91,82 +92,22 @@
     // Clean = zero mutation levels in every stat (the females you breed to a mutated male)
     let filterMuts = $state<'any' | 'clean' | 'mutated' | 'new'>('any');
 
-    /* ── Category mapping from species name ───────────────────────────── */
-    const CATEGORY_MAP: Record<string, string> = {
-        'wyvern': 'flyer',
-        'argentavis': 'flyer',
-        'pteranodon': 'flyer',
-        'quetzal': 'flyer',
-        'tropeognathus': 'flyer',
-        'tapejara': 'flyer',
-        'griffin': 'flyer',
-        'snow owl': 'flyer',
-        'managarmr': 'flyer',
-        'desmodus': 'flyer',
-        'rex': 'combat',
-        'tyrannosaurus': 'combat',
-        'yutyrannus': 'combat',
-        'allosaurus': 'combat',
-        'carnotaurus': 'combat',
-        'giganotosaurus': 'combat',
-        'spino': 'combat',
-        'spinosaurus': 'combat',
-        'megalosaurus': 'combat',
-        'thylacoleo': 'combat',
-        'sabertooth': 'combat',
-        'direwolf': 'combat',
-        'baryonyx': 'combat',
-        'basilosaurus': 'water',
-        'megalodon': 'water',
-        'mosasaurus': 'water',
-        'plesiosaurus': 'water',
-        'tusoteuthis': 'water',
-        'manta': 'water',
-        'ichthyosaurus': 'water',
-        'sarco': 'water',
-        'carcharodontosaurus': 'mount',
-        'paraceratherium': 'mount',
-        'brontosaurus': 'mount',
-        'diplodocus': 'mount',
-        'rhinoceros': 'mount',
-        'woolly rhino': 'mount',
-        'mammoth': 'mount',
-        'megaloceros': 'mount',
-        'therizinosaurus': 'resource',
-        'doedicurus': 'resource',
-        'ankylosaurus': 'resource',
-        'castoroides': 'resource',
-        'beaver': 'resource',
-        'mantis': 'resource',
-        'gacha': 'resource',
-        'broodmother': 'boss',
-        'megapithecus': 'boss',
-        'dragon': 'boss',
-        'manticore': 'boss',
-        'overseer': 'boss'
-    };
-
-    function categoryFor(species: string): string {
-        const low = (species || '').toLowerCase();
-        // direct match
-        if (CATEGORY_MAP[low]) return CATEGORY_MAP[low];
-        // substring match (e.g. "Wyvern · Lightning" matches "wyvern")
-        for (const key of Object.keys(CATEGORY_MAP)) {
-            if (low.includes(key)) return CATEGORY_MAP[key];
-        }
-        return 'utility';
-    }
+    /* ── Category: from the species database (src/lib/speciesCategory.ts) ── */
+    const categoryFor = (species: string) => speciesGroup(species);
 
     function tierLabelFor(base: any, mut: any, dom?: any): string {
         const b = computeBadges(base, mut, undefined, dom);
-        if (b.bossReady === 'titan') return 'Apex';
-        if (b.bossReady === 'alpha') return 'Bloodline';
-        if (b.bossReady === 'beta')  return 'Elite';
+        // Same names as the Boss Ready badge (the old Apex/Bloodline/Elite clashed with the Bloodline badge)
+        if (b.bossReady === 'titan') return 'Titan Ready';
+        if (b.bossReady === 'alpha') return 'Alpha Ready';
+        if (b.bossReady === 'beta')  return 'Beta Ready';
         return 'Standard';
     }
 
     function totalLevel(c: typeof data.creatures[0]): number {
-        return STAT_KEYS.reduce((sum, s) => sum + getStat(c.baseStats, s) + getStat(c.mutations, s) + getStat(c.domestic, s), 0);
+        // In-game level = 1 + every point shown (Speed included, Torpor not)
+        const pts = ([...STAT_KEYS, 'SPD'] as const).reduce((sum, s) => sum + getStat(c.baseStats, s) + getStat(c.mutations, s) + getStat(c.domestic, s), 0);
+        return pts > 0 ? pts + 1 : Number((c as any).level ?? 0);
     }
 
     function totalMuts(c: typeof data.creatures[0]): number {
@@ -1290,7 +1231,11 @@
 @media (max-width: 720px) {
     .list-row-main { grid-template-columns: auto 1fr auto auto; gap: 12px; padding: 10px 14px 10px 18px; }
     .list-row .cat-pill, .list-row .list-stat { display: none; }
-    .list-row-wrap > .card-actions { padding-right: 4px; }
+    /* Phones: buttons sit inside the card's top-right (on the tier pill's row) so the card keeps its full width */
+    .list-row-wrap { position: relative; }
+    .list-row-wrap > .card-actions { position: absolute; top: 8px; right: 10px; padding: 0; }
+    .list-row-main { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; }
+    .list-row .tier { grid-column: 1 / -1; justify-self: start; min-height: 26px; display: inline-flex; align-items: center; }
     .btn-add { font-size: 0.7rem; padding: 9px 14px; }
     .stage { padding: 60px 14px 80px; }
 }
@@ -1301,8 +1246,6 @@
 }
 /* Small phones: tier pill gets its own line so long species names don't run into the level */
 @media (max-width: 420px) {
-    .list-row-main { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; }
-    .list-row .tier { grid-column: 1 / -1; justify-self: start; }
     .list-species, .list-nick { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .list-row-stats { gap: 2px; padding-left: 12px; padding-right: 8px; }
     .stat-mini { padding-left: 0; padding-right: 0; min-width: 0; }
