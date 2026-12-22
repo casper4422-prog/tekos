@@ -27,6 +27,17 @@ export const POST: RequestHandler = async ({ locals, url }) => {
 			signal: AbortSignal.timeout(8000)
 		});
 		if (res.ok) return json({ ok: true });
+		if (res.status === 429) {
+			const text = await res.text().catch(() => '');
+			let detail: { retry_after?: number; global?: boolean; message?: string } = {};
+			try { detail = JSON.parse(text); } catch { /* not JSON */ }
+			const blockedIp = !detail.retry_after && /1015|cloudflare|banned|blocked/i.test(text);
+			console.error('[discord-test] 429', res.headers.get('x-ratelimit-scope'), text.slice(0, 300));
+			if (blockedIp) return json({ error: 'Discord is temporarily blocking TekOS\'s server address (shared hosting). Not your webhook — try again later.', kind: 'ip-block' }, { status: 502 });
+			const wait = Math.ceil(Number(detail.retry_after ?? 0));
+			const scope = res.headers.get('x-ratelimit-scope') ?? (detail.global ? 'global' : 'webhook');
+			return json({ error: `Discord says slow down (${scope} limit). Wait ${wait || 'a few'} seconds and try again.`, kind: scope }, { status: 429 });
+		}
 		if (res.status === 404 || res.status === 401) return json({ error: 'Discord says this webhook no longer exists. Make a new one and paste it again.' }, { status: 400 });
 		return json({ error: `Discord refused the post (${res.status}).` }, { status: 502 });
 	} catch {

@@ -42,12 +42,23 @@ export async function postToUserDiscord(
 		};
 		if (opts.avatarUrl) body.avatar_url = opts.avatarUrl;
 
-		const res = await fetch(webhook, {
+		const send = () => fetch(webhook, {
 			method: 'POST',
 			headers: { 'Content-Type': 'application/json' },
 			body: JSON.stringify(body),
 			signal: AbortSignal.timeout(8000)
 		});
+		let res = await send();
+		if (res.status === 429) {
+			// Discord asked us to wait — retry once if the wait is short.
+			const d = (await res.json().catch(() => ({}))) as { retry_after?: number };
+			const wait = Number(d.retry_after ?? 0);
+			if (wait > 0 && wait <= 10) {
+				await new Promise(r => setTimeout(r, wait * 1000 + 250));
+				res = await send();
+			}
+		}
+		if (!res.ok) console.error(`[discord webhook] ${eventKind} post failed: ${res.status}`);
 		return res.ok;
 	} catch {
 		return false;
