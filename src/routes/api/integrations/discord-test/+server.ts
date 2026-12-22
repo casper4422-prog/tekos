@@ -4,6 +4,7 @@ import { requireUser } from '$lib/auth';
 import { rateLimit } from '$lib/rateLimit';
 import { db } from '$lib/db';
 import { isValidDiscordWebhookUrl } from '$lib/discordTribeWebhook';
+import { discordFetch } from '$lib/discordFetch';
 
 /**
  * POST /api/integrations/discord-test — send one test message to the SAVED personal webhook.
@@ -20,7 +21,7 @@ export const POST: RequestHandler = async ({ locals, url }) => {
 	if (!isValidDiscordWebhookUrl(hook)) return json({ error: 'The saved webhook isn\'t a Discord webhook link.' }, { status: 400 });
 
 	try {
-		const res = await fetch(hook, {
+		const res = await discordFetch(hook, {
 			method: 'POST',
 			headers: { 'Content-Type': 'application/json' },
 			body: JSON.stringify({ username: 'TekOS', content: `✅ TekOS is connected to this channel.\n${url.origin}/settings?tab=integrations`, allowed_mentions: { parse: [] } }),

@@ -2,6 +2,7 @@ import { redirect } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
 import { signToken } from '$lib/auth';
+import { discordFetch } from '$lib/discordFetch';
 
 export const GET: RequestHandler = async ({ url, cookies }) => {
 	const code = url.searchParams.get('code');
@@ -22,7 +23,7 @@ export const GET: RequestHandler = async ({ url, cookies }) => {
 	}
 
 	// Exchange code for token
-	const tokenRes = await fetch('https://discord.com/api/oauth2/token', {
+	const tokenRes = await discordFetch('https://discord.com/api/oauth2/token', {
 		method: 'POST',
 		headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
 		body: new URLSearchParams({ client_id: clientId, client_secret: clientSecret, grant_type: 'authorization_code', code, redirect_uri: redirectUri })
@@ -31,7 +32,7 @@ export const GET: RequestHandler = async ({ url, cookies }) => {
 	if (!tokenData.access_token) redirect(302, '/login?error=token_exchange');
 
 	// Get Discord user profile
-	const profileRes = await fetch('https://discord.com/api/users/@me', {
+	const profileRes = await discordFetch('https://discord.com/api/users/@me', {
 		headers: { Authorization: `Bearer ${tokenData.access_token}` }
 	});
 	const profile = await profileRes.json();

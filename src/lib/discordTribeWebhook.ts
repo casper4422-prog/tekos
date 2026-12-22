@@ -1,4 +1,5 @@
 import { db } from '$lib/db';
+import { discordFetch } from '$lib/discordFetch';
 
 /**
  * Per-tribe Discord webhook sink.
@@ -40,7 +41,7 @@ export async function postToTribeChannel(tribeId: number, embed: DiscordEmbed): 
         const url = tribe?.discordWebhookUrl?.trim();
         if (!url || !isValidDiscordWebhookUrl(url)) return false;
 
-        const res = await fetch(url, {
+        const res = await discordFetch(url, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ embeds: [embed] })

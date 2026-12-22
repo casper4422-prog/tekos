@@ -23,6 +23,7 @@
 import { json, error } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { env } from '$env/dynamic/private';
+import { discordFetch } from '$lib/discordFetch';
 
 type Severity = 'bug' | 'feature' | 'question' | 'other';
 
@@ -115,7 +116,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
     };
 
     try {
-        const res = await fetch(webhookUrl, {
+        const res = await discordFetch(webhookUrl, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(payload)

@@ -79,6 +79,10 @@ When working on these areas, read the relevant detail file:
 - **Add Server + live status — LIVE, confirmed on phone (2026-12-19):** Settings → Cluster searches ASA servers by name/IP (`/api/cluster/search`). Live status/players from Wildcard's official + Nitrado server lists via `src/lib/arkServers.ts` (2-min shared cache, matched by name) in Settings + Feed. Feed no longer fakes "Online". BattleMetrics API is subscription-only now (rejected); ASA has no Steam A2S — see build-decisions.md. Server add/remove auto-saves; cluster saves merge (RCON save no longer wipes servers).
 - **Species database — DONE (2026-12-18):** 554 entries (Dragontopia, Astraeos Heaven & Abyss, Tides of Fortune, Fantastic Tames S1, 7 new S-Dinos). New war-room bosses: Abyssalus, Shallocis, Colossus, Kroaratos, Moeder, Corrupted Master Controller, Drathorak. Open: fill `null` / 'Not yet documented' fields as ark.wiki.gg publishes them; S-Titanoscorpius needs a Titanoscorpius base first; Moeder + Master Controller requirements are ASE figures pending in-game check. See `.claude/memory/species-conventions.md`.
 
+## Discord relay (2026-12-22)
+
+Discord (Cloudflare 1015) blocks Render's shared free-plan egress IPs at times — confirmed 2026-12-22 (webhook test → 429 IP block). All Discord HTTP calls go through `discordFetch()` (`src/lib/discordFetch.ts`): when Render env `DISCORD_PROXY_URL` + `DISCORD_PROXY_SECRET` are set, discord.com `/api/*` requests are sent via the Cloudflare Worker in `cloudflare/discord-relay.js` (header `X-TekOS-Key`; worker secret `TEKOS_KEY`; forwards only `/api/*` to discord.com). Without the env vars it's a plain fetch. Use `discordFetch` for ANY new Discord call (bot, slash commands, webhooks, OAuth).
+
 ## Roadmap decisions (Casper, 2026-12-19)
 
 Full scope doc: https://claude.ai/artifact/6Lxg6vNr6UsgLrw2xLCtFy (built / half-built / planned / decisions).

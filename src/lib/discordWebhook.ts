@@ -1,6 +1,7 @@
 import { db } from '$lib/db';
 import { isValidDiscordWebhookUrl } from '$lib/discordTribeWebhook';
 import { computeBadges, type Stats, type CreatureBadges } from '$lib/badges';
+import { discordFetch } from '$lib/discordFetch';
 
 /**
  * Personal Discord webhook — posts to the channel a survivor pasted into
@@ -42,7 +43,7 @@ export async function postToUserDiscord(
 		};
 		if (opts.avatarUrl) body.avatar_url = opts.avatarUrl;
 
-		const send = () => fetch(webhook, {
+		const send = () => discordFetch(webhook, {
 			method: 'POST',
 			headers: { 'Content-Type': 'application/json' },
 			body: JSON.stringify(body),

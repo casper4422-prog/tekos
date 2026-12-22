@@ -13,6 +13,7 @@ import { env } from '$env/dynamic/private';
 import { db } from '$lib/db';
 import { computeBadges, aggregateBadgesByCategory, type Stats } from '$lib/badges';
 import { computeBreederRank } from '$lib/breederRank';
+import { discordFetch } from '$lib/discordFetch';
 
 const API = 'https://discord.com/api/v10';
 
@@ -56,12 +57,12 @@ async function discord(method: string, path: string, body?: unknown): Promise<Re
 		body: body === undefined ? undefined : JSON.stringify(body),
 		signal: AbortSignal.timeout(8000)
 	};
-	let res = await fetch(`${API}${path}`, init);
+	let res = await discordFetch(`${API}${path}`, init);
 	if (res.status === 429) {
 		// One polite retry after Discord's requested wait (capped at 5s).
 		const wait = Math.min(5, Number((await res.json().catch(() => ({}))).retry_after ?? 1));
 		await new Promise(r => setTimeout(r, wait * 1000));
-		res = await fetch(`${API}${path}`, init);
+		res = await discordFetch(`${API}${path}`, init);
 	}
 	return res;
 }
