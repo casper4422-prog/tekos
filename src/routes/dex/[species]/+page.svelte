@@ -237,12 +237,16 @@
 				</div>
 
 				<!-- Action buttons under hero -->
-				<div class="dex-actions">
-					<a href="/specimens/add?species={encodeURIComponent(name)}" class="dex-btn primary">+ Add to Specimens</a>
-					<button class="dex-btn ghost" onclick={addToWishlist} disabled={wlAdded || wlSaving}>
-						{wlAdded ? '♥ On Wishlist' : (wlSaving ? 'Adding…' : '♡ Wishlist')}
-					</button>
-				</div>
+				{#if s.obtain === 'wild'}
+					<div class="wild-note">Wild only · can't be tamed</div>
+				{:else}
+					<div class="dex-actions">
+						<a href="/specimens/add?species={encodeURIComponent(name)}" class="dex-btn primary">+ Add to Specimens</a>
+						<button class="dex-btn ghost" onclick={addToWishlist} disabled={wlAdded || wlSaving}>
+							{wlAdded ? '♥ On Wishlist' : (wlSaving ? 'Adding…' : '♡ Wishlist')}
+						</button>
+					</div>
+				{/if}
 			</div>
 
 			<!-- COMPACT STACK -->
@@ -406,7 +410,7 @@
 	align-items: start;
 }
 @media (max-width: 980px) {
-	.split { grid-template-columns: 1fr; gap: 48px; }
+	.split { grid-template-columns: minmax(0, 1fr); gap: 48px; }
 }
 
 /* ═════════════════════════════════════════════════════════════════════════
@@ -442,8 +446,10 @@
 }
 
 .artifact-frame {
-	position: absolute;
-	inset: 0;
+	position: relative;   /* in the flow so the card grows with its content (absolute cut off Size Class + the footer) */
+	flex: 1;
+	display: flex;
+	flex-direction: column;
 	background:
 		radial-gradient(ellipse 100% 60% at 50% 0%, rgba(var(--cat-rgb), 0.10) 0%, transparent 65%),
 		linear-gradient(160deg, rgba(10,18,44,0.95) 0%, rgba(4,8,20,0.99) 100%);
@@ -910,6 +916,19 @@
 	margin-top: 2px;
 }
 
+/* Bosses + wild-only creatures: no Add / Wishlist buttons */
+.wild-note {
+	margin: 24px 16px 0;
+	padding: 11px 14px;
+	text-align: center;
+	font-family: var(--tek-mono);
+	font-size: 0.7rem;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--tek-text-dim);
+	border: 1px solid rgba(100,116,139,0.30);
+}
+
 /* Action buttons under hero */
 .dex-actions {
 	display: flex;
@@ -949,7 +968,8 @@
 .dex-btn:disabled { opacity: 0.55; cursor: default; }
 
 @media (max-width: 720px) {
-	.compact { grid-template-columns: 44px auto 1fr auto; gap: 12px; padding: 12px 16px 12px 20px; }
+	.compact, .compact.dossier { grid-template-columns: 74px minmax(0, 1fr); gap: 12px; padding: 12px 16px 12px 20px; }
+	.cmp-tier { justify-self: start; }
 }
 @media (max-width: 500px) {
 	.artifact { width: 100%; max-width: 360px; min-height: 560px; }
