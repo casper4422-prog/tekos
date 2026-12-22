@@ -23,7 +23,9 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 - X-Acrocanthosaurus, X-Cryolophosaurus, X-Deinosuchus (Genesis 1 + Dragontopia, ASB tame flags on); Alpha Palaeoctopus (wild).
 - S-Khoron, S-Lumina, S-Umbra, S-Qilin, S-Xeranox, S-Zuffin: on the S-Dino Variants official list, not in TekOS.
 
-- Thrall Marauder, Thrall Warden, Thrall Gunslinger (Lost Colony city): vault Thralls are a random type (wiki). Separate entries or keep the single Thrall?
+- **Thralls: DECIDED (Casper):** one `Thrall` entry; on Add/Edit, after gender, show a "Type" picker (only when species = Thrall). Optional, with "Not sure".
+  Wiki types: Archer, Bounty Hunter, Cavalry Commander, Deadeye, Demolisher, Enforcer, Forgemaster, Gunslinger, Herald, Marauder, Marksman, Piercer,
+  Scattershot, Snarer, Subjugator, Warden. Archer + Marksman share one blueprint; Bounty Hunter + Cavalry Commander look like outpost bosses → confirm which can be owned.
 
 ## Fixes to existing entries (not done yet)
 - Remove The Island from: Mantis Shrimp, Monodon, Qarmoutus, Tiktaalik, Takifugu, Pygocentrus.
