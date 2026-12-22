@@ -140,3 +140,5 @@ Still open (Dododex /stats can't settle per-level gains; check each creature's D
 Achatina weight (ASB 60 · wiki 150 · Dododex 600!) · per-level: Rhyniognatha HP, Oasisaur torpor, Cosmo oxy/melee, Pyromane melee,
 Malwyn HP/melee, Gloon torpor, Gigadesmodus HP/stamina, Cryolophosaurus HP/stamina/melee, Umbra + Lumina HP (parked) ·
 not on Dododex: SIR-5rM8, Titans, King Titan, Alpha Basilisk.
+
+- Casper 2026-12-22: per-level disputes for Rhyniognatha, Oasisaur, Cosmo, Pyromane, Malwyn, Gloon, Gigadesmodus, Cryolophosaurus → ASB values (wiki tables use template defaults/typos), no flag in the data. Achatina weight 600 (wiki ASA table + Dododex). Umbra/Lumina stay parked.

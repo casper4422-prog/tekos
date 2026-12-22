@@ -47,7 +47,7 @@
    ]
   },
   "sources": "ASB+wiki",
-  "stillOpen": "weight: ASB 60 · wiki 150 · Dododex 600 — three-way split"
+  "stillOpen": null
  },
  "Allosaurus": {
   "asb": "ASB",
@@ -2281,7 +2281,7 @@
   "resolved": [
    "food=1840 (Dododex /stats tie-break 2026-12-22 = wiki)"
   ],
-  "stillOpen": "HP per level (ASB 0.136 vs wiki 0.17)"
+  "stillOpen": null
  },
  "Sabertooth": {
   "asb": "ASB",
@@ -5955,7 +5955,7 @@
    ]
   },
   "sources": "ASB+wiki",
-  "stillOpen": "torpor per level"
+  "stillOpen": null
  },
  "Cosmo": {
   "asb": "ASB",
@@ -6011,7 +6011,7 @@
    ]
   },
   "sources": "ASB+wiki",
-  "stillOpen": "oxygen + melee per level"
+  "stillOpen": null
  },
  "SIR-5rM8": {
   "asb": "ASB",
@@ -10677,7 +10677,7 @@
   "resolved": [
    "weight=300 (Dododex /stats tie-break 2026-12-22 = ASB)"
   ],
-  "stillOpen": "melee per level"
+  "stillOpen": null
  },
  "Fasolasuchus": {
   "asb": "ASB",
@@ -21041,7 +21041,7 @@
   "resolved": [
    "torpor=2450 (Dododex /stats tie-break 2026-12-22 = ASB)"
   ],
-  "stillOpen": "HP + melee per level"
+  "stillOpen": null
  },
  "Ossidon": {
   "asb": "ASB",
@@ -21165,7 +21165,7 @@
    ]
   },
   "sources": "ASB+wiki",
-  "stillOpen": "torpor per level"
+  "stillOpen": null
  },
  "Aureliax": {
   "asb": "ASB",
@@ -21265,7 +21265,7 @@
    ]
   },
   "sources": "ASB+wiki",
-  "stillOpen": "HP + stamina per level"
+  "stillOpen": null
  },
  "Cryolophosaurus": {
   "asb": "ASB",
@@ -21327,7 +21327,7 @@
    ]
   },
   "sources": "ASB+wiki",
-  "stillOpen": "HP, stamina, melee per level"
+  "stillOpen": null
  },
  "Thrall": {
   "asb": null,

@@ -42,7 +42,7 @@
    "stamina": 10.0,
    "oxygen": 15.0,
    "food": 45.0,
-   "weight": 12,
+   "weight": 12.0,
    "melee": 0.0,
    "speed": 0
   },
@@ -170,11 +170,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": [
-     "weight: ASB 60/0.02 vs wiki 150.0/0.02"
-    ],
+    "disputes": [],
     "resolved": [],
-    "stillOpen": "weight: ASB 60 · wiki 150 · Dododex 600 — three-way split"
+    "stillOpen": null
    }
   }
  },
@@ -7346,7 +7344,7 @@
   },
   "specialRequirements": "Complex taming involving fertilized eggs and specific breeding processes",
   "baseStats": {
-   "health": 2000,
+   "health": 900.0,
    "stamina": 350,
    "oxygen": 800,
    "food": 1840,
@@ -7356,7 +7354,7 @@
    "torpor": 800
   },
   "statScaling": {
-   "health": 400,
+   "health": 122.4,
    "stamina": 17.5,
    "oxygen": 80.0,
    "food": 184.0,
@@ -7489,14 +7487,11 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": [
-     "health: ASB 900/0.136 vs wiki 900.0/0.17",
-     "food: ASB 1600/0.1 vs wiki 1840.0/0.1"
-    ],
+    "disputes": [],
     "resolved": [
      "food=1840 (Dododex /stats tie-break 2026-12-22 = wiki)"
     ],
-    "stillOpen": "HP per level (ASB 0.136 vs wiki 0.17)"
+    "stillOpen": null
    }
   }
  },
@@ -19160,7 +19155,7 @@
    "weight": 2500,
    "melee": 100,
    "speed": 100,
-   "torpor": 2000
+   "torpor": 10000.0
   },
   "statScaling": {
    "health": 4000.0,
@@ -19297,11 +19292,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": [
-     "torpor: ASB 10000/0.06 vs wiki 10000.0/0.1"
-    ],
+    "disputes": [],
     "resolved": [],
-    "stillOpen": "torpor per level"
+    "stillOpen": null
    }
   }
  },
@@ -19334,7 +19327,7 @@
   "baseStats": {
    "health": 115,
    "stamina": 100,
-   "oxygen": 150,
+   "oxygen": 200.0,
    "food": 450,
    "weight": 70,
    "melee": 15,
@@ -19344,10 +19337,10 @@
   "statScaling": {
    "health": 23.0,
    "stamina": 10.0,
-   "oxygen": 15,
+   "oxygen": 24.0,
    "food": 45.0,
    "weight": 1.4,
-   "melee": 0.75,
+   "melee": 0.825,
    "speed": 0
   },
   "saddleLevel": 0,
@@ -19471,12 +19464,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": [
-     "oxygen: ASB 200/0.12 vs wiki 200.0/0.1",
-     "melee/level: ASB 0.055 vs wiki 0.05"
-    ],
+    "disputes": [],
     "resolved": [],
-    "stillOpen": "oxygen + melee per level"
+    "stillOpen": null
    }
   }
  },
@@ -37998,7 +37988,7 @@
    "stamina": 350,
    "oxygen": 150,
    "food": 1000,
-   "weight": 300,
+   "weight": 300.0,
    "melee": 45,
    "speed": 100,
    "torpor": 500
@@ -38009,7 +37999,7 @@
    "oxygen": 15.0,
    "food": 100.0,
    "weight": 6.0,
-   "melee": 2.25,
+   "melee": 1.8,
    "speed": 0
   },
   "saddleLevel": 0,
@@ -38131,14 +38121,11 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": [
-     "weight: ASB 300/0.02 vs wiki 280.0/0.02",
-     "melee/level: ASB 0.04 vs wiki 0.05"
-    ],
+    "disputes": [],
     "resolved": [
      "weight=300 (Dododex /stats tie-break 2026-12-22 = ASB)"
     ],
-    "stillOpen": "melee per level"
+    "stillOpen": null
    }
   }
  },
@@ -76091,7 +76078,7 @@
   },
   "specialRequirements": "Must own and develop a Veilwyn along the combat/offense path. Requires the Lost Colony Expansion Pass.",
   "baseStats": {
-   "health": 950,
+   "health": 850.0,
    "stamina": 350,
    "oxygen": 150,
    "food": 1200,
@@ -76101,7 +76088,7 @@
    "torpor": 2450
   },
   "statScaling": {
-   "health": 190,
+   "health": 170.0,
    "stamina": 35.0,
    "oxygen": 15.0,
    "food": 120.0,
@@ -76223,15 +76210,11 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": [
-     "health: ASB 850/0.2 vs wiki 850.0/0.1",
-     "torpor: ASB 2450/0.06 vs wiki 1100.0/0.06",
-     "melee/level: ASB 0.05 vs wiki 0.5"
-    ],
+    "disputes": [],
     "resolved": [
      "torpor=2450 (Dododex /stats tie-break 2026-12-22 = ASB)"
     ],
-    "stillOpen": "HP + melee per level"
+    "stillOpen": null
    }
   }
  },
@@ -76448,7 +76431,7 @@
    "weight": 100,
    "melee": 5.0,
    "speed": 100,
-   "torpor": 80
+   "torpor": 100.0
   },
   "statScaling": {
    "health": 30.0,
@@ -76570,11 +76553,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": [
-     "torpor: ASB 100/0.06 vs wiki 100.0/0.5"
-    ],
+    "disputes": [],
     "resolved": [],
-    "stillOpen": "torpor per level"
+    "stillOpen": null
    }
   }
  },
@@ -76778,8 +76759,8 @@
   },
   "specialRequirements": "Must defeat Lost King and Lost Queen bosses. All surviving players receive a randomly leveled egg. Cannot be found in the wild or knocked out. Requires Lost Colony Expansion Pass.",
   "baseStats": {
-   "health": 1450,
-   "stamina": 600,
+   "health": 1450.0,
+   "stamina": 750.0,
    "oxygen": 150,
    "food": 1500,
    "weight": 600,
@@ -76788,8 +76769,8 @@
    "torpor": 2000
   },
   "statScaling": {
-   "health": 290,
-   "stamina": 60,
+   "health": 217.5,
+   "stamina": 37.5,
    "oxygen": 15.0,
    "food": 150.0,
    "weight": 12.0,
@@ -76922,12 +76903,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": [
-     "health: ASB 1450/0.15 vs wiki 1450.0/0.2",
-     "stamina: ASB 750/0.05 vs wiki 750.0/0.1"
-    ],
+    "disputes": [],
     "resolved": [],
-    "stillOpen": "HP + stamina per level"
+    "stillOpen": null
    }
   }
  },
@@ -76958,8 +76936,8 @@
   },
   "specialRequirements": "Standard knockout tame. Spawns on Lost Colony. Requires Lost Colony Expansion Pass to access on that map; may eventually spawn on other cold maps.",
   "baseStats": {
-   "health": 780,
-   "stamina": 350,
+   "health": 500.0,
+   "stamina": 350.0,
    "oxygen": 250,
    "food": 1200,
    "weight": 500,
@@ -76968,12 +76946,12 @@
    "torpor": 4000
   },
   "statScaling": {
-   "health": 156,
-   "stamina": 35,
+   "health": 100.0,
+   "stamina": 35.0,
    "oxygen": 25.0,
    "food": 120.0,
    "weight": 10.0,
-   "melee": 2.5,
+   "melee": 2.0,
    "speed": 0
   },
   "saddleLevel": 45,
@@ -77095,13 +77073,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": [
-     "health: ASB 500/0.2 vs wiki 500.0/0.1",
-     "stamina: ASB 350/0.1 vs wiki 350.0/0.5",
-     "melee/level: ASB 0.04 vs wiki 0.05"
-    ],
+    "disputes": [],
     "resolved": [],
-    "stillOpen": "HP, stamina, melee per level"
+    "stillOpen": null
    }
   }
  },
