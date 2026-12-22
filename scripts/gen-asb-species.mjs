@@ -9,9 +9,9 @@ if (!dir) { console.error('Pass the ASB json/values folder'); process.exit(1); }
 const load = f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).species ?? [];
 const asb = [...load('ASA-values.json'), ...load('values.json')].filter(s => s.blueprintPath && s.name);
 
-const src = fs.readFileSync('static/species-database.js', 'utf8');
-// Every species is a top-level key: 'Rex': {  (entries mix name: '…' and "name": "…" styles, so don't read those)
-const tekos = new Set([...src.matchAll(/^'((?:[^'\\]|\\.)+)': \{/gm)].map(m => m[1].replace(/\\'/g, "'")));
+// Only creatures a player can own (the vault list) — wild-only/boss creatures can't be imported.
+const tekos = new Set(Object.entries(JSON.parse(fs.readFileSync('data/species.json', 'utf8')))
+	.filter(([, e]) => e.obtain !== 'wild').map(([k]) => k));
 
 // ASB short names → TekOS names. Only add pairs that are certainly the same creature.
 const ALIASES = {

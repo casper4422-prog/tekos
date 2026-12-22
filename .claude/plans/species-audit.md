@@ -94,3 +94,11 @@ claimed/birthed babies (Gigantoraptor, Rhyniognatha), boss rewards (Gigadesmodus
 evolved (Solwyn, Malwyn), recruited (Thrall), and **Fish Basket critters** (Coelacanth, Piranha, Sabertooth Salmon, Trilobite,
 Leech, Tiktaalik) — Casper: "put them in the vault". Drakeling = tameable (DB wrong).
 Exact-page wiki check: 232 decided, 215 agree. 322 undecided (variants without own page) → ASB taming data + family page.
+
+## Step 3 done (2026-12-22): tameable settled + sequestered
+- Verdicts with evidence: `.claude/audit/tameable.json` — 345 tame · 32 other (egg/claimed/built/reward) · 11 basket · 146 wild · 20 ask.
+- Applied to `data/species.json` (`tameable`, `obtain`, `obtainNote`); Drakeling → Passive, basket critters → "Fish Basket".
+- Split: vault 408 (`static/species-database.js`, 1.5 MB) · wild 146 (`static/wild-creatures.js`, 0.4 MB); loaded on demand.
+- **Ask Casper** (kept in the vault until ruled): Forest Titan, Polar Bear, Parakeet Fish School, Scrap/Chalk/Ice Golem, Brain Slug,
+  Giant Tortoise, Glowbug, Skeletal Brontosaurus/Carnotaurus/Raptor/Rex/Stegosaurus/Triceratops, X-Spinosaurus,
+  Experimental Giganotosaurus, Macro-Summoner, Bone Fire Wyvern, Gargoyle.

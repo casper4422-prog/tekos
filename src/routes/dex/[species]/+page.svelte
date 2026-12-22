@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { loadSpeciesDb, loadWildDb } from '$lib/speciesDb';
 	import { onMount } from 'svelte';
 	import { page } from '$app/stores';
 	import PageHeader from '$lib/components/PageHeader.svelte';
@@ -6,6 +7,7 @@
 	type SpeciesData = Record<string, unknown>;
 
 	let species  = $state<SpeciesData | null>(null);
+	let notFound = $state(false);
 	let name     = $derived($page.params.species ? decodeURIComponent($page.params.species) : '');
 	let wlAdded  = $state(false);
 	let wlSaving = $state(false);
@@ -71,8 +73,17 @@
 	}
 
 	onMount(() => {
-		const db = (window as unknown as { EXPANDED_SPECIES_DATABASE?: Record<string, SpeciesData> }).EXPANDED_SPECIES_DATABASE;
-		species = db?.[name] ?? null;
+		// Vault list first; bosses / wild-only creatures live in the separate wild list.
+		(async () => {
+			const db = (await loadSpeciesDb().catch(() => ({}))) as Record<string, SpeciesData>;
+			let found = db[name] ?? null;
+			if (!found) {
+				const wild = (await loadWildDb().catch(() => ({}))) as Record<string, SpeciesData>;
+				found = wild[name] ?? null;
+			}
+			species = found;
+			notFound = !found;
+		})();
 
 		/* 3D parallax tilt on the artifact card */
 		const card = artifactEl;
@@ -135,7 +146,7 @@
 	/>
 
 	{#if !species}
-		<div style="color:#64748b;padding:40px 0;font-family:var(--tek-mono);letter-spacing:0.18em">LOADING…</div>
+		<div style="color:#64748b;padding:40px 0;font-family:var(--tek-mono);letter-spacing:0.18em">{notFound ? 'SPECIES NOT FOUND' : 'LOADING…'}</div>
 	{:else}
 		{@const s = species}
 		{@const cat = String(s.category ?? '')}

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { loadSpeciesDb } from '$lib/speciesDb';
 	import { speciesGroup } from '$lib/speciesCategory';
 	import { page } from '$app/state';
 	import { onMount } from 'svelte';
@@ -96,8 +97,8 @@
 	let speciesDB = $state<Record<string, Record<string, unknown>>>({});
 
 
-	onMount(() => {
-		const db = window.EXPANDED_SPECIES_DATABASE;
+	onMount(async () => {
+		const db = await loadSpeciesDb().catch(() => null);
 		if (db) {
 			speciesDB = db as Record<string, Record<string, unknown>>;
 			speciesList = Object.keys(db).sort();

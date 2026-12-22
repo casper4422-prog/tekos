@@ -19,6 +19,7 @@ export const TAMEABLE_FLYERS: readonly string[] = [
 	"Crystal Wyvern",
 	"Desmodus",
 	"Dimorphodon",
+	"Drakeling",
 	"Drathorak",
 	"Ember Crystal Wyvern",
 	"Featherlight",

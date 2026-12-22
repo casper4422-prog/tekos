@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { loadSpeciesDb } from '$lib/speciesDb';
     import { onMount } from 'svelte';
     import { goto } from '$app/navigation';
     import MutationCounterInput from '$lib/components/MutationCounterInput.svelte';
@@ -65,8 +66,8 @@
 
     let speciesList = $state<string[]>([]);
 
-    onMount(() => {
-        const db = window.EXPANDED_SPECIES_DATABASE;
+    onMount(async () => {
+        const db = await loadSpeciesDb().catch(() => null);
         if (db) speciesList = Object.keys(db).sort();
     });
 

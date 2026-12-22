@@ -1,0 +1,2218 @@
+{
+ "Achatina": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Allosaurus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Anglerfish": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Ankylosaurus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Araneo": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Archaeopteryx": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Argentavis": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Arthropluera": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Baryonyx": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Basilosaurus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Beelzebufo": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Brontosaurus": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Carbonemys": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Carcharodontosaurus": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Carnotaurus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Castoroides": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Chalicotherium": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Coelacanth": {
+  "status": "basket",
+  "evidence": "Fish Basket (wiki) — vault per Casper"
+ },
+ "Compy": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Daeodon": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Dilophosaur": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Dimetrodon": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Dimorphodon": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Diplocaulus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Diplodocus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Dire Bear": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Direwolf": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Dodo": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Doedicurus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Dung Beetle": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Dunkleosteus": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Electrophorus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Equus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Gallimimus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Giant Bee": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Giganotosaurus": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Gigantopithecus": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Hesperornis": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Ichthyosaurus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Hyaenodon": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Ichthyornis": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Rhyniognatha": {
+  "status": "other",
+  "evidence": "claimed/birthed babies (wiki)"
+ },
+ "Sabertooth": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Sarcosuchus": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Spinosaurus": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Stegosaurus": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Tapejara": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Terror Bird": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Therizinosaur": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Thylacoleo": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Titanoboa": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Titanosaur": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Triceratops": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Troodon": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Tusoteuthis": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Woolly Rhino": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Megaloceros": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Megalodon": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Megalosaurus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Megatherium": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Mesopithecus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Microraptor": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Morellatops": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Mosasaurus": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Moschops": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Onyc": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Jerboa": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Lymantria": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Mantis": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Phoenix": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Rock Elemental": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Thorny Dragon": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Vulture": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Fire Wyvern": {
+  "status": "other",
+  "evidence": "egg-raised (wiki Wyvern)"
+ },
+ "Lightning Wyvern": {
+  "status": "other",
+  "evidence": "egg-raised (wiki Wyvern)"
+ },
+ "Poison Wyvern": {
+  "status": "other",
+  "evidence": "egg-raised (wiki Wyvern)"
+ },
+ "Shastasaurus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Basilisk": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Bulbdog": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Cat": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Featherlight": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Glowtail": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Karkinos": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Ravager": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Reaper": {
+  "status": "other",
+  "evidence": "birthed from impregnation (wiki)"
+ },
+ "Rock Drake": {
+  "status": "other",
+  "evidence": "egg-raised (wiki)"
+ },
+ "Roll Rat": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Shinehorn": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Yi Ling": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Dreadnoughtus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Enforcer": {
+  "status": "other",
+  "evidence": "crafted (wiki)"
+ },
+ "Gacha": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Gasbags": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Managarmr": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Mek": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Scout": {
+  "status": "other",
+  "evidence": "crafted (wiki)"
+ },
+ "Snow Owl": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Velonasaur": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Griffin": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Bison": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Megaraptor": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Elderclaw": {
+  "status": "other",
+  "evidence": "obtained after defeating a wild one (wiki)"
+ },
+ "Ice Wyvern": {
+  "status": "other",
+  "evidence": "egg-raised (wiki Wyvern)"
+ },
+ "Spring Drakeling": {
+  "status": "tame",
+  "evidence": "Drakeling variant (wiki Drakeling eggs)"
+ },
+ "Winter Drakeling": {
+  "status": "tame",
+  "evidence": "Drakeling variant"
+ },
+ "Autumn Drakeling": {
+  "status": "tame",
+  "evidence": "Drakeling variant"
+ },
+ "Veilwyn": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Oasisaur": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Cosmo": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "SIR-5rM8": {
+  "status": "other",
+  "evidence": "built (wiki)"
+ },
+ "Armadoggo": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Scrap Golem": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Tek Parasaur": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Tek Raptor": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Tek Triceratops": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Tek Stegosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Tek Rex": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Tek Quetzal": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Tek Giganotosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Achatina": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Allosaurus": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Anglerfish": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Ankylosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Araneo": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Archaeopteryx": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Argentavis": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Arthropluera": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Baryonyx": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Basilosaurus": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Beelzebufo": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Carbonemys": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Carnotaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Cnidaria": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Coelacanth": {
+  "status": "basket",
+  "evidence": "Fish Basket (wiki) — vault per Casper"
+ },
+ "Aberrant Daeodon": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Dilophosaur": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Dimetrodon": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Dimorphodon": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Diplocaulus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Diplodocus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Dire Bear": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Dodo": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Doedicurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Dung Beetle": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Electrophorus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Equus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Gallimimus": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Gigantopithecus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Iguanodon": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Kaprosuchus": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Lystrosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Manta": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Megalania": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Megalodon": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Megalosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Megatherium": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Mesopithecus": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Microraptor": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Moschops": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Otter": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Oviraptor": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Ovis": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Pachyrhinosaurus": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Paraceratherium": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Parasaur": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Pelagornis": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Phiomia": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Piranha": {
+  "status": "basket",
+  "evidence": "Fish Basket (wiki) — vault per Casper"
+ },
+ "Aberrant Plesiosaur": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Pteranodon": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Pulmonoscorpius": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Purlovia": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Raptor": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Salmon": {
+  "status": "basket",
+  "evidence": "Fish Basket (wiki) — vault per Casper"
+ },
+ "Aberrant Sarcosuchus": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Spinosaurus": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Stegosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Triceratops": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Bloodstalker": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Broodmother Lysrix": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Corrupted Master Controller": {
+  "status": "wild",
+  "evidence": "wiki group Bosses"
+ },
+ "Crystal Wyvern": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Deinonychus": {
+  "status": "other",
+  "evidence": "egg-raised (wiki)"
+ },
+ "Ferox": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Magmasaur": {
+  "status": "other",
+  "evidence": "egg-raised (wiki)"
+ },
+ "Megachelon": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Parakeet Fish School": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Astrocetus": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Astrodelphis": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Brain Slug": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Cnidaria": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Dodo Wyvern": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Dragon": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Jug Bug": {
+  "status": "wild",
+  "evidence": "wiki: cannot be tamed"
+ },
+ "Ice Titan": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Forest Titan": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Desert Titan": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "King Titan": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Maewing": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Noglin": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Shadowmane": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Summoner": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Voidwyrm": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Amargasaurus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Dinopithecus": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Sinomacrops": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Andrewsarchus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Fjordhawk": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Desmodus": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Fenrir": {
+  "status": "wild",
+  "evidence": "infobox no Obtained by defeating the  boss instead."
+ },
+ "Giant Tortoise": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Megapithecus": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Overseer": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Rockwell": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Crystal Wyvern Queen": {
+  "status": "wild",
+  "evidence": "wiki group Bosses"
+ },
+ "Dinopithecus King": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Fenrisulfr": {
+  "status": "wild",
+  "evidence": "wiki tameable No (boss)"
+ },
+ "Manticore": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Pyromane": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Fasolasuchus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Aberrant Troodon": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Woolly Rhino": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Aberrant Trilobite": {
+  "status": "basket",
+  "evidence": "Fish Basket (wiki) — vault per Casper"
+ },
+ "Aberrant Titanoboa": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Meganeura": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Gigantoraptor": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Fasolasuchus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Aberrant Yutyrannus": {
+  "status": "tame",
+  "evidence": "Aberrant variant of a tameable base (wiki Aberrant Creatures + base page)"
+ },
+ "Archelon": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Ceratosaurus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Deinosuchus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Xiphactinus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Acrocanthosaurus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Moro Rex": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:928824"
+ },
+ "Moro Raptor": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:928824"
+ },
+ "Maeguana": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Dreadmare": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Minotaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:1122696"
+ },
+ "Seahorse": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Cyclops": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:1122696"
+ },
+ "S-Allosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Ankylo": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Basilosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Carcharodontosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Ceratosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Daeodon": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Deinonychus": {
+  "status": "other",
+  "evidence": "egg-raised (base + mod)"
+ },
+ "S-Deinosuchus": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Dire Bear": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Doedicurus": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Fasolasuchus": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Fenrir": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Fire Wyvern": {
+  "status": "other",
+  "evidence": "egg-raised (base page + S-Dino mod)"
+ },
+ "S-Griffin": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Ice Wyvern": {
+  "status": "other",
+  "evidence": "egg-raised (base + mod)"
+ },
+ "S-Lightning Wyvern": {
+  "status": "other",
+  "evidence": "egg-raised (base + mod)"
+ },
+ "S-Maeguana": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Maewing": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Mantis": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Megalodon": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Megalosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Mosasaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Otter": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Plesiosaur": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Poison Wyvern": {
+  "status": "other",
+  "evidence": "egg-raised (base + mod)"
+ },
+ "S-Queen Bee": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Reaper": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Rex": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Rhyniognatha": {
+  "status": "other",
+  "evidence": "claimed babies (base + mod)"
+ },
+ "S-Rock Drake": {
+  "status": "other",
+  "evidence": "egg-raised (base + mod)"
+ },
+ "S-Shinehorn": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Snow Owl": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Spinosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Therizinosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Thylacoleo": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Triceratops": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Unicorn": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Velonasaur": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "Ammonite": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Attack Drone": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Chalk Golem": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Crystal Wyvern Ember": {
+  "status": "other",
+  "evidence": "egg-raised (wiki Crystal Wyvern)"
+ },
+ "Crystal Wyvern Tropical": {
+  "status": "other",
+  "evidence": "egg-raised (wiki Crystal Wyvern)"
+ },
+ "Crystal Wyvern Blood": {
+  "status": "other",
+  "evidence": "egg-raised (wiki Crystal Wyvern)"
+ },
+ "Deathworm": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Defense Unit": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Deinotherium": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Polar Bear": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Spirit Direwolf": {
+  "status": "wild",
+  "evidence": "wiki Spirit Direwolf & Spirit Dire Bear: tameable No (miniboss)"
+ },
+ "DodoRex": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Drakeling": {
+  "status": "tame",
+  "evidence": "wiki infobox yes"
+ },
+ "Eel Minion": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Eurypterid": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Exo-mek": {
+  "status": "other",
+  "evidence": "crafted (wiki)"
+ },
+ "GachaClaus": {
+  "status": "wild",
+  "evidence": "wiki: only via forcetame"
+ },
+ "Gigantoraptor": {
+  "status": "other",
+  "evidence": "claimed babies (wiki)"
+ },
+ "Glowbug": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Hati and Sköll": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Helicoprion": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Ice Golem": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Iceworm Male": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Iguanodon": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Insect Swarm": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Kairuku": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Kaprosuchus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Kentrosaurus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Lamprey": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Lava Elemental": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Leech": {
+  "status": "basket",
+  "evidence": "Fish Basket (wiki) — vault per Casper"
+ },
+ "Leedsichthys": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Liopleurodon": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Love Bug": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Lystrosaurus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Macrophage": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Mammoth": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Manta": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Mantis Shrimp": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Megalania": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Meganeura": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Nameless": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Otter": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Oviraptor": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Ovis": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Pachycephalosaurus": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Pachyrhinosaurus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Paraceratherium": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Parasaur": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Party Dodo": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Pegomastax": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Pelagornis": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Phiomia": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Piranha": {
+  "status": "basket",
+  "evidence": "Fish Basket (wiki) — vault per Casper"
+ },
+ "Plesiosaur": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Procoptodon": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Pteranodon": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Pulmonoscorpius": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Purlovia": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Quetzal": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Allosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Raptor": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "Reindeer": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Rex": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Rex Ghost": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Rubble Golem": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Skeletal Brontosaurus": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Sabertooth Salmon": {
+  "status": "basket",
+  "evidence": "Fish Basket (wiki) — vault per Casper"
+ },
+ "Seeker": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Skeletal Carnotaurus": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Skeletal Giganotosaurus": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Skeletal Jerboa": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Skeletal Quetzal": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Skeletal Raptor": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Skeletal Rex": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Skeletal Stegosaurus": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Skeletal Triceratops": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Snow Owl Ghost": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Spirit Dire Bear": {
+  "status": "wild",
+  "evidence": "wiki Spirit Direwolf & Spirit Dire Bear: tameable No (miniboss)"
+ },
+ "Steinbjörn": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Super Turkey": {
+  "status": "wild",
+  "evidence": "wiki group Event/Bosses"
+ },
+ "Surface Reaper King Ghost": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Tek Stryder": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Titanomyrma": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Trilobite": {
+  "status": "basket",
+  "evidence": "Fish Basket (wiki) — vault per Casper"
+ },
+ "Tropeognathus": {
+  "status": "tame",
+  "evidence": "wiki game data: passive"
+ },
+ "Unicorn": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "X-Allosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Ankylosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Argentavis": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Basilosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Dunkleosteus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Ichthyosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Megalodon": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Mosasaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Otter": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Paraceratherium": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Parasaur": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Raptor": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Rex": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Rock Elemental": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Sabertooth": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Sabertooth Salmon": {
+  "status": "basket",
+  "evidence": "Fish Basket (wiki) — vault per Casper"
+ },
+ "X-Spinosaurus": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "X-Tapejara": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Triceratops": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Woolly Rhino": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "X-Yutyrannus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Zombie Fire Wyvern": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Zombie Lightning Wyvern": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Zombie Poison Wyvern": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Zomdodo": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Yutyrannus": {
+  "status": "tame",
+  "evidence": "wiki game data: knockout"
+ },
+ "R-Brontosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Carbonemys": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Carnotaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Daeodon": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Dilophosaur": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Dire Bear": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Direwolf": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Equus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Gasbags": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Giganotosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Megatherium": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Parasaur": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Procoptodon": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Quetzal": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Reaper King": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Reaper Queen": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Snow Owl": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Thylacoleo": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "R-Velonasaur": {
+  "status": "tame",
+  "evidence": "ASB asb-asa"
+ },
+ "Beyla": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Experimental Giganotosaurus": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Iceworm Queen": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Macro-Summoner": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Rockwell Prime": {
+  "status": "wild",
+  "evidence": "wiki group Bosses"
+ },
+ "Alpha Basilisk": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Blood Crystal Wyvern": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Carnotaurus": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Deathworm": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Fire Wyvern": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Karkinos": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Alpha Leedsichthys": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Megalodon": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Mosasaur": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Raptor": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Surface Reaper King": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha T-Rex": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Tusoteuthis": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha X-Triceratops": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Hulking Revenant": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Alpha Ossidon": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Basilisk Ghost": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Bone Fire Wyvern": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Bulbdog Ghost": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Bunny Dodo": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Bunny Oviraptor": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Direwolf Ghost": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Mantis Ghost": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Monodon": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Pygocentrus": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Qarmoutus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Takifugu": {
+  "status": "wild",
+  "evidence": "infobox no Adults cannot be tamed, but   can be hatched."
+ },
+ "Tiktaalik": {
+  "status": "basket",
+  "evidence": "Fish Basket (wiki) — vault per Casper"
+ },
+ "Solwyn": {
+  "status": "other",
+  "evidence": "evolution (wiki infobox comment)"
+ },
+ "Malwyn": {
+  "status": "other",
+  "evidence": "evolution (wiki infobox comment)"
+ },
+ "Ossidon": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Gloon": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Aureliax": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Gigadesmodus": {
+  "status": "other",
+  "evidence": "boss reward egg (wiki)"
+ },
+ "Cryolophosaurus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Thrall": {
+  "status": "other",
+  "evidence": "reward from raiding (wiki)"
+ },
+ "Neophyte": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Revenant": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Gargoyle": {
+  "status": "ask",
+  "evidence": "no source settles it"
+ },
+ "Lost King": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Lost Queen": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "S-Pyromane": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:1177331"
+ },
+ "S-Dreadmare": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:1177331"
+ },
+ "S-Acrocanthosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Andrewsarchus": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Argentavis": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Castoroides": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Cat": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Direwolf": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Desmodus": {
+  "status": "other",
+  "evidence": "egg-raised (base + mod)"
+ },
+ "S-Managarmr": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Megaraptor": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Ossidon": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "Grand Tortugar": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Natrix": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Thodes": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Thanatos": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Kirayli": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Hydraskos": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Pulmonoscorpius Monarch": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Minotarchos": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Erymanthian and Kalydonios": {
+  "status": "wild",
+  "evidence": "wiki tameable No (boss)"
+ },
+ "Grendel": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Nunatak": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Moeder": {
+  "status": "wild",
+  "evidence": "wiki group Bosses"
+ },
+ "Forest Wyvern": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Umbra": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Lumina": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Gargantar": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Xeranox": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Khoron": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Zuffin": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Vitryon": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Silvanor": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Nanuqo": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Pyraxus": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Qilin": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Tidepup": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Parrot": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Burrowbuck": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Cerberax": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Enigmasaur": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Boaratos": {
+  "status": "tame",
+  "evidence": "infobox yes"
+ },
+ "Alpha Gargantar": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Khoron": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Lumina": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Nanuqo": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Pyraxus": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Qilin": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Silvanor": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Umbra": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Vitryon": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Zuffin": {
+  "status": "wild",
+  "evidence": "wiki Alpha Creatures: \"they are not tameable\""
+ },
+ "Alpha Ice Wyvern": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Alpha Lightning Wyvern": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Alpha Poison Wyvern": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Astral Argentavis": {
+  "status": "wild",
+  "evidence": "wiki Astral Creatures: \"are untamable\""
+ },
+ "Astral Boaratos": {
+  "status": "wild",
+  "evidence": "wiki Astral Creatures: \"are untamable\""
+ },
+ "Astral Carnotaurus": {
+  "status": "wild",
+  "evidence": "wiki Astral Creatures: \"are untamable\""
+ },
+ "Astral Deinosuchus": {
+  "status": "wild",
+  "evidence": "wiki Astral Creatures: \"are untamable\""
+ },
+ "Astral Direwolf": {
+  "status": "wild",
+  "evidence": "wiki Astral Creatures: \"are untamable\""
+ },
+ "Astral Mammoth": {
+  "status": "wild",
+  "evidence": "wiki Astral Creatures: \"are untamable\""
+ },
+ "Astral Megalodon": {
+  "status": "wild",
+  "evidence": "wiki Astral Creatures: \"are untamable\""
+ },
+ "Astral Mosasaurus": {
+  "status": "wild",
+  "evidence": "wiki Astral Creatures: \"are untamable\""
+ },
+ "Astral Raptor": {
+  "status": "wild",
+  "evidence": "wiki Astral Creatures: \"are untamable\""
+ },
+ "Astral Rock Drake": {
+  "status": "wild",
+  "evidence": "wiki Astral Creatures: \"are untamable\""
+ },
+ "Astral Pulmonoscorpius Monarch": {
+  "status": "wild",
+  "evidence": "wiki Astral Creatures: \"are untamable\""
+ },
+ "Astral Rex": {
+  "status": "wild",
+  "evidence": "wiki Astral Creatures: \"are untamable\""
+ },
+ "Astral Tusoteuthis": {
+  "status": "wild",
+  "evidence": "wiki Astral Creatures: \"are untamable\""
+ },
+ "Enraged Lightning Rex": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Lightning Infused Rex": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Enraged Lightning Triceratops": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Lightning Arthropluera": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Lightning Carnotaurus": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Lightning Chalicotherium": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Lightning Deathworm": {
+  "status": "wild",
+  "evidence": "Lightning family = Astraeos corrupted-style (Casper)"
+ },
+ "Lightning Dilophosaur": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Lightning Dimorphodon": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Lightning Fire Wyvern": {
+  "status": "wild",
+  "evidence": "Lightning family (Casper)"
+ },
+ "Lightning Giganotosaurus": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Lightning Paraceratherium": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Lightning Pteranodon": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Lightning Raptor": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Lightning Reaper King": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Lightning Rock Drake": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Lightning Spinosaurus": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Lightning Stegosaurus": {
+  "status": "wild",
+  "evidence": "ASB asb-asa"
+ },
+ "Drathorak": {
+  "status": "other",
+  "evidence": "boss reward (wiki infobox yes)"
+ },
+ "Abyssalus": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Shallocis": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Colossus": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "Kroaratos": {
+  "status": "wild",
+  "evidence": "infobox no "
+ },
+ "S-Araneo": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Giganotosaurus": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Helicoprion": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Hesperornis": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Magmasaur": {
+  "status": "other",
+  "evidence": "egg-raised (base + mod)"
+ },
+ "S-Yutyrannus": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ },
+ "S-Gargantar": {
+  "status": "tame",
+  "evidence": "ASB asb-mod:912815"
+ }
+}

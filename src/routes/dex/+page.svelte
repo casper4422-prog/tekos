@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import type { PageData } from './$types';
 	import PageHeader from '$lib/components/PageHeader.svelte';
+	import { loadSpeciesDb, loadWildDb } from '$lib/speciesDb';
 
 	type SpeciesEntry = {
 		name?: string;
@@ -20,7 +21,11 @@
 	let { data }: { data: PageData } = $props();
 	const ownedBySpecies = $derived(data.ownedBySpecies ?? {});
 
-	let species = $state<Record<string, SpeciesEntry>>({});
+	// Two lists: creatures a player can own (Tames) and bosses / wild-only creatures (Wild & Bosses).
+	let vaultDb = $state<Record<string, SpeciesEntry>>({});
+	let wildDb = $state<Record<string, SpeciesEntry>>({});
+	let dexView = $state<'tames' | 'wild'>('tames');
+	const species = $derived(dexView === 'wild' ? wildDb : vaultDb);
 	let search = $state('');
 	let activeFilter = $state('all');
 
@@ -95,6 +100,7 @@
 		if (c === 'titan')      return 'titan';
 		if (c === 'pet')        return 'pet';
 		if (c === 'event')      return 'event';
+		if (c === 'alpha')      return 'boss';
 		if (c === 'utility')    return 'utility';
 		return 'utility';
 	}
@@ -155,20 +161,21 @@
 		window.location.href = `/dex/${encodeURIComponent(name)}`;
 	}
 
-	onMount(() => {
-		const db = (window as unknown as { EXPANDED_SPECIES_DATABASE?: Record<string, SpeciesEntry> })
-			.EXPANDED_SPECIES_DATABASE;
-		if (db) {
-			species = db;
-			// Build the unique sorted list of maps for the Map filter dropdown
-			const mapSet = new Set<string>();
-			for (const key in db) {
-				const sm = db[key]?.spawnMaps;
-				if (Array.isArray(sm)) for (const m of sm) mapSet.add(String(m));
-			}
-			allMaps = Array.from(mapSet).sort();
+	function collectMaps(...dbs: Record<string, SpeciesEntry>[]) {
+		const mapSet = new Set<string>();
+		for (const db of dbs) for (const key in db) {
+			const sm = db[key]?.spawnMaps;
+			if (Array.isArray(sm)) for (const m of sm) mapSet.add(String(m));
 		}
+		allMaps = Array.from(mapSet).sort();
+	}
 
+	onMount(async () => {
+		vaultDb = (await loadSpeciesDb().catch(() => ({}))) as Record<string, SpeciesEntry>;
+		collectMaps(vaultDb);
+		// Wild list is smaller and only needed for the second tab — fetch it after the main list shows.
+		wildDb = (await loadWildDb().catch(() => ({}))) as Record<string, SpeciesEntry>;
+		collectMaps(vaultDb, wildDb);
 	});
 </script>
 
@@ -182,6 +189,18 @@
 		<span class="prefix">›</span>EXPLORER NOTES · SPECIES CODEX
 	{/snippet}
 	<PageHeader title="Dex" subContent={dexSub} />
+
+	<div class="dex-views" role="tablist">
+		<button role="tab" class="dex-view" class:active={dexView === 'tames'} aria-selected={dexView === 'tames'} onclick={() => (dexView = 'tames')}>
+			Tames <span class="dex-view-n">{Object.keys(vaultDb).length}</span>
+		</button>
+		<button role="tab" class="dex-view" class:active={dexView === 'wild'} aria-selected={dexView === 'wild'} onclick={() => (dexView = 'wild')}>
+			Wild &amp; Bosses <span class="dex-view-n">{Object.keys(wildDb).length}</span>
+		</button>
+	</div>
+	{#if dexView === 'wild'}
+		<p class="dex-view-note">Bosses, alphas, Astral, Lightning and other creatures that can't be owned. They can't be added to a vault.</p>
+	{/if}
 
 	<!-- Toolbar: search + category filters -->
 	<div class="dex-toolbar">
@@ -735,4 +754,13 @@
     .dex-toolbar { gap: 8px; }
     .stage { padding: 80px 14px 80px; }
 }
+.dex-views { display: flex; gap: 6px; margin: 0 0 12px; }
+.dex-view {
+	padding: 8px 14px; font-family: var(--tek-display, inherit); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase;
+	color: var(--tek-text-dim, #8aa); background: rgba(0, 180, 255, 0.05); border: 1px solid rgba(0, 180, 255, 0.22); cursor: pointer;
+	clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+}
+.dex-view.active { color: var(--tek-blue, #00b4ff); background: rgba(0, 180, 255, 0.16); border-color: rgba(0, 180, 255, 0.55); }
+.dex-view-n { opacity: 0.7; margin-left: 4px; }
+.dex-view-note { margin: -4px 0 12px; font-size: 0.78rem; color: var(--tek-text-dim, #8aa); }
 </style>

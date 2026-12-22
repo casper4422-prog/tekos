@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { loadSpeciesDb } from '$lib/speciesDb';
     import { onMount, tick } from 'svelte';
     import { goto } from '$app/navigation';
     import MutationCounterInput from '$lib/components/MutationCounterInput.svelte';
@@ -2091,9 +2092,9 @@
     let error  = $state('');
 
 
-    onMount(() => {
-        // Species autocomplete from global DB
-        const db = (window as unknown as { EXPANDED_SPECIES_DATABASE?: Record<string, unknown> }).EXPANDED_SPECIES_DATABASE;
+    onMount(async () => {
+        // Species autocomplete (vault species only — loaded on demand)
+        const db = await loadSpeciesDb().catch(() => null);
         if (db) speciesList = Object.keys(db).sort();
     });
 
