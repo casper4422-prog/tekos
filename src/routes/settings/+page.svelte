@@ -617,6 +617,19 @@
         badge:         initialIntegrations.discordEvents?.badge !== false,
         trade:         initialIntegrations.discordEvents?.trade !== false
     });
+    let hookTesting = $state(false);
+    let hookTestMsg = $state('');
+    let hookTestErr = $state(false);
+    async function testDiscordHook() {
+        hookTesting = true; hookTestMsg = ''; hookTestErr = false;
+        try {
+            const res = await fetch('/api/integrations/discord-test', { method: 'POST' });
+            const b = await res.json().catch(() => ({}));
+            if (res.ok) hookTestMsg = '✓ Sent — check your Discord channel.';
+            else { hookTestMsg = b.error ?? 'Test failed'; hookTestErr = true; }
+        } catch { hookTestMsg = 'Network error'; hookTestErr = true; }
+        hookTesting = false;
+    }
     const DISCORD_EVENT_ROWS = [
         { key: 'badge',         label: 'Badges',               hint: 'A tame hits a new Boss Ready, Bloodline or Underdog tier' },
         { key: 'trade',         label: 'Marketplace listings', hint: 'You list a tame or item, or post a want' },
@@ -1685,6 +1698,14 @@
                             </div>
                         </div>
                         <input class="input wide" bind:value={discordWebhook} oninput={markDirty} placeholder="https://discord.com/api/webhooks/…" autocomplete="off" spellcheck="false" />
+                        {#if initialIntegrations.discordWebhook}
+                            <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+                                <button type="button" class="btn ghost" onclick={testDiscordHook} disabled={hookTesting}>{hookTesting ? 'Sending…' : 'Send test post'}</button>
+                                {#if hookTestMsg}<span class="row-hint" style={hookTestErr ? 'color:#ff6b6b' : 'color:#4ade80'}>{hookTestMsg}</span>{/if}
+                            </div>
+                        {:else if discordWebhook.trim()}
+                            <div class="row-hint">Save, then you can send a test post.</div>
+                        {/if}
                     </div>
                     {#if discordWebhook.trim()}
                         {#each DISCORD_EVENT_ROWS as ev (ev.key)}
