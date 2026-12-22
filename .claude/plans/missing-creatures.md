@@ -25,7 +25,7 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 **Rule (Casper): untameable creatures belong on the Wild & Bosses side, not left out.**
 
 ## Found, waiting for Casper
-- Moro Rex: his server has Gen 1 AND Gen 2; TekOS has one entry. Split or not?
+- Moro Rex AND Moro Raptor both have a Gen 1 and Gen 2 in the mod files; base stats identical. Separate entries, or one entry + picker like Thrall?
 
 - **Thralls: DECIDED (Casper, revised):** 16 separate entries, each with its own info, but the Add/Edit species list shows just "Thrall"; picking it opens
   a "Type" picker (after gender) with a "Not sure" option = the existing generic `Thrall` entry. Still to confirm: which types can be owned.
@@ -101,3 +101,13 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 ## Add list total: 77
 11 tames (S-Titanoscorpius, 6 Dragontopia S-, 3 X-, Dire Polar Bear) · 16 Thralls · 50 wild (15 Corrupted, 22 Revenants, 6 Astraeos, 2 Stone, Alpha Palaeoctopus,
 Diseased Leech, Light Bug, Polar Bear, Yeti). Next (Casper decides): build the adds + map fixes, then the non-spawning check (crafted/event/boss reward/mod) vs ASB.
+
+## Non-spawning check (2026-12-22, `scripts/audit/full_check.py` = ASB ASA + mod files; plus wiki Category:Creatures). Waiting for Casper
+1. **Mega Mek** (Extinction, crafted): ownable, not in TekOS. Add to vault?
+2. **Six Aquatica creatures** (Mantis Shrimp, Monodon, Qarmoutus, Tiktaalik, Takifugu, Pygocentrus): wiki gives no ASA release, not in ASB's ASA file, no ASA spawns
+   → look old-game-only. Hide like the 20 Aberrants? (Also replaces the "remove from The Island/Center/Ragnarok" fixes.)
+3. **Zombie Fire/Lightning/Poison Wyvern**: listed wild; wiki says claimable after beating the Dodo Wyvern → vault?
+4. **More wild-only**, in or out? 22 more ghosts (Fear Evolved), 5 holiday (Abominable Snowman, Santa's Big Helper, Jerboa Elf, Pegomastax Grouch, Flovis),
+   17 Lost creatures (Thrall mounts), Corrupted Dimorphodon, Enraged Corrupted Rex/Triceratops, Subterranean + Elemental Reaper King, S-Reaper Queen.
+- Leave out: Genesis mission copies (Brute, Malfunctioned Tek, VR, Golden Striped), boss Alpha/Beta/Gamma tiers, tentacles, pirates/ships, skins (Love Bird, Pirate Dodo...).
+- Later with Genesis 2: R-Acrocanthosaurus, R-Cryolophosaurus, R-Deinotherium, R-Helicoprion. Unsure: Aberrant Deinosuchus, Scorched Acrocanthosaurus (April 2026).
