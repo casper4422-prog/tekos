@@ -1,16 +1,16 @@
 # Missing creatures tracker (started 2026-12-22)
 
 Working map by map with Casper. **Do not build from this list until he says so.** Maps in scope (Loaded Crysis cluster): The Island ✔ ·
-Scorched Earth ✔ · The Center ✔ · Aberration ✔ · Extinction ✔ · Ragnarok ✔ · Valguero · Lost Colony · Genesis 1 · Astraeos · Dragontopia.
+Scorched Earth ✔ · The Center ✔ · Aberration ✔ · Extinction ✔ · Ragnarok ✔ · Valguero ✔ · Lost Colony · Genesis 1 · Astraeos · Dragontopia.
 Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 
 ## To add (Casper: "they will need to be added")
 | Creature | Found on | Owned? | Notes |
 |---|---|---|---|
-| Diseased Leech | The Island, The Center, Ragnarok | wild | swamp + swamp cave water. Replaces the earlier "not adding" ruling |
-| Polar Bear | The Island, Extinction | wild | CONFIRMED (Casper + wiki): untameable high-level bear in the Snow Cave / Ice Cave, 800 base HP. Old entry in `removed-species.json` |
-| Dire Polar Bear | Ragnarok, Valguero | tame (awaiting Casper OK) | SEPARATE from Polar Bear: white Dire Bear, tameable per wiki + ASB knockout flag |
-| Yeti | The Island, The Center, Extinction | wild | ice cave; wiki: untameable |
+| Diseased Leech | The Island, The Center, Ragnarok, Valguero | wild | swamp + swamp cave water. Replaces the earlier "not adding" ruling |
+| Polar Bear | The Island, Extinction, Valguero | wild | CONFIRMED (Casper + wiki): untameable high-level bear in the Snow Cave / Ice Cave, 800 base HP. Old entry in `removed-species.json` |
+| Dire Polar Bear | Ragnarok, Valguero | tame (Casper: yes, separate) | SEPARATE from Polar Bear: white Dire Bear, tameable per wiki + ASB knockout flag |
+| Yeti | The Island, The Center, Extinction, Valguero | wild | ice cave; wiki: untameable |
 | Light Bug | Aberration (also Astraeos, Dragontopia, Genesis 1, Ragnarok, Valguero) | wild | = Glowbug, removed earlier; Casper wants it back. Old entry in `removed-species.json` |
 | 15 Corrupted creatures (Arthropluera, Carnotaurus, Chalicotherium, Dilophosaur, Giganotosaurus, Paraceratherium, Pteranodon, Raptor, Reaper King, Rex, Rock Drake, Spino, Stegosaurus, Triceratops, Wyvern) | Extinction | wild | Casper reversed the earlier "leave out": untameable → Wild & Bosses |
 | S-Titanoscorpius | every map, near mountains | tame | S-Dino Variants; numbers in Obelisk `912815-SDinoVariants.json`; knockout |
@@ -64,3 +64,9 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
   Assumed to spawn (area names differ): S-Fenrir, S-Maewing, S-Andrewsarchus, Minotaurus, Seahorse.
   Fixes: add Ragnarok to Cyclops, Minotaurus, Seahorse, S-Andrewsarchus, S-Dreadmare, S-Maewing, S-Pyromane, S-Rhyniognatha, S-Shinehorn.
   Remove Ragnarok from Mantis Shrimp, Monodon, Qarmoutus, Tiktaalik, Takifugu, Pygocentrus, S-Ossidon (normal one doesn't spawn here).
+- **Valguero** (table 2026-12-14): 239 incl. mods (191 game + 48 mod). Missing: Dire Polar Bear, Diseased Leech, Light Bug, Polar Bear, Yeti,
+  S-Titanoscorpius (nothing new). Table's "Chalk/Ice Elemental" = TekOS's Chalk Golem / Ice Golem.
+  Assumed to spawn: S-Fenrir, S-Maewing, S-Andrewsarchus, Minotaurus.
+  Fixes: add Valguero to Cyclops, Minotaurus, Seahorse, Ice Golem, S-Andrewsarchus, S-Deinonychus, S-Dreadmare, S-Helicoprion, S-Maewing, S-Pyromane,
+  S-Rhyniognatha, S-Rock Drake. Ice Golem also spawns on Dragontopia + Genesis 1. Remove Valguero from S-Fasolasuchus, S-Griffin, S-Megalosaurus,
+  S-Ossidon, S-Lightning Wyvern, S-Poison Wyvern (normal ones don't spawn here).

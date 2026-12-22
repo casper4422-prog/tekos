@@ -11,7 +11,7 @@ ALIAS={'sarco':'sarcosuchus','spino':'spinosaurus','pachy':'pachycephalosaurus',
  'bronto':'brontosaurus','stego':'stegosaurus','trike':'triceratops','anky':'ankylosaurus','theriz':'therizinosaur','therizino':'therizinosaur',
  'therizinosaurus':'therizinosaur','compsognathus':'compy','dimetrodon':'dimetrodon','dilo':'dilophosaur','raptor':'raptor','titanomyrmadrone':'titanomyrma','titanomyrmasoldier':'titanomyrma',
  'oiljugbug':'jugbug','waterjugbug':'jugbug','summerdrakeling':'drakeling','tropicalcrystalwyvern':'crystalwyverntropical',
- 'bloodcrystalwyvern':'crystalwyvernblood','embercrystalwyvern':'crystalwyvernember','astraltrex':'astralrex','icelemental':'icegolem',
+ 'bloodcrystalwyvern':'crystalwyvernblood','embercrystalwyvern':'crystalwyvernember','astraltrex':'astralrex','iceelemental':'icegolem','chalkelemental':'chalkgolem',
  'astralmosasaur':'astralmosasaurus','lightningspino':'lightningspinosaurus','giantqueenbee':'giantbee'}
 where=collections.defaultdict(set); unmatched=collections.Counter()
 keys={key(n):n for n in data}
