@@ -444,8 +444,8 @@
   "evidence": "infobox yes"
  },
  "Scrap Golem": {
-  "status": "ask",
-  "evidence": "no source settles it"
+  "status": "tame",
+  "evidence": "ASB: knockout tame (Rock Elemental variant) — Casper asked to double-check, confirmed 2026-12-22"
  },
  "Tek Parasaur": {
   "status": "tame",
@@ -743,10 +743,6 @@
   "status": "tame",
   "evidence": "wiki game data: passive"
  },
- "Parakeet Fish School": {
-  "status": "ask",
-  "evidence": "no source settles it"
- },
  "Astrocetus": {
   "status": "tame",
   "evidence": "wiki game data: knockout"
@@ -754,10 +750,6 @@
  "Astrodelphis": {
   "status": "tame",
   "evidence": "wiki game data: passive"
- },
- "Brain Slug": {
-  "status": "ask",
-  "evidence": "no source settles it"
  },
  "Cnidaria": {
   "status": "wild",
@@ -776,16 +768,16 @@
   "evidence": "wiki: cannot be tamed"
  },
  "Ice Titan": {
-  "status": "tame",
-  "evidence": "ASB asb-asa"
+  "status": "wild",
+  "evidence": "Casper 2026-12-22: tameable but not keepable (starve soon after taming)"
  },
  "Forest Titan": {
-  "status": "ask",
-  "evidence": "no source settles it"
+  "status": "wild",
+  "evidence": "Casper 2026-12-22: tameable but not keepable (starve soon after taming)"
  },
  "Desert Titan": {
-  "status": "tame",
-  "evidence": "ASB asb-asa"
+  "status": "wild",
+  "evidence": "Casper 2026-12-22: tameable but not keepable (starve soon after taming)"
  },
  "King Titan": {
   "status": "wild",
@@ -838,10 +830,6 @@
  "Fenrir": {
   "status": "wild",
   "evidence": "infobox no Obtained by defeating the  boss instead."
- },
- "Giant Tortoise": {
-  "status": "ask",
-  "evidence": "no source settles it"
  },
  "Megapithecus": {
   "status": "wild",
@@ -1120,8 +1108,8 @@
   "evidence": "ASB asb-asa"
  },
  "Chalk Golem": {
-  "status": "ask",
-  "evidence": "no source settles it"
+  "status": "tame",
+  "evidence": "ASB: knockout tame (Rock Elemental variant) — Casper asked to double-check, confirmed 2026-12-22"
  },
  "Crystal Wyvern Ember": {
   "status": "other",
@@ -1146,10 +1134,6 @@
  "Deinotherium": {
   "status": "tame",
   "evidence": "infobox yes"
- },
- "Polar Bear": {
-  "status": "ask",
-  "evidence": "no source settles it"
  },
  "Spirit Direwolf": {
   "status": "wild",
@@ -1183,10 +1167,6 @@
   "status": "other",
   "evidence": "claimed babies (wiki)"
  },
- "Glowbug": {
-  "status": "ask",
-  "evidence": "no source settles it"
- },
  "Hati and Sköll": {
   "status": "wild",
   "evidence": "infobox no "
@@ -1196,8 +1176,8 @@
   "evidence": "infobox yes"
  },
  "Ice Golem": {
-  "status": "ask",
-  "evidence": "no source settles it"
+  "status": "tame",
+  "evidence": "ASB: knockout tame (Rock Elemental variant) — Casper asked to double-check, confirmed 2026-12-22"
  },
  "Iceworm Male": {
   "status": "wild",
@@ -1376,8 +1356,8 @@
   "evidence": "ASB asb-asa"
  },
  "Skeletal Brontosaurus": {
-  "status": "ask",
-  "evidence": "no source settles it"
+  "status": "tame",
+  "evidence": "Casper 2026-12-22: tameable during Fear Evolved (yearly)"
  },
  "Sabertooth Salmon": {
   "status": "basket",
@@ -1388,8 +1368,8 @@
   "evidence": "ASB asb-asa"
  },
  "Skeletal Carnotaurus": {
-  "status": "ask",
-  "evidence": "no source settles it"
+  "status": "tame",
+  "evidence": "Casper 2026-12-22: tameable during Fear Evolved (yearly)"
  },
  "Skeletal Giganotosaurus": {
   "status": "wild",
@@ -1404,20 +1384,20 @@
   "evidence": "ASB asb-asa"
  },
  "Skeletal Raptor": {
-  "status": "ask",
-  "evidence": "no source settles it"
+  "status": "tame",
+  "evidence": "Casper 2026-12-22: tameable during Fear Evolved (yearly)"
  },
  "Skeletal Rex": {
-  "status": "ask",
-  "evidence": "no source settles it"
+  "status": "tame",
+  "evidence": "Casper 2026-12-22: tameable during Fear Evolved (yearly)"
  },
  "Skeletal Stegosaurus": {
-  "status": "ask",
-  "evidence": "no source settles it"
+  "status": "tame",
+  "evidence": "Casper 2026-12-22: tameable during Fear Evolved (yearly)"
  },
  "Skeletal Triceratops": {
-  "status": "ask",
-  "evidence": "no source settles it"
+  "status": "tame",
+  "evidence": "Casper 2026-12-22: tameable during Fear Evolved (yearly)"
  },
  "Snow Owl Ghost": {
   "status": "wild",
@@ -1644,16 +1624,16 @@
   "evidence": "infobox no "
  },
  "Experimental Giganotosaurus": {
-  "status": "ask",
-  "evidence": "no source settles it"
+  "status": "wild",
+  "evidence": "Casper 2026-12-22: not tameable"
  },
  "Iceworm Queen": {
   "status": "wild",
   "evidence": "ASB asb-asa"
  },
  "Macro-Summoner": {
-  "status": "ask",
-  "evidence": "no source settles it"
+  "status": "wild",
+  "evidence": "Casper 2026-12-22: not tameable"
  },
  "Rockwell Prime": {
   "status": "wild",
@@ -1728,8 +1708,8 @@
   "evidence": "ASB asb-asa"
  },
  "Bone Fire Wyvern": {
-  "status": "ask",
-  "evidence": "no source settles it"
+  "status": "wild",
+  "evidence": "wiki Alpha Fire Wyvern: Fear Evolved skeletal variant, not tameable"
  },
  "Bulbdog Ghost": {
   "status": "wild",
@@ -1810,10 +1790,6 @@
  "Revenant": {
   "status": "wild",
   "evidence": "infobox no "
- },
- "Gargoyle": {
-  "status": "ask",
-  "evidence": "no source settles it"
  },
  "Lost King": {
   "status": "wild",

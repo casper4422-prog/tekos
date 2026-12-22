@@ -116,3 +116,16 @@ Ice/Forest/Desert/King Titan torpor/HP · Voidwyrm HP/stamina · Pyromane weight
 Seahorse (wiki = Aquatica creature, ASB = mod creature → use ASB) · Alpha Basilisk weight · Malwyn · Gloon torpor ·
 Gigadesmodus · Cryolophosaurus · Umbra + Lumina HP/level (parked item) → tie-break with Dododex next.
 Mod creatures' melee BASE (no wiki page) still unchecked. Audit scripts kept in `scripts/audit/` (read downloads as data only).
+
+## Casper's rulings on the 20 "ask" creatures (2026-12-22)
+- Titans (Forest, Ice, Desert) → **wild**: tameable but not keepable — they starve soon after taming.
+- Scrap / Chalk / Ice Golem → **vault** (Rock Elemental variants; ASB confirms knockout tames).
+- Skeletal Bronto/Carno/Raptor/Rex/Stego/Trike → **vault**: tameable during Fear Evolved, which returns every year.
+- **Removed** (not real/separate creatures — "some are just attacks from other creatures"): Brain Slug, Glowbug, Giant Tortoise,
+  Parakeet Fish School, Polar Bear; Gargoyle (a disguise — Yi Ling / golem spawn as a gargoyle in Lost Colony). Backup of the
+  removed entries: `.claude/audit/removed-species.json`.
+- Bone Fire Wyvern → wild (wiki: Fear Evolved skeletal Alpha Fire Wyvern, not tameable). Experimental Giganotosaurus,
+  Macro-Summoner → wild (Casper).
+- **X-Spinosaurus still `ask`**: Casper said not tameable, but ASB's main X-Spino blueprint (Genesis 1 BiomeVariants) has the
+  knockout-tame flag like every other X-creature → asked Casper to confirm.
+Now 548 species: vault 396 · wild 152.

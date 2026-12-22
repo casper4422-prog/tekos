@@ -19753,9 +19753,9 @@
    "combat",
    "boss"
   ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "ASB: knockout tame (Rock Elemental variant) — Casper asked to double-check, confirmed 2026-12-22",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -32641,175 +32641,6 @@
    }
   }
  },
- "Parakeet Fish School": {
-  "id": "PARAKEET_FISH_SCHOOL_219",
-  "name": "Parakeet Fish School",
-  "icon": "🐠",
-  "category": "aquatic",
-  "rarity": "common",
-  "source": "Genesis Part 1 DLC",
-  "variants": [
-   "Standard"
-  ],
-  "dossierText": "The Parakeet Fish School is a fascinating example of collective intelligence and symbiotic behavior within the Genesis Simulation's diverse aquatic ecosystems. What makes this school of fish truly remarkable is not the individual creatures themselves, but their ability to function as a single, coordinated entity. This superorganism can be 'tamed' as a whole, providing survivors with a unique and surprisingly effective companion. The school's primary function is to gather resources, using their collective mass to harvest aquatic plants and small organisms with incredible efficiency. When threatened, the school can disperse and reform, making it difficult for predators to target. Their vibrant, parrot-like colors make them a beautiful and mesmerizing sight in the underwater world. Taming the school requires a deep understanding of their collective behavior and a gentle approach that wins the trust of the entire group.",
-  "temperament": "Passive (Collective Intelligence)",
-  "diet": "Herbivore (aquatic plants, algae, microorganisms)",
-  "habitat": "Shallow waters, coral reefs, aquatic gardens, safe underwater areas",
-  "realWorldBasis": "School of parrotfish",
-  "sizeClass": "Small (individual) / Large (school)",
-  "tamingMethod": "Passive",
-  "tamingType": "Must feed the entire school simultaneously",
-  "preferredKibble": "N/A",
-  "favoriteFood": "Plant Species Y Trap",
-  "tamingSpeed": "Medium",
-  "torpor": {
-   "baseValue": 100,
-   "depleteRate": "N/A"
-  },
-  "specialRequirements": "Must feed the school as a single entity, requires patience and coordination",
-  "baseStats": {
-   "health": 1800,
-   "stamina": 100,
-   "oxygen": 150,
-   "food": 100,
-   "weight": 100,
-   "melee": 23.0,
-   "speed": 100,
-   "torpor": 100
-  },
-  "statScaling": {
-   "health": 360.0,
-   "stamina": 10.0,
-   "oxygen": 15.0,
-   "food": 10.0,
-   "weight": 2.0,
-   "melee": 1.15,
-   "speed": 0
-  },
-  "saddleLevel": 0,
-  "saddleType": "Cannot be ridden",
-  "saddleArmor": 0,
-  "platformLimit": 0,
-  "specialAbilities": [
-   "Collective harvesting",
-   "swarm intelligence",
-   "resource gathering",
-   "aquatic camouflage"
-  ],
-  "attackTypes": [
-   "None (completely passive)"
-  ],
-  "canCarry": [
-   "Small items gathered by the school"
-  ],
-  "primaryRole": "Autonomous aquatic resource gathering",
-  "secondaryRoles": [
-   "Underwater farming",
-   "algae collection",
-   "aquatic ecosystem support"
-  ],
-  "gatheringResources": [
-   "Aquatic plants",
-   "algae",
-   "small aquatic organisms"
-  ],
-  "gatheringEfficiency": {
-   "Aquatic Plants": 9,
-   "Algae": 8
-  },
-  "ratings": {
-   "combat": 0,
-   "transport": 2,
-   "speed": 6,
-   "survivability": 5
-  },
-  "speeds": {
-   "land": 0,
-   "flying": 0,
-   "swimming": 30,
-   "climbing": 0
-  },
-  "environmentalResistances": [
-   "Schooling provides protection from small predators"
-  ],
-  "preferredBiome": "Shallow waters, coral reefs, aquatic gardens",
-  "oxygenRequirement": "Water breathing only",
-  "breeding": {
-   "method": null,
-   "eggTempMin": null,
-   "eggTempMax": null,
-   "incubationSeconds": null,
-   "gestationSeconds": null,
-   "maturationSeconds": null,
-   "matingCooldownMin": null,
-   "matingCooldownMax": null,
-   "colorRegionNames": [
-    "Body",
-    "fins",
-    "stripes",
-    "patterns",
-    "eyes",
-    "bioluminescence"
-   ],
-   "colorRegions": 6
-  },
-  "workstation": "None",
-  "resourceProduction": "Gathers aquatic resources autonomously",
-  "structureFunctions": "None",
-  "buffAuras": [
-   "None"
-  ],
-  "debuffAbilities": [
-   "None"
-  ],
-  "uniqueMechanics": [
-   "Collective intelligence system",
-   "school-based taming",
-   "autonomous harvesting"
-  ],
-  "spawnMaps": [
-   "Genesis Part 1"
-  ],
-  "spawnZones": [
-   "Ocean biome (Genesis 1)",
-   "shallow water areas"
-  ],
-  "rarityRating": "Common",
-  "levelRange": "1-150",
-  "packBehavior": "Large schools (50-100 individuals)",
-  "territorialBehavior": "Completely passive",
-  "difficultyRating": "Easy",
-  "beginnerFriendly": true,
-  "endGameViable": true,
-  "bossFightCapable": false,
-  "pvpMeta": "None",
-  "resourceInvestment": "Low",
-  "maintenanceLevel": "Very Low",
-  "badgeCategories": [
-   "utility",
-   "harvesting"
-  ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
-  "statScalingTamed": {
-   "health": 0.27,
-   "stamina": 0.1,
-   "oxygen": 0.1,
-   "food": 0.1,
-   "weight": 0.04,
-   "torpor": 0,
-   "melee": 0.1,
-   "speed": 0.01
-  },
-  "audit": {
-   "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "ASB+wiki",
-    "disputes": []
-   }
-  }
- },
  "Astrocetus": {
   "id": "ASTROCETUS_220",
   "name": "Astrocetus",
@@ -33152,160 +32983,6 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
-   }
-  }
- },
- "Brain Slug": {
-  "id": "BRAIN_SLUG_222",
-  "name": "Brain Slug",
-  "icon": "🧠",
-  "category": "utility",
-  "rarity": "rare",
-  "source": "Genesis Part 2 DLC",
-  "variants": [
-   "Standard"
-  ],
-  "dossierText": "The Brain Slug is a fascinating and somewhat unsettling creature that has evolved a unique symbiotic relationship with its hosts. What makes this small, slug-like organism truly remarkable is its ability to interface with the nervous systems of other creatures, granting them enhanced abilities and providing a direct mental link with a human controller. When attached to a host, the Brain Slug allows a survivor to take direct control of the creature, seeing through its eyes and commanding its actions as if it were their own body. This psionic connection makes the Brain Slug an invaluable tool for reconnaissance, espionage, and controlling powerful creatures that cannot be traditionally saddled. The process of acquiring a Brain Slug is a delicate one, requiring survivors to carefully detach it from its wild host without causing harm.",
-  "temperament": "Symbiotic",
-  "diet": "Psionic Energy",
-  "habitat": "Attached to various host creatures",
-  "realWorldBasis": "Mind-controlling parasite (science fiction)",
-  "sizeClass": "Tiny",
-  "tamingMethod": "Special",
-  "tamingType": "Must be detached from a wild host creature",
-  "preferredKibble": "N/A",
-  "favoriteFood": "N/A",
-  "tamingSpeed": "Instant",
-  "torpor": {
-   "baseValue": 50,
-   "depleteRate": "N/A"
-  },
-  "specialRequirements": "Must carefully remove from a living host without killing it",
-  "baseStats": {
-   "health": 50,
-   "stamina": 100,
-   "oxygen": 150,
-   "food": 500,
-   "weight": 10,
-   "melee": 5,
-   "speed": 100,
-   "torpor": 50
-  },
-  "statScaling": {
-   "health": 10,
-   "stamina": 10,
-   "oxygen": 15,
-   "food": 50,
-   "weight": 0.2,
-   "melee": 0.25,
-   "speed": 1
-  },
-  "saddleLevel": 0,
-  "saddleType": "Attaches to host creature",
-  "saddleArmor": 0,
-  "platformLimit": 0,
-  "specialAbilities": [
-   "Mind control",
-   "psionic link",
-   "host enhancement",
-   "reconnaissance"
-  ],
-  "attackTypes": [
-   "None (controls host's attacks)"
-  ],
-  "canCarry": [
-   "Cannot carry items directly"
-  ],
-  "primaryRole": "Creature control and reconnaissance",
-  "secondaryRoles": [
-   "Espionage",
-   "taming assistance",
-   "controlling unsaddleable creatures"
-  ],
-  "gatheringResources": [
-   "None"
-  ],
-  "gatheringEfficiency": {},
-  "ratings": {
-   "combat": 8,
-   "transport": 0,
-   "speed": 0,
-   "survivability": 2
-  },
-  "speeds": {
-   "land": 5,
-   "flying": 0,
-   "swimming": 5,
-   "climbing": 1
-  },
-  "environmentalResistances": [
-   "Psionic resistance"
-  ],
-  "preferredBiome": "Anywhere host creatures are found",
-  "temperatureRange": {
-   "min": 0,
-   "max": 50
-  },
-  "oxygenRequirement": "Symbiotic (uses host's oxygen)",
-  "breeding": {
-   "cooldown": "Cannot breed",
-   "gestationTime": "N/A",
-   "babyFoodConsumption": "N/A",
-   "maturationTime": "N/A",
-   "colorRegions": 4,
-   "colorRegionNames": [
-    "Body",
-    "psionic aura",
-    "tendrils",
-    "glow"
-   ],
-   "mutationChance": 0,
-   "breedingDifficulty": "N/A"
-  },
-  "workstation": "None",
-  "resourceProduction": "None",
-  "structureFunctions": "None",
-  "buffAuras": [
-   "Enhances host creature's abilities"
-  ],
-  "debuffAbilities": [
-   "None"
-  ],
-  "uniqueMechanics": [
-   "Mind control system",
-   "host attachment",
-   "psionic link"
-  ],
-  "spawnMaps": [
-   "Genesis Part 2"
-  ],
-  "spawnZones": [
-   "Attached to various creatures in the Eden and Rockwell biomes"
-  ],
-  "rarityRating": "Rare",
-  "levelRange": "N/A",
-  "packBehavior": "Solitary (on host)",
-  "territorialBehavior": "Depends on host creature",
-  "difficultyRating": "Hard",
-  "beginnerFriendly": false,
-  "endGameViable": true,
-  "bossFightCapable": true,
-  "pvpMeta": "Very High",
-  "resourceInvestment": "Low",
-  "maintenanceLevel": "Low",
-  "badgeCategories": [
-   "utility",
-   "combat",
-   "boss"
-  ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
-  "audit": {
-   "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "none",
     "disputes": []
    }
   }
@@ -34125,9 +33802,9 @@
    "boss",
    "combat"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "ASB asb-asa",
+  "tameable": false,
+  "obtain": "wild",
+  "obtainNote": "Casper 2026-12-22: tameable but not keepable (starve soon after taming)",
   "statScalingTamed": {
    "health": 0,
    "stamina": 0,
@@ -34288,9 +33965,9 @@
    "boss",
    "combat"
   ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
+  "tameable": false,
+  "obtain": "wild",
+  "obtainNote": "Casper 2026-12-22: tameable but not keepable (starve soon after taming)",
   "statScalingTamed": {
    "health": 0,
    "stamina": 0,
@@ -34453,9 +34130,9 @@
    "combat",
    "transport"
   ],
-  "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "ASB asb-asa",
+  "tameable": false,
+  "obtain": "wild",
+  "obtainNote": "Casper 2026-12-22: tameable but not keepable (starve soon after taming)",
   "statScalingTamed": {
    "health": 0,
    "stamina": 0,
@@ -36672,162 +36349,6 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
-   }
-  }
- },
- "Giant Tortoise": {
-  "id": "GIANT_TORTOISE_244",
-  "name": "Giant Tortoise",
-  "icon": "🐢",
-  "category": "utility",
-  "rarity": "uncommon",
-  "source": "ARK: The Animated Series (Concept)",
-  "variants": [
-   "Standard"
-  ],
-  "dossierText": "This colossal tortoise is a living relic from a bygone era, a gentle giant that carries a small ecosystem on its back. What makes the Giant Tortoise truly exceptional is its immense size and the symbiotic relationship it has with the flora that grows upon its shell. This walking island provides a stable, mobile platform for survivors to build small outposts. Its slow, deliberate pace makes it a peaceful and reliable transport for heavy goods. While not a creature of combat, its sheer mass and thick shell make it almost impervious to attack from smaller predators. Taming a Giant Tortoise is a test of patience, requiring a survivor to protect it from harm and provide it with its favorite vegetation over a long period.",
-  "temperament": "Passive",
-  "diet": "Herbivore",
-  "habitat": "Plains, jungles, near water sources",
-  "realWorldBasis": "Giant tortoise (e.g., Aldabra or Galapagos)",
-  "sizeClass": "Massive",
-  "tamingMethod": "Passive",
-  "tamingType": "Long-term feeding and protection",
-  "preferredKibble": "Exceptional Kibble",
-  "favoriteFood": "Mejoberries",
-  "tamingSpeed": "Very Slow",
-  "torpor": {
-   "baseValue": 5000,
-   "depleteRate": "N/A"
-  },
-  "specialRequirements": "Requires a long taming process with constant feeding",
-  "baseStats": {
-   "health": 5000,
-   "stamina": 600,
-   "oxygen": 150,
-   "food": 10000,
-   "weight": 2000,
-   "melee": 50,
-   "speed": 100,
-   "torpor": 5000
-  },
-  "statScaling": {
-   "health": 1000,
-   "stamina": 60,
-   "oxygen": 15,
-   "food": 1000,
-   "weight": 40,
-   "melee": 2.5,
-   "speed": 0.5
-  },
-  "saddleLevel": 60,
-  "saddleType": "Giant Tortoise Platform Saddle",
-  "saddleArmor": 25,
-  "platformLimit": 1,
-  "specialAbilities": [
-   "Mobile platform",
-   "natural armor",
-   "ecosystem on back"
-  ],
-  "attackTypes": [
-   "Stomp",
-   "bite (defensive)"
-  ],
-  "canCarry": [
-   "Massive weight on platform saddle"
-  ],
-  "primaryRole": "Mobile base and heavy transport",
-  "secondaryRoles": [
-   "Living fortress",
-   "resource transport"
-  ],
-  "gatheringResources": [
-   "Berries, wood, thatch from its own back"
-  ],
-  "gatheringEfficiency": {
-   "Berries": 8,
-   "Wood": 7
-  },
-  "ratings": {
-   "combat": 4,
-   "transport": 10,
-   "speed": 1,
-   "survivability": 10
-  },
-  "speeds": {
-   "land": 5,
-   "flying": 0,
-   "swimming": 8,
-   "climbing": 0
-  },
-  "environmentalResistances": [
-   "High damage resistance from its shell"
-  ],
-  "preferredBiome": "Plains, jungles, near water",
-  "temperatureRange": {
-   "min": 10,
-   "max": 45
-  },
-  "oxygenRequirement": "Air breathing",
-  "breeding": {
-   "cooldown": "18-48 hours",
-   "gestationTime": "9 hours, 57 minutes",
-   "babyFoodConsumption": "Extreme",
-   "maturationTime": "10 days, 12 hours",
-   "colorRegions": 6,
-   "colorRegionNames": [
-    "Shell",
-    "body",
-    "head",
-    "legs",
-    "patterns",
-    "moss"
-   ],
-   "mutationChance": 7.31,
-   "breedingDifficulty": "Very Hard"
-  },
-  "workstation": "Platform saddle allows for a mobile base",
-  "resourceProduction": "Can grow rare plants on its back",
-  "structureFunctions": "Mobile building platform",
-  "buffAuras": [
-   "None"
-  ],
-  "debuffAbilities": [
-   "None"
-  ],
-  "uniqueMechanics": [
-   "Platform saddle",
-   "symbiotic ecosystem"
-  ],
-  "spawnMaps": [
-   "The Island"
-  ],
-  "spawnZones": [
-   "Plains, jungles"
-  ],
-  "rarityRating": "Uncommon",
-  "levelRange": "1-150",
-  "packBehavior": "Solitary",
-  "territorialBehavior": "Passive",
-  "difficultyRating": "Hard",
-  "beginnerFriendly": false,
-  "endGameViable": true,
-  "bossFightCapable": false,
-  "pvpMeta": "Medium",
-  "resourceInvestment": "Very High",
-  "maintenanceLevel": "High",
-  "badgeCategories": [
-   "transport",
-   "utility"
-  ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
-  "audit": {
-   "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "none",
     "disputes": []
    }
   }
@@ -49185,9 +48706,9 @@
    "combat",
    "utility"
   ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "ASB: knockout tame (Rock Elemental variant) — Casper asked to double-check, confirmed 2026-12-22",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -50164,179 +49685,6 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
-   }
-  }
- },
- "Polar Bear": {
-  "id": "POLAR_BEAR_322",
-  "name": "Polar Bear",
-  "icon": "🐻‍❄️",
-  "category": "combat",
-  "rarity": "rare",
-  "source": "Base Game",
-  "variants": [
-   "Dire Bear Variant",
-   "Spirit"
-  ],
-  "dossierText": "A formidable subspecies of the Dire Bear, the Polar Bear is perfectly adapted to the harshest, coldest environments on the ARK. Larger and more powerful than its brown-furred cousins, it is a true apex predator of the arctic. Its thick white coat provides excellent camouflage in the snow and offers superior insulation. While wild adults are untamable, their cubs can be claimed and raised by a brave survivor, growing into loyal and devastatingly powerful companions. They possess all the strengths of a Dire Bear—speed, power, and surprising swimming ability—but amplified for survival in the extreme cold.",
-  "temperament": "Aggressive",
-  "diet": "Carnivore",
-  "habitat": "Ice caves, snow biomes",
-  "realWorldBasis": "Polar Bear",
-  "sizeClass": "Large",
-  "tamingMethod": "Special (Passive)",
-  "tamingType": "Wild adults are not tameable. Cubs can be passively tamed by claiming them.",
-  "preferredKibble": "N/A",
-  "favoriteFood": "Raw Mutton",
-  "tamingSpeed": "N/A (Imprinting)",
-  "torpor": {
-   "baseValue": 1000,
-   "depleteRate": "N/A"
-  },
-  "specialRequirements": "Can only be obtained by finding and claiming a Polar Bear cub.",
-  "baseStats": {
-   "health": 800,
-   "stamina": 500,
-   "oxygen": 270,
-   "food": 3000,
-   "weight": 650,
-   "melee": 65,
-   "speed": 100,
-   "torpor": 1000
-  },
-  "statScaling": {
-   "health": 160.0,
-   "stamina": 50.0,
-   "oxygen": 27.0,
-   "food": 300.0,
-   "weight": 13.0,
-   "melee": 3.25,
-   "speed": 0
-  },
-  "saddleLevel": 45,
-  "saddleType": "Direbear Saddle",
-  "saddleArmor": 25,
-  "platformLimit": 0,
-  "specialAbilities": [
-   "Excellent swimmer",
-   "intimidation roar",
-   "superior insulation"
-  ],
-  "attackTypes": [
-   "Claw swipes",
-   "bite",
-   "intimidation roar"
-  ],
-  "canCarry": [
-   "Large amounts of cargo, excellent weight capacity"
-  ],
-  "primaryRole": "Arctic combat and transport mount",
-  "secondaryRoles": [
-   "Cave exploration",
-   "pelt gathering",
-   "powerful combatant"
-  ],
-  "gatheringResources": [
-   "Pelt",
-   "Meat",
-   "Hide",
-   "Fiber"
-  ],
-  "gatheringEfficiency": {
-   "Pelt": 10,
-   "Hide": 8,
-   "Fiber": 7
-  },
-  "ratings": {
-   "combat": 9,
-   "transport": 9,
-   "speed": 7,
-   "survivability": 9
-  },
-  "speeds": {
-   "land": 30,
-   "flying": 0,
-   "swimming": 40,
-   "climbing": 0
-  },
-  "environmentalResistances": [
-   "Extreme cold immunity"
-  ],
-  "preferredBiome": "Snow, ice caves, tundra",
-  "oxygenRequirement": "Air breathing",
-  "breeding": {
-   "method": "gestation",
-   "eggTempMin": null,
-   "eggTempMax": null,
-   "incubationSeconds": null,
-   "gestationSeconds": 14285.7,
-   "maturationSeconds": 166666.7,
-   "matingCooldownMin": 64800,
-   "matingCooldownMax": 172800,
-   "colorRegionNames": [
-    "Body"
-   ],
-   "colorRegions": 1
-  },
-  "workstation": "None",
-  "resourceProduction": "None",
-  "structureFunctions": "None",
-  "buffAuras": [
-   "Intimidation roar can scare smaller creatures"
-  ],
-  "debuffAbilities": [
-   "Roar causes fear in smaller animals"
-  ],
-  "uniqueMechanics": [
-   "Untamable as adults, must raise from a cub"
-  ],
-  "spawnMaps": [
-   "The Island",
-   "The Center",
-   "Ragnarok",
-   "Valguero",
-   "Lost Island",
-   "Fjordur"
-  ],
-  "spawnZones": [
-   "Ice Cave (The Island)",
-   "Snowy areas"
-  ],
-  "rarityRating": "Rare",
-  "levelRange": "1-150",
-  "packBehavior": "Solitary or family pairs",
-  "territorialBehavior": "Extremely aggressive",
-  "difficultyRating": "Hard",
-  "beginnerFriendly": false,
-  "endGameViable": true,
-  "bossFightCapable": true,
-  "pvpMeta": "High",
-  "resourceInvestment": "High",
-  "maintenanceLevel": "Medium",
-  "badgeCategories": [
-   "combat",
-   "transport",
-   "harvesting",
-   "boss"
-  ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
-  "statScalingTamed": {
-   "health": 0.27,
-   "stamina": 0.1,
-   "oxygen": 0.1,
-   "food": 0.1,
-   "weight": 0.04,
-   "torpor": 0,
-   "melee": 0.1,
-   "speed": 0.01
-  },
-  "audit": {
-   "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "ASB",
     "disputes": []
    }
   }
@@ -51634,155 +50982,6 @@
    }
   }
  },
- "Glowbug": {
-  "id": "GLOWBUG_327",
-  "name": "Glowbug",
-  "icon": "💡",
-  "category": "flyer",
-  "rarity": "common",
-  "source": "Aberration DLC",
-  "variants": [
-   "Standard"
-  ],
-  "dossierText": "The Glowbug is a small, harmless insect that fills the dark caverns of Aberration with a soft, pulsating light. These creatures are a vital part of the underground ecosystem, serving as a food source for many creatures and a natural light source for survivors. They cannot be tamed, but their bodies can be harvested for a substance called 'Charge Light', which can be used to power various devices and repel the dangerous Nameless. Their gentle, floating presence is one of the few peaceful sights in the otherwise hostile world of Aberration.",
-  "temperament": "Passive",
-  "diet": "N/A",
-  "habitat": "Bioluminescent regions, caves",
-  "realWorldBasis": "Firefly / bioluminescent insect",
-  "sizeClass": "Tiny",
-  "tamingMethod": "Cannot be tamed",
-  "tamingType": "N/A",
-  "preferredKibble": "N/A",
-  "favoriteFood": "N/A",
-  "tamingSpeed": "N/A",
-  "torpor": {
-   "baseValue": 10,
-   "depleteRate": "N/A"
-  },
-  "specialRequirements": "Can be harvested for Charge Light.",
-  "baseStats": {
-   "health": 10,
-   "stamina": 100,
-   "oxygen": 150,
-   "food": 100,
-   "weight": 5,
-   "melee": 0,
-   "speed": 100,
-   "torpor": 10
-  },
-  "statScaling": {
-   "health": 2,
-   "stamina": 10,
-   "oxygen": 15,
-   "food": 10,
-   "weight": 0,
-   "melee": 0,
-   "speed": 0
-  },
-  "saddleLevel": 0,
-  "saddleType": "N/A",
-  "saddleArmor": 0,
-  "platformLimit": 0,
-  "specialAbilities": [
-   "Bioluminescence"
-  ],
-  "attackTypes": [
-   "None"
-  ],
-  "canCarry": [
-   "N/A"
-  ],
-  "primaryRole": "Resource source (Charge Light)",
-  "secondaryRoles": [
-   "Environmental lighting"
-  ],
-  "gatheringResources": [
-   "Charge Light",
-   "Biotoxin"
-  ],
-  "gatheringEfficiency": {
-   "Charge Light": 10
-  },
-  "ratings": {
-   "combat": 0,
-   "transport": 0,
-   "speed": 3,
-   "survivability": 1
-  },
-  "speeds": {
-   "land": 0,
-   "flying": 10,
-   "swimming": 0,
-   "climbing": 0
-  },
-  "environmentalResistances": [
-   "Radiation immunity"
-  ],
-  "preferredBiome": "Bioluminescent regions, caves",
-  "temperatureRange": {
-   "min": 10,
-   "max": 40
-  },
-  "oxygenRequirement": "Air breathing",
-  "breeding": {
-   "cooldown": "Cannot breed",
-   "gestationTime": "N/A",
-   "babyFoodConsumption": "N/A",
-   "maturationTime": "N/A",
-   "colorRegions": 2,
-   "colorRegionNames": [
-    "Body",
-    "Glow"
-   ],
-   "mutationChance": 0,
-   "breedingDifficulty": "Cannot breed"
-  },
-  "workstation": "N/A",
-  "resourceProduction": "None",
-  "structureFunctions": "None",
-  "buffAuras": [
-   "Provides light"
-  ],
-  "debuffAbilities": [
-   "None"
-  ],
-  "uniqueMechanics": [
-   "Passive light source"
-  ],
-  "spawnMaps": [
-   "Aberration",
-   "Genesis Part 1"
-  ],
-  "spawnZones": [
-   "Fertile Land",
-   "Bioluminescence",
-   "Bog Biome"
-  ],
-  "rarityRating": "Common",
-  "levelRange": "1-150",
-  "packBehavior": "Swarms",
-  "territorialBehavior": "Passive",
-  "difficultyRating": "N/A",
-  "beginnerFriendly": true,
-  "endGameViable": true,
-  "bossFightCapable": false,
-  "pvpMeta": "None",
-  "resourceInvestment": "N/A",
-  "maintenanceLevel": "N/A",
-  "badgeCategories": [
-   "utility"
-  ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
-  "audit": {
-   "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "none",
-    "disputes": []
-   }
-  }
- },
  "Hati and Sköll": {
   "id": "HATI_SKOLL_328",
   "name": "Hati and Sköll",
@@ -52247,9 +51446,9 @@
    "boss",
    "combat"
   ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "ASB: knockout tame (Rock Elemental variant) — Casper asked to double-check, confirmed 2026-12-22",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -59729,9 +58928,9 @@
   "badgeCategories": [
    "combat"
   ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "Casper 2026-12-22: tameable during Fear Evolved (yearly)",
   "statScalingTamed": {
    "health": 0.27,
    "stamina": 0.1,
@@ -60219,9 +59418,9 @@
   "badgeCategories": [
    "combat"
   ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "Casper 2026-12-22: tameable during Fear Evolved (yearly)",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -60862,9 +60061,9 @@
   "badgeCategories": [
    "combat"
   ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "Casper 2026-12-22: tameable during Fear Evolved (yearly)",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -61020,9 +60219,9 @@
   "badgeCategories": [
    "combat"
   ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "Casper 2026-12-22: tameable during Fear Evolved (yearly)",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -61175,9 +60374,9 @@
   "badgeCategories": [
    "combat"
   ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "Casper 2026-12-22: tameable during Fear Evolved (yearly)",
   "statScalingTamed": {
    "health": 0.27,
    "stamina": 0.1,
@@ -61341,9 +60540,9 @@
   "badgeCategories": [
    "combat"
   ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "Casper 2026-12-22: tameable during Fear Evolved (yearly)",
   "statScalingTamed": {
    "health": 0.27,
    "stamina": 0.1,
@@ -70752,9 +69951,9 @@
    "combat",
    "boss"
   ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
+  "tameable": false,
+  "obtain": "wild",
+  "obtainNote": "Casper 2026-12-22: not tameable",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -71057,9 +70256,9 @@
    "combat",
    "boss"
   ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
+  "tameable": false,
+  "obtain": "wild",
+  "obtainNote": "Casper 2026-12-22: not tameable",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -74158,9 +73357,9 @@
   "badgeCategories": [
    "combat"
   ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
+  "tameable": false,
+  "obtain": "wild",
+  "obtainNote": "wiki Alpha Fire Wyvern: Fear Evolved skeletal variant, not tameable",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -77461,156 +76660,6 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
-   }
-  }
- },
- "Gargoyle": {
-  "id": "GARGOYLE_512",
-  "name": "Gargoyle",
-  "icon": "🗿",
-  "category": "flyer",
-  "rarity": "rare",
-  "source": "Lost Colony Expansion",
-  "variants": [
-   "Standard"
-  ],
-  "dossierText": "Gargoyles on Lost Colony are creatures of stone and shadow that have been frozen in time by a mysterious ancient statue. They are dormant and motionless until alerted by the Red Colony faction, at which point they awaken with terrifying speed and aggression. These are not the tameable Gargoyles of the Astraeos mod — the Lost Colony Gargoyles are pure hazards, guardians of the darkest regions of Arat Prime. Their stone hides are extremely resistant to conventional weapons, and they can fly, making them difficult to evade. None of these creatures carry the Lost effect, meaning they are permanently hostile.",
-  "temperament": "Aggressive (awakened)",
-  "diet": "N/A (Stone creature)",
-  "habitat": "Lost Colony (statue zones, Red Colony territory)",
-  "realWorldBasis": "Gargoyle (mythology)",
-  "sizeClass": "Large",
-  "tamingMethod": "Cannot be tamed",
-  "tamingType": "N/A — hostile, untameable. Awakened by the Red Colony.",
-  "preferredKibble": "N/A",
-  "favoriteFood": "N/A",
-  "tamingSpeed": "N/A",
-  "torpor": {
-   "baseValue": 4000,
-   "depleteRate": "N/A"
-  },
-  "specialRequirements": "Cannot be tamed. Dormant until Red Colony activates them.",
-  "baseStats": {
-   "health": 3000,
-   "stamina": 300,
-   "oxygen": 150,
-   "food": 0,
-   "weight": 400,
-   "melee": 85,
-   "speed": 100,
-   "torpor": 4000
-  },
-  "statScaling": {
-   "health": 600,
-   "stamina": 30,
-   "oxygen": 15,
-   "food": 0,
-   "weight": 8,
-   "melee": 4.25,
-   "speed": 0
-  },
-  "saddleLevel": 0,
-  "saddleType": "N/A",
-  "saddleArmor": 0,
-  "platformLimit": 0,
-  "specialAbilities": [
-   "Stone hide (high damage resistance)",
-   "flight",
-   "Red Colony alerting awakens dormant Gargoyles",
-   "area territorial aggression"
-  ],
-  "attackTypes": [
-   "Stone claw swipe",
-   "dive attack",
-   "stone bite"
-  ],
-  "canCarry": [
-   "Can grab survivors"
-  ],
-  "primaryRole": "Environmental hazard and territorial guardian",
-  "secondaryRoles": [
-   "Red Colony defense",
-   "area denial"
-  ],
-  "gatheringResources": [
-   "Stone",
-   "Raw Meat"
-  ],
-  "gatheringEfficiency": {},
-  "ratings": {
-   "combat": 8,
-   "transport": 0,
-   "speed": 7,
-   "survivability": 9
-  },
-  "speeds": {
-   "land": 20,
-   "flying": 38,
-   "swimming": 5,
-   "climbing": 5
-  },
-  "environmentalResistances": [
-   "Stone body — high physical resistance"
-  ],
-  "preferredBiome": "Dark zones, Red Colony territory",
-  "temperatureRange": {
-   "min": -40,
-   "max": 40
-  },
-  "oxygenRequirement": "Air breathing",
-  "breeding": {
-   "cooldown": "Cannot breed",
-   "gestationTime": "N/A",
-   "babyFoodConsumption": "N/A",
-   "maturationTime": "N/A",
-   "colorRegions": 0,
-   "colorRegionNames": [],
-   "mutationChance": 0,
-   "breedingDifficulty": "Cannot breed"
-  },
-  "workstation": "None",
-  "resourceProduction": "None",
-  "structureFunctions": "None",
-  "buffAuras": [
-   "None"
-  ],
-  "debuffAbilities": [
-   "None"
-  ],
-  "uniqueMechanics": [
-   "Dormant until Red Colony activates",
-   "stone body damage resistance"
-  ],
-  "spawnMaps": [
-   "Lost Colony"
-  ],
-  "spawnZones": [
-   "Statue zones",
-   "Red Colony territory",
-   "dark regions of Arat Prime"
-  ],
-  "rarityRating": "Rare",
-  "levelRange": "1-150",
-  "packBehavior": "Small groups",
-  "territorialBehavior": "Dormant until activated, then extremely aggressive",
-  "difficultyRating": "Hard",
-  "beginnerFriendly": false,
-  "endGameViable": false,
-  "bossFightCapable": false,
-  "pvpMeta": "None",
-  "resourceInvestment": "N/A",
-  "maintenanceLevel": "N/A",
-  "badgeCategories": [
-   "combat"
-  ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
-  "audit": {
-   "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "none",
     "disputes": []
    }
   }
