@@ -179,11 +179,13 @@
             gender: c.gender,
             baseStats: c.baseStats,
             mutations: c.mutations,
+            domestic: c.domestic,
+            level: c.level,
             availableForBreeding: (data.rawData as Record<string, unknown> | undefined)?.availableForBreeding === true,
             availableForTrade: (data.rawData as Record<string, unknown> | undefined)?.availableForTrade === true
         });
         shareMenuOpen = false;
-        flashShareToast(ok ? '✓ Discord copy ready' : 'Copy failed');
+        flashShareToast(ok ? '✓ Stats copied — paste in Discord' : 'Copy failed');
     }
 
     async function retireSpecimen() {
@@ -511,7 +513,7 @@
                         {#if shareMenuOpen}
                             <div class="share-menu">
                                 <button class="share-menu-item" onclick={doCopyLink}>📎 Copy Link</button>
-                                <button class="share-menu-item" onclick={doDiscordShare}>💬 Share to Discord</button>
+                                <button class="share-menu-item" onclick={doDiscordShare}>📋 Copy stats (no link)</button>
                             </div>
                         {/if}
                         {#if shareToast}

@@ -1,4 +1,4 @@
-import { getStat, type Stats } from '$lib/badges';
+import { getStat, computeBadges, type Stats } from '$lib/badges';
 
 export type ShareableCreature = {
 	name: string;
@@ -6,6 +6,8 @@ export type ShareableCreature = {
 	gender: string;
 	baseStats: Stats;
 	mutations: Stats;
+	domestic?: Stats;
+	level?: number;
 	availableForBreeding?: boolean;
 	availableForTrade?: boolean;
 };
@@ -43,8 +45,11 @@ function genderGlyph(g: string): string {
  *   💧 OXY 30 · 🍖 FOOD 44 (+8)
  *   ⚖️ WGT 41 · ⚔️ MEL 48 (+22)
  *   ━━━━━━━━━━━━━━━━━━━
+ *   🩸 Gold Bloodline · 🛡️ Boss Ready: Alpha
  *   ✅ Available for Breeding | Trade
+ *   -# Stats: wild (+mutation levels) · via TekOS
  *
+ * No URL anywhere — many Discord servers block links, so this has to stand alone.
  * Each stat shows the base value, then `(+N)` only when mutation levels > 0
  * — so clean stats stay clean and mutated lines pop. Species name bolded
  * via Discord markdown for header emphasis.
@@ -62,7 +67,8 @@ export function formatCreatureForDiscord(c: ShareableCreature): string {
 	const species = (c.species || 'CREATURE').toUpperCase();
 	const name = c.name || 'Unnamed';
 	const glyph = genderGlyph(c.gender);
-	const header = `🦕 **${species}** — "${name}"${glyph ? ' ' + glyph : ''}`;
+	const lvl = Number(c.level) > 0 ? ` · Lvl ${Number(c.level)}` : '';
+	const header = `🦕 **${species}** — "${name}"${glyph ? ' ' + glyph : ''}${lvl}`;
 
 	// 3 rows × 2 cols over the 6 core stats. Base and mutations broken out.
 	const statRows: string[] = [];
@@ -94,8 +100,17 @@ export function formatCreatureForDiscord(c: ShareableCreature): string {
 
 	const divider = '━━━━━━━━━━━━━━━━━━━';
 
+	const b = computeBadges(c.baseStats, c.mutations, c.species, c.domestic);
+	const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+	const badges: string[] = [];
+	if (b.bloodline) badges.push(`🩸 ${cap(b.bloodline)} Bloodline`);
+	if (b.bossReady) badges.push(`🛡️ Boss Ready: ${cap(b.bossReady)}`);
+	if (b.underdog) badges.push(`🐾 Underdog: ${cap(b.underdog)}`);
+
 	const lines = [header, divider, ...statRows, divider];
+	if (badges.length) lines.push(badges.join(' · '));
 	if (availLine) lines.push(availLine);
+	lines.push('-# Stats: wild (+mutation levels) · via TekOS');
 
 	return lines.join('\n');
 }

@@ -35,7 +35,7 @@
         evt?.stopPropagation(); evt?.preventDefault();
         const ok = await shareCreatureToDiscord(c);
         openShareMenuId = null;
-        flashToast(c.id, ok ? '✓ Discord copy ready' : 'Copy failed');
+        flashToast(c.id, ok ? '✓ Stats copied — paste in Discord' : 'Copy failed');
     }
     async function sendToTribeVault(c: { id: number }, evt?: MouseEvent) {
         evt?.stopPropagation(); evt?.preventDefault();
@@ -365,7 +365,7 @@
                 {#if openShareMenuId === item.ref.id}
                     <div class="share-menu">
                         <button class="share-menu-item" onclick={(evt) => doCopyLink(item.ref, evt)}>📎 Copy Link</button>
-                        <button class="share-menu-item" onclick={(evt) => doDiscordShare(item.ref, evt)}>💬 Share to Discord</button>
+                        <button class="share-menu-item" onclick={(evt) => doDiscordShare(item.ref, evt)}>📋 Copy stats (no link)</button>
                     </div>
                 {/if}
             </div>
