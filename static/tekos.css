@@ -1977,3 +1977,14 @@ select.form-control option { background: #0a1228; color: #f1f5f9; }
     .tek-stage { padding-left: clamp(20px, 3vw, 32px); }
     #appMainContent .tek-stage { max-width: calc(1320px - var(--sidebar-w) + 60px); }
 }
+
+/* ── Page header on phones (Casper's screenshots 2026-12-22) ─────────────
+   With an action button beside it, the title column was squeezed narrower than
+   the word ("OVERSEER", "SPECIMENS") and clipped. Stack the buttons under the
+   title instead, and let very long titles wrap rather than get cut off.     */
+@media (max-width: 640px) {
+    .page-header.with-actions { flex-direction: column; align-items: flex-start; gap: 14px; }
+    .page-header .page-header-text { width: 100%; flex: none; }
+    .page-header .page-title { font-size: clamp(1.5rem, 8vw, 2rem); overflow-wrap: anywhere; }
+    .page-header .page-header-actions { display: flex; flex-wrap: wrap; gap: 8px; max-width: 100%; }
+}

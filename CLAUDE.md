@@ -106,7 +106,7 @@ Full scope doc: https://claude.ai/artifact/6Lxg6vNr6UsgLrw2xLCtFy (built / half-
 - Hydraskos: 3 sources say Gamma = artifacts only; blendsgaming says apex drops on Gamma too (site shows the majority).
 - Master Controller mission counts 58/116/168 are ASE figures.
 - Stats for Xeranox, Khoron, Zuffin, Vitryon, Silvanor, Nanuqo, Pyraxus, Qilin, Tidepup are wiki-only until ARK Smart Breeding updates.
-- **Mobile bug (user-reported 2026-12-19):** Overseer main page header is cut off in portrait. The mock-data check at 390/360 didn't catch it — likely real-data content (long names / counts) in the hero. Fix next UI pass.
+- **Mobile header bug — FIXED 2026-12-22:** shared `.page-header` (static/tekos.css) squeezed the title beside the action button and clipped it ("OVEI", "SPECIMEN" on Casper's 412px phone). ≤640px now stacks actions under the title. Checked every PageHeader page at 412 + 360.
 - Never seen live: Notifications Accept/Decline, Domestic column, new badge sections, OCR level read from a real photo.
 
 ## Mobile layout check (sandbox)
