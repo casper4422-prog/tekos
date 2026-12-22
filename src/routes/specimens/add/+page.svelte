@@ -1,5 +1,7 @@
 <script lang="ts">
     import { loadSpeciesDb } from '$lib/speciesDb';
+    import ThrallTypePicker from '$lib/components/ThrallTypePicker.svelte';
+    import { withoutThrallTypes } from '$lib/thralls';
     import { onMount, tick } from 'svelte';
     import { goto } from '$app/navigation';
     import MutationCounterInput from '$lib/components/MutationCounterInput.svelte';
@@ -2263,7 +2265,7 @@
                             <div class="field-label">Species <span class="req">*</span></div>
                             <input class="field-input" id="fSpecies" list="speciesList" placeholder="e.g. Yutyrannus" bind:value={fSpecies} />
                             <datalist id="speciesList">
-                                {#each speciesList as s}<option value={s}></option>{/each}
+                                {#each withoutThrallTypes(speciesList) as s}<option value={s}></option>{/each}
                             </datalist>
                         </div>
                         <div class="field">
@@ -2284,6 +2286,7 @@
                                 <button class="gender-opt" class:active={fGender === '?'} onclick={() => fGender = '?'} data-g="?">? Unknown</button>
                             </div>
                         </div>
+                        <ThrallTypePicker bind:species={fSpecies} {speciesList} />
                         <div class="field">
                             <div class="field-label">Home server</div>
                             <select class="field-select" id="fServer" bind:value={fServer}>

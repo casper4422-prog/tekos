@@ -1,6 +1,6 @@
 # Missing creatures tracker (started 2026-12-22)
 
-Working map by map with Casper. **Do not build from this list until he says so.** Maps in scope (Loaded Crysis cluster): The Island ✔ ·
+Working map by map with Casper. **BUILT AND PUSHED 2026-12-22** (`scripts/audit/build_2026_12_22_a.py` + `_b.py`, Thrall menu `ThrallTypePicker.svelte`). Kept as the record of rulings. Maps in scope (Loaded Crysis cluster): The Island ✔ ·
 Scorched Earth ✔ · The Center ✔ · Aberration ✔ · Extinction ✔ · Ragnarok ✔ · Valguero ✔ · Lost Colony ✔ · Genesis 1 ✔ · Astraeos ✔ · Dragontopia ✔. **All 11 maps checked 2026-12-22.**
 Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 
@@ -116,3 +116,11 @@ Diseased Leech, Light Bug, Polar Bear, Yeti). Next (Casper decides): build the a
 - Later with Genesis 2: R-Acrocanthosaurus, R-Cryolophosaurus, R-Deinotherium, R-Helicoprion. Unsure: Aberrant Deinosuchus, Scorched Acrocanthosaurus (April 2026).
 
 ## BUILD TOTALS: add 129 (13 tames incl. 2 Moro Gen 2 · 16 Thralls · 100 wild) · move 3 to vault · remove 6 · hide 20 · fix maps · Thrall type picker
+
+## Build notes (2026-12-22)
+- Now 679 entries: vault 407 · Wild & Bosses 252 · hidden 20. Re-running map_check on all 11 maps shows nothing missing.
+- Thralls: 13 types in the menu. Bounty Hunter, Cavalry Commander, Forgemaster are outpost bosses per the wiki's file names → Wild & Bosses, not in the menu.
+- "Not sure" = the general `Thrall` entry. All owned Thrall types share the wiki's single Thrall stat table.
+- No stats published yet: 6 Dragontopia S-, Bloated/Hulking Revenant, 6 newest ghosts, holiday creatures, Stone Juggernaut/Sentinel, 3 Thrall bosses.
+- S- creatures whose normal/Aberrant version doesn't spawn on Aberration were taken off it (S-Allosaurus, S-Basilosaurus, S-Daeodon, S-Rex, S-Therizinosaurus,
+  S-Thylacoleo, S-Acrocanthosaurus, S-Argentavis, S-Direwolf).
