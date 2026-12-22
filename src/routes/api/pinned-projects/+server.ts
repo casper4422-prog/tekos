@@ -13,7 +13,7 @@
  *   GET    → returns { projects: BreedingProject[] }
  *   POST   → body { creatureId, focusStat, targetMutations? }
  *            upserts the entry for that (creatureId, focusStat). Enforces a
- *            hard cap of 6 total projects per user (any stat, any creature).
+ *            no user-facing limit; a 100-project safety cap per user.
  *            focusStat is required — without one, there's nothing to track.
  *   DELETE → ?id=N&focusStat=X removes the matching project. Without
  *            focusStat, removes all projects for that creature.
@@ -24,7 +24,8 @@ import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
 
 const FOCUS_STATS = new Set(['HP', 'STA', 'OXY', 'FOOD', 'WGT', 'MEL', 'CRA', 'SPD']);
-const HARD_MAX = 6;
+// No visible limit (Casper, 2026-12-22) — this is only a safety net against runaway scripts.
+const HARD_MAX = 100;
 
 export type PinnedProject = {
     id: number;

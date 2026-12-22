@@ -352,7 +352,7 @@
             <span class="pip"></span>
             Active Breeding Projects
             {#if pinned.length > 0}
-                <span class="count">{pinned.length} / 6</span>
+                <span class="count">{pinned.length}</span>
             {/if}
             <span class="rule"></span>
             {#if pinned.length > 0}
@@ -365,7 +365,7 @@
                     </button>
                 </div>
             {/if}
-            <button type="button" class="action" disabled={pinned.length >= 6} onclick={() => { pinModalMode = 'project'; pinModalOpen = true; }}>+ Pin Project <span class="arrow">▸</span></button>
+            <button type="button" class="action" onclick={() => { pinModalMode = 'project'; pinModalOpen = true; }}>+ Pin Project <span class="arrow">▸</span></button>
         </div>
         {#if pinned.length === 0}
             <div class="pinned-empty">

@@ -71,7 +71,7 @@
         existingProjectId = null,
         existingProject = null,
         existingProjects = [],
-        maxProjects = 6,
+        maxProjects = 100,
         maxFeatured = 4,
         onSave
     }: Props = $props();
