@@ -1,6 +1,8 @@
 <script lang="ts">
     import { onMount, tick } from 'svelte';
     import { goto } from '$app/navigation';
+    import MutationCounterInput from '$lib/components/MutationCounterInput.svelte';
+    import { counterFields } from '$lib/mutationCounter';
     import { page } from '$app/stores';
     import { computeBadges } from '$lib/badges';
     import { checkLevel, type CellCandidate, type CheckResult, type Triple } from '$lib/ocr/levelCheck';
@@ -23,6 +25,8 @@
     let fGender  = $state<'M' | 'F' | '?'>('M');
     let fServer  = $state('');
     let fNotes   = $state('');
+    let fMutsM   = $state('');
+    let fMutsP   = $state('');
     let fStats   = $state<Record<StatKey, number>>({ HP:0, STA:0, OXY:0, FOOD:0, WGT:0, MEL:0, CRA:0 });
     let fMuts    = $state<Record<StatKey, number>>({ HP:0, STA:0, OXY:0, FOOD:0, WGT:0, MEL:0, CRA:0 });
     // Domestic = levels the player put in after taming. Counts toward Boss Ready /
@@ -2131,6 +2135,7 @@
             gender: genderLong,
             server: fServer.trim() || undefined,
             notes: fNotes.trim() || undefined,
+            ...counterFields(fMutsM, fMutsP),
             baseStats: {
                 Health: fStats.HP, Stamina: fStats.STA, Oxygen: fStats.OXY,
                 Food: fStats.FOOD, Weight: fStats.WGT, Melee: fStats.MEL, Crafting: fStats.CRA
@@ -2162,6 +2167,7 @@
                 fName = '';
                 fLevel = 1;
                 fNotes = '';
+                fMutsM = ''; fMutsP = '';
                 fStats = { HP:0, STA:0, OXY:0, FOOD:0, WGT:0, MEL:0, CRA:0 };
                 fMuts  = { HP:0, STA:0, OXY:0, FOOD:0, WGT:0, MEL:0, CRA:0 };
                 fDom   = { HP:0, STA:0, OXY:0, FOOD:0, WGT:0, MEL:0, CRA:0 };
@@ -2520,8 +2526,8 @@
                     <div class="stats-grid">
                         <div class="stats-head">Stat</div>
                         <div class="stats-head r">Base</div>
-                        <div class="stats-head r">Mutations</div>
-                        <div class="stats-head r">Domestic</div>
+                        <div class="stats-head r"><span class="long">Mutations</span><span class="short">Mut</span></div>
+                        <div class="stats-head r"><span class="long">Domestic</span><span class="short">Dom</span></div>
                         <div class="stats-head r">Total</div>
 
                         {#each STATS as s}
@@ -2537,6 +2543,15 @@
                     <div class="stats-help">
                         ⓘ As you type, watch the right panel — TekOS auto-calculates which Bloodline tier and Boss Ready badges this specimen will unlock.
                     </div>
+                </div>
+
+                <!-- MUTATION COUNTER (lineage, from the Ancestry screen) -->
+                <div class="form-section optional">
+                    <div class="form-section-head">
+                        <div class="form-section-title">Mutation Counter</div>
+                        <div class="optional-tag">Optional</div>
+                    </div>
+                    <MutationCounterInput bind:maternal={fMutsM} bind:paternal={fMutsP} />
                 </div>
 
                 <!-- FREEFORM NOTES -->
@@ -3955,4 +3970,14 @@
 /* Hide manual form when in import modes */
 .manual-area { display: block; }
 .manual-area.hidden { display: none; }
+
+.stats-head .short { display: none; }
+/* Phone: stat boxes are ~45px wide — drop side padding + spinner arrows so digits fit */
+@media (max-width: 420px) {
+    .stats-head .long { display: none; }
+    .stats-head .short { display: inline; }
+    .stats-input { padding: 7px 2px; text-align: center; -moz-appearance: textfield; appearance: textfield; }
+    .stats-input::-webkit-outer-spin-button,
+    .stats-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+}
 </style>

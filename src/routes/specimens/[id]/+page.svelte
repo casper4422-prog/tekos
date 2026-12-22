@@ -1,6 +1,7 @@
 <script lang="ts">
     import type { PageData } from './$types';
     import { onMount } from 'svelte';
+    import { readCounter } from '$lib/mutationCounter';
     import { computeBadges, getStat, badgeProgress, type Stats } from '$lib/badges';
     import BadgeProgressPanel from '$lib/components/BadgeProgress.svelte';
     import { copyCreatureLink, shareCreatureToDiscord } from '$lib/discordShare';
@@ -8,6 +9,7 @@
 
     let { data }: { data: PageData } = $props();
     const c = $derived(data.creature);
+    const counter = $derived(readCounter(c));
 
     const STATS = ['HP', 'STA', 'OXY', 'FOOD', 'WGT', 'MEL', 'CRA'] as const;
     type StatKey = typeof STATS[number];
@@ -728,6 +730,17 @@
                             <span class="avail-pill" class:on={c.availableForTrade}>{c.availableForTrade ? '✓' : '—'} Trade</span>
                         {/if}
                     </span>
+
+                    {#if counter}
+                        <span class="key">Mutation Counter</span>
+                        <span class="val mono-val">
+                            {#if counter.maternal !== undefined}
+                                <span class="mc-line">Mother {counter.maternal.toLocaleString()}</span>
+                                <span class="mc-line">Father {counter.paternal?.toLocaleString()}</span>
+                            {/if}
+                            <span class="mc-line"><b>{counter.total.toLocaleString()}</b> total</span>
+                        </span>
+                    {/if}
 
                     <span class="key">Color Regions</span>
                     <span class="val color-regions">
@@ -1817,6 +1830,9 @@
 .prov-grid .val.accent { color: rgb(var(--cat-rgb)); font-weight: 700; text-decoration: none; }
 .prov-grid .val.tribe  { color: var(--tek-amber); font-weight: 600; }
 
+.mono-val { font-family: 'JetBrains Mono', 'Consolas', monospace; word-break: break-word; }
+.mono-val b { color: #c084fc; }
+.mc-line { display: block; }
 .prov-notes {
     margin-top: 14px;
     padding-top: 12px;

@@ -108,7 +108,8 @@
         const list = toImport.map(r => ({
             name: r.name, species: r.species, gender: r.gender, level: r.level,
             baseStats: r.baseStats, mutations: r.mutations, domestic: r.domestic,
-            owner: r.owner, notes: r.notes, source
+            owner: r.owner, notes: r.notes, source,
+            mutsMaternal: r.mutsMaternal, mutsPaternal: r.mutsPaternal, mutsTotal: r.mutsTotal
         }));
         progress = { done: 0, total: list.length };
         let inserted = 0, skipped = 0;

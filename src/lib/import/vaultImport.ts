@@ -28,6 +28,11 @@ export type ImportRow = {
 	domestic: StatBlock;
 	owner?: string;
 	notes?: string;
+	/** Lineage mutation counter (Ancestry screen). Separate from per-stat mutation levels. */
+	mutsMaternal?: number;
+	mutsPaternal?: number;
+	/** Only the combined counter is known (e.g. ASB's MutationCount column). */
+	mutsTotal?: number;
 	dead: boolean;
 	issues: Issue[];
 };
@@ -44,6 +49,11 @@ const ASB_INDEX: Array<[number, StatKey]> = [
 	[0, 'Health'], [1, 'Stamina'], [3, 'Oxygen'], [4, 'Food'], [7, 'Weight'], [8, 'Melee'], [9, 'Speed'], [11, 'Crafting']
 ];
 const MAX_ROWS = 5000;
+/** Counters can reach hundreds of millions on long-bred lines; keep them exact up to 1e15. */
+export const counterOf = (v: unknown): number | undefined => {
+	const n = Math.trunc(Number(typeof v === 'string' ? v.replace(/[,\s]/g, '') : v));
+	return Number.isFinite(n) && n >= 0 ? Math.min(n, 1e15) : undefined;
+};
 const clampLevel = (n: unknown) => {
 	const v = Math.trunc(Number(n));
 	return Number.isFinite(v) && v > 0 ? Math.min(v, 1000) : 0;
@@ -70,6 +80,9 @@ function finishIssues(r: ImportRow) {
 	if (r.dead) r.issues.push({ level: 'warn', msg: 'Marked dead in ASB' });
 	if (!r.baseStats.Health && !r.baseStats.Melee) r.issues.push({ level: 'warn', msg: 'No Health or Melee points — badges won\'t count it' });
 	if (r.gender === 'Unknown') r.issues.push({ level: 'warn', msg: 'Gender unknown' });
+	// Each mutation adds exactly 2 levels, so mutation levels are always even (Casper, 2026-12-22)
+	const odd = Object.entries(r.mutations).filter(([, v]) => (v ?? 0) % 2 === 1).map(([k]) => k);
+	if (odd.length) r.issues.push({ level: 'warn', msg: `Odd mutation levels in ${odd.join(', ')} — mutations always add 2, so check this` });
 }
 
 // ── ARK Smart Breeding library (.asb) ───────────────────────────────────
@@ -114,6 +127,8 @@ export function parseAsbLibrary(text: string, lookup: SpeciesLookup): ParseResul
 			baseStats, mutations, domestic,
 			owner: c.owner ? String(c.owner).slice(0, 80) : undefined,
 			notes: c.note ? String(c.note).slice(0, 2000) : undefined,
+			mutsMaternal: counterOf(c.mutationsMaternal) ?? 0,
+			mutsPaternal: counterOf(c.mutationsPaternal) ?? 0,
 			dead: Number(c.status) === 1,
 			issues: []
 		};
@@ -136,7 +151,7 @@ const STAT_WORDS: Array<[RegExp, StatKey]> = [
 ];
 
 type Col =
-	| { kind: 'species' | 'name' | 'gender' | 'level' | 'owner' | 'notes' | 'status' }
+	| { kind: 'species' | 'name' | 'gender' | 'level' | 'owner' | 'notes' | 'status' | 'mutsM' | 'mutsP' | 'mutsT' }
 	| { kind: 'stat'; stat: StatKey; part: 'base' | 'mut' | 'dom' }
 	| { kind: 'ignore' };
 
@@ -148,6 +163,12 @@ function classifyHeader(h: string): Col {
 	let core = raw.replace(/_(w|m|d)$/, '');
 	let part: 'base' | 'mut' | 'dom' = suffix === 'm' ? 'mut' : suffix === 'd' ? 'dom' : 'base';
 	let flat = core.replace(/[^a-z]/g, '');
+	// Lineage counters — checked before stat words so "Mutations" alone isn't read as a stat
+	if (!suffix) {
+		if (/^(matrilineal|maternal|mothermutations|mutationsmaternal|mutationsmother|mutsm)$/.test(flat)) return { kind: 'mutsM' };
+		if (/^(patrilineal|paternal|fathermutations|mutationspaternal|mutationsfather|mutsp)$/.test(flat)) return { kind: 'mutsP' };
+		if (/^(mutationcount|mutationcounter|mutations|totalmutations|muts)$/.test(flat)) return { kind: 'mutsT' };
+	}
 	if (!suffix) {
 		if (/(mutations?|muts?)$/.test(flat) && flat.replace(/(mutations?|muts?)$/, '')) { part = 'mut'; flat = flat.replace(/(mutations?|muts?)$/, ''); }
 		else if (/(domestic|dom)$/.test(flat) && flat.replace(/(domestic|dom)$/, '')) { part = 'dom'; flat = flat.replace(/(domestic|dom)$/, ''); }
@@ -221,6 +242,9 @@ export function parseTable(text: string, lookup: SpeciesLookup): ParseResult {
 				case 'owner': r.owner = v.slice(0, 80); break;
 				case 'notes': r.notes = v.slice(0, 2000); break;
 				case 'status': r.dead = /^dead$/i.test(v); break;
+				case 'mutsM': r.mutsMaternal = counterOf(v); break;
+				case 'mutsP': r.mutsPaternal = counterOf(v); break;
+				case 'mutsT': r.mutsTotal = counterOf(v); break;
 				case 'stat': {
 					const n = clampLevel(v);
 					if (!n) break;

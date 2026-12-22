@@ -1,6 +1,8 @@
 <script lang="ts">
     import { onMount } from 'svelte';
     import { goto } from '$app/navigation';
+    import MutationCounterInput from '$lib/components/MutationCounterInput.svelte';
+    import { counterFields } from '$lib/mutationCounter';
     import type { PageData } from './$types';
     import PageHeader from '$lib/components/PageHeader.svelte';
     import CreatureNotesFields from '$lib/components/CreatureNotesFields.svelte';
@@ -38,6 +40,8 @@
     );
     let fServer  = $state(String(c.server ?? ''));
     let fNotes   = $state(String(c.notes ?? ''));
+    let fMutsM   = $state(c.mutationsMaternal != null ? String(c.mutationsMaternal) : '');
+    let fMutsP   = $state(c.mutationsPaternal != null ? String(c.mutationsPaternal) : '');
     let fAvailBreed    = $state(c.availableForBreeding === true);
     let fAvailTrade    = $state(c.availableForTrade === true);
     let fColorRegions  = $state<string[]>(initialColorRegions);
@@ -108,6 +112,7 @@
             gender: fGender,
             server: fServer.trim() || undefined,
             notes: fNotes.trim() || undefined,
+            ...counterFields(fMutsM, fMutsP),
             baseStats,
             mutations,
             domestic,
@@ -224,6 +229,15 @@
                     bind:availableForTrade={fAvailTrade}
                     bind:colorRegions={fColorRegions}
                 />
+            </div>
+
+            <!-- Mutation counter (lineage) -->
+            <div class="form-section optional">
+                <div class="form-section-head">
+                    <div class="form-section-title">Mutation Counter</div>
+                    <div class="optional-tag">Optional</div>
+                </div>
+                <MutationCounterInput bind:maternal={fMutsM} bind:paternal={fMutsP} />
             </div>
 
             <!-- Freeform notes -->

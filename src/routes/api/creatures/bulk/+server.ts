@@ -4,6 +4,7 @@ import type { Prisma } from '@prisma/client';
 import { db } from '$lib/db';
 import { requireUser } from '$lib/auth';
 import SPECIES from '$lib/import/tekosSpecies.json';
+import { counterOf } from '$lib/import/vaultImport';
 
 // POST /api/creatures/bulk — saves rows from /specimens/import (ASB library or pasted sheet).
 // Body: { creatures: [{ name, species, gender, level, baseStats, mutations, domestic, owner?, notes? }] }
@@ -52,6 +53,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 		const level = lvl(c.level) || 1 + sum(baseStats) + sum(mutations) + sum(domestic);
 		const notes = str(c.notes, 2000);
 		const owner = str(c.owner, 80);
+		const mM = counterOf(c.mutsMaternal), mP = counterOf(c.mutsPaternal), mT = counterOf(c.mutsTotal);
 		data.push({
 			userId: uid,
 			data: {
@@ -62,6 +64,9 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 				baseStats, mutations, domestic,
 				...(notes ? { notes } : {}),
 				...(owner ? { owner } : {}),
+				...(mM !== undefined ? { mutationsMaternal: mM } : {}),
+				...(mP !== undefined ? { mutationsPaternal: mP } : {}),
+				...(mM === undefined && mP === undefined && mT !== undefined ? { mutationsTotal: mT } : {}),
 				importedFrom: c.source === 'asb' ? 'asb' : 'sheet'
 			}
 		});

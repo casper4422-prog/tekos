@@ -15,6 +15,9 @@ export type SpecimenDetail = {
     mutations: Stats;
     domestic: Stats;
     notes?: string;
+    mutationsMaternal?: number;
+    mutationsPaternal?: number;
+    mutationsTotal?: number;
     server?: string;
     imprint?: number;
     wildLevel?: number;
@@ -120,6 +123,9 @@ export const load: PageServerLoad = async ({ params, locals }) => {
         mutations: (d.mutations as Stats) ?? {},
         domestic: (d.domestic as Stats) ?? {},
         notes:     typeof d.notes === 'string' ? d.notes : undefined,
+        mutationsMaternal: typeof d.mutationsMaternal === 'number' ? d.mutationsMaternal : undefined,
+        mutationsPaternal: typeof d.mutationsPaternal === 'number' ? d.mutationsPaternal : undefined,
+        mutationsTotal:    typeof d.mutationsTotal === 'number' ? d.mutationsTotal : undefined,
         server:    typeof d.server === 'string' ? d.server : undefined,
         imprint:   typeof d.imprint === 'number' ? d.imprint : undefined,
         wildLevel: typeof d.wildLevel === 'number' ? d.wildLevel : undefined,
