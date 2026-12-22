@@ -65,3 +65,13 @@ Rule: one meaning per field, fixed vocabulary where the game has one, `null` = u
 Casper: Astral = Astraeos alpha-style variants; Lightning = Astraeos corrupted-style. All 13 Astral + 17 Lightning entries are
 already untameable in the DB → sequester with the alphas/corrupted. Name check vs ASB: ASB has Lightning Triceratops (missing
 from TekOS); TekOS has Lightning Deathworm, Lightning Fire Wyvern, Astral Pulmonoscorpius Monarch that ASB lacks → verify on wiki.
+
+## Decisions (Casper, 2026-12-22)
+- **Drop the 1–10 `ratings`** (combat/transport/speed/survivability). Replace with Dododex's yes/no categories, read per creature
+  in the cloud browser: Battle Creatures, Gatherers, Pack Mules, Fast Creatures, Early Game, Midgame, Endgame, Quick & Easy Taming,
+  Shoulder Mounts, Platform Saddle, Tek Saddle, Multi-Passenger, Rideable While Wielding Weapon → new field `dododexTags: string[]`.
+  difficultyRating / beginnerFriendly / endGameViable come from Early/Mid/Endgame + Quick & Easy Taming.
+- **Keep** pvpMeta, maintenanceLevel, resourceInvestment, rarityRating — flagged `opinionChecked: false` for Casper's YouTube pass.
+- bossFightCapable: no Dododex equivalent ("Bosses" = the bosses themselves) — keep, flagged unchecked.
+- Mods: Loaded Crysis cluster confirmed running **S-Dino Variants** and **Moro's Indomitable Duo** (Moro Rex/Raptor real).
+  S-Dino Fantastic Tames, Astraeos Mythological, ARK Additions unconfirmed — Casper to check on Xbox; keep, check last.
