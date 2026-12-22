@@ -116,7 +116,8 @@
 
     async function bump(p: Pinned, delta: number) {
         const cur = mutationCounts[p.projectId] ?? 0;
-        const next = Math.max(0, cur + delta);
+        // Each mutation = 2 levels; stored + shown as mutation LEVELS (Casper, 2026-12-22)
+        const next = Math.max(0, Math.min(255, cur + delta));
         mutationCounts[p.projectId] = next;
         // Persist to creature.mutations[focusStat] via PATCH so the Individual
         // page and any other project on the same creature read the latest count.
@@ -404,12 +405,12 @@
                             <div class="project-focus-stat">{focusBase}</div>
                         </div>
                         <div class="project-counter">
-                            <button class="project-btn minus" title="Decrement {focusLabel} mutations" onclick={(e) => { e.stopPropagation(); bump(c, -1); }}>−</button>
+                            <button class="project-btn minus" title="Remove one {focusLabel} mutation (−2 levels)" onclick={(e) => { e.stopPropagation(); bump(c, -2); }}>−</button>
                             <div class="project-counter-center">
                                 <div class="project-counter-num">{currentMut}{targetMut > 0 ? ` / ${targetMut}` : ''}</div>
-                                <div class="project-counter-lbl">{focusLabel} Mutations</div>
+                                <div class="project-counter-lbl">{focusLabel} Mutation Levels</div>
                             </div>
-                            <button class="project-btn plus" title="Increment {focusLabel} mutations — new baby with +1" onclick={(e) => { e.stopPropagation(); bump(c, 1); }}>+</button>
+                            <button class="project-btn plus" title="New baby with one more {focusLabel} mutation (+2 levels)" onclick={(e) => { e.stopPropagation(); bump(c, 2); }}>+</button>
                         </div>
                         <div class="project-meta">
                             <div class="project-meta-row"><span class="key">Last bred</span><span class="val">{relativeTime(c.createdAt)}</span></div>
@@ -437,9 +438,9 @@
                             <span class="pin-list-focus-label">{focusLabel}</span>
                         </div>
                         <div class="pin-list-counter">
-                            <button class="project-btn minus" title="Decrement {focusLabel} mutations" onclick={(e) => { e.stopPropagation(); bump(c, -1); }}>−</button>
+                            <button class="project-btn minus" title="Remove one {focusLabel} mutation (−2 levels)" onclick={(e) => { e.stopPropagation(); bump(c, -2); }}>−</button>
                             <span class="pin-list-counter-num">{currentMut}{targetMut > 0 ? ` / ${targetMut}` : ''}</span>
-                            <button class="project-btn plus" title="Increment {focusLabel} mutations — new baby with +1" onclick={(e) => { e.stopPropagation(); bump(c, 1); }}>+</button>
+                            <button class="project-btn plus" title="New baby with one more {focusLabel} mutation (+2 levels)" onclick={(e) => { e.stopPropagation(); bump(c, 2); }}>+</button>
                         </div>
                         <button class="pin-unpin" title="Unpin this {focusLabel} project" aria-label="Unpin {focusLabel} project for {c.name}" onclick={(e) => { e.stopPropagation(); unpinProject(c); }}>×</button>
                     </div>

@@ -235,7 +235,8 @@
         if (c) targetMutations = mutsForStat(c, s);
     }
     function bumpCounter(delta: number) {
-        targetMutations = Math.max(0, Math.min(99, targetMutations + delta));
+        // Mutation LEVELS (each mutation = 2 levels), capped at ASA's 255 mutated levels
+        targetMutations = Math.max(0, Math.min(255, targetMutations + delta));
     }
 
     function close() {
@@ -492,12 +493,12 @@
                         <!-- Step 3: Target mutations counter -->
                         <div class="pm-step modal-section">
                             <div class="modal-section-label">
-                                <span class="num">3</span>Target Mutations
+                                <span class="num">3</span>Target Mutation Levels
                             </div>
                             <div class="mut-counter counter">
-                                <button class="counter-btn minus" aria-label="Decrement" onclick={() => bumpCounter(-1)}>−</button>
+                                <button class="counter-btn minus" aria-label="Decrement" onclick={() => bumpCounter(-2)}>−</button>
                                 <div class="counter-num">{targetMutations}</div>
-                                <button class="counter-btn plus" aria-label="Increment" onclick={() => bumpCounter(1)}>+</button>
+                                <button class="counter-btn plus" aria-label="Increment" onclick={() => bumpCounter(2)}>+</button>
                             </div>
                             <div class="counter-hint">
                                 {#if selectedCreature && focusStat}
@@ -505,7 +506,7 @@
                                 {:else if selectedCreature}
                                     Pick a focus stat to pre-fill from "{selectedCreature.data.name || 'Unnamed'}"
                                 {:else}
-                                    Max 99 · default 0
+                                    Mutation levels · +/− steps 2 (one mutation) · max 255
                                 {/if}
                             </div>
                         </div>

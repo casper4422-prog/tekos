@@ -87,6 +87,8 @@
     // and the Badge dropdown all got stripped — they added clutter without
     // matching how the user actually filters their roster.
     let filterGender = $state<'any' | 'male' | 'female'>('any');
+    // Clean = zero mutation levels in every stat (the females you breed to a mutated male)
+    let filterMuts = $state<'any' | 'clean' | 'mutated'>('any');
 
     /* ── Category mapping from species name ───────────────────────────── */
     const CATEGORY_MAP: Record<string, string> = {
@@ -228,6 +230,8 @@
         if (filterGender !== 'any') {
             list = list.filter(e => e.ref.gender.toLowerCase() === filterGender);
         }
+        if (filterMuts === 'clean') list = list.filter(e => e.muts === 0);
+        else if (filterMuts === 'mutated') list = list.filter(e => e.muts > 0);
         const sorted = [...list];
         switch (sortMode) {
             case 'Mutations ↓':    sorted.sort((a,b) => b.muts - a.muts); break;
@@ -268,9 +272,10 @@
 
     {#snippet specimensSub()}
         <span class="prefix">›</span>
-        <span class="stat-num">{enriched.length}</span> SAVED · <span class="stat-num">{speciesCount}</span> SPECIES · <span class="stat-num">{totalMutationsAll}</span> MUTATIONS
+        <span class="stat-num">{enriched.length}</span> SAVED · <span class="stat-num">{speciesCount}</span> SPECIES · <span class="stat-num">{totalMutationsAll}</span> MUTATION LEVELS
     {/snippet}
     {#snippet specimensActions()}
+        <a class="btn-import" href="/specimens/planner">Planner</a>
         <a class="btn-import" href="/specimens/import">Import</a>
         <a class="btn-add" href="/specimens/add"><span class="glyph">⬡</span> Log Specimen</a>
     {/snippet}
@@ -326,6 +331,12 @@
                 <button class="adv-chip" class:active={filterGender === 'any'} onclick={() => filterGender = 'any'}>Any</button>
                 <button class="adv-chip" class:active={filterGender === 'male'} onclick={() => filterGender = 'male'}>♂ Male</button>
                 <button class="adv-chip" class:active={filterGender === 'female'} onclick={() => filterGender = 'female'}>♀ Female</button>
+            </div>
+            <div class="adv-group">
+                <span class="adv-label">Mutations</span>
+                <button class="adv-chip" class:active={filterMuts === 'any'} onclick={() => filterMuts = 'any'}>Any</button>
+                <button class="adv-chip" class:active={filterMuts === 'clean'} onclick={() => filterMuts = 'clean'} title="No mutation levels in any stat">Clean</button>
+                <button class="adv-chip" class:active={filterMuts === 'mutated'} onclick={() => filterMuts = 'mutated'}>Mutated</button>
             </div>
         </div>
     </div>
@@ -1273,5 +1284,15 @@
     .list-row-wrap > .card-actions { padding-right: 4px; }
     .btn-add { font-size: 0.7rem; padding: 9px 14px; }
     .stage { padding: 60px 14px 80px; }
+}
+/* Small phones: tier pill gets its own line so long species names don't run into the level */
+@media (max-width: 420px) {
+    .list-row-main { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; }
+    .list-row .tier { grid-column: 1 / -1; justify-self: start; }
+    .list-species, .list-nick { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .list-row-stats { gap: 2px; padding-left: 12px; padding-right: 8px; }
+    .stat-mini { padding-left: 0; padding-right: 0; min-width: 0; }
+    .stat-mini-lbl { letter-spacing: 0.04em; }
+    .stat-mini-mut { font-size: 0.62rem; letter-spacing: -0.02em; }
 }
 </style>

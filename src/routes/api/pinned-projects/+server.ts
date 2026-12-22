@@ -69,7 +69,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
     const focusStat = rawStat;
     const targetMutations = Math.max(
         0,
-        Math.min(99, Number((body as { targetMutations?: unknown }).targetMutations) || 0)
+        Math.min(255, Number((body as { targetMutations?: unknown }).targetMutations) || 0)
     );
 
     // Verify ownership of the creature
