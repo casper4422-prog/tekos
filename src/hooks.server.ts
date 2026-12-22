@@ -1,6 +1,12 @@
-import type { Handle } from '@sveltejs/kit';
+import type { Handle, ServerInit } from '@sveltejs/kit';
+import { registerCommands } from '$lib/discordBot/commands';
 import { verifyToken, COOKIE_NAME } from '$lib/auth';
 import { isSessionValid } from '$lib/sessions';
+
+// Register the Discord bot's slash commands once per server start (no-op without the env vars).
+export const init: ServerInit = async () => {
+	registerCommands().catch(e => console.warn('[discord-bot] register failed:', (e as Error).message));
+};
 
 export const handle: Handle = async ({ event, resolve }) => {
 	event.locals.user = null;

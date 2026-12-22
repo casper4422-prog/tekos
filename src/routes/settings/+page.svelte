@@ -607,7 +607,7 @@
         kickChannel?: string; rumbleChannel?: string;
         tiktokHandle?: string; twitterHandle?: string;
         discordWebhook?: string;
-        discordEvents?: Partial<Record<'tribeAnnounce' | 'warRoom' | 'badge' | 'trade', boolean>>;
+        discordEvents?: Partial<Record<'tribeAnnounce' | 'warRoom' | 'badge' | 'trade' | 'offerDm', boolean>>;
     };
     let discordWebhook = $state(initialIntegrations.discordWebhook ?? '');
     // Each event defaults ON once a webhook is set (matches the server's rule).
@@ -615,7 +615,8 @@
         tribeAnnounce: initialIntegrations.discordEvents?.tribeAnnounce !== false,
         warRoom:       initialIntegrations.discordEvents?.warRoom !== false,
         badge:         initialIntegrations.discordEvents?.badge !== false,
-        trade:         initialIntegrations.discordEvents?.trade !== false
+        trade:         initialIntegrations.discordEvents?.trade !== false,
+        offerDm:       initialIntegrations.discordEvents?.offerDm !== false
     });
     let hookTesting = $state(false);
     let hookTestMsg = $state('');
@@ -1718,6 +1719,16 @@
                                      onclick={() => { discordEvents[ev.key] = !discordEvents[ev.key]; markDirty(); }}></button>
                             </div>
                         {/each}
+                    {/if}
+                    {#if data.profile?.discordName}
+                        <div class="row">
+                            <div class="row-info">
+                                <div class="row-label">Trade offer DMs</div>
+                                <div class="row-hint">The TekOS bot DMs you new offers on your listings (with Accept / Decline buttons) and the answers to offers you make</div>
+                            </div>
+                            <button type="button" class="toggle" class:on={discordEvents.offerDm} role="switch" aria-checked={discordEvents.offerDm} aria-label="Trade offer DMs from the TekOS bot"
+                                 onclick={() => { discordEvents.offerDm = !discordEvents.offerDm; markDirty(); }}></button>
+                        </div>
                     {/if}
                 </div>
 

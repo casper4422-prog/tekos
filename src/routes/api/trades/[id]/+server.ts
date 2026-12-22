@@ -1,3 +1,4 @@
+import { refreshTradeCard } from '$lib/discordBot/trades';
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { db } from '$lib/db';
@@ -24,6 +25,7 @@ export const DELETE: RequestHandler = async ({ params, locals }) => {
 	const id = intParam(params.id);
 	const trade = await db.trade.findFirst({ where: { id, userId: uid } });
 	if (!trade) return json({ error: 'Not found' }, { status: 404 });
+	await refreshTradeCard(id, { status: 'closed' }).catch(() => {});
 	await db.trade.delete({ where: { id } });
 	return json({ ok: true });
 };

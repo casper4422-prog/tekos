@@ -1,3 +1,4 @@
+import { postTradeCard } from '$lib/discordBot/trades';
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import type { Prisma } from '@prisma/client';
@@ -47,5 +48,6 @@ export const POST: RequestHandler = async ({ request, locals, url }) => {
 		const verb = isBuy ? 'is looking for' : 'listed';
 		postToUserDiscord(uid, 'trade', `💱 ${verb} ${what} on the TekOS Marketplace${price ? ` · ${plain(price, 40)}` : ''}\n${url.origin}/marketplace`).catch(() => {});
 	}
+	postTradeCard(trade.id).catch(() => {});
 	return json(trade, { status: 201 });
 };

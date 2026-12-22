@@ -67,7 +67,7 @@ export const PUT: RequestHandler = async ({ request, locals }) => {
 			const ev = (value as Record<string, unknown>).discordEvents;
 			if (ev !== undefined) {
 				const ok = typeof ev === 'object' && ev !== null && !Array.isArray(ev)
-					&& Object.entries(ev).every(([k, v]) => ['tribeAnnounce', 'warRoom', 'badge', 'trade'].includes(k) && typeof v === 'boolean');
+					&& Object.entries(ev).every(([k, v]) => ['tribeAnnounce', 'warRoom', 'badge', 'trade', 'offerDm'].includes(k) && typeof v === 'boolean');
 				if (!ok) return json({ error: 'Invalid Discord event settings' }, { status: 400 });
 			}
 		}
