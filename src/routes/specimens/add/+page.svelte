@@ -2305,7 +2305,8 @@
                     <div class="form-section-head">
                         <div class="form-section-title">Stats · Base, Mutations & Domestic</div>
                     </div>
-                    <div class="form-section-hint">
+                    <div class="form-section-hint stats-hint-short">Base = wild levels · Mut = mutation levels · Dom = levels you added</div>
+                    <div class="form-section-hint stats-hint-long">
                         Per stat, as your in-game panel shows it: <strong>base</strong> (wild levels at tame), <strong>mutations</strong> (total mutation levels) and <strong>domestic</strong> (levels you put in after taming). Total = all three. Prize Bloodline only looks at base.
                     </div>
                     <div class="stats-grid">
@@ -2326,7 +2327,7 @@
                         {/each}
                     </div>
                     <div class="stats-help">
-                        ⓘ As you type, watch the right panel — TekOS auto-calculates which Bloodline tier and Boss Ready badges this specimen will unlock.
+                        ⓘ As you type, the preview shows which Bloodline tier and Boss Ready badges this specimen will unlock.
                     </div>
                 </div>
 
@@ -3764,5 +3765,17 @@
     .stats-input { padding: 7px 2px; text-align: center; -moz-appearance: textfield; appearance: textfield; }
     .stats-input::-webkit-outer-spin-button,
     .stats-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+}
+
+.stats-hint-short { display: none; }
+/* Phone: identity fields stack (were squeezed into 3 columns), gender buttons get room */
+@media (max-width: 600px) {
+    .field-grid { grid-template-columns: minmax(0, 1fr) 96px; align-items: end; }
+    .field-grid > .field:first-child { grid-column: 1 / -1; }
+    .field-grid.cols-2 { grid-template-columns: 1fr; }
+    .field-grid.cols-2 > .field:first-child { grid-column: auto; }
+    .gender-opt { padding-left: 2px; padding-right: 2px; letter-spacing: 0.04em; white-space: nowrap; }
+    .stats-hint-long { display: none; }
+    .stats-hint-short { display: block; }
 }
 </style>

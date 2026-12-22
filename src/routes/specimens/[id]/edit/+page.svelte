@@ -198,7 +198,8 @@
                 <div class="form-section-head">
                     <div class="form-section-title">Stats · Base, Mutations & Domestic</div>
                 </div>
-                <div class="form-section-hint">
+                <div class="form-section-hint stats-hint-short">Base = wild levels · Mut = mutation levels · Dom = levels you added</div>
+                <div class="form-section-hint stats-hint-long">
                     Per stat, as your in-game panel shows it: base (wild levels at tame), total mutation levels, and domestic (levels you put in after taming). Total = all three. Prize Bloodline only looks at base.
                 </div>
                 <div class="stats-grid">
@@ -658,4 +659,16 @@
 .pv-badge.titan   { background: rgba(0,180,255,0.15);   color: var(--tier-diamond);border: 1px solid var(--tek-blue);    box-shadow: 0 0 6px var(--tek-blue-glow); }
 .pv-badge.role    { background: rgba(139,92,246,0.10);  color: var(--tek-purple);  border: 1px solid rgba(139,92,246,0.40); }
 .pv-badges-empty { font-family: var(--tek-mono); font-size: 0.7rem; color: var(--tek-text-faint); font-style: italic; }
+
+.stats-hint-short { display: none; }
+/* Phone: identity fields stack (were squeezed into 3 columns), gender buttons get room */
+@media (max-width: 600px) {
+    .field-grid { grid-template-columns: minmax(0, 1fr) 96px; align-items: end; }
+    .field-grid > .field:first-child { grid-column: 1 / -1; }
+    .field-grid.cols-2 { grid-template-columns: 1fr; }
+    .field-grid.cols-2 > .field:first-child { grid-column: auto; }
+    .gender-opt { padding-left: 2px; padding-right: 2px; letter-spacing: 0.04em; white-space: nowrap; }
+    .stats-hint-long { display: none; }
+    .stats-hint-short { display: block; }
+}
 </style>
