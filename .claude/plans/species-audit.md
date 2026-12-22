@@ -145,3 +145,11 @@ not on Dododex: SIR-5rM8, Titans, King Titan, Alpha Basilisk.
 
 - SIR-5rM8 dropped (Casper: crafted and always the same level — nothing to track). Backup in removed-species.json.
   **Other crafted tames stay** (Mek, Mega Mek, Enforcer, Exo-Mek, Scout…): their level depends on the blueprint they're crafted from, so each one is different.
+
+## Step 4b done (2026-12-22): facts from the wiki
+`scripts/audit/facts.py`: page infobox first (ASA-era creatures), then wiki game data (Data:Dv/Info + Data:Dv/Game).
+Fields: tamingMethod (normal tames only), preferredKibble, favoriteFood, **equipment** (all wearables, e.g. hats, Drakeling Weapon),
+**saddle** `{items:[…saddles only], level:null}`, rideable, riderWeapons, shoulderPet, diet (fixed list), temperament, eggs,
+harvests (wiki game data), canDamage, colorRegionNames. 360 creatures sourced (277 page, 83 game data), 187 no wiki data (mods,
+Aberrant/variants without pages) — left as they were. 116 placeholder strings ("N/A", "None", "Not listed", "Not yet documented")
+blanked to null. Next: maps + Dododex tags from Dododex category pages; saddle levels from the wiki saddle item pages.
