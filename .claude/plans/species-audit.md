@@ -75,3 +75,12 @@ from TekOS); TekOS has Lightning Deathworm, Lightning Fire Wyvern, Astral Pulmon
 - bossFightCapable: no Dododex equivalent ("Bosses" = the bosses themselves) — keep, flagged unchecked.
 - Mods: Loaded Crysis cluster confirmed running **S-Dino Variants** and **Moro's Indomitable Duo** (Moro Rex/Raptor real).
   S-Dino Fantastic Tames, Astraeos Mythological, ARK Additions unconfirmed — Casper to check on Xbox; keep, check last.
+
+## Mod sources corrected (2026-12-22)
+Casper: server runs S-Dino Variants, S-Dino Fantastic Tames, Astraeos Mythological, Moro's Indomitable Duo. ARK Additions creatures
+were mostly added to ASA proper. Wiki confirms NONE of the DB's "ARK Additions" entries are mod creatures:
+- Deinotherium, Helicoprion → base ASA (/Game/ASA/...).
+- Mantis Shrimp, Monodon, Qarmoutus, Takifugu, Tiktaalik, Seahorse → official **Aquatica** DLC (Seahorse was filed under Mythological).
+- Pygocentrus → Aquatica **boss** → Wild & Bosses.
+- "Cyclops" → wiki redirects to **Thodes the Widowmaker** (Astraeos boss) → rename + Wild & Bosses.
+- Minotaurus: only remaining Mythological entry; not on wiki → check the mod's CurseForge page.
