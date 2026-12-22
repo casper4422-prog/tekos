@@ -129,3 +129,5 @@ Mod creatures' melee BASE (no wiki page) still unchecked. Audit scripts kept in 
 - **X-Spinosaurus still `ask`**: Casper said not tameable, but ASB's main X-Spino blueprint (Genesis 1 BiomeVariants) has the
   knockout-tame flag like every other X-creature → asked Casper to confirm.
 Now 548 species: vault 396 · wild 152.
+
+- X-Spinosaurus → **vault** (Dododex: Spino page at /taming/spinosaur has an X-Spino knockout variant; ASB agrees). No `ask` left.

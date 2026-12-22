@@ -64994,9 +64994,9 @@
    "combat",
    "boss"
   ],
-  "tameable": null,
-  "obtain": "ask",
-  "obtainNote": "no source settles it",
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "Dododex Spino page lists X-Spino as a knockout-taming variant + ASB main X-Spino blueprint has the knockout-tame flag (2026-12-22)",
   "statScalingTamed": {
    "health": 0.27,
    "stamina": 0.1,
