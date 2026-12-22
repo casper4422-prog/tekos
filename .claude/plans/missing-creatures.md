@@ -1,15 +1,15 @@
 # Missing creatures tracker (started 2026-12-22)
 
 Working map by map with Casper. **Do not build from this list until he says so.** Maps in scope (Loaded Crysis cluster): The Island ✔ ·
-Scorched Earth ✔ · The Center · Aberration · Extinction · Ragnarok · Valguero · Lost Colony · Genesis 1 · Astraeos · Dragontopia.
+Scorched Earth ✔ · The Center ✔ · Aberration · Extinction · Ragnarok · Valguero · Lost Colony · Genesis 1 · Astraeos · Dragontopia.
 Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 
 ## To add (Casper: "they will need to be added")
 | Creature | Found on | Owned? | Notes |
 |---|---|---|---|
-| Diseased Leech | The Island | wild | swamp + swamp cave water. Replaces the earlier "not adding" ruling |
+| Diseased Leech | The Island, The Center | wild | swamp + swamp cave water. Replaces the earlier "not adding" ruling |
 | Polar Bear | The Island | wild? | ice cave. Removed earlier today as not a separate creature; old entry in `.claude/audit/removed-species.json`. Check tameability |
-| Yeti | The Island | wild | ice cave; wiki: untameable |
+| Yeti | The Island, The Center | wild | ice cave; wiki: untameable |
 | S-Titanoscorpius | every map, near mountains | tame | S-Dino Variants; numbers in Obelisk `912815-SDinoVariants.json`; knockout |
 
 ## Found, waiting for Casper
@@ -25,15 +25,19 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 
 ## Mod rules (CurseForge pages, read 2026-12-22). Go by the official creature list; described-but-unlisted = leave out
 - **S-Dino Variants (912815)** and **Fantastic Tames (1177331):** 10% chance to replace the normal version, so S- maps = normal version's maps.
-  50%: S-Giganotosaurus, S-Unicorn, S-Carcharodontosaurus. Own spawn areas: S-Fenrir snow · S-Maewing jungle · S-Andrewsarchus + S-Ceratosaurus grassland ·
+  **Own spawn areas are IN ADDITION to the 10% replacement (Casper).** 50%: S-Giganotosaurus, S-Unicorn, S-Carcharodontosaurus. Own spawn areas: S-Fenrir snow · S-Maewing jungle · S-Andrewsarchus + S-Ceratosaurus grassland ·
   S-Megalodon ocean · S-Titanoscorpius mountains. Leave out S-Dunkleosteus + S-Mammoth (not on the official list).
 - **Astraeos Mythological (1122696):** any map. Minotaurus grassland · Seahorse ocean · Cyclops Giga spawns. All knockout, breedable.
 - **Moro's Indomitable Duo (928824):** both spawn everywhere on all maps by default (admin can change).
 
 ## Per-map results (`scripts/audit/map_check.py "<wiki table>" "<map name>"`, read-only)
 - **The Island** (table 2026-10-01): 163 creatures incl. mods; 4 missing (top table).
-- **Scorched Earth** (table 2026-12-14): 97 incl. mods (74 game + 21 S- + 2 Moro); 1 missing: S-Titanoscorpius. "FireLion" in the table = Pyromane's
+- **Scorched Earth** (table 2026-12-14): 98 incl. mods (74 game + 22 S- + 2 Moro); 1 missing: S-Titanoscorpius. "FireLion" in the table = Pyromane's
   internal name, not a new creature. No grassland/ocean/snow/jungle/Giga spawn areas → no Minotaurus, Seahorse, Cyclops, S-Fenrir, S-Maewing,
-  S-Andrewsarchus. S-Ceratosaurus: normal one spawns there but the mod page ties the S- to grassland → left off, ask Casper.
-  Fixes: add Scorched Earth to S-Ankylo, S-Araneo, S-Daeodon, S-Deinosuchus, S-Doedicurus, S-Dreadmare, S-Megalosaurus, S-Pyromane, S-Queen Bee,
-  S-Rex, S-Thylacoleo, S-Yutyrannus. Check Iceworm Queen (listed here; probably Ragnarok only).
+  S-Andrewsarchus. S-Ceratosaurus DOES spawn there via the 10% (Casper).
+  Fixes: add Scorched Earth to S-Ceratosaurus, S-Ankylo, S-Araneo, S-Daeodon, S-Deinosuchus, S-Doedicurus, S-Dreadmare, S-Megalosaurus, S-Pyromane, S-Queen Bee,
+  S-Rex, S-Thylacoleo, S-Yutyrannus. REMOVE Scorched Earth from Iceworm Queen (Casper: absolutely).
+- **The Center** (table 2026-12-14): 171 incl. mods (131 game + 40 mod); missing: Diseased Leech, Yeti, S-Titanoscorpius.
+  Unsure, ask Casper: S-Fenrir, S-Maewing, S-Andrewsarchus, Minotaurus (this map's snow/jungle/grassland areas have different names than the mod pages use).
+  Fixes: add The Center to S-Pyromane, S-Dreadmare, Seahorse, Cyclops (+ the unsure ones once confirmed) and Broodmother (boss; wiki).
+  Remove The Center from Mantis Shrimp, Monodon, Qarmoutus, Tiktaalik, Takifugu, Pygocentrus. Ask: S-Unicorn, S-Griffin, S-Ossidon (normal version doesn't spawn here).
