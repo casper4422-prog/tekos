@@ -153,3 +153,14 @@ Fields: tamingMethod (normal tames only), preferredKibble, favoriteFood, **equip
 harvests (wiki game data), canDamage, colorRegionNames. 360 creatures sourced (277 page, 83 game data), 187 no wiki data (mods,
 Aberrant/variants without pages) — left as they were. 116 placeholder strings ("N/A", "None", "Not listed", "Not yet documented")
 blanked to null. Next: maps + Dododex tags from Dododex category pages; saddle levels from the wiki saddle item pages.
+
+## Step 4c done (2026-12-22): maps
+Source: the wiki's game spawn tables `Data:Spawn Map/<map>[/ASA]` (ASA versions for Island, Center, Scorched, Ragnarok, Valguero,
+Aberration, Extinction, Genesis 1 (+Ocean), Astraeos; ASE-era tables for Crystal Isles, Fjordur (+regions), Lost Island, Genesis 2;
+Lost Colony + Dragontopia current). `scripts/audit/maps.py`. spawnMaps replaced on ~295 creatures (Argentavis 7 → 14 maps, matches
+Dododex). Creatures with no spawn entry (crafted, mods, egg/boss-reward, Aberrant variants not in ASA spawn tables) keep their old
+list — `audit.maps.source = null`.
+**Missing from the database** (spawn on official maps, no entry): Concavenator, Aberrant Concavenator, Palaeoctopus, Yeti,
+Corrupted creatures (Rex, Raptor, Dilo, Stego, Ptera, Trike, Carno, Chalico, Spino, Giga, Para, Arthro, Rock Drake…), X-Archelon,
+X-Helicoprion, X-Xiphactinus, Reaper Queen, Surface Reaper King, Lightning Triceratops, Stone Juggernaut, Thrall Marauder,
+Rhyniognatha Drone, Giant Worker Bee, Diseased Leech, Skeleton Warden, Pirate Fleet Admiral Trireme, Stag → Casper to decide.
