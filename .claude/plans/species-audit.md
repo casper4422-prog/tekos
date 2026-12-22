@@ -80,10 +80,13 @@ from TekOS); TekOS has Lightning Deathworm, Lightning Fire Wyvern, Astral Pulmon
 Casper: server runs S-Dino Variants, S-Dino Fantastic Tames, Astraeos Mythological, Moro's Indomitable Duo. ARK Additions creatures
 were mostly added to ASA proper. Wiki confirms NONE of the DB's "ARK Additions" entries are mod creatures:
 - Deinotherium, Helicoprion → base ASA (/Game/ASA/...).
-- Mantis Shrimp, Monodon, Qarmoutus, Takifugu, Tiktaalik, Seahorse → official **Aquatica** DLC (Seahorse was filed under Mythological).
+- Mantis Shrimp, Monodon, Qarmoutus, Takifugu, Tiktaalik → official **Aquatica** DLC.
 - Pygocentrus → Aquatica **boss** → Wild & Bosses.
-- "Cyclops" → wiki redirects to **Thodes the Widowmaker** (Astraeos boss) → rename + Wild & Bosses.
-- Minotaurus: only remaining Mythological entry; not on wiki → check the mod's CurseForge page.
+- **CORRECTION (same day):** Cyclops, Minotaurus, Seahorse in the DB ARE the Astraeos Mythological mod creatures — ASB's mod file
+  (Obelisk 1122696-AstraeosCreatures.json) has Cyclops, Minotaur, Seahorse (/AstraeosCreatures/...), all knockout-tameable.
+  The wiki's "Cyclops"→Thodes redirect and Aquatica "Seahorse" page are DIFFERENT creatures with the same name; don't merge.
+  DB Seahorse says Passive but ASB says knockout → dispute. Aquatica Seahorse (official) is not in the DB yet.
+- ASB mod value files live at https://raw.githubusercontent.com/arkutils/Obelisk/master/data/asb/<file> (not the ASB repo).
 
 ## Tameable rule (Casper, 2026-12-22)
 "Tameable" for TekOS = a player can OWN it (goes in the vault). Includes: normal tames, egg-raised (wyverns, drakes),
