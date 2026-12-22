@@ -14,6 +14,7 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 | Light Bug | Aberration (also Astraeos, Dragontopia, Genesis 1, Ragnarok, Valguero) | wild | = Glowbug, removed earlier; Casper wants it back. Old entry in `removed-species.json` |
 | 15 Corrupted creatures (Arthropluera, Carnotaurus, Chalicotherium, Dilophosaur, Giganotosaurus, Paraceratherium, Pteranodon, Raptor, Reaper King, Rex, Rock Drake, Spino, Stegosaurus, Triceratops, Wyvern) | Extinction | wild | Casper reversed the earlier "leave out": untameable → Wild & Bosses |
 | 22 Revenants: Bloated, Hulking, Brontosaurus, Carnotaurus, Dilophosaur, Dimorphodon, Direwolf, Iguanodon, Malwyn, Mammoth, Ossidon, Parasaur, Pteranodon, Raptor, Rex, Sabertooth, Spino, Stegosaurus, Therizinosaur, Troodon, Veilwyn, Yutyrannus | Lost Colony | wild | wiki: not tameable in any way → Wild & Bosses by Casper's rule |
+| 16 Thralls: Archer, Bounty Hunter, Cavalry Commander, Deadeye, Demolisher, Enforcer, Forgemaster, Gunslinger, Herald, Marauder, Marksman, Piercer, Scattershot, Snarer, Subjugator, Warden | Lost Colony | owned as outpost rewards (type is random); some may be boss-only | Casper: add all 16, even if Archer + Marksman turn out to be the same (wiki gives them one blueprint). Name keys `Thrall <Type>`; mind the clash with the Extinction `Enforcer` |
 | S-Titanoscorpius | every map, near mountains | tame | S-Dino Variants; numbers in Obelisk `912815-SDinoVariants.json`; knockout |
 
 **Rule (Casper): untameable creatures belong on the Wild & Bosses side, not left out.**
@@ -23,9 +24,8 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 - X-Acrocanthosaurus, X-Cryolophosaurus, X-Deinosuchus (Genesis 1 + Dragontopia, ASB tame flags on); Alpha Palaeoctopus (wild).
 - S-Khoron, S-Lumina, S-Umbra, S-Qilin, S-Xeranox, S-Zuffin: on the S-Dino Variants official list, not in TekOS.
 
-- **Thralls: DECIDED (Casper):** one `Thrall` entry; on Add/Edit, after gender, show a "Type" picker (only when species = Thrall). Optional, with "Not sure".
-  Wiki types: Archer, Bounty Hunter, Cavalry Commander, Deadeye, Demolisher, Enforcer, Forgemaster, Gunslinger, Herald, Marauder, Marksman, Piercer,
-  Scattershot, Snarer, Subjugator, Warden. Archer + Marksman share one blueprint; Bounty Hunter + Cavalry Commander look like outpost bosses → confirm which can be owned.
+- **Thralls: DECIDED (Casper, revised):** 16 separate entries, each with its own info, but the Add/Edit species list shows just "Thrall"; picking it opens
+  a "Type" picker (after gender) with a "Not sure" option = the existing generic `Thrall` entry. Still to confirm: which types can be owned.
 
 ## Fixes to existing entries (not done yet)
 - Remove The Island from: Mantis Shrimp, Monodon, Qarmoutus, Tiktaalik, Takifugu, Pygocentrus.
