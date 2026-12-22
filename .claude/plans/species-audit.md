@@ -84,3 +84,10 @@ were mostly added to ASA proper. Wiki confirms NONE of the DB's "ARK Additions" 
 - Pygocentrus → Aquatica **boss** → Wild & Bosses.
 - "Cyclops" → wiki redirects to **Thodes the Widowmaker** (Astraeos boss) → rename + Wild & Bosses.
 - Minotaurus: only remaining Mythological entry; not on wiki → check the mod's CurseForge page.
+
+## Tameable rule (Casper, 2026-12-22)
+"Tameable" for TekOS = a player can OWN it (goes in the vault). Includes: normal tames, egg-raised (wyverns, drakes),
+claimed/birthed babies (Gigantoraptor, Rhyniognatha), boss rewards (Gigadesmodus, Drathorak), built/crafted (SIR-5rM8, Exo-mek),
+evolved (Solwyn, Malwyn), recruited (Thrall), and **Fish Basket critters** (Coelacanth, Piranha, Sabertooth Salmon, Trilobite,
+Leech, Tiktaalik) — Casper: "put them in the vault". Drakeling = tameable (DB wrong).
+Exact-page wiki check: 232 decided, 215 agree. 322 undecided (variants without own page) → ASB taming data + family page.
