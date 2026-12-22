@@ -1,30 +1,31 @@
 # Missing creatures tracker (started 2026-12-22)
 
 Working map by map with Casper. **Do not build from this list until he says so.** Maps in scope (Loaded Crysis cluster): The Island ✔ ·
-Scorched Earth ✔ · The Center ✔ · Aberration ✔ · Extinction ✔ · Ragnarok ✔ · Valguero ✔ · Lost Colony ✔ · Genesis 1 ✔ · Astraeos ✔ · Dragontopia.
+Scorched Earth ✔ · The Center ✔ · Aberration ✔ · Extinction ✔ · Ragnarok ✔ · Valguero ✔ · Lost Colony ✔ · Genesis 1 ✔ · Astraeos ✔ · Dragontopia ✔. **All 11 maps checked 2026-12-22.**
 Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 
 ## To add (Casper: "they will need to be added")
 | Creature | Found on | Owned? | Notes |
 |---|---|---|---|
-| Diseased Leech | The Island, The Center, Ragnarok, Valguero, Astraeos | wild | swamp + swamp cave water. Replaces the earlier "not adding" ruling |
+| Diseased Leech | The Island, The Center, Ragnarok, Valguero, Astraeos, Dragontopia | wild | swamp + swamp cave water. Replaces the earlier "not adding" ruling |
 | Polar Bear | The Island, Extinction, Valguero, Lost Colony, Genesis 1, Astraeos | wild | CONFIRMED (Casper + wiki): untameable high-level bear in the Snow Cave / Ice Cave, 800 base HP. Old entry in `removed-species.json` |
 | Dire Polar Bear | Ragnarok, Valguero | tame (Casper: yes, separate) | SEPARATE from Polar Bear: white Dire Bear, tameable per wiki + ASB knockout flag |
-| Yeti | The Island, The Center, Extinction, Valguero, Astraeos | wild | ice cave; wiki: untameable |
+| Yeti | The Island, The Center, Extinction, Valguero, Astraeos, Dragontopia | wild | ice cave; wiki: untameable |
 | Light Bug | Aberration (also Astraeos, Dragontopia, Genesis 1, Ragnarok, Valguero) | wild | = Glowbug, removed earlier; Casper wants it back. Old entry in `removed-species.json` |
 | 15 Corrupted creatures (Arthropluera, Carnotaurus, Chalicotherium, Dilophosaur, Giganotosaurus, Paraceratherium, Pteranodon, Raptor, Reaper King, Rex, Rock Drake, Spino, Stegosaurus, Triceratops, Wyvern) | Extinction | wild | Casper reversed the earlier "leave out": untameable → Wild & Bosses |
 | 22 Revenants: Bloated, Hulking, Brontosaurus, Carnotaurus, Dilophosaur, Dimorphodon, Direwolf, Iguanodon, Malwyn, Mammoth, Ossidon, Parasaur, Pteranodon, Raptor, Rex, Sabertooth, Spino, Stegosaurus, Therizinosaur, Troodon, Veilwyn, Yutyrannus | Lost Colony | wild | wiki: not tameable in any way → Wild & Bosses by Casper's rule |
 | 16 Thralls: Archer, Bounty Hunter, Cavalry Commander, Deadeye, Demolisher, Enforcer, Forgemaster, Gunslinger, Herald, Marauder, Marksman, Piercer, Scattershot, Snarer, Subjugator, Warden | Lost Colony | owned as outpost rewards (type is random); some may be boss-only | Casper: add all 16, even if Archer + Marksman turn out to be the same (wiki gives them one blueprint). Name keys `Thrall <Type>`; mind the clash with the Extinction `Enforcer` |
 | X-Acrocanthosaurus, X-Cryolophosaurus, X-Deinosuchus | Genesis 1, Dragontopia | tame | Casper: yes, vault |
 | Alpha Palaeoctopus | Genesis 1, Dragontopia | wild | Casper: yes, Wild & Bosses |
-| Cave Minotaur, Lightning Triceratops, Rhyniognatha Drone, Skeleton Piercer, Skeleton Snarer, Skeleton Warden | Astraeos | wild | untameable (wiki/ASB) → Wild & Bosses by Casper's rule; he'd said no to Drone + Lightning Trike before that rule, confirming |
+| Cave Minotaur, Lightning Triceratops, Rhyniognatha Drone, Skeleton Piercer, Skeleton Snarer, Skeleton Warden | Astraeos | wild | untameable (wiki/ASB) → Wild & Bosses by Casper's rule; Drone + Lightning Trike confirmed by Casper |
+| Stone Juggernaut, Stone Sentinel | Dragontopia | wild | untameable (wiki Stone Construct) → Wild & Bosses by Casper's rule |
+| S-Khoron, S-Lumina, S-Umbra, S-Qilin, S-Xeranox, S-Zuffin | Dragontopia | tame | on the official S-Dino list; no numbers in the mod's ASB file yet → leave stats blank until it updates |
 | S-Titanoscorpius | every map, near mountains | tame | S-Dino Variants; numbers in Obelisk `912815-SDinoVariants.json`; knockout |
 
 **Rule (Casper): untameable creatures belong on the Wild & Bosses side, not left out.**
 
 ## Found, waiting for Casper
 - Moro Rex: his server has Gen 1 AND Gen 2; TekOS has one entry. Split or not?
-- S-Khoron, S-Lumina, S-Umbra, S-Qilin, S-Xeranox, S-Zuffin: on the S-Dino Variants official list, not in TekOS.
 
 - **Thralls: DECIDED (Casper, revised):** 16 separate entries, each with its own info, but the Add/Edit species list shows just "Thrall"; picking it opens
   a "Type" picker (after gender) with a "Not sure" option = the existing generic `Thrall` entry. Still to confirm: which types can be owned.
@@ -92,3 +93,11 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
   S-Titanoscorpius + the 6 Astraeos wild ones above. "Pulmonoscorpius Queen" = TekOS's Pulmonoscorpius Monarch (female; wiki). Keep Cave Minotaur (wild)
   separate from Minotaurus (mod tame). Assumed: S-Fenrir, S-Maewing, S-Andrewsarchus, Minotaurus, Seahorse.
   Fixes: add Astraeos to every S- that spawns here and doesn't list it (run map_check for the list).
+- **Dragontopia** (table 2026-12-16): 284 incl. mods (232 game + 49 S- + Cyclops + both Moros). Missing: Stone Juggernaut, Stone Sentinel, 6 Dragontopia S-,
+  X-Acrocanthosaurus, X-Cryolophosaurus, X-Deinosuchus, Alpha Palaeoctopus, Light Bug, Diseased Leech, Yeti, S-Titanoscorpius.
+  No grassland/jungle/snow/ocean area names → no Minotaurus, Seahorse, S-Fenrir, S-Maewing, S-Andrewsarchus. Fixes: 44 mod creatures need Dragontopia added
+  (only S-Gargantar lists it; run map_check). Check: Alpha Ice/Lightning/Poison Wyvern are listed here but not in the table.
+
+## Add list total: 77
+11 tames (S-Titanoscorpius, 6 Dragontopia S-, 3 X-, Dire Polar Bear) · 16 Thralls · 50 wild (15 Corrupted, 22 Revenants, 6 Astraeos, 2 Stone, Alpha Palaeoctopus,
+Diseased Leech, Light Bug, Polar Bear, Yeti). Next (Casper decides): build the adds + map fixes, then the non-spawning check (crafted/event/boss reward/mod) vs ASB.
