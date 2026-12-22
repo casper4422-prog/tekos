@@ -91,7 +91,8 @@ Full scope doc: https://claude.ai/artifact/6Lxg6vNr6UsgLrw2xLCtFy (built / half-
 
 - **Launch:** everything built so far ships; small test group first, then the whole Discord (~10k). No donations for now. Stay on Render Free until busy.
 - **Finish, don't cut:** RCON server events, boss timer reminders (24h/1h/15m). Personal Discord webhook — DONE 2026-12-19: Settings → Integrations has the webhook field + per-event switches; posts on badge tier-ups (`announceBadgeGains` on creature create/PUT/PATCH), marketplace listings, war room opened, boss fight logged. Only real Discord webhook URLs accepted (save + send); `allowed_mentions` off.
-- **Build next:** spreadsheet bulk import; Discord slash-command lookups, trade cards with buttons, `/link`; badge progress bars + badges on trade listings.
+- **Build next:** spreadsheet bulk import; Discord slash-command lookups, trade cards with buttons, `/link`.
+- **Badge progress + listing badges — DONE 2026-12-22:** `badgeProgress()` in `src/lib/badges.ts` (same rules as `computeBadges`) → "Next Badges" panel on `/specimens/[id]` (`BadgeProgress.svelte`); Marketplace listing cards show Bloodline + Boss Ready + Underdog pills (now computed with species + domestic).
 - **Deleted 2026-12-19:** old `static/*-preview.html` pages (~1 MB) and the six unused tables (BossTimer, BossPlanner, BossInvite, ArenaCollection, Reaction, AllianceChat).
 - **Not doing:** phone app (mobile site is enough), Discord activity channels, monthly Champion role, chat mirroring.
 - **Always-on features:** RCON, reminders and slash commands need an always-awake server (Discord needs a reply in 3s; Free cold start is 30–60s). Casper's call: build them now, test after upgrading Render to Starter when everything's done.

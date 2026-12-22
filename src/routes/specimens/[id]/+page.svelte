@@ -1,7 +1,8 @@
 <script lang="ts">
     import type { PageData } from './$types';
     import { onMount } from 'svelte';
-    import { computeBadges, getStat, type Stats } from '$lib/badges';
+    import { computeBadges, getStat, badgeProgress, type Stats } from '$lib/badges';
+    import BadgeProgressPanel from '$lib/components/BadgeProgress.svelte';
     import { copyCreatureLink, shareCreatureToDiscord } from '$lib/discordShare';
     import PinModal from '$lib/components/PinModal.svelte';
 
@@ -12,6 +13,7 @@
     type StatKey = typeof STATS[number];
 
     const badges = $derived(computeBadges(c.baseStats, c.mutations, c.species, c.domestic));
+    const progress = $derived(badgeProgress(c.baseStats, c.mutations, c.species, c.domestic));
 
     function totalLevel(s: StatKey) {
         return getStat(c.baseStats, s) + getStat(c.mutations, s) + getStat(c.domestic, s);
@@ -549,6 +551,17 @@
                     <a class="project-open-btn" href="/dossier">Open ▸</a>
                 </div>
             {/if}
+
+            <!-- NEXT BADGES — how close this tame is to each next tier -->
+            <div class="next-badges">
+                <div class="section-head">
+                    <span class="pip"></span>
+                    Next Badges
+                    <span class="meta">What this tame still needs</span>
+                    <span class="rule"></span>
+                </div>
+                <BadgeProgressPanel items={progress} />
+            </div>
 
             <!-- ANCESTRY — Direct Parents + Stat Genealogy + Founders -->
             <div class="ancestry">
@@ -1408,6 +1421,7 @@
     box-shadow: 0 0 6px rgba(139,92,246,0.55);
 }
 
+.next-badges { margin-bottom: 32px; }
 .section-head {
     display: flex;
     align-items: center;

@@ -310,3 +310,61 @@ export function badgeCountByCreature(creatures: Array<{ id: number|string; speci
 
 /** Exported role definitions for use in the UI. */
 export { ROLE_DEFS };
+
+// ── Progress toward the NEXT tier of each track ─────────────────────────
+// Uses exactly the same rules as computeBadges above. Each track lists the
+// stats that still fall short, so the UI can say "Melee 112 / 125 → Alpha Ready".
+export type ProgressNeed = { stat: string; have: number; need: number };
+export type BadgeProgress = {
+    track: 'boss' | 'bloodline' | 'underdog';
+    label: string;            // 'Boss Ready' | 'Bloodline' | 'Underdog'
+    current: string | null;   // e.g. 'Beta Ready', null if none yet
+    next: string | null;      // e.g. 'Alpha Ready', null when maxed
+    pct: number;              // 0–100 toward `next` (100 when maxed)
+    needs: ProgressNeed[];    // stats below the next threshold (empty when maxed)
+    note?: string;            // e.g. 'Base stats only — mutations don't count'
+};
+
+const STAT_NAMES: Record<string, string> = { HP: 'Health', STA: 'Stamina', FOOD: 'Food', WGT: 'Weight', MEL: 'Melee' };
+
+function ladder(
+    track: BadgeProgress['track'], label: string,
+    steps: Array<{ min: number; name: string }>,           // ascending
+    values: Array<{ stat: string; v: number }>,
+    note?: string
+): BadgeProgress {
+    const low = Math.min(...values.map(x => x.v));
+    let curIdx = -1;
+    steps.forEach((s, i) => { if (low >= s.min) curIdx = i; });
+    const current = curIdx >= 0 ? steps[curIdx].name : null;
+    const nextStep = steps[curIdx + 1];
+    if (!nextStep) return { track, label, current, next: null, pct: 100, needs: [], note };
+    const needs = values.filter(x => x.v < nextStep.min).map(x => ({ stat: STAT_NAMES[x.stat] ?? x.stat, have: x.v, need: nextStep.min }));
+    const floor = curIdx >= 0 ? steps[curIdx].min : 0;
+    const pct = Math.max(0, Math.min(99, Math.round(((low - floor) / (nextStep.min - floor)) * 100)));
+    return { track, label, current, next: nextStep.name, pct, needs, note };
+}
+
+export function badgeProgress(base: Stats | undefined, mut: Stats | undefined, species?: string, dom?: Stats): BadgeProgress[] {
+    const out: BadgeProgress[] = [];
+    const tHP = totalStat(base, mut, dom, 'HP');
+    const tMEL = totalStat(base, mut, dom, 'MEL');
+
+    out.push(ladder('boss', 'Boss Ready',
+        [{ min: 75, name: 'Gamma Ready' }, { min: 100, name: 'Beta Ready' }, { min: 125, name: 'Alpha Ready' }, { min: 150, name: 'Titan Ready' }],
+        [{ stat: 'HP', v: tHP }, { stat: 'MEL', v: tMEL }],
+        'Health and Melee totals, including mutations and domestic levels'));
+
+    out.push(ladder('bloodline', 'Bloodline',
+        [{ min: 45, name: 'Bronze Bloodline' }, { min: 50, name: 'Silver Bloodline' }, { min: 55, name: 'Gold Bloodline' }, { min: 60, name: 'Diamond Bloodline' }],
+        (['HP', 'STA', 'FOOD', 'WGT', 'MEL'] as const).map(k => ({ stat: k, v: getStat(base, k) })),
+        'Wild base points only — mutations and domestic levels don\'t count'));
+
+    if (species && !UNDERDOG_META_EXCLUDE.has(species) && underdogCategoryFor(species)) {
+        out.push(ladder('underdog', 'Underdog',
+            [{ min: 90, name: 'Underdog Champion' }, { min: 115, name: 'Underdog Hero' }, { min: 140, name: 'Underdog Legend' }, { min: 160, name: 'Underdog Titan' }],
+            [{ stat: 'HP', v: tHP }, { stat: 'MEL', v: tMEL }],
+            'Health and Melee totals, for non-meta species'));
+    }
+    return out;
+}

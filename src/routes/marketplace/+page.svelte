@@ -139,9 +139,16 @@
 		const m = (cd.mutations ?? {}) as Record<string,number>;
 		return Object.values(m).reduce((a,b) => a + (Number(b) || 0), 0);
 	}
+	function badgesFor(cd: Record<string,unknown>) {
+		return computeBadges(
+			cd.baseStats as Record<string,number>|undefined,
+			cd.mutations as Record<string,number>|undefined,
+			typeof cd.species === 'string' ? cd.species : undefined,
+			cd.domestic as Record<string,number>|undefined
+		);
+	}
 	function tierFor(cd: Record<string,unknown>) {
-		const b = computeBadges(cd.baseStats as Record<string,number>|undefined, cd.mutations as Record<string,number>|undefined);
-		return b.bloodline;
+		return badgesFor(cd).bloodline;
 	}
 	function relTime(iso: unknown) {
 		if (!iso) return '';
@@ -468,7 +475,8 @@
 	{@const initial = (species.charAt(0) || '?').toUpperCase()}
 	{@const cat = dexCategory(species)}
 	{@const gender = String(cd.gender ?? '').toLowerCase()}
-	{@const tier = tierFor(cd)}
+	{@const lb = badgesFor(cd)}
+	{@const tier = lb.bloodline}
 	{@const stats = topStats(cd)}
 	<div class="listing-content specimen-content">
 		<div class="spec-head">
@@ -483,6 +491,8 @@
 					{:else if gender === 'male'}<span class="gender-pill male">♂ Male</span>
 					{:else}<span class="gender-pill unknown">? Unknown</span>{/if}
 					{#if tier}<span class="tier-pill {tier}">{tier}</span>{/if}
+					{#if lb.bossReady}<span class="boss-pill {lb.bossReady}">{lb.bossReady} ready</span>{/if}
+					{#if lb.underdog}<span class="underdog-pill">underdog {lb.underdog}</span>{/if}
 				</div>
 			</div>
 		</div>
@@ -2053,6 +2063,14 @@
 	clip-path: polygon(4px 0%, 100% 0%, calc(100% - 4px) 100%, 0% 100%);
 	font-style: normal;
 }
+.boss-pill, .underdog-pill {
+	font-family: var(--tek-mono); font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase;
+	padding: 2px 7px; border-radius: 3px; white-space: nowrap;
+}
+.boss-pill        { background: rgba(6,182,212,0.14); border: 1px solid rgba(103,232,249,0.45); color: #67e8f9; }
+.boss-pill.alpha  { background: rgba(239,68,68,0.14); border-color: rgba(248,113,113,0.55); color: #fca5a5; }
+.boss-pill.titan  { background: rgba(255,215,0,0.16); border-color: rgba(255,215,0,0.55); color: #fde047; }
+.underdog-pill    { background: rgba(139,92,246,0.16); border: 1px solid rgba(196,181,253,0.5); color: #c4b5fd; }
 .tier-pill.bronze  { background: rgba(205,127,50,0.18);  border: 1px solid rgba(205,127,50,0.50);  color: #fbbf24; }
 .tier-pill.silver  { background: rgba(200,200,210,0.18); border: 1px solid rgba(200,200,210,0.50); color: #f3f4f6; }
 .tier-pill.gold    { background: rgba(255,215,0,0.18);   border: 1px solid rgba(255,215,0,0.55);   color: #fde047; }
