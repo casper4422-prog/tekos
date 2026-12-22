@@ -1,7 +1,7 @@
 # Missing creatures tracker (started 2026-12-22)
 
 Working map by map with Casper. **Do not build from this list until he says so.** Maps in scope (Loaded Crysis cluster): The Island ✔ ·
-Scorched Earth ✔ · The Center ✔ · Aberration · Extinction · Ragnarok · Valguero · Lost Colony · Genesis 1 · Astraeos · Dragontopia.
+Scorched Earth ✔ · The Center ✔ · Aberration ✔ · Extinction · Ragnarok · Valguero · Lost Colony · Genesis 1 · Astraeos · Dragontopia.
 Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
 
 ## To add (Casper: "they will need to be added")
@@ -38,6 +38,14 @@ Set aside for now: Svartalfheim, Bjarnheim (no confirmed ASA spawn data).
   Fixes: add Scorched Earth to S-Ceratosaurus, S-Ankylo, S-Araneo, S-Daeodon, S-Deinosuchus, S-Doedicurus, S-Dreadmare, S-Megalosaurus, S-Pyromane, S-Queen Bee,
   S-Rex, S-Thylacoleo, S-Yutyrannus. REMOVE Scorched Earth from Iceworm Queen (Casper: absolutely).
 - **The Center** (table 2026-12-14): 171 incl. mods (131 game + 40 mod); missing: Diseased Leech, Yeti, S-Titanoscorpius.
-  Unsure, ask Casper: S-Fenrir, S-Maewing, S-Andrewsarchus, Minotaurus (this map's snow/jungle/grassland areas have different names than the mod pages use).
-  Fixes: add The Center to S-Pyromane, S-Dreadmare, Seahorse, Cyclops (+ the unsure ones once confirmed) and Broodmother (boss; wiki).
-  Remove The Center from Mantis Shrimp, Monodon, Qarmoutus, Tiktaalik, Takifugu, Pygocentrus. Ask: S-Unicorn, S-Griffin, S-Ossidon (normal version doesn't spawn here).
+  Casper: ASSUME they spawn: S-Fenrir, S-Maewing, S-Andrewsarchus, Minotaurus (this map's snow/jungle/grassland areas have different names than the mod pages use).
+  Fixes: add The Center to S-Pyromane, S-Dreadmare, Seahorse, Cyclops (+ S-Maewing, S-Andrewsarchus, Minotaurus) and Broodmother (boss; wiki).
+  Remove The Center from Mantis Shrimp, Monodon, Qarmoutus, Tiktaalik, Takifugu, Pygocentrus. Leave S-Unicorn, S-Griffin, S-Ossidon listed (assumed).
+- **Aberration** (table 2026-11-07): 79 incl. mods (73 game + S-Pyromane, S-Queen Bee, S-Rock Drake, S-Shinehorn, both Moros). Missing: Light Bug
+  (= Glowbug, which Casper had removed earlier; ask again). Unsure: S-Titanoscorpius (no mountain area here) and the 9 S- whose normal version is
+  only here as an Aberrant (S-Ankylo, S-Araneo, S-Dire Bear, S-Doedicurus, S-Fasolasuchus, S-Megalosaurus, S-Otter, S-Spinosaurus, S-Triceratops).
+  Fixes: add Aberration to S-Pyromane, S-Queen Bee. S- listed here with no normal/Aberrant version spawning: S-Allosaurus, S-Basilosaurus, S-Daeodon,
+  S-Rex, S-Therizinosaurus, S-Thylacoleo, S-Acrocanthosaurus, S-Argentavis, S-Direwolf → probably remove.
+  **20 Aberrant entries look invented** (not in ASB, not in any spawn table checked), ask Casper before removing: Allosaurus, Archaeopteryx, Argentavis,
+  Basilosaurus, Daeodon, Dilophosaur, Gallimimus, Kaprosuchus, Megalodon, Megatherium, Mesopithecus, Microraptor, Pachyrhinosaurus, Pelagornis,
+  Phiomia, Plesiosaur, Pteranodon, Troodon, Woolly Rhino, Yutyrannus.
