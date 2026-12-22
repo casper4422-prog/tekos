@@ -1,0 +1,1935 @@
+{
+"source": "dododex.com/capabilities/carry + carry-land (ASA), read 2026-12-22",
+"flyers": {
+"Archaeopteryx": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Armadoggo": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Bulbdog": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Cat": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Compy": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Cosmo": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Dilophosaur": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Diplocaulus": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Dodo": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Enforcer": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Ferox": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Gloon": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Glowtail": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Jerboa": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Kairuku": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Lystrosaurus": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Megalania": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Mesopithecus": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Noglin": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Otter": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Pegomastax": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Revenant": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Shinehorn": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Tidepup": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Titanomyrma": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Trilobite": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Troodon": [
+"Pteranodon",
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Drakeling": [
+"Tropeognathus",
+"Tapejara",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Achatina": [
+"Pteranodon",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Hyaenodon": [
+"Pteranodon",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Oviraptor": [
+"Pteranodon",
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Ovis": [
+"Griffin",
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Arthropluera": [
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Burrowbuck": [
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Daeodon": [
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Dung Beetle": [
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Iguanodon": [
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Moschops": [
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Sabertooth": [
+"Desmodus",
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Ankylosaurus": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Araneo": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Beelzebufo": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Castoroides": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Deinonychus": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Dimetrodon": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Direwolf": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Doedicurus": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Equus": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Fenrir": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Gigantopithecus": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Megaloceros": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Pachy": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Parasaur": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Phiomia": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Pulmonoscorpius": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Raptor": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Terror Bird": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Thorny Dragon": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Thylacoleo": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Titanoboa": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Unicorn": [
+"Argentavis",
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Andrewsarchus": [
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Baryonyx": [
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Cryolophosaurus": [
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Bison": [
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Kentrosaurus": [
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Malwyn": [
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Mantis": [
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Morellatops": [
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Neophyte": [
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Pachyrhinosaurus": [
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Sarco": [
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Solwyn": [
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Velonasaur": [
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Yeti": [
+"Crystal Wyvern",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Pyromane": [
+"Argentavis",
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Allosaurus": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Boaratos": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Carbonemys": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Carnotaurus": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Chalicotherium": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Deinosuchus": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Dinopithecus": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Dire Bear": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Gasbags": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Maeguana": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Maewing": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Megatherium": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Purlovia": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Roll Rat": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Stegosaurus": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Therizinosaur": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Triceratops": [
+"Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Nameless": [
+"Argentavis",
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Procoptodon": [
+"Argentavis",
+"Wyvern",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Amargasaurus": [
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Gacha": [
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Gigantoraptor": [
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Karkinos": [
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Mammoth": [
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Shadowmane": [
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Woolly Rhino": [
+"Gigadesmodus",
+"Quetzal",
+"Rhyniognatha",
+"Aureliax"
+],
+"Ravager": [
+"Crystal Wyvern",
+"Gigadesmodus",
+"Quetzal",
+"Aureliax"
+],
+"Acrocanthosaurus": [
+"Rhyniognatha",
+"Aureliax"
+],
+"Concavenator": [
+"Rhyniognatha",
+"Aureliax"
+],
+"Fasolasuchus": [
+"Rhyniognatha",
+"Aureliax"
+],
+"Gallimimus": [
+"Rhyniognatha",
+"Aureliax"
+],
+"Kaprosuchus": [
+"Rhyniognatha",
+"Aureliax"
+],
+"Magmasaur": [
+"Rhyniognatha",
+"Aureliax"
+],
+"Ossidon": [
+"Rhyniognatha",
+"Aureliax"
+],
+"Palaeoctopus": [
+"Rhyniognatha",
+"Aureliax"
+],
+"Bloodstalker": [
+"Wyvern",
+"Rhyniognatha"
+],
+"Aureliax": [
+"Rhyniognatha"
+],
+"Basilisk": [
+"Rhyniognatha"
+],
+"Ceratosaurus": [
+"Rhyniognatha"
+],
+"Diplodocus": [
+"Rhyniognatha"
+],
+"Fjordhawk": [
+"Rhyniognatha"
+],
+"Megalosaurus": [
+"Rhyniognatha"
+],
+"Megaraptor": [
+"Rhyniognatha"
+],
+"Paraceratherium": [
+"Rhyniognatha"
+],
+"Reaper": [
+"Rhyniognatha"
+],
+"Rex": [
+"Rhyniognatha"
+],
+"Rock Drake": [
+"Rhyniognatha"
+],
+"Spino": [
+"Rhyniognatha"
+],
+"Yutyrannus": [
+"Rhyniognatha"
+],
+"Yi Ling": [
+"Wyvern"
+],
+"Ammonite": [],
+"Anglerfish": [],
+"Archelon": [],
+"Argentavis": [],
+"Astrocetus": [],
+"Astrodelphis": [],
+"Attack Drone": [],
+"Basilosaurus": [],
+"Beyla": [],
+"Beyla Spawn": [],
+"Insect Swarm": [],
+"Brontosaurus": [],
+"Broodmother Lysrix": [],
+"Carcharodontosaurus": [],
+"Cerberax": [],
+"Cnidaria": [],
+"Coelacanth": [],
+"Corrupted Master Controller": [],
+"Crystal Wyvern": [],
+"Crystal Wyvern Queen": [],
+"Deathworm": [],
+"Defense Unit": [],
+"Deinotherium": [],
+"Desert Titan": [],
+"Desmodus": [],
+"Dimorphodon": [],
+"Dinopithecus King": [],
+"DodoRex": [],
+"Dodo Wyvern": [],
+"Dragon": [],
+"Drathorak": [],
+"Dreadnoughtus": [],
+"Dreadmare": [],
+"Dunkleosteus": [],
+"Elderclaw": [],
+"Electrophorus": [],
+"Enigmasaur": [],
+"Eurypterid": [],
+"Featherlight": [],
+"Fenrisúlfr": [],
+"Forest Titan": [],
+"Gargantar": [],
+"Giant Bee": [],
+"Gigadesmodus": [],
+"Giganotosaurus": [],
+"Grand Tortugar": [],
+"Griffin": [],
+"Grendel": [],
+"Hati & Sköll": [],
+"Helicoprion": [],
+"Hesperornis": [],
+"Hydraskos": [],
+"Ice Titan": [],
+"Ichthyornis": [],
+"Ichthyosaurus": [],
+"Jug Bug": [],
+"Khoron": [],
+"King Titan": [],
+"Lamprey": [],
+"Leech": [],
+"Leedsichthys": [],
+"Liopleurodon": [],
+"Lost King": [],
+"Lost Queen": [],
+"Lymantria": [],
+"Lumina": [],
+"Managarmr": [],
+"Manta": [],
+"Manticore": [],
+"Megachelon": [],
+"Megalodon": [],
+"Mega Mek": [],
+"Meganeura": [],
+"Megapithecus": [],
+"Mek": [],
+"Microraptor": [],
+"Minotaur": [],
+"Moeder": [],
+"Mosasaurus": [],
+"Nanuqo": [],
+"Natrix": [],
+"Nunatak": [],
+"Oasisaur": [],
+"Onyc": [],
+"Overseer": [],
+"Parrot": [],
+"Pelagornis": [],
+"Phoenix": [],
+"Piranha": [],
+"Plesiosaur": [],
+"Pteranodon": [],
+"Pyraxus": [],
+"Qilin": [],
+"Quetzal": [],
+"Rhyniognatha": [],
+"Rock Elemental": [],
+"Rockwell": [],
+"Royal Griffin": [],
+"Rubble Bear": [],
+"Sabertooth Salmon": [],
+"Scout": [],
+"Seeker": [],
+"Shastasaurus": [],
+"Silvanor": [],
+"Sinomacrops": [],
+"Snow Owl": [],
+"Steinbjörn": [],
+"Tek Stryder": [],
+"Summoner": [],
+"Tapejara": [],
+"Thanatos": [],
+"Thodes": [],
+"Titanosaur": [],
+"Tropeognathus": [],
+"Murder Turkey": [],
+"Tusoteuthis": [],
+"Umbra": [],
+"Veilwyn": [],
+"Voidwyrm": [],
+"Vitryon": [],
+"Vulture": [],
+"Wyvern": [],
+"Xeranox": [],
+"Xiphactinus": [],
+"Zuffin": []
+},
+"landWater": {
+"Achatina": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Archaeopteryx": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Cat": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Drakeling": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Kairuku": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Otter": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Compy": [
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Gloon": [
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Revenant": [
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Tidepup": [
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Dung Beetle": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Armadoggo": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon",
+"Gigantopithecus"
+],
+"Hyaenodon": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon",
+"Gigantopithecus"
+],
+"Cosmo": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon",
+"Human"
+],
+"Dodo": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon",
+"Human"
+],
+"Bulbdog": [
+"Karkinos",
+"Megalosaurus",
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Featherlight": [
+"Karkinos",
+"Megalosaurus",
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Pegomastax": [
+"Tusoteuthis",
+"Kaprosuchus",
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Parrot": [
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon",
+"Gigantopithecus"
+],
+"Glowtail": [
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon",
+"Human"
+],
+"Dilophosaur": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon"
+],
+"Diplocaulus": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon"
+],
+"Lystrosaurus": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon"
+],
+"Mammoth": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon"
+],
+"Megalania": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon"
+],
+"Moschops": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon"
+],
+"Oviraptor": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon"
+],
+"Ovis": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon"
+],
+"Pachy": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon"
+],
+"Troodon": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon"
+],
+"Ferox": [
+"Kaprosuchus",
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Ichthyosaurus": [
+"Tusoteuthis",
+"Megalosaurus",
+"Kaprosuchus",
+"Procoptodon"
+],
+"Andrewsarchus": [
+"Tusoteuthis",
+"Karkinos",
+"Kaprosuchus",
+"Procoptodon"
+],
+"Castoroides": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Procoptodon"
+],
+"Daeodon": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Procoptodon"
+],
+"Direwolf": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Procoptodon"
+],
+"Equus": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Procoptodon"
+],
+"Gigantopithecus": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Procoptodon"
+],
+"Iguanodon": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Procoptodon"
+],
+"Parasaur": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Procoptodon"
+],
+"Phiomia": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Procoptodon"
+],
+"Sabertooth": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Procoptodon"
+],
+"Unicorn": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Procoptodon"
+],
+"Yeti": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Procoptodon"
+],
+"Ammonite": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus"
+],
+"Araneo": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus"
+],
+"Cnidaria": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus"
+],
+"Coelacanth": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus"
+],
+"Deinonychus": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus"
+],
+"Manta": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus"
+],
+"Onyc": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus"
+],
+"Piranha": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus"
+],
+"Raptor": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus"
+],
+"Sabertooth Salmon": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus"
+],
+"Terror Bird": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus"
+],
+"Trilobite": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus"
+],
+"Dimorphodon": [
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Jerboa": [
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Mesopithecus": [
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Microraptor": [
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Vulture": [
+"Procoptodon",
+"Human",
+"Gigantopithecus"
+],
+"Shinehorn": [
+"Karkinos",
+"Procoptodon",
+"Human"
+],
+"Pteranodon": [
+"Karkinos",
+"Megalosaurus",
+"Procoptodon"
+],
+"Tapejara": [
+"Karkinos",
+"Megalosaurus",
+"Procoptodon"
+],
+"Giant Bee": [
+"Karkinos",
+"Megalosaurus",
+"Kaprosuchus"
+],
+"Gallimimus": [
+"Tusoteuthis",
+"Megalosaurus",
+"Procoptodon"
+],
+"Ankylosaurus": [
+"Tusoteuthis",
+"Karkinos",
+"Procoptodon"
+],
+"Baryonyx": [
+"Tusoteuthis",
+"Karkinos",
+"Procoptodon"
+],
+"Carbonemys": [
+"Tusoteuthis",
+"Karkinos",
+"Procoptodon"
+],
+"Carnotaurus": [
+"Tusoteuthis",
+"Karkinos",
+"Procoptodon"
+],
+"Dimetrodon": [
+"Tusoteuthis",
+"Karkinos",
+"Procoptodon"
+],
+"Therizinosaur": [
+"Tusoteuthis",
+"Karkinos",
+"Procoptodon"
+],
+"Thylacoleo": [
+"Tusoteuthis",
+"Karkinos",
+"Procoptodon"
+],
+"Jug Bug": [
+"Tusoteuthis",
+"Megalosaurus",
+"Kaprosuchus"
+],
+"Meganeura": [
+"Tusoteuthis",
+"Megalosaurus",
+"Kaprosuchus"
+],
+"Titanomyrma": [
+"Tusoteuthis",
+"Megalosaurus",
+"Kaprosuchus"
+],
+"Arthropluera": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus"
+],
+"Beelzebufo": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus"
+],
+"Megaloceros": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus"
+],
+"Pulmonoscorpius": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus"
+],
+"Thorny Dragon": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus"
+],
+"Titanoboa": [
+"Tusoteuthis",
+"Karkinos",
+"Megalosaurus"
+],
+"Argentavis": [
+"Megalosaurus",
+"Procoptodon"
+],
+"Zuffin": [
+"Megalosaurus",
+"Procoptodon"
+],
+"Dinopithecus": [
+"Tusoteuthis",
+"Procoptodon"
+],
+"Megalosaurus": [
+"Tusoteuthis",
+"Procoptodon"
+],
+"Pachyrhinosaurus": [
+"Tusoteuthis",
+"Procoptodon"
+],
+"Paraceratherium": [
+"Tusoteuthis",
+"Procoptodon"
+],
+"Procoptodon": [
+"Tusoteuthis",
+"Procoptodon"
+],
+"Woolly Rhino": [
+"Tusoteuthis",
+"Procoptodon"
+],
+"Burrowbuck": [
+"Karkinos",
+"Megalosaurus"
+],
+"Lymantria": [
+"Karkinos",
+"Megalosaurus"
+],
+"Pelagornis": [
+"Karkinos",
+"Megalosaurus"
+],
+"Ravager": [
+"Karkinos",
+"Megalosaurus"
+],
+"Boaratos": [
+"Tusoteuthis",
+"Karkinos"
+],
+"Doedicurus": [
+"Tusoteuthis",
+"Karkinos"
+],
+"Bison": [
+"Tusoteuthis",
+"Karkinos"
+],
+"Kentrosaurus": [
+"Tusoteuthis",
+"Karkinos"
+],
+"Malwyn": [
+"Tusoteuthis",
+"Karkinos"
+],
+"Mantis": [
+"Tusoteuthis",
+"Karkinos"
+],
+"Sarco": [
+"Tusoteuthis",
+"Karkinos"
+],
+"Solwyn": [
+"Tusoteuthis",
+"Karkinos"
+],
+"Stegosaurus": [
+"Tusoteuthis",
+"Karkinos"
+],
+"Fjordhawk": [
+"Human"
+],
+"Hesperornis": [
+"Human"
+],
+"Ichthyornis": [
+"Human"
+],
+"Noglin": [
+"Human"
+],
+"Pyromane": [
+"Megalosaurus"
+],
+"Seeker": [
+"Megalosaurus"
+],
+"Cryolophosaurus": [
+"Karkinos"
+],
+"Nameless": [
+"Karkinos"
+],
+"Neophyte": [
+"Karkinos"
+],
+"Roll Rat": [
+"Karkinos"
+],
+"Velonasaur": [
+"Karkinos"
+],
+"Yi Ling": [
+"Karkinos"
+],
+"Acrocanthosaurus": [
+"Tusoteuthis"
+],
+"Allosaurus": [
+"Tusoteuthis"
+],
+"Amargasaurus": [
+"Tusoteuthis"
+],
+"Anglerfish": [
+"Tusoteuthis"
+],
+"Archelon": [
+"Tusoteuthis"
+],
+"Aureliax": [
+"Tusoteuthis"
+],
+"Chalicotherium": [
+"Tusoteuthis"
+],
+"Concavenator": [
+"Tusoteuthis"
+],
+"Deinosuchus": [
+"Tusoteuthis"
+],
+"Diplodocus": [
+"Tusoteuthis"
+],
+"Dire Bear": [
+"Tusoteuthis"
+],
+"Dunkleosteus": [
+"Tusoteuthis"
+],
+"Electrophorus": [
+"Tusoteuthis"
+],
+"Fasolasuchus": [
+"Tusoteuthis"
+],
+"Kaprosuchus": [
+"Tusoteuthis"
+],
+"Megalodon": [
+"Tusoteuthis"
+],
+"Megatherium": [
+"Tusoteuthis"
+],
+"Morellatops": [
+"Tusoteuthis"
+],
+"Mosasaurus": [
+"Tusoteuthis"
+],
+"Plesiosaur": [
+"Tusoteuthis"
+],
+"Purlovia": [
+"Tusoteuthis"
+],
+"Rex": [
+"Tusoteuthis"
+],
+"Shastasaurus": [
+"Tusoteuthis"
+],
+"Spino": [
+"Tusoteuthis"
+],
+"Triceratops": [
+"Tusoteuthis"
+],
+"Xiphactinus": [
+"Tusoteuthis"
+],
+"Yutyrannus": [
+"Tusoteuthis"
+]
+}
+}

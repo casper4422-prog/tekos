@@ -13,6 +13,8 @@
 	let wlSaving = $state(false);
 	let artifactEl: HTMLDivElement | null = $state(null);
 
+	const MOVE_LABEL: Record<string,string> = { land: 'Land', flyer: 'Flies', water: 'Water', amphibious: 'Land and water' };
+
 	const STAT_LABEL: Record<string,string> = {
 		Health: 'HP',
 		Stamina: 'STA',
@@ -155,6 +157,13 @@
 		{@const sizeClass = nameLengthClass(name)}
 		{@const stats = (s.baseStats && typeof s.baseStats === 'object') ? Object.entries(s.baseStats as Record<string, number | null>) : []}
 		{@const roles = Array.isArray(s.roles) ? (s.roles as unknown[]) : []}
+		{@const saddle = (s.saddle && typeof s.saddle === 'object') ? s.saddle as { items?: string[]; levels?: Record<string, number | null> } : null}
+		{@const saddleItems = saddle?.items ?? []}
+		{@const saddleLevels = saddle?.levels ?? {}}
+		{@const attacks = Array.isArray(s.attackTypes) ? (s.attackTypes as string[]) : []}
+		{@const passives = Array.isArray(s.specialAbilities) ? (s.specialAbilities as string[]) : []}
+		{@const carriedBy = Array.isArray(s.carriedBy) ? (s.carriedBy as string[]) : []}
+		{@const canCarry = Array.isArray(s.canCarry) ? (s.canCarry as string[]) : []}
 		{@const maps = Array.isArray(s.spawnMaps) ? (s.spawnMaps as unknown[]) : []}
 
 		<div class="split">
@@ -282,16 +291,33 @@
 								<div class="cmp-species">{String(s.tamingMethod)}</div>
 								{#if s.preferredKibble}<div class="cmp-nick">Kibble · {String(s.preferredKibble)}</div>
 								{:else if s.favoriteFood}<div class="cmp-nick">Fav · {String(s.favoriteFood)}</div>{/if}
+								{#if s.tamingNotes}<div class="cmp-nick dossier-text">{String(s.tamingNotes)}</div>{/if}
 							</div>
 						</div>
 					{/if}
 
-					{#if s.saddle !== undefined}
+					{#if saddleItems.length || s.rideable === true || s.rideable === false}
 						<div class="compact {catClass}">
 							<span class="cmp-tier">Saddle</span>
 							<div class="cmp-identity">
-								<div class="cmp-species">{s.saddle ? 'Required' : 'None'}</div>
-								<div class="cmp-nick">Rideable equipment</div>
+								{#if saddleItems.length}
+									<div class="cmp-species">{saddleItems.join(' · ')}</div>
+									<div class="cmp-nick">
+										{saddleItems.map((i) => saddleLevels[i] ? `Level ${saddleLevels[i]}` : (i.includes('Tek') ? 'Tekgram' : 'Level unknown')).join(' · ')}
+									</div>
+								{:else}
+									<div class="cmp-species">{s.rideable ? 'None needed' : 'Not rideable'}</div>
+									{#if s.rideable}<div class="cmp-nick">Ridden without a saddle</div>{/if}
+								{/if}
+							</div>
+						</div>
+					{/if}
+
+					{#if MOVE_LABEL[String(s.movement ?? '')]}
+						<div class="compact {catClass}">
+							<span class="cmp-tier">Moves</span>
+							<div class="cmp-identity">
+								<div class="cmp-species">{MOVE_LABEL[String(s.movement)]}</div>
 							</div>
 						</div>
 					{/if}
@@ -302,6 +328,31 @@
 							<div class="cmp-identity">
 								<div class="cmp-species">{roles.map((r) => String(r)).join(' · ')}</div>
 								<div class="cmp-nick">{roles.length} {roles.length === 1 ? 'role' : 'roles'} assigned</div>
+							</div>
+						</div>
+					{/if}
+
+					{#if attacks.length || passives.length}
+						<div class="compact {catClass} dossier">
+							<span class="cmp-tier">Abilities</span>
+							<div class="cmp-identity wide">
+								{#if attacks.length}<div class="cmp-nick dossier-text">{attacks.join(' · ')}</div>{/if}
+								{#if passives.length}<div class="cmp-nick dossier-text">Passive: {passives.join(' · ')}</div>{/if}
+							</div>
+						</div>
+					{/if}
+
+					{#if Array.isArray(s.carriedBy)}
+						<div class="compact {catClass} dossier">
+							<span class="cmp-tier">Carry</span>
+							<div class="cmp-identity wide">
+								<div class="cmp-nick dossier-text">{carriedBy.length ? `Picked up by: ${carriedBy.join(' · ')}` : 'Nothing can pick it up'}</div>
+								{#if canCarry.length}
+									<details class="carry-list">
+										<summary>Can pick up {canCarry.length} creatures</summary>
+										<div class="cmp-nick dossier-text">{canCarry.join(' · ')}</div>
+									</details>
+								{/if}
 							</div>
 						</div>
 					{/if}
@@ -874,6 +925,15 @@
 	font-size: 0.78rem;
 	color: #94a3b8;
 	white-space: normal;
+}
+
+.carry-list { margin-top: 8px; }
+.carry-list summary {
+	font-family: var(--tek-mono);
+	font-size: 0.78rem;
+	color: rgb(var(--cat-rgb));
+	cursor: pointer;
+	padding: 6px 0;
 }
 
 .cmp-stat {

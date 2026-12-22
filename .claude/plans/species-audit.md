@@ -175,3 +175,12 @@ Rhyniognatha Drone, Giant Worker Bee, Diseased Leech, Skeleton Warden, Pirate Fl
 - **Thrall Marauder:** not tameable in the wild; outpost vaults give a RANDOM Thrall type (wiki) → covered by the existing `Thrall` entry unless Casper wants types split.
 - **Still missing, awaiting Casper:** X-Acrocanthosaurus, X-Cryolophosaurus, X-Deinosuchus (Genesis 1 + Dragontopia, ASB tame flags on); Alpha Palaeoctopus (wild).
 - **Update (Casper, later 2026-12-22):** Diseased Leech, Polar Bear and Yeti WILL be added after all. Live list: `.claude/plans/missing-creatures.md`.
+
+## Step 5 done (2026-12-22): saddles, taming, carry, abilities, movement, roles, stat gaps
+Script `scripts/audit/fill_facts_2026_12_22.py` (inputs: wiki pages + saddle item pages + Data:Dv, ASB + mod files, Dododex tables saved in `.claude/audit/`).
+- Saddle levels: wiki item pages; 55 pages state the level twice, all agree. Invented saddles removed (Direwolf, Troodon, Hyaenodon...).
+- Knockout/passive: game files, 14 corrected. Yi Ling + Palaeoctopus stay knockout (wiki + game files; Dododex says passive).
+- Carry: Dododex ASA tables. Abilities: wiki AttackInfo names + passive headings. Roles: wiki Roles section mapped to the fixed list, plus Dododex tags.
+- Versions with no page (Aberrant, S-, X-, R-, Tek...) copy the normal creature: `audit.fill.sameAsNormal`.
+- Stats: all ASB + mod files unchanged since the last pass; 17 base melee values filled from the wiki's per-variant tables (HP had to match).
+- Gaps: `.claude/plans/find-out-later.md` (made by `scripts/audit/write_find_later.py`).
