@@ -64,6 +64,17 @@ Mutations CANNOT be transferred between creatures.
 Matrilineal/Patrilineal counters do NOT show mutations ON the creature — they track ancestry lineage.
 - **Casper's explanation (2026-12-22):** the counter always carries over and adds up. A mother with 30 and a father with 30 give a baby with 60 on the counter, but each STAT'S mutation levels come from whichever parent's stat the baby inherited, and they do NOT stack. Example: both parents have 15 mutation levels in Stamina, so the baby gets 15 in Stamina, not 30. Long-bred lines show counters in the hundreds of millions (seen 838,340,352 on an S-Gargantar). That's real, not a glitch. In the tooltip, a stat shown as "52 (18)" means 52 wild points plus 18 mutation levels (9 mutations).
 - Casper says there's a lot more to mutations; ask him before building mutation logic on assumptions.
+- **Mutation levels are always even** (Casper). One mutation = +2 mutated levels in one stat. An odd number in a MUT column is a typo or misread; the importer flags it.
+
+### Mutation research (2026-12-22, ark.wiki.gg Mutations page + community guides; the wiki says its ASA page is partly carried over from ASE)
+- **Rolls:** 3 rolls per baby, 2.5% each. Both parents eligible: ≥1 mutation 7.31%, ≥2 0.184%, 3 0.00156%. Each roll picks a source parent; if that parent's COMBINED counter (M+P) is ≥20, the roll is lost. One parent ≥20 ≈ half the chance; both ≥20 = 0%.
+- **Which stat:** a random stat the species can level. The mutation goes on whichever value the baby inherited for that stat, and adds +1 to the counter on the source parent's side (not the side the stat came from).
+- **Inheritance:** per stat, 55% stronger / 45% weaker. In ASA the wild AND mutated levels of a stat travel together as a pair (the father's 40w+10m or the mother's 30w+15m, never a mix). Robust/Frail traits (per stat, 3 tiers) and Gigantoraptor feathers shift that 55%; Mutable traits raise the mutation chance (exact % per tier not confirmed).
+- **Counters:** baby matrilineal = mother's M+P; baby patrilineal = father's M+P; then +1 per new mutation on its side. That's why long lines reach hundreds of millions.
+- **Cap:** ASA caps MUTATED levels at 255 per stat (ASE capped wild+mutated). The wiki advises stopping at 253–254. Official servers also have a creature level cap (wiki: 450 for most, 500 for X-/R-; level-ups stop at 88). Unofficial and singleplayer servers have no cap.
+- **Stacking:** standard method is one mutated male + many CLEAN females (counter under 20). Breed, keep a baby (gender-swap if needed) that kept the male's mutations AND gained a new one in the target stat, and swap it in as the male. Only the father's side grows, so the clean females always keep a roll open. Most players run one line per stat and merge lines at the end (vs a combined line). A baby 2 levels above the old male's level, from females at the same level, is a quick sign of a new mutation.
+- **Colours:** every mutation also re-rolls one of 6 colour regions to any colour ID (~10% dye IDs >100). It can be invisible (unused region or a near-identical colour). ID 255 = white in ASA.
+- **Open, ask Casper:** Mutable % per tier; whether the 20 check really uses the parent's counter on Official ASA; what breaks at 255; how Mutagen/Mutagel works in ASA (not researched).
 
 ## Traits System (NEW to ASA — Does Not Exist in ASE)
 
