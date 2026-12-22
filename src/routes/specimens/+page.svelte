@@ -4,6 +4,7 @@
     import { computeBadges, getStat } from '$lib/badges';
     import { copyCreatureLink, shareCreatureToDiscord, type ShareableCreature } from '$lib/discordShare';
     import PinModal from '$lib/components/PinModal.svelte';
+    import { newMutations } from '$lib/mutationInsights';
     import PageHeader from '$lib/components/PageHeader.svelte';
 
     let { data }: { data: PageData } = $props();
@@ -88,7 +89,7 @@
     // matching how the user actually filters their roster.
     let filterGender = $state<'any' | 'male' | 'female'>('any');
     // Clean = zero mutation levels in every stat (the females you breed to a mutated male)
-    let filterMuts = $state<'any' | 'clean' | 'mutated'>('any');
+    let filterMuts = $state<'any' | 'clean' | 'mutated' | 'new'>('any');
 
     /* ── Category mapping from species name ───────────────────────────── */
     const CATEGORY_MAP: Record<string, string> = {
@@ -186,13 +187,19 @@
         if (l === 'female') return '♀';
         return '?';
     }
+    function freshTitle(f: { stat: string; levels: number }[]): string {
+        return 'New mutation vs its parents: ' + f.map(m => `+${m.levels} ${m.stat}`).join(', ');
+    }
     function catTitle(c: string): string {
         return c.charAt(0).toUpperCase() + c.slice(1);
     }
 
     /* ── Derived: enriched creatures with cat/tier/mut/lvl ────────────── */
+    const byId = $derived(new Map(data.creatures.map(c => [c.id, c])));
     const enriched = $derived(
         data.creatures.map(c => ({
+            // stats where this tame has more mutation levels than the parent it got the stat from
+            fresh: newMutations(c, c.paternalId ? byId.get(c.paternalId) : null, c.maternalId ? byId.get(c.maternalId) : null),
             ref: c,
             cat: categoryFor(c.species),
             tier: tierLabelFor(c.baseStats, c.mutations, c.domestic),
@@ -232,6 +239,7 @@
         }
         if (filterMuts === 'clean') list = list.filter(e => e.muts === 0);
         else if (filterMuts === 'mutated') list = list.filter(e => e.muts > 0);
+        else if (filterMuts === 'new') list = list.filter(e => e.fresh.length > 0);
         const sorted = [...list];
         switch (sortMode) {
             case 'Mutations ↓':    sorted.sort((a,b) => b.muts - a.muts); break;
@@ -337,6 +345,7 @@
                 <button class="adv-chip" class:active={filterMuts === 'any'} onclick={() => filterMuts = 'any'}>Any</button>
                 <button class="adv-chip" class:active={filterMuts === 'clean'} onclick={() => filterMuts = 'clean'} title="No mutation levels in any stat">Clean</button>
                 <button class="adv-chip" class:active={filterMuts === 'mutated'} onclick={() => filterMuts = 'mutated'}>Mutated</button>
+                <button class="adv-chip" class:active={filterMuts === 'new'} onclick={() => filterMuts = 'new'} title="Gained a mutation over its parents (both parents linked)">🧬 New</button>
             </div>
         </div>
     </div>
@@ -380,7 +389,7 @@
             <div class="list-row-wrap">
                 <a class="list-row {e.cat}" data-cat={e.cat} href="/specimens/{e.ref.id}">
                     <div class="list-row-main">
-                        <span class="tier">⬢ {e.tier}</span>
+                        <span class="tier">⬢ {e.tier}{#if e.fresh.length}<span class="new-mut" title={freshTitle(e.fresh)}>🧬 NEW</span>{/if}</span>
                         <span class="cat-pill">{catTitle(e.cat)}</span>
                         <div class="list-info">
                             <div class="list-species">{e.ref.species}</div>
@@ -418,7 +427,7 @@
             <div class="grid-card-wrap">
                 <a class="grid-card {e.cat}" data-cat={e.cat} href="/specimens/{e.ref.id}">
                 <div class="grid-top">
-                    <span class="grid-tier">⬢ {e.tier}</span>
+                    <span class="grid-tier">⬢ {e.tier}{#if e.fresh.length}<span class="new-mut" title={freshTitle(e.fresh)}>🧬 NEW</span>{/if}</span>
                     <span class="grid-cat-mini">{catTitle(e.cat)}</span>
                 </div>
                 <div class="grid-species">{e.ref.species}</div>
@@ -707,7 +716,7 @@
 
 /* Advanced filters row — Gender only after toolbar slimdown */
 .advanced-filters { gap: 18px; flex-wrap: wrap; align-items: center; }
-.adv-group { display: flex; align-items: center; gap: 6px; }
+.adv-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; min-width: 0; }
 .adv-label {
     font-family: var(--tek-mono); font-size: 0.66rem;
     letter-spacing: 0.14em; color: var(--tek-text-faint);
@@ -1284,6 +1293,11 @@
     .list-row-wrap > .card-actions { padding-right: 4px; }
     .btn-add { font-size: 0.7rem; padding: 9px 14px; }
     .stage { padding: 60px 14px 80px; }
+}
+.new-mut {
+    margin-left: 8px; padding: 1px 5px;
+    color: #c084fc; background: rgba(192,132,252,0.14); border: 1px solid rgba(192,132,252,0.35);
+    letter-spacing: 0.08em;
 }
 /* Small phones: tier pill gets its own line so long species names don't run into the level */
 @media (max-width: 420px) {

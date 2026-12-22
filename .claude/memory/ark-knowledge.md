@@ -80,6 +80,7 @@ Matrilineal/Patrilineal counters do NOT show mutations ON the creature — they 
   - Mutable trait only raises the chance of a mutation during breeding.
   - Mutagen: he asked whether it's in ASA. Searches only found the ASE Genesis Part 2 version; not confirmed in ASA.
 - Still open: Mutable % per tier; what exactly happens at 255.
+- **Decided NOT to build (Casper, 2026-12-22):** Discord webhook posts for new mutations (too common, would spam); Breeding Projects generation history.
 
 ## Traits System (NEW to ASA — Does Not Exist in ASE)
 

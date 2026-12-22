@@ -17,6 +17,8 @@ export type VaultCreature = {
     server?: string;
     availableForBreeding?: boolean;
     availableForTrade?: boolean;
+    paternalId?: number;
+    maternalId?: number;
 };
 
 export const load: PageServerLoad = async ({ locals }) => {
@@ -52,7 +54,9 @@ export const load: PageServerLoad = async ({ locals }) => {
             notes:     typeof d.notes === 'string' ? d.notes : undefined,
             server:    typeof d.server === 'string' ? d.server : undefined,
             availableForBreeding: d.availableForBreeding === true,
-            availableForTrade:    d.availableForTrade === true
+            availableForTrade:    d.availableForTrade === true,
+            paternalId: typeof d.paternalId === 'number' ? d.paternalId : undefined,
+            maternalId: typeof d.maternalId === 'number' ? d.maternalId : undefined
         };
     });
 

@@ -101,7 +101,7 @@ level (giga 304, mororex 528, lightning-wyvern 334, 4wolf 345, alap 287).
   - Speed 0 · bottom-right hand/arrow icon 100%
 - **Bracket = levels from mutations (Casper confirmed 2026-12-22).** So `52 (4)` reads as 52 wild points plus 4 mutation levels, which maps straight to TekOS `baseStats` / `mutations`.
 - Grid layout (same in both photos): left column Health, Weight, Oxygen, Speed; right column Stamina, Melee, Food, then a footprint icon showing 100%.
-- Still unconfirmed: whether the grid is the egg's inherited stats or one parent's, and what the footprint 100% means.
+- **The grid is the BABY's own stats, pre-hatch, including mutation levels (Casper confirmed 2026-12-22).** So an egg photo is enough to log the baby. The two parent lines above it are just the parents' level and mutation counter. Still unknown: the footprint 100% (not needed for stats).
 
 ## Second egg photo (saved 2026-12-22)
 
