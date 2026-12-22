@@ -40,7 +40,7 @@ print('ALIASED',{h:sorted(n) for h,n in have.items() if any(key(q)!=key(h) for q
 ex=[k for k,e in d.items() if mapname in (e.get('spawnMaps') or []) and k not in have]
 for o in ['tame','other','basket','ask','wild']: print('LISTED, NOT IN TABLE',o,[(k,d[k]['source'][:28]) for k in ex if d[k]['obtain']==o and k not in sd])
 print('S- with map not listed',[k for k in sd if mapname not in (d[k].get('spawnMaps') or [])])
-S=set(sd)|{k for k,t in OWN.items() if any(t.lower() in c.lower().replace('gigantoraptor','') for c in conts)}|({'S-Titanoscorpius'} if any('mountain' in c.lower() for c in conts) else set())|{'Moro Rex','Moro Raptor'}
+S=set(sd)|{k for k,t in OWN.items() if any(t.lower() in c.lower().replace('gigantoraptor','') for c in conts)}|({'S-Titanoscorpius'} if any('mountain' in c.lower() for c in conts) else set())|{'Moro Rex Gen 1','Moro Rex Gen 2','Moro Raptor Gen 1','Moro Raptor Gen 2'}
 print('MOD TOTAL',len(S),sorted(S)); print('MOD NOT IN TEKOS OR MAP NOT LISTED',[(k,'no entry' if k not in d else 'add map') for k in sorted(S) if k not in d or mapname not in (d[k].get('spawnMaps') or [])])
 print('NUMBERED'); print(chr(10).join(f'{i}. {n}' for i,n in enumerate(sorted([*have,*miss])+sorted(S,key=lambda k:(not k.startswith('S-'),k)),1)))
 print('S- WHOSE NORMAL IS ONLY HERE AS X-/R-/TEK',[k for k in d if k.startswith('S-') and k not in S and any(f'{q}{B.get(k,k[2:])}' in have for q in ('X-','R-','Tek '))])
