@@ -170,3 +170,7 @@ Araneo TLC (revealed CC 499, first TLC release):
 Creatures: Magmasaur, Ferox, Megachelon, Astrocetus, Bloodstalker
 Plus X-Creature variants across all biomes
 Mission system: Alpha/Beta/Gamma difficulty, rewards Hexagons + XP
+
+## Astraeos variant families (Casper, 2026-12-22)
+- **Astral** creatures = Astraeos' take on Alpha creatures (wild, untameable alpha-style variants). ASB names: Astral T-Rex, Astral Mosasaur (TekOS keys: Astral Rex, Astral Mosasaurus).
+- **Lightning** creatures = Astraeos' version of Corrupted creatures (hostile, untameable). ASB name "Lightning Spino" = TekOS "Lightning Spinosaurus".

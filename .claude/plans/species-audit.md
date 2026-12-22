@@ -60,3 +60,8 @@ Rule: one meaning per field, fixed vocabulary where the game has one, `null` = u
 ## Counts at start
 554 species · 171 marked untameable · 70 mod creatures (S-Dinos, Astraeos Mythological, Moro's, ARK Additions) ·
 452 matched a wiki page by name; 102 need name mapping (Aberrant → base page, S- → mod data, some may not exist).
+
+## Astral + Lightning (2026-12-22)
+Casper: Astral = Astraeos alpha-style variants; Lightning = Astraeos corrupted-style. All 13 Astral + 17 Lightning entries are
+already untameable in the DB → sequester with the alphas/corrupted. Name check vs ASB: ASB has Lightning Triceratops (missing
+from TekOS); TekOS has Lightning Deathworm, Lightning Fire Wyvern, Astral Pulmonoscorpius Monarch that ASB lacks → verify on wiki.
