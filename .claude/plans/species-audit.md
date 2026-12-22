@@ -131,3 +131,12 @@ Mod creatures' melee BASE (no wiki page) still unchecked. Audit scripts kept in 
 Now 548 species: vault 396 · wild 152.
 
 - X-Spinosaurus → **vault** (Dododex: Spino page at /taming/spinosaur has an X-Spino knockout variant; ASB agrees). No `ask` left.
+
+## Number disputes — Dododex tie-break (2026-12-22, dododex.com/stats = level-1 base stats only)
+Resolved: Rhyniognatha food 1840 (=wiki) · Pyromane weight 300 (=ASB) · Malwyn torpor 2450 (=ASB) · Cat torpor 75 (=ASB) ·
+Ferox 55/100/450/55/30 (=wiki, small form) · Voidwyrm HP 1575 (=ASB) + stamina 315 (=wiki) · Deinosuchus/Xiphactinus/Helicoprion
+have no oxygen stat (=ASB) · Seahorse → ASB mod values (wiki page is the Aquatica creature).
+Still open (Dododex /stats can't settle per-level gains; check each creature's Dododex stat calculator or in-game):
+Achatina weight (ASB 60 · wiki 150 · Dododex 600!) · per-level: Rhyniognatha HP, Oasisaur torpor, Cosmo oxy/melee, Pyromane melee,
+Malwyn HP/melee, Gloon torpor, Gigadesmodus HP/stamina, Cryolophosaurus HP/stamina/melee, Umbra + Lumina HP (parked) ·
+not on Dododex: SIR-5rM8, Titans, King Titan, Alpha Basilisk.

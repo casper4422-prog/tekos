@@ -172,7 +172,9 @@
     "sources": "ASB+wiki",
     "disputes": [
      "weight: ASB 60/0.02 vs wiki 150.0/0.02"
-    ]
+    ],
+    "resolved": [],
+    "stillOpen": "weight: ASB 60 · wiki 150 · Dododex 600 — three-way split"
    }
   }
  },
@@ -351,7 +353,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -530,7 +534,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -710,7 +716,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -887,7 +895,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -1058,7 +1068,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -1240,7 +1252,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -1418,7 +1432,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -1601,7 +1617,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -1782,7 +1800,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -1959,7 +1979,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -2138,7 +2160,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -2314,7 +2338,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -2482,7 +2508,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -2663,7 +2691,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -2837,7 +2867,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -3016,7 +3048,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -3184,7 +3218,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -3359,7 +3395,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -3539,7 +3577,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -3714,7 +3754,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -3886,7 +3928,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -4062,7 +4106,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -4233,7 +4279,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -4407,7 +4455,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -4592,7 +4642,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -4771,7 +4823,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -4944,7 +4998,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -5120,7 +5176,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -5293,7 +5351,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -5470,7 +5530,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -5642,7 +5704,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -5820,7 +5884,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -5995,7 +6061,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -6176,7 +6244,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -6350,7 +6420,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -6530,7 +6602,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -6706,7 +6780,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -6878,7 +6954,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -7055,7 +7133,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -7233,7 +7313,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -7267,7 +7349,7 @@
    "health": 2000,
    "stamina": 350,
    "oxygen": 800,
-   "food": 6000,
+   "food": 1840,
    "weight": 1100,
    "melee": 55.0,
    "speed": 100,
@@ -7277,7 +7359,7 @@
    "health": 400,
    "stamina": 17.5,
    "oxygen": 80.0,
-   "food": 600,
+   "food": 184.0,
    "weight": 22.0,
    "melee": 2.75,
    "speed": 0
@@ -7410,7 +7492,11 @@
     "disputes": [
      "health: ASB 900/0.136 vs wiki 900.0/0.17",
      "food: ASB 1600/0.1 vs wiki 1840.0/0.1"
-    ]
+    ],
+    "resolved": [
+     "food=1840 (Dododex /stats tie-break 2026-12-22 = wiki)"
+    ],
+    "stillOpen": "HP per level (ASB 0.136 vs wiki 0.17)"
    }
   }
  },
@@ -7590,7 +7676,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -7772,7 +7860,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -7957,7 +8047,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -8140,7 +8232,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -8316,7 +8410,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -8495,7 +8591,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -8678,7 +8776,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -8861,7 +8961,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -9039,7 +9141,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -9214,7 +9318,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -9399,7 +9505,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -9576,7 +9684,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -9757,7 +9867,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -9941,7 +10053,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -10119,7 +10233,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -10296,7 +10412,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -10476,7 +10594,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -10657,7 +10777,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -10833,7 +10955,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -11010,7 +11134,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -11190,7 +11316,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -11371,7 +11499,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -11545,7 +11675,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -11725,7 +11857,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -11891,7 +12025,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -12067,7 +12203,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -12243,7 +12381,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -12422,7 +12562,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -12607,7 +12749,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -12786,7 +12930,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -12962,7 +13108,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -13142,7 +13290,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -13321,7 +13471,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -13500,7 +13652,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -13675,7 +13829,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -13852,7 +14008,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -14020,7 +14178,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -14049,7 +14209,7 @@
   "favoriteFood": "Raw Prime Fish Meat",
   "tamingSpeed": "Slow (only passive temperament accepts food)",
   "torpor": {
-   "baseValue": 100,
+   "baseValue": 75,
    "depleteRate": "N/A"
   },
   "specialRequirements": "Only passive-temperament cats can be tamed. Aggressive and fearful cats must be left alone.",
@@ -14061,7 +14221,7 @@
    "weight": 60,
    "melee": 10.0,
    "speed": 100,
-   "torpor": 100
+   "torpor": 75
   },
   "statScaling": {
    "health": 25.0,
@@ -14196,7 +14356,11 @@
     "sources": "ASB+wiki",
     "disputes": [
      "torpor: ASB 75/0.06 vs wiki 100.0/0.06"
-    ]
+    ],
+    "resolved": [
+     "torpor=75 (Dododex /stats tie-break 2026-12-22 = ASB)"
+    ],
+    "stillOpen": null
    }
   }
  },
@@ -14368,7 +14532,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -14538,7 +14704,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -14717,7 +14885,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -14893,7 +15063,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -15067,7 +15239,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -15247,7 +15421,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -15425,7 +15601,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -15594,7 +15772,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -15774,7 +15954,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -15947,7 +16129,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -16119,7 +16303,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -16293,7 +16479,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -16465,7 +16653,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -16644,7 +16834,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -16818,7 +17010,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -16990,7 +17184,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -17172,7 +17368,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -17346,7 +17544,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -17526,7 +17726,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -17699,7 +17901,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -17871,7 +18075,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -18059,7 +18265,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -18237,7 +18445,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -18399,7 +18609,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -18564,7 +18776,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -18727,7 +18941,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -18904,7 +19120,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -19081,7 +19299,9 @@
     "sources": "ASB+wiki",
     "disputes": [
      "torpor: ASB 10000/0.06 vs wiki 10000.0/0.1"
-    ]
+    ],
+    "resolved": [],
+    "stillOpen": "torpor per level"
    }
   }
  },
@@ -19254,7 +19474,9 @@
     "disputes": [
      "oxygen: ASB 200/0.12 vs wiki 200.0/0.1",
      "melee/level: ASB 0.055 vs wiki 0.05"
-    ]
+    ],
+    "resolved": [],
+    "stillOpen": "oxygen + melee per level"
    }
   }
  },
@@ -19422,7 +19644,9 @@
      "food: ASB None/None vs wiki 2000.0/200.0",
      "weight: ASB 500/0 vs wiki 500.0/10.0",
      "torpor: ASB 100/0.06 vs wiki 1000.0/60.0"
-    ]
+    ],
+    "resolved": [],
+    "stillOpen": "not on Dododex"
    }
   }
  },
@@ -19596,7 +19820,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -19760,7 +19986,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -19947,7 +20175,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -20137,7 +20367,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -20327,7 +20559,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -20517,7 +20751,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -20702,7 +20938,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -20888,7 +21126,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -21073,7 +21313,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -21244,7 +21486,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -21410,7 +21654,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -21586,7 +21832,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -21764,7 +22012,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -21940,7 +22190,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -22103,7 +22355,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -22269,7 +22523,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -22445,7 +22701,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -22622,7 +22880,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -22787,7 +23047,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -22965,7 +23227,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -23146,7 +23410,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -23320,7 +23586,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -23491,7 +23759,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -23661,7 +23931,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -23830,7 +24102,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -23996,7 +24270,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -24170,7 +24446,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -24343,7 +24621,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -24515,7 +24795,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -24689,7 +24971,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -24869,7 +25153,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -25038,7 +25324,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -25217,7 +25505,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -25392,7 +25682,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -25571,7 +25863,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -25747,7 +26041,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -25911,7 +26207,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -26091,7 +26389,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -26270,7 +26570,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -26436,7 +26738,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -26605,7 +26909,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -26775,7 +27081,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -26949,7 +27257,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -27115,7 +27425,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -27290,7 +27602,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -27462,7 +27776,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -27626,7 +27942,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -27792,7 +28110,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -27964,7 +28284,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -28135,7 +28457,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -28304,7 +28628,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -28477,7 +28803,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -28648,7 +28976,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -28826,7 +29156,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -28999,7 +29331,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -29167,7 +29501,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -29328,7 +29664,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -29499,7 +29837,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -29668,7 +30008,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -29832,7 +30174,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -30009,7 +30353,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -30184,7 +30530,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -30358,7 +30706,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -30527,7 +30877,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -30702,7 +31054,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -30879,7 +31233,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -31056,7 +31412,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -31232,7 +31590,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -31412,7 +31772,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -31591,7 +31953,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -31759,7 +32123,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -31938,7 +32304,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -32110,7 +32478,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -32137,26 +32507,26 @@
   "favoriteFood": "Element",
   "tamingSpeed": "Variable",
   "torpor": {
-   "baseValue": 200,
+   "baseValue": 30,
    "depleteRate": "N/A"
   },
   "specialRequirements": "Must carefully manage Element feeding to avoid triggering rage transformation",
   "baseStats": {
-   "health": 200,
-   "stamina": 200,
+   "health": 55,
+   "stamina": 100,
    "oxygen": 150,
-   "food": 1200,
-   "weight": 100,
+   "food": 450,
+   "weight": 55,
    "melee": 5.0,
    "speed": 100,
-   "torpor": 200
+   "torpor": 30
   },
   "statScaling": {
-   "health": 40,
-   "stamina": 20,
+   "health": 11.0,
+   "stamina": 10.0,
    "oxygen": 15.0,
-   "food": 120,
-   "weight": 2,
+   "food": 45.0,
+   "weight": 1.1,
    "melee": 0.25,
    "speed": 0
   },
@@ -32286,7 +32656,15 @@
      "food: ASB 1200/0.1 vs wiki 450.0/0.1",
      "weight: ASB 350/0.02 vs wiki 120.0/0.02",
      "torpor: ASB 180/0.06 vs wiki 30.0/0.06"
-    ]
+    ],
+    "resolved": [
+     "health=55 (Dododex /stats tie-break 2026-12-22 = wiki (small form))",
+     "stamina=100 (Dododex /stats tie-break 2026-12-22 = wiki (small form))",
+     "food=450 (Dododex /stats tie-break 2026-12-22 = wiki (small form))",
+     "weight=55 (Dododex /stats tie-break 2026-12-22 = wiki (small form))",
+     "torpor=30 (Dododex /stats tie-break 2026-12-22 = wiki (small form))"
+    ],
+    "stillOpen": null
    }
   }
  },
@@ -32467,7 +32845,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -32637,7 +33017,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -32810,7 +33192,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -32983,7 +33367,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -33151,7 +33537,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -33320,7 +33708,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -33494,7 +33884,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -33660,7 +34052,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -33825,7 +34219,9 @@
     "sources": "ASB+wiki",
     "disputes": [
      "torpor: ASB 20000/0.06 vs wiki 1218800.0/0.06"
-    ]
+    ],
+    "resolved": [],
+    "stillOpen": "not on Dododex (wild)"
    }
   }
  },
@@ -33988,7 +34384,9 @@
     "sources": "ASB+wiki",
     "disputes": [
      "torpor: ASB 20000/0.06 vs wiki 1818800.0/0.06"
-    ]
+    ],
+    "resolved": [],
+    "stillOpen": "not on Dododex (wild)"
    }
   }
  },
@@ -34153,7 +34551,9 @@
     "sources": "ASB+wiki",
     "disputes": [
      "torpor: ASB 100/0.06 vs wiki 30094.0/0.06"
-    ]
+    ],
+    "resolved": [],
+    "stillOpen": "not on Dododex (wild)"
    }
   }
  },
@@ -34323,7 +34723,9 @@
     "sources": "ASB+wiki",
     "disputes": [
      "health: ASB 500000/0.2 vs wiki 1500000.0/0.0"
-    ]
+    ],
+    "resolved": [],
+    "stillOpen": "not on Dododex (wild)"
    }
   }
  },
@@ -34494,7 +34896,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -34653,7 +35057,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -34826,7 +35232,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -34984,7 +35392,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -35016,8 +35426,8 @@
   },
   "specialRequirements": "Must be engaged in combat and sufficiently damaged to initiate taming",
   "baseStats": {
-   "health": 1800,
-   "stamina": 450,
+   "health": 1575,
+   "stamina": 315,
    "oxygen": 150,
    "food": 1800,
    "weight": 400,
@@ -35026,8 +35436,8 @@
    "torpor": 725
   },
   "statScaling": {
-   "health": 360,
-   "stamina": 45,
+   "health": 236.25,
+   "stamina": 15.75,
    "oxygen": 15.0,
    "food": 180.0,
    "weight": 8.0,
@@ -35158,7 +35568,12 @@
     "disputes": [
      "health: ASB 1575/0.15 vs wiki 1295.0/0.15",
      "stamina: ASB 415/0.05 vs wiki 315.0/0.05"
-    ]
+    ],
+    "resolved": [
+     "health=1575 (Dododex /stats tie-break 2026-12-22 = ASB)",
+     "stamina=315 (Dododex /stats tie-break 2026-12-22 = wiki)"
+    ],
+    "stillOpen": null
    }
   }
  },
@@ -35325,7 +35740,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -35498,7 +35915,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -35665,7 +36084,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -35834,7 +36255,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -36001,7 +36424,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -36177,7 +36602,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -36349,7 +36776,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -36520,7 +36949,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -36687,7 +37118,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -36858,7 +37291,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -37021,7 +37456,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -37183,7 +37620,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -37350,7 +37789,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -37520,7 +37961,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -37555,7 +37998,7 @@
    "stamina": 350,
    "oxygen": 150,
    "food": 1000,
-   "weight": 350,
+   "weight": 300,
    "melee": 45,
    "speed": 100,
    "torpor": 500
@@ -37565,7 +38008,7 @@
    "stamina": 35.0,
    "oxygen": 15.0,
    "food": 100.0,
-   "weight": 7,
+   "weight": 6.0,
    "melee": 2.25,
    "speed": 0
   },
@@ -37691,7 +38134,11 @@
     "disputes": [
      "weight: ASB 300/0.02 vs wiki 280.0/0.02",
      "melee/level: ASB 0.04 vs wiki 0.05"
-    ]
+    ],
+    "resolved": [
+     "weight=300 (Dododex /stats tie-break 2026-12-22 = ASB)"
+    ],
+    "stillOpen": "melee per level"
    }
   }
  },
@@ -37861,7 +38308,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -38028,7 +38477,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -38197,7 +38648,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -38358,7 +38811,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -38529,7 +38984,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -38689,7 +39146,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -38860,7 +39319,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -39033,7 +39494,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -39201,7 +39664,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -39373,7 +39838,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -39548,7 +40015,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -39581,7 +40050,6 @@
   "baseStats": {
    "health": 1000,
    "stamina": 300,
-   "oxygen": 150,
    "food": 3000,
    "weight": 600,
    "melee": 55.0,
@@ -39591,7 +40059,6 @@
   "statScaling": {
    "health": 200.0,
    "stamina": 30.0,
-   "oxygen": 15,
    "food": 300.0,
    "weight": 12.0,
    "melee": 2.75,
@@ -39723,7 +40190,11 @@
     "sources": "ASB+wiki",
     "disputes": [
      "oxygen: ASB None/None vs wiki 150.0/None"
-    ]
+    ],
+    "resolved": [
+     "no oxygen stat (Dododex /stats tie-break 2026-12-22 = ASB)"
+    ],
+    "stillOpen": null
    }
   }
  },
@@ -39756,7 +40227,6 @@
   "baseStats": {
    "health": 450,
    "stamina": 420,
-   "oxygen": 150,
    "food": 2000,
    "weight": 300,
    "melee": 23.0,
@@ -39766,7 +40236,6 @@
   "statScaling": {
    "health": 90.0,
    "stamina": 42.0,
-   "oxygen": 15,
    "food": 200.0,
    "weight": 6.0,
    "melee": 1.15,
@@ -39899,7 +40368,11 @@
     "sources": "ASB+wiki",
     "disputes": [
      "oxygen: ASB None/None vs wiki 150.0/0.1"
-    ]
+    ],
+    "resolved": [
+     "no oxygen stat (Dododex /stats tie-break 2026-12-22 = ASB)"
+    ],
+    "stillOpen": null
    }
   }
  },
@@ -40087,7 +40560,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -40277,7 +40752,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -40469,7 +40946,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -40642,7 +41121,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -40815,7 +41296,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -40990,7 +41473,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -41016,26 +41501,26 @@
   "favoriteFood": "Regular Kibble",
   "tamingSpeed": "Fast",
   "torpor": {
-   "baseValue": 200,
+   "baseValue": 1550,
    "depleteRate": "N/A"
   },
   "specialRequirements": "Underwater taming, gentle approach required",
   "baseStats": {
-   "health": 350,
-   "stamina": 250,
+   "health": 1100,
+   "stamina": 420,
    "oxygen": 150,
-   "food": 1800,
+   "food": 2000,
    "weight": 250,
    "melee": 25.0,
    "speed": 100,
-   "torpor": 200
+   "torpor": 1550
   },
   "statScaling": {
-   "health": 70,
-   "stamina": 25,
+   "health": 220.0,
+   "stamina": 42.0,
    "oxygen": 15.0,
-   "food": 180,
-   "weight": 5,
+   "food": 200.0,
+   "weight": 5.0,
    "melee": 1.25,
    "speed": 0
   },
@@ -41167,7 +41652,15 @@
      "food: ASB 2000/0.1 vs wiki 1000.0/0.1",
      "weight: ASB 250/0.02 vs wiki 350.0/0.02",
      "torpor: ASB 1550/0.06 vs wiki 300.0/0.06"
-    ]
+    ],
+    "resolved": [
+     "health=1100 (ASB mod file — wiki page is the different Aquatica Seahorse)",
+     "stamina=420 (ASB mod file — wiki page is the different Aquatica Seahorse)",
+     "food=2000 (ASB mod file — wiki page is the different Aquatica Seahorse)",
+     "weight=250 (ASB mod file — wiki page is the different Aquatica Seahorse)",
+     "torpor=1550 (ASB mod file — wiki page is the different Aquatica Seahorse)"
+    ],
+    "stillOpen": null
    }
   }
  },
@@ -41346,7 +41839,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -41526,7 +42021,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -41712,7 +42209,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -41896,7 +42395,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -42067,7 +42568,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -42244,7 +42747,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -42423,7 +42928,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -42594,7 +43101,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -42768,7 +43277,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -42956,7 +43467,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -43137,7 +43650,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -43317,7 +43832,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -43493,7 +44010,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -43672,7 +44191,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -43851,7 +44372,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -44029,7 +44552,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -44207,7 +44732,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -44380,7 +44907,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -44553,7 +45082,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -44732,7 +45263,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -44911,7 +45444,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -45097,7 +45632,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -45285,7 +45822,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -45467,7 +46006,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -45652,7 +46193,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -45834,7 +46377,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -46007,7 +46552,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -46191,7 +46738,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -46372,7 +46921,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -46557,7 +47108,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -46741,7 +47294,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -46916,7 +47471,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -47108,7 +47665,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -47295,7 +47854,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -47486,7 +48047,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -47671,7 +48234,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -47858,7 +48423,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -48040,7 +48607,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -48223,7 +48792,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -48386,7 +48957,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -48542,7 +49115,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -48713,7 +49288,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -48874,7 +49451,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -49035,7 +49614,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -49197,7 +49778,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -49360,7 +49943,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -49514,7 +50099,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -49685,7 +50272,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -49839,7 +50428,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -50005,7 +50596,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -50167,7 +50760,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -50314,7 +50909,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -50478,7 +51075,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -50640,7 +51239,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -50810,7 +51411,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -50978,7 +51581,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -51128,7 +51733,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -51161,7 +51768,6 @@
   "baseStats": {
    "health": 1300,
    "stamina": 500,
-   "oxygen": 150,
    "food": 2000,
    "weight": 500,
    "melee": 50.0,
@@ -51171,7 +51777,6 @@
   "statScaling": {
    "health": 260.0,
    "stamina": 50.0,
-   "oxygen": 15,
    "food": 200.0,
    "weight": 12.5,
    "melee": 2.5,
@@ -51297,7 +51902,11 @@
     "sources": "ASB+wiki",
     "disputes": [
      "oxygen: ASB None/None vs wiki 150.0/None"
-    ]
+    ],
+    "resolved": [
+     "no oxygen stat (Dododex /stats tie-break 2026-12-22 = ASB)"
+    ],
+    "stillOpen": null
    }
   }
  },
@@ -51453,7 +52062,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -51609,7 +52220,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -51784,7 +52397,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -51936,7 +52551,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -52102,7 +52719,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -52274,7 +52893,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -52443,7 +53064,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -52594,7 +53217,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -52750,7 +53375,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -52914,7 +53541,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -53077,7 +53706,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -53237,7 +53868,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -53398,7 +54031,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -53565,7 +54200,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -53718,7 +54355,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -53891,7 +54530,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -54053,7 +54694,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -54219,7 +54862,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -54391,7 +55036,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -54556,7 +55203,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -54719,7 +55368,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -54894,7 +55545,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -55061,7 +55714,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -55234,7 +55889,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -55401,7 +56058,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -55570,7 +56229,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -55742,7 +56403,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -55915,7 +56578,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -56080,7 +56745,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -56247,7 +56914,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -56421,7 +57090,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -56586,7 +57257,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -56745,7 +57418,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -56912,7 +57587,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -57087,7 +57764,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -57253,7 +57932,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -57424,7 +58105,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -57598,7 +58281,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -57766,7 +58451,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -57933,7 +58620,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -58111,7 +58800,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -58274,7 +58965,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -58452,7 +59145,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -58618,7 +59313,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -58779,7 +59476,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -58945,7 +59644,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -59108,7 +59809,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -59266,7 +59969,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -59425,7 +60130,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -59593,7 +60300,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -59745,7 +60454,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -59910,7 +60621,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -60068,7 +60781,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -60226,7 +60941,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -60391,7 +61108,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -60557,7 +61276,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -60726,7 +61447,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -60875,7 +61598,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -61023,7 +61748,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -61183,7 +61910,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -61352,7 +62081,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -61520,7 +62251,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -61684,7 +62417,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -61850,7 +62585,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -62019,7 +62756,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -62187,7 +62926,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -62354,7 +63095,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -62526,7 +63269,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -62698,7 +63443,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -62868,7 +63615,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -63039,7 +63788,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -63192,7 +63943,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -63357,7 +64110,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -63525,7 +64280,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -63690,7 +64447,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -63854,7 +64613,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -64018,7 +64779,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -64182,7 +64945,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -64348,7 +65113,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -64519,7 +65286,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -64689,7 +65458,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -64843,7 +65614,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -65011,7 +65784,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -65176,7 +65951,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -65345,7 +66122,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -65516,7 +66295,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -65684,7 +66465,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -65837,7 +66620,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -65990,7 +66775,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -66143,7 +66930,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -66307,7 +67096,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -66480,7 +67271,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -66650,7 +67443,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -66816,7 +67611,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -66983,7 +67780,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -67154,7 +67953,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -67318,7 +68119,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -67489,7 +68292,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -67658,7 +68463,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -67826,7 +68633,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -67992,7 +68801,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -68157,7 +68968,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -68328,7 +69141,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -68492,7 +69307,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -68657,7 +69474,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -68817,7 +69636,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -68989,7 +69810,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -69149,7 +69972,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -69323,7 +70148,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -69491,7 +70318,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -69657,7 +70486,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -69809,7 +70640,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -69958,7 +70791,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -70118,7 +70953,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -70263,7 +71100,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -70425,7 +71264,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -70590,7 +71431,9 @@
     "sources": "ASB+wiki",
     "disputes": [
      "weight: ASB 800/0.02 vs wiki 2200.0/0.02"
-    ]
+    ],
+    "resolved": [],
+    "stillOpen": "not on Dododex (wild)"
    }
   }
  },
@@ -70738,7 +71581,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -70903,7 +71748,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -71068,7 +71915,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -71241,7 +72090,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -71406,7 +72257,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -71568,7 +72421,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -71728,7 +72583,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -71891,7 +72748,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -72055,7 +72914,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -72215,7 +73076,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -72380,7 +73243,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -72548,7 +73413,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -72695,7 +73562,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -72861,7 +73730,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -73038,7 +73909,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -73205,7 +74078,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -73364,7 +74239,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -73529,7 +74406,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -73688,7 +74567,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -73855,7 +74736,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -74021,7 +74904,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -74187,7 +75072,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -74351,7 +75238,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -74510,7 +75399,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -74674,7 +75565,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -74836,7 +75729,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -74993,7 +75888,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -75161,7 +76058,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -75187,7 +76086,7 @@
   "favoriteFood": "N/A",
   "tamingSpeed": "N/A",
   "torpor": {
-   "baseValue": 350,
+   "baseValue": 2450,
    "depleteRate": "N/A"
   },
   "specialRequirements": "Must own and develop a Veilwyn along the combat/offense path. Requires the Lost Colony Expansion Pass.",
@@ -75199,7 +76098,7 @@
    "weight": 425,
    "melee": 65,
    "speed": 100,
-   "torpor": 350
+   "torpor": 2450
   },
   "statScaling": {
    "health": 190,
@@ -75328,7 +76227,11 @@
      "health: ASB 850/0.2 vs wiki 850.0/0.1",
      "torpor: ASB 2450/0.06 vs wiki 1100.0/0.06",
      "melee/level: ASB 0.05 vs wiki 0.5"
-    ]
+    ],
+    "resolved": [
+     "torpor=2450 (Dododex /stats tie-break 2026-12-22 = ASB)"
+    ],
+    "stillOpen": "HP + melee per level"
    }
   }
  },
@@ -75505,7 +76408,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -75667,7 +76572,9 @@
     "sources": "ASB+wiki",
     "disputes": [
      "torpor: ASB 100/0.06 vs wiki 100.0/0.5"
-    ]
+    ],
+    "resolved": [],
+    "stillOpen": "torpor per level"
    }
   }
  },
@@ -75838,7 +76745,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -76016,7 +76925,9 @@
     "disputes": [
      "health: ASB 1450/0.15 vs wiki 1450.0/0.2",
      "stamina: ASB 750/0.05 vs wiki 750.0/0.1"
-    ]
+    ],
+    "resolved": [],
+    "stillOpen": "HP + stamina per level"
    }
   }
  },
@@ -76188,7 +77099,9 @@
      "health: ASB 500/0.2 vs wiki 500.0/0.1",
      "stamina: ASB 350/0.1 vs wiki 350.0/0.5",
      "melee/level: ASB 0.04 vs wiki 0.05"
-    ]
+    ],
+    "resolved": [],
+    "stillOpen": "HP, stamina, melee per level"
    }
   }
  },
@@ -76346,7 +77259,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -76506,7 +77421,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -76660,7 +77577,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -76813,7 +77732,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -76966,7 +77887,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -77141,7 +78064,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -77313,7 +78238,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -77502,7 +78429,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -77679,7 +78608,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -77868,7 +78799,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -78057,7 +78990,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -78232,7 +79167,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -78419,7 +79356,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -78603,7 +79542,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -78783,7 +79724,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -78966,7 +79909,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -79149,7 +80094,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -79329,7 +80276,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -79485,7 +80434,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -79640,7 +80591,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -79801,7 +80754,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -79956,7 +80911,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -80115,7 +81072,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -80279,7 +81238,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -80437,7 +81398,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -80588,7 +81551,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -80759,7 +81724,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -80929,7 +81896,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -81095,7 +82064,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -81240,7 +82211,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -81389,7 +82362,9 @@
     "sources": "ASB+wiki",
     "disputes": [
      "health: ASB 800/0.15 vs wiki 800.0/0.2"
-    ]
+    ],
+    "resolved": [],
+    "stillOpen": "HP per level (parked)"
    }
   }
  },
@@ -81536,7 +82511,9 @@
     "sources": "ASB+wiki",
     "disputes": [
      "health: ASB 800/0.15 vs wiki 800.0/0.2"
-    ]
+    ],
+    "resolved": [],
+    "stillOpen": "HP per level (parked)"
    }
   }
  },
@@ -81686,7 +82663,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -81841,7 +82820,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -81993,7 +82974,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -82142,7 +83125,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -82292,7 +83277,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -82446,7 +83433,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -82596,7 +83585,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -82745,7 +83736,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -82893,7 +83886,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -83039,7 +84034,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -83181,7 +84178,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -83326,7 +84325,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -83476,7 +84477,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -83617,7 +84620,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -83774,7 +84779,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB+wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -83902,7 +84909,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -84030,7 +85039,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -84158,7 +85169,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -84286,7 +85299,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -84414,7 +85429,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -84542,7 +85559,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -84670,7 +85689,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -84798,7 +85819,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -84926,7 +85949,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -85054,7 +86079,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -85183,7 +86210,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -85312,7 +86341,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -85441,7 +86472,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -85577,7 +86610,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -85713,7 +86748,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -85849,7 +86886,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -85986,7 +87025,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -86122,7 +87163,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -86258,7 +87301,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -86394,7 +87439,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -86530,7 +87577,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -86666,7 +87715,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -86803,7 +87854,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -86931,7 +87984,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -87067,7 +88122,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -87204,7 +88261,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -87340,7 +88399,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -87476,7 +88537,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -87612,7 +88675,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -87747,7 +88812,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -87883,7 +88950,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -88018,7 +89087,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -88145,7 +89216,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -88280,7 +89353,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -88415,7 +89490,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -88544,7 +89621,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -88680,7 +89759,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -88815,7 +89896,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -88950,7 +90033,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -89086,7 +90171,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -89223,7 +90310,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -89360,7 +90449,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -89497,7 +90588,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -89633,7 +90726,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -89758,7 +90853,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -89883,7 +90980,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -90008,7 +91107,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "wiki",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -90131,7 +91232,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "none",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -90262,7 +91365,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -90441,7 +91546,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -90619,7 +91726,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -90788,7 +91897,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -90969,7 +92080,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -91153,7 +92266,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -91328,7 +92443,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  },
@@ -91481,7 +92598,9 @@
    "numbers": {
     "checkedAt": "2026-12-22",
     "sources": "ASB",
-    "disputes": []
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
    }
   }
  }

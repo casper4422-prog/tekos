@@ -46,7 +46,8 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "stillOpen": "weight: ASB 60 · wiki 150 · Dododex 600 — three-way split"
  },
  "Allosaurus": {
   "asb": "ASB",
@@ -2276,7 +2277,11 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "resolved": [
+   "food=1840 (Dododex /stats tie-break 2026-12-22 = wiki)"
+  ],
+  "stillOpen": "HP per level (ASB 0.136 vs wiki 0.17)"
  },
  "Sabertooth": {
   "asb": "ASB",
@@ -4433,7 +4438,10 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "resolved": [
+   "torpor=75 (Dododex /stats tie-break 2026-12-22 = ASB)"
+  ]
  },
  "Featherlight": {
   "asb": "ASB",
@@ -5946,7 +5954,8 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "stillOpen": "torpor per level"
  },
  "Cosmo": {
   "asb": "ASB",
@@ -6001,7 +6010,8 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "stillOpen": "oxygen + melee per level"
  },
  "SIR-5rM8": {
   "asb": "ASB",
@@ -6028,7 +6038,8 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "stillOpen": "not on Dododex"
  },
  "Armadoggo": {
   "asb": "ASB",
@@ -8390,7 +8401,14 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "resolved": [
+   "health=55 (Dododex /stats tie-break 2026-12-22 = wiki (small form))",
+   "stamina=100 (Dododex /stats tie-break 2026-12-22 = wiki (small form))",
+   "food=450 (Dododex /stats tie-break 2026-12-22 = wiki (small form))",
+   "weight=55 (Dododex /stats tie-break 2026-12-22 = wiki (small form))",
+   "torpor=30 (Dododex /stats tie-break 2026-12-22 = wiki (small form))"
+  ]
  },
  "Magmasaur": {
   "asb": "ASB",
@@ -9093,7 +9111,8 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "stillOpen": "not on Dododex (wild)"
  },
  "Forest Titan": {
   "asb": "ASB",
@@ -9168,7 +9187,8 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "stillOpen": "not on Dododex (wild)"
  },
  "Desert Titan": {
   "asb": "ASB",
@@ -9243,7 +9263,8 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "stillOpen": "not on Dododex (wild)"
  },
  "King Titan": {
   "asb": "ASB",
@@ -9309,7 +9330,8 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "stillOpen": "not on Dododex (wild)"
  },
  "Maewing": {
   "asb": "ASB",
@@ -9623,7 +9645,11 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "resolved": [
+   "health=1575 (Dododex /stats tie-break 2026-12-22 = ASB)",
+   "stamina=315 (Dododex /stats tie-break 2026-12-22 = wiki)"
+  ]
  },
  "Amargasaurus": {
   "asb": "ASB",
@@ -10647,7 +10673,11 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "resolved": [
+   "weight=300 (Dododex /stats tie-break 2026-12-22 = ASB)"
+  ],
+  "stillOpen": "melee per level"
  },
  "Fasolasuchus": {
   "asb": "ASB",
@@ -11141,7 +11171,10 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "resolved": [
+   "no oxygen stat (Dododex /stats tie-break 2026-12-22 = ASB)"
+  ]
  },
  "Xiphactinus": {
   "asb": "ASB",
@@ -11199,7 +11232,10 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "resolved": [
+   "no oxygen stat (Dododex /stats tie-break 2026-12-22 = ASB)"
+  ]
  },
  "Acrocanthosaurus": {
   "asb": "ASB",
@@ -11589,7 +11625,14 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "resolved": [
+   "health=1100 (ASB mod file — wiki page is the different Aquatica Seahorse)",
+   "stamina=420 (ASB mod file — wiki page is the different Aquatica Seahorse)",
+   "food=2000 (ASB mod file — wiki page is the different Aquatica Seahorse)",
+   "weight=250 (ASB mod file — wiki page is the different Aquatica Seahorse)",
+   "torpor=1550 (ASB mod file — wiki page is the different Aquatica Seahorse)"
+  ]
  },
  "Cyclops": {
   "asb": "ASB mod 1122696",
@@ -14219,7 +14262,10 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "resolved": [
+   "no oxygen stat (Dododex /stats tie-break 2026-12-22 = ASB)"
+  ]
  },
  "Ice Golem": {
   "asb": null,
@@ -19469,7 +19515,8 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "stillOpen": "not on Dododex (wild)"
  },
  "Alpha Blood Crystal Wyvern": {
   "asb": null,
@@ -20990,7 +21037,11 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "resolved": [
+   "torpor=2450 (Dododex /stats tie-break 2026-12-22 = ASB)"
+  ],
+  "stillOpen": "HP + melee per level"
  },
  "Ossidon": {
   "asb": "ASB",
@@ -21113,7 +21164,8 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "stillOpen": "torpor per level"
  },
  "Aureliax": {
   "asb": "ASB",
@@ -21212,7 +21264,8 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "stillOpen": "HP + stamina per level"
  },
  "Cryolophosaurus": {
   "asb": "ASB",
@@ -21273,7 +21326,8 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "stillOpen": "HP, stamina, melee per level"
  },
  "Thrall": {
   "asb": null,
@@ -22306,7 +22360,8 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "stillOpen": "HP per level (parked)"
  },
  "Lumina": {
   "asb": "ASB",
@@ -22320,7 +22375,8 @@
     "ASB numbers"
    ]
   },
-  "sources": "ASB+wiki"
+  "sources": "ASB+wiki",
+  "stillOpen": "HP per level (parked)"
  },
  "Gargantar": {
   "asb": "ASB",
