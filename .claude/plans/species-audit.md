@@ -102,3 +102,17 @@ Exact-page wiki check: 232 decided, 215 agree. 322 undecided (variants without o
 - **Ask Casper** (kept in the vault until ruled): Forest Titan, Polar Bear, Parakeet Fish School, Scrap/Chalk/Ice Golem, Brain Slug,
   Giant Tortoise, Glowbug, Skeletal Brontosaurus/Carnotaurus/Raptor/Rex/Stegosaurus/Triceratops, X-Spinosaurus,
   Experimental Giganotosaurus, Macro-Summoner, Bone Fire Wyvern, Gargoyle.
+
+## Step 4a done (2026-12-22): numbers
+Base stats, per-level gains (wild + tamed), torpor, movement speeds (cm/s, `speedsCmPerSec` replaces made-up `speeds`) and breeding
+(`breeding.method/eggTempMin/eggTempMax/incubationSeconds/gestationSeconds/maturationSeconds/matingCooldownMin/Max` — replaces the
+invented text values, mutationChance, breedingDifficulty; `temperatureRange` removed) now come from ASB's MAIN blueprint per creature
+(mission/STA/summoned/outpost/taming-copy blueprints skipped — they carry placeholder stats like 160 HP) and the wiki's ASA
+`{{CreatureStats}}` table. Melee base damage = wiki `damage1` only.
+Result: 197 both sources agree · 219 ASB only · 45 wiki only · 69 no source (left as-is) · **24 disputes (left unchanged)**.
+Base stats changed on 447/554 creatures. Per-species detail: `.claude/audit/numbers.json`; `entry.audit.numbers` in data/species.json.
+Disputes: Achatina weight · Rhyniognatha HP/food · Cat torpor · Oasisaur torpor · Cosmo oxygen/melee · SIR-5rM8 · Ferox (form?) ·
+Ice/Forest/Desert/King Titan torpor/HP · Voidwyrm HP/stamina · Pyromane weight/melee · Deinosuchus/Xiphactinus/Helicoprion oxygen ·
+Seahorse (wiki = Aquatica creature, ASB = mod creature → use ASB) · Alpha Basilisk weight · Malwyn · Gloon torpor ·
+Gigadesmodus · Cryolophosaurus · Umbra + Lumina HP/level (parked item) → tie-break with Dododex next.
+Mod creatures' melee BASE (no wiki page) still unchecked. Audit scripts kept in `scripts/audit/` (read downloads as data only).
