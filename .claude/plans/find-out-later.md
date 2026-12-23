@@ -6,8 +6,7 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 
 1. **Alpha Ice, Lightning and Poison Wyverns**: they are in Dragontopia's files but not on its spawn map. Does anything in game bring them out?
 2. Saddle levels nobody has published: S-Direwolf, S-Griffin, S-Titanoscorpius.
-3. **Minotaurus**, **Cyclops** and both **Moro Gen 2s**: do they need a saddle?
-4. **Compy** and both **Moro Gen 1s**: can you ride them?
+3. **Minotaurus**, **Cyclops** and all four **Moros** (Gen 1 and 2): do they need a saddle?
 
 # Creatures you can own
 
@@ -23,9 +22,9 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 
 - Voidwyrm, Aberrant Trilobite, Moro Rex Gen 1, Moro Raptor Gen 1, Minotaurus, Seahorse, Cyclops, S-Queen Bee, S-Unicorn, Exo-mek, Tek Stryder, Trilobite, Unicorn, Xeranox, Khoron, Zuffin, Vitryon, Silvanor, Nanuqo, Pyraxus, Qilin, Drathorak, S-Khoron, S-Qilin, S-Xeranox, S-Zuffin, Moro Rex Gen 2, Moro Raptor Gen 2
 
-## Can you ride it, and what saddle (7)
+## Rideable, but do they need a saddle (6)
 
-- Compy, Moro Rex Gen 1, Moro Raptor Gen 1, Minotaurus, Cyclops, Moro Rex Gen 2, Moro Raptor Gen 2
+- Moro Rex Gen 1, Moro Raptor Gen 1, Minotaurus, Cyclops, Moro Rex Gen 2, Moro Raptor Gen 2
 
 ## What can pick it up (28)
 

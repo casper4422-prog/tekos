@@ -5064,6 +5064,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "rideable"
+    ]
    }
   },
   "saddle": null,
@@ -5096,7 +5102,9 @@
    "combat",
    "utility",
    "pet"
-  ]
+  ],
+  "rideable": false,
+  "shoulderPet": true
  },
  "Daeodon": {
   "id": "DAEODON_020",
@@ -54305,13 +54313,21 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "rideable"
+    ]
    }
   },
   "saddle": null,
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "rideable": true,
+  "saddleUnknown": true
  },
  "Moro Raptor Gen 1": {
   "id": "MORO_RAPTOR_221",
@@ -54498,13 +54514,21 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "rideable"
+    ]
    }
   },
   "saddle": null,
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "rideable": true,
+  "saddleUnknown": true
  },
  "Maeguana": {
   "id": "MAEGUANA_222",

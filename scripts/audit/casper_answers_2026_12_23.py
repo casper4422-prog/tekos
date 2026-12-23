@@ -29,6 +29,9 @@ for n in('Minotaurus','Cyclops'): d[n]['rideable']=True; mark(n,'rideable')
 d['R-Reaper King']['rideable']=True   # like the normal Reaper King: no saddle
 for n in('Minotaurus','Cyclops','Moro Rex Gen 2','Moro Raptor Gen 2'): d[n]['saddleUnknown']=True
 for n in('Alpha Ice Wyvern','Alpha Lightning Wyvern','Alpha Poison Wyvern'): d[n]['spawnZones']=["In Dragontopia's game files, but not on its spawn map"]
+d['Compy'].update(rideable=False,shoulderPet=True); mark('Compy','rideable')
+if 'Shoulder Pet' not in (d['Compy'].get('specialAbilities') or []): d['Compy']['specialAbilities']=[*(d['Compy'].get('specialAbilities') or []),'Shoulder Pet']
+for n in('Moro Rex Gen 1','Moro Raptor Gen 1'): d[n].update(rideable=True,saddleUnknown=True); mark(n,'rideable')
 json.dump(d,open(R+'data/species.json','w'),indent=1,ensure_ascii=False)
 p=R+'.claude/plans/find-out-later.md'; s=open(p).read()
 a=s.index('## Check in-game'); b=s.index('# Creatures you can own')
