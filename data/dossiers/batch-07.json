@@ -1,0 +1,1008 @@
+[
+ {
+  "name": "Amargasaurus",
+  "batch": 7,
+  "species": "Amargasaurus Titanicus",
+  "time": "Early Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Extremely Aggressive",
+  "taming": "Passive, Exceptional Kibble",
+  "wild": "Its cousins are large and calm. This one is smaller, and I believe it has never got over it. The Amargasaurus carries twin rows of spines along its neck and an extraordinary temper, and it picks fights with anything that comes near. It may be alone, or there may be a small herd, all equally offended. The spines are not merely for display. They can wear down armor, set a creature alight, or freeze it solid. I had assumed that a neck like that was for reaching leaves.",
+  "domesticated": "First you must match its warmth, by eating Fria Curry or Calien Soup, and only then may you walk up and feed it by hand. Exceptional kibble is best. You also need to survive it. Tamed, it has three moods to choose from. Its spikes can crumble an enemy's armor, burn it, or chill it until it cannot move, and they may be fired and left standing in the ground. It keeps its rider comfortable in any climate. It remains furious. It is now furious with others.",
+  "claims": [
+   {
+    "claim": "Very aggressive; alone or in small herds",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Amargasaurus (Behavior)"
+   },
+   {
+    "claim": "Armor spikes weaken armor, heat spikes ignite, cold spikes slow and freeze",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Amargasaurus (Abilities, Spikes)"
+   },
+   {
+    "claim": "Eat Calien Soup or Fria Curry to match its temperature, then hand-feed",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Amargasaurus (Taming)"
+   },
+   {
+    "claim": "Passive, Exceptional Kibble, saddle at level 55",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Three spike modes; spikes can be fired",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Amargasaurus (Abilities)"
+   },
+   {
+    "claim": "Insulation",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Amargasaurus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Andrewsarchus",
+  "batch": 7,
+  "species": "Andrewsarchus mongoliensis",
+  "time": "Middle Eocene",
+  "diet": "Omnivore",
+  "temperament": "Opportunistic",
+  "taming": "Passive, by riding it with Giant Bee Honey",
+  "wild": "It was half asleep, and I had almost got by. The Andrewsarchus has the manner of a bear and the feet of something else, and it likes its own company, or that of one companion. It will not trouble with you at a distance. Come close and it takes a moment to make up its mind, which is all the warning there is. After that it kicks, it bites, and it covers ground at a rate that I had not expected from so heavy a creature. I threw it my honey. It was the right decision.",
+  "domesticated": "That is indeed how it is done. Toss honey on the ground, and while it eats, climb on. It will try to throw you, and you must lean just as it wishes and get off before it loses patience. Do it again until it gives in. The saddle carries a gun, and the rider is nearly impossible to unseat or harm behind it. It bursts out of traps with a sudden rush, and it can walk along a riverbed. I feel that somebody planned this animal for a war.",
+  "claims": [
+   {
+    "claim": "Alone or in pairs; attacks only when close, after a few seconds",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Andrewsarchus (Behavior)"
+   },
+   {
+    "claim": "Stuns for 5 seconds",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Andrewsarchus (Abilities, Kick)"
+   },
+   {
+    "claim": "Throw honey near it, mount it while it eats, then play a left/right game and hop off before the red bar fills",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Andrewsarchus (Taming)"
+   },
+   {
+    "claim": "Saddle turret with rifle bullets",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Andrewsarchus (Abilities)"
+   },
+   {
+    "claim": "Rider is protected from dismounts and most weapons",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Andrewsarchus (Abilities)"
+   },
+   {
+    "claim": "Speed boost breaks traps",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Andrewsarchus (Abilities)"
+   },
+   {
+    "claim": "Walks underwater",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Andrewsarchus (Abilities)"
+   },
+   {
+    "claim": "Saddle at level 74",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "Armadoggo",
+  "batch": 7,
+  "species": "Canis fodiensocius",
+  "time": "Late Anthropocene",
+  "diet": "Omnivore",
+  "temperament": "Curious",
+  "taming": "Passive, Superior Kibble",
+  "wild": "I cannot be expected to be objective about this one. The Armadoggo is a small armored animal with an enormous heart. Go near a wild one and it barks, and that is as far as its hostility goes, provided you are on your own two feet. It dislikes other people's tames and will tell them so with its teeth. Then it digs, and is gone, and pops up a few yards away to see if you are still there. I was. We did this for an hour.",
+  "domesticated": "Drop some food, superior kibble if you have it, and let it sniff about. When it has eaten you must pet it at once, before it burrows off. Repeat until it stays. It cannot be ridden. As a companion it follows, sits, comes to a whistle, and digs up what others have buried. If it falls while serving as your companion it is not lost, but finds its way back to you within the hour. I did not know that the first time. I would have liked to know.",
+  "claims": [
+   {
+    "claim": "Barks at people but does not attack them; attacks small and medium tames you ride",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Armadoggo (Behavior)"
+   },
+   {
+    "claim": "Buries itself and reappears nearby",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Armadoggo (Taming)"
+   },
+   {
+    "claim": "Drop food, let it eat, pet it quickly; repeat",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Armadoggo (Taming)"
+   },
+   {
+    "claim": "Superior Kibble, not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Companion mode with a whistle and commands",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Armadoggo (Abilities)"
+   },
+   {
+    "claim": "In companion mode it respawns after an hour instead of dying",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Armadoggo (Abilities)"
+   },
+   {
+    "claim": "Digs up a Hex-infected Junk Map; wears gear",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Armadoggo (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Astrocetus",
+  "batch": 7,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Territorial",
+  "taming": "Knockout, Extraordinary Kibble",
+  "wild": "There was no water. I should like to be clear on that point. The Astrocetus is a whale, and it was swimming through the dark between the stars above the lunar plains, slowly, as though the sea had simply not been told where to stop. It is calm unless one comes too near. It may hang motionless for a long while, and then it is somewhere else entirely, having folded the distance up. I have no theory. I held on to my rock and watched it go.",
+  "domesticated": "It is not strong for its size, so take care not to kill it while trying to put it to sleep. Extraordinary kibble completes the matter. What follows is hardly a mount at all. It is a vessel. A tek saddle seats the crew, some of them at guns, and bombs made from ambergris can be dropped through its belly. It can leap across space in an instant, so long as its power holds. I asked for the seat by the window.",
+  "claims": [
+   {
+    "claim": "Lives in the Lunar Biome; docile but territorial up close; stays still, then warps",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Astrocetus (Behavior)"
+   },
+   {
+    "claim": "Low health for its size, often killed by mistake",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Astrocetus (Combat)"
+   },
+   {
+    "claim": "Extraordinary Kibble; Astrocetus Tek Saddle",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Bomber mode with ambergris bombs",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Astrocetus (Abilities)"
+   },
+   {
+    "claim": "Teleports using Cosmic Power",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Astrocetus (Abilities)"
+   },
+   {
+    "claim": "Passengers fire tek turrets; platform saddle",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Astrocetus (Abilities)"
+   },
+   {
+    "claim": "Flies",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Astrocetus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Astrodelphis",
+  "batch": 7,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Curious",
+  "taming": "Passive, Element",
+  "wild": "One came over to look at me, upside down. The Astrodelphis plays among the stars as a dolphin plays about the bow of a ship, and it is every bit as curious. It will circle a survivor for the plain delight of it. The affection can be a little rough. It has a way of greeting you with its whole head, which does no harm but may send you a long distance in an unhelpful direction. Annoy it and it bites in earnest. I came home bruised and very happy.",
+  "domesticated": "Pet it, pet it again, and then offer it Element, and be quick, for it is flighty between caresses and its friends may take exception. Under its saddle it is a fighter craft with a smile. While there is fuel it races along, fires beams, energy bolts, and torpedoes, and rolls out of the way of trouble. It is just as comfortable beneath the sea. I had it fly me in a loop. I regretted my breakfast, and nothing else.",
+  "claims": [
+   {
+    "claim": "Curious, swims around people; bites if aggravated",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Astrodelphis (Behavior)"
+   },
+   {
+    "claim": "Friendly headbutt does 1 damage but knocks you far",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Astrodelphis (Taming)"
+   },
+   {
+    "claim": "Pet it twice, then feed it Element; it may flee or attack in between; others nearby may turn hostile",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Astrodelphis (Taming)"
+   },
+   {
+    "claim": "Saddle propulsion uses Element",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Astrodelphis (Abilities)"
+   },
+   {
+    "claim": "Beams, homing energy shots and torpedoes; evasive moves",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Astrodelphis (Abilities)"
+   },
+   {
+    "claim": "Flies and swims without losing abilities",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Astrodelphis (Abilities)"
+   },
+   {
+    "claim": "Saddle at level 135",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "Aureliax",
+  "batch": 7,
+  "species": "Draconis superbus",
+  "time": "Necrocene",
+  "diet": "Carnivore",
+  "temperament": "Neutral",
+  "taming": "Passive, by bringing it gifts",
+  "wild": "It passed above the clouds and did not once look down. The Aureliax never lands. It soars at a height where the air is thin, long and gleaming, and it takes no notice of anything beneath it. It does not attack unless attacked, and it does not strike me as cruel. It strikes me as a creature with standards. I watched from a hilltop as it breathed upon a wounded animal, and the wounds closed. A moment later it breathed on a hunter, and I looked away.",
+  "domesticated": "One flies up to it, sits on its back uninvited, and is told what to bring. It may want talons, or it may want an old metal pick. Leave pets at home, and pack a parachute. When it is satisfied it becomes an egg, which must be defended on the ground from waves of Neophytes and then hatched. It has two natures. The blue one heals, speeds, and shields its friends. The orange one freezes, slows, and wounds. Use one, and the other gathers strength.",
+  "claims": [
+   {
+    "claim": "Neutral; does not attack unless provoked",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Aureliax (Behavior)"
+   },
+   {
+    "claim": "Soars high and never lands",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Aureliax (Taming)"
+   },
+   {
+    "claim": "Heals in the blue stance, damages in the orange stance",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Aureliax (Abilities, Breath)"
+   },
+   {
+    "claim": "Mount it in the air, bring the gifts it asks for, no shoulder pets; it turns into an egg attacked by Neophytes",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Aureliax (Taming)"
+   },
+   {
+    "claim": "Yin and Yang stances power each other up",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Aureliax (Abilities)"
+   },
+   {
+    "claim": "Warp gates speed allies or slow enemies; ice pillars; grabs creatures up to Rex size",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Aureliax (Abilities)"
+   },
+   {
+    "claim": "Saddle at level 85",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "Drakeling",
+  "batch": 7,
+  "species": "Draco Temporanima",
+  "time": "Unknown",
+  "diet": "Carnivore",
+  "temperament": "Curious",
+  "taming": "Passive, by doing the task it sets, then Exceptional Kibble",
+  "wild": "I had lit a torch to read by, and something small sat down on my shoulder to read with me. The Drakeling is a dragon that would fit in a hat. It is drawn to flame and to people, and while it is cross with other animals, it seems to find us interesting. It breathes a little fire of its own. There are four sorts, one for each season, and I have been told that I may not keep all of them. I did not agree to that.",
+  "domesticated": "Go on foot with a torch in your hand and it will come to you. It then sets you a task, to gather, to build, or to hunt, and when that is done it will accept some food. Exceptional kibble is its favorite. The tasks vary. Afterward it rides on the shoulder, slows your falls, and stores up all that it learns in battle to give to you or to another creature. In return for its lessons it leaves you a small chest. It is a better teacher than I ever was.",
+  "claims": [
+   {
+    "claim": "Friendly and curious with people; territorial with other creatures",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Drakeling (Behavior)"
+   },
+   {
+    "claim": "Drawn to fire",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Drakeling (Taming)"
+   },
+   {
+    "claim": "Hold a torch on foot; do the harvest, craft or kill task, then feed it; repeat",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Drakeling (Taming)"
+   },
+   {
+    "claim": "Exceptional Kibble, not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Shoulder pet",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Drakeling (Abilities)"
+   },
+   {
+    "claim": "Slowfall",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Drakeling (Abilities)"
+   },
+   {
+    "claim": "Stores up to 30,000 experience to share and gives a Hoard Chest",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Drakeling (Abilities)"
+   },
+   {
+    "claim": "Fire breath",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Drakeling (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Autumn Drakeling",
+  "batch": 7,
+  "species": "Draco Temporanima",
+  "time": "Unknown",
+  "diet": "Omnivore",
+  "temperament": "Curious",
+  "taming": "Passive, by doing the task it sets, then Exceptional Kibble",
+  "wild": "This one had leaves stuck to it, and I do not think that it minded. The Autumn Drakeling haunts forests in all the colors of a dying fire. It has the same good nature as its kin, coming to a torch as a moth does and looking you over with its head on one side. Other creatures it chases off. Of the four it is the busiest. I set down a basket of berries, and it picked through them and arranged them by size.",
+  "domesticated": "Hold up a torch, finish the task that it sets, and feed it exceptional kibble until it consents to stay. It does all that the others do, slowing your falls and saving its experience to share. Its own gift is for the harvest. It lends a little strength to its owner's blows, and more to their gathering, and from your wrist its breath will harvest almost any kind of resource. I had the firewood in before noon. I had nothing left to complain about.",
+  "claims": [
+   {
+    "claim": "Friendly with people, territorial with creatures",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Autumn_Drakeling (Behavior)"
+   },
+   {
+    "claim": "Drawn to fire",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Autumn_Drakeling (Taming)"
+   },
+   {
+    "claim": "Torch, task, then food; repeat",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Autumn_Drakeling (Taming)"
+   },
+   {
+    "claim": "Exceptional Kibble, not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "+5% melee and +15% harvesting; its breath from your wrist harvests resource nodes",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Autumn_Drakeling (Abilities, Unique Passive)"
+   },
+   {
+    "claim": "Slowfall; stores and shares experience",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Autumn_Drakeling (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Spring Drakeling",
+  "batch": 7,
+  "species": "Draco Temporanima",
+  "time": "Unknown",
+  "diet": "Omnivore",
+  "temperament": "Curious",
+  "taming": "Passive, by doing the task it sets, then Exceptional Kibble",
+  "wild": "It sneezed, and I am almost sure that there was pollen. The Spring Drakeling is as green and bright as its name, and quite the most cheerful company that one could ask for in a dangerous place. It follows a flame. It follows people too, if they walk rather than ride. Where it had been sleeping I found petals. I pressed one in this book, and it has not faded yet.",
+  "domesticated": "It is won like the rest of its family, with a torch, a task, and exceptional kibble, repeated until it is sure of you. It rides on the shoulder, softens falls, and passes on what it learns. What the spring one adds is vigor. Its owner heals faster and tires less. Give it seeds to look after and in time it will turn them into rare flowers, which is worth a good deal to anyone with a kitchen, or anyone with a bee.",
+  "claims": [
+   {
+    "claim": "Friendly with people, territorial with creatures",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Spring_Drakeling (Behavior)"
+   },
+   {
+    "claim": "Drawn to fire; not to mounted people",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Spring_Drakeling (Taming)"
+   },
+   {
+    "claim": "Torch, task, then food; repeat",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Spring_Drakeling (Taming)"
+   },
+   {
+    "claim": "Exceptional Kibble, not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Better health regeneration, 10% less stamina use; turns seeds into rare flowers",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Spring_Drakeling (Abilities, Unique Passive)"
+   },
+   {
+    "claim": "Slowfall; stores and shares experience",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Spring_Drakeling (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Winter Drakeling",
+  "batch": 7,
+  "species": "Draco Temporanima",
+  "time": "Unknown",
+  "diet": "Omnivore",
+  "temperament": "Curious",
+  "taming": "Passive, by doing the task it sets, then Exceptional Kibble",
+  "wild": "I took it for a snowflake until it yawned. The Winter Drakeling is the quiet one. It will come to a torch, as they all will, but it settles just beyond the edge of the warmth and thinks about it. It is kind to people and short with animals. I noticed that the fish I had left in the snow beside it was still fresh after several days. I noticed too that I was no longer shivering, and I could not remember when that had stopped.",
+  "domesticated": "Bring a torch, do as it asks, and offer exceptional kibble, more than once. It does the family's usual work, breaking falls and sharing its experience. Beyond that, it protects. Whoever carries it suffers less from every blow and is better guarded against the weather. Whatever food it carries lasts ten times as long. I have taken to storing my lunch with it. I no longer mind the snow. I am not sure that I ever minded the snow.",
+  "claims": [
+   {
+    "claim": "Friendly with people, territorial with creatures",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Winter_Drakeling (Behavior)"
+   },
+   {
+    "claim": "Drawn to fire",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Winter_Drakeling (Taming)"
+   },
+   {
+    "claim": "Torch, task, then food; repeat",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Winter_Drakeling (Taming)"
+   },
+   {
+    "claim": "Exceptional Kibble, not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "+10% damage resistance, +100 insulation; spoilage 10 times slower in its inventory",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Winter_Drakeling (Abilities, Unique Passive)"
+   },
+   {
+    "claim": "Slowfall; stores and shares experience",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Winter_Drakeling (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Basilisk",
+  "batch": 7,
+  "species": "Serpens regulus",
+  "time": "Unknown",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Passive, Fertilized Rock Drake or Magmasaur Eggs",
+  "wild": "There were three little prongs sticking out of the soil. I took them for a plant, and I am a trained biologist. The Basilisk is a serpent of dreadful size, and it buries itself with only the tip of its tail left showing. It can wait like that for days. When at last something walks across, it comes up all at once. Its bite brings on sleep, and it can spit a poison that bursts into gas. The gas pays no heed to armor. I pay a great deal of heed to plants now.",
+  "domesticated": "Offer it a fertilized egg, that of a Rock Drake or a Magmasaur, set down close by when it is above ground and has lost interest in you. Then leave, for a long time, before trying another. It is not a quick friendship. But it is a potent one. It can carry its rider beneath the earth, unseen by strangers, though you must bring your own air. It spits poison gas on command. I closed my eyes the first time that we went under. I do so still.",
+  "claims": [
+   {
+    "claim": "Waits underground for days with its forked tail showing, then ambushes",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Basilisk (Behavior)"
+   },
+   {
+    "claim": "Bite causes torpor",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Basilisk (Abilities)"
+   },
+   {
+    "claim": "Poison projectile leaves a gas cloud that ignores armor",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Basilisk (Abilities)"
+   },
+   {
+    "claim": "Drop fertilized Rock Drake eggs (Aberration) or Magmasaur eggs (Genesis) near it while unburied and calm",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Basilisk (Taming)"
+   },
+   {
+    "claim": "Saddle at level 85",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Moves underground with its rider, who loses oxygen without gear; tamed ones are invisible to others while buried",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Basilisk (Abilities, Bury)"
+   }
+  ]
+ },
+ {
+  "name": "Bison",
+  "batch": 7,
+  "species": "Bison Matrislac",
+  "time": "Early Pleistocene",
+  "diet": "Herbivore",
+  "temperament": "Territorial",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "The plain was brown, and then it lifted its many heads. Bison live in proper families, bulls and cows and shaggy calves, all of them following the strongest. They will let you admire them. They will not let you walk among them, and the point at which one becomes the other is not marked. When they come they come together, and each is the harder to stop for the others at its shoulder. I stood on a very small rock for a very long time.",
+  "domesticated": "Pick one from the edge of the herd and keep your distance, then win it with superior kibble. Head up, it butts with enough force to stun. Head down, it hooks an enemy and throws it over its back. The longer it has been running the worse this is. It fights best in a herd of seven or more. A cow with a calf near her will also give milk, which I had missed more than I knew. I drank a cup of it in the rain, and I was not sorry about anything.",
+  "claims": [
+   {
+    "claim": "Herds with young, following the highest level; calm at a distance, very aggressive up close",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Bison (Behavior)"
+   },
+   {
+    "claim": "Up to a herd of 7",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Bison (Abilities, Pack Boost)"
+   },
+   {
+    "claim": "Superior Kibble, saddle at level 50",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Head up stuns; head down throws targets backward; scales with charge speed",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Bison (Abilities)"
+   },
+   {
+    "claim": "Females make milk when a young ally Bison is nearby",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Bison (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Bloodstalker",
+  "batch": 7,
+  "species": null,
+  "time": null,
+  "diet": "Sanguinivore",
+  "temperament": "Aggressive",
+  "taming": "Passive, Blood Pack",
+  "wild": "I was looking at a very lovely tree when I left the ground. The Bloodstalker hangs under branches and ledges, quite still, with its line ready. It shoots, it reels, and it holds you against itself while it drinks. Nearly anything its own size or smaller can be caught so, and few of them are put down again. It moves among those great trees by swinging, silently and at a terrible speed. It really is a very lovely tree. I now admire it from an open field.",
+  "domesticated": "The way to tame one is to let it do exactly that. Fill your pack with bags of blood, and let it take you. It drinks from them rather than from you, for so long as they last, and if you have brought enough it changes its mind about you. No saddle is needed. It swings upon two lines at once like a stone from a sling, drifts down on spread skin, and can walk on water. It shows its rider every living thing nearby. When it is badly hurt, though, it helps itself to yours.",
+  "claims": [
+   {
+    "claim": "Hides under ceilings, cliffs and trees; web-grabs prey its size or smaller and drains blood",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Bloodstalker (Behavior)"
+   },
+   {
+    "claim": "Carry Blood Packs and let it latch on; about 10 packs per creature level",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Bloodstalker (Taming)"
+   },
+   {
+    "claim": "Rideable with no saddle",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "One or two web lines for swinging",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Bloodstalker (Abilities)"
+   },
+   {
+    "claim": "Parachute membranes; no fall damage",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Bloodstalker (Abilities)"
+   },
+   {
+    "claim": "Spider Vision shows threats",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Bloodstalker (Abilities)"
+   },
+   {
+    "claim": "Drains its rider below 40% health unless you carry Blood Packs",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Bloodstalker (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Boaratos",
+  "batch": 7,
+  "species": null,
+  "time": null,
+  "diet": "Omnivore",
+  "temperament": "Extremely Aggressive",
+  "taming": "Knockout, Extraordinary Kibble",
+  "wild": "The trees were falling in a line, and the line was coming toward me. The Boaratos attacks everything it sees with a zeal that I would call religious in a person. Its tusks go through trunks as if they were wheat. Then, when it is properly angry, it catches fire. This does not hurt it in the least. It hurts everything else, and I have seen stone and even metal walls come down before a burning one. I jumped into a lake. I am told that this was exactly right.",
+  "domesticated": "It can be knocked out, but it shakes off sleep faster than any beast I know, so carry more narcotics than you can possibly want. Extraordinary kibble works best. The rider is quite safe from flame and from cold. Call upon its wrath and it burns, breathing fire and slamming the ground hard enough to break any structure at all. Water puts it out. A Boaratos turns freely in any direction as well. I keep it far from the library.",
+  "claims": [
+   {
+    "claim": "Attacks on sight; tusks carve through trees; when burning it can destroy any structure",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Boaratos (Behavior)"
+   },
+   {
+    "claim": "Ends in water",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Boaratos (Abilities, Hog's Wrath)"
+   },
+   {
+    "claim": "Torpor drops extremely fast; keep narcotics or Bio Toxin going",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Boaratos (Taming)"
+   },
+   {
+    "claim": "Extraordinary Kibble, saddle at level 66",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Rider is immune to fire and insulated",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Boaratos (Abilities)"
+   },
+   {
+    "claim": "Fire breath and slams that damage any structure",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Boaratos (Abilities)"
+   },
+   {
+    "claim": "Moves freely in all directions; harvests charcoal from trees",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Boaratos (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Bulbdog",
+  "batch": 7,
+  "species": "Microluminis globulus",
+  "time": "Unknown",
+  "diet": "Omnivore",
+  "temperament": "Passive",
+  "taming": "Passive, Plant Species Z Seed",
+  "wild": "Down there, in the dark, there was one small round light, and it wagged. The Bulbdog is the kindest thing that lives below. It has an ugly, folded, wonderful face, and a lamp that grows upon its head. It trusts people at once. It has no speed, no strength, and no means of protecting itself but to run, which it does badly. All sorts of horrors live beside it. I do not know how it has kept its good temper. I should like to learn.",
+  "domesticated": "Hold out some mushrooms, or best of all the seed of Plant Species Z, and wait between bites. That is the whole of the difficulty. It sits on the shoulder and shines when asked. This is not only charming. Its light strips the armor from the Nameless and keeps their numbers down, though Seekers are drawn to it, and it perks up when danger is near. It wears little hats. I have been offered a great deal for mine. I did not even answer.",
+  "claims": [
+   {
+    "claim": "Passive and social, accepts food from people; slow and weak; its light glows",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Bulbdog (Behavior)"
+   },
+   {
+    "claim": "Hand-fed; Plant Species Z Seed works best",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Bulbdog (Taming)"
+   },
+   {
+    "claim": "Not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Shoulder pet",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Bulbdog (Abilities)"
+   },
+   {
+    "claim": "Charged light weakens Nameless and Reapers but attracts Seekers",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Bulbdog (Abilities)"
+   },
+   {
+    "claim": "Detects threats",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Bulbdog (Abilities)"
+   },
+   {
+    "claim": "Wears helmets",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Bulbdog (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Burrowbuck",
+  "batch": 7,
+  "species": "Antilolexus saxatilis",
+  "time": "Unknown",
+  "diet": "Herbivore",
+  "temperament": "Skittish",
+  "taming": "Passive, Superior Kibble or Rockarrot",
+  "wild": "I had time to write 'deer,' and then I had dirt in my eyes. The Burrowbuck is a nervous little creature, with antlers, and a good deal cleverer than it looks. The moment anything alarms it, it kicks up a cloud, and by the time one has finished coughing there is only a hole. I put my ear to the ground. I could hear it in there. I have an idea that it could hear me too, and that it was waiting for me to feel silly. It did not have to wait long.",
+  "domesticated": "Wear a ghillie suit, drink cactus broth, and move as though you were not there, with superior kibble or rockarrots ready. I know of nothing like it for getting about unseen. It digs, and vanishes, and its rider with it. It can link up to six burrows, so that a person may step into one and come out of another. It can even make a hidden room below, to furnish as one pleases. Its jump can be doubled, then tripled. I moved in for a week.",
+  "claims": [
+   {
+    "claim": "Skittish and clever; kicks up blinding dirt and burrows when threatened",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Burrowbuck (Behavior)"
+   },
+   {
+    "claim": "Ghillie armor, Cactus Broth; Superior Kibble or Rockarrots in the last slot",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Burrowbuck (Taming)"
+   },
+   {
+    "claim": "Saddle at level 33",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Cloak hides it and its rider for 10 seconds and blinds others",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Burrowbuck (Abilities)"
+   },
+   {
+    "claim": "Up to 6 linked burrow gateways",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Burrowbuck (Abilities)"
+   },
+   {
+    "claim": "Hidden room you can build in",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Burrowbuck (Abilities)"
+   },
+   {
+    "claim": "Triple jump; less fall damage",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Burrowbuck (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Carcharodontosaurus",
+  "batch": 7,
+  "species": "Carcharodontosaurus medicupestis",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Extremely Aggressive",
+  "taming": "Passive, by bringing it fresh kills",
+  "wild": "Three carcasses lay in the grass, and it had not eaten any of them. The Carcharodontosaurus kills on sight, and each kill makes it stronger. This is the terrible thing about it. It grows quicker, it strikes harder, its wounds mend, and it goes looking for the next. What it bites does not heal well afterward. I watched it move through a herd, gathering speed as a boulder does on a slope, and I came to understand that the herd was not a meal. It was fuel.",
+  "domesticated": "Darts are no use to you. You must drag it a fresh body, the heavier the better, and when it lifts its head and scents the air, drop it and run. Clear away other hunters first, or they will steal the gift. If you have not brought enough, you are the rest. Once its trust is full you may climb on, briefly, and kill beside it. It is the finest butcher of crowds there is. Each death feeds its rage, and its roar hands that rage to your friends.",
+  "claims": [
+   {
+    "claim": "Attacks creatures and people on sight",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Carcharodontosaurus (Behavior)"
+   },
+   {
+    "claim": "Bloodrage: each kill adds healing and damage",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Carcharodontosaurus (Abilities)"
+   },
+   {
+    "claim": "Killing Frenzy: speed after a kill",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Carcharodontosaurus (Abilities)"
+   },
+   {
+    "claim": "Shredded: bitten targets heal less",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Carcharodontosaurus (Abilities)"
+   },
+   {
+    "claim": "Drag kills to it; drop when it rears and sniffs; bigger bodies fill more trust; it eats you if it was not enough",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Carcharodontosaurus (Taming)"
+   },
+   {
+    "claim": "Saddle at level 96",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Passive tame",
+    "part": "Domesticated",
+    "source": "Your answer, 2026-12-23"
+   },
+   {
+    "claim": "Turns its Bloodrage into a buff for nearby allies",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Carcharodontosaurus (Abilities, Roar)"
+   }
+  ]
+ },
+ {
+  "name": "Cerberax",
+  "batch": 7,
+  "species": "Cerberax tricipitis",
+  "time": "Unknown",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Extraordinary Kibble",
+  "wild": "I counted the heads twice, on the principle that fear exaggerates. There were three. The Cerberax attacks without hesitation, and can bring down a Rex in a fair fight, if one accepts that three against one is fair. Each head has its own poison. One burns, one saps the strength from your arm, and one leaves you open to the others. They do not quarrel. I had rather hoped that they would. They looked at me in turn, from left to right, and I began to walk backward.",
+  "domesticated": "You will want a very great beast of your own to wear it down before you put it to sleep, and extraordinary kibble. In the saddle one chooses which head to command, and companions may take the reins of the others. The red breathes fire. The green breathes venom. The blue one roars, after which the other two may devour the harm that they have done, to heal the beast or to wound its victim all at once. It does not mind a fall. I feed them equally. I would not dare not to.",
+  "claims": [
+   {
+    "claim": "Highly aggressive apex with three heads that work together; can take down a Rex",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Cerberax (Behavior)"
+   },
+   {
+    "claim": "Blue raises damage taken, green lowers damage dealt, red burns",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Cerberax (Abilities, Bite)"
+   },
+   {
+    "claim": "Bring a high-level Giganotosaurus or Carcharodontosaurus",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Cerberax (Combat)"
+   },
+   {
+    "claim": "Extraordinary Kibble, saddle at level 74",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Switch heads; other riders control the side heads",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Cerberax (Abilities)"
+   },
+   {
+    "claim": "Dominion Roar, Devour Burn (heals) and Devour Venom (burst damage)",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Cerberax (Abilities)"
+   },
+   {
+    "claim": "Venom and burn breath; no fall damage",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Cerberax (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Rock Elemental",
+  "batch": 7,
+  "species": "Colossus petram",
+  "time": "Unknown",
+  "diet": "Minerals",
+  "temperament": "Extremely Territorial",
+  "taming": "Knockout, using cannons, Extraordinary Kibble or Sulfur",
+  "wild": "I ate my lunch on it. In my defense, it was an excellent rock. The Rock Elemental lies in a heap for as long as nobody comes close, and there is nothing whatever to distinguish it from the landscape. Then the landscape stands up. Blades and arrows do almost nothing to a wild one. If you run far enough it loses interest, goes back to its place, and is a rock again. I left the sandwich. I have not been able to bring myself to sit down outdoors since.",
+  "domesticated": "No dart ever made will trouble it. It must be struck in the head with cannonballs, and only the head, since blows to the body will break it rather than stun it. Trap it first. Extraordinary kibble brings it round, and it is also partial to sulfur. A tamed one still shrugs off half of all it receives, hurls boulders that crack stone walls, and can sit down by your gate and be scenery. I have warned my visitors. They laugh, and they lean on it.",
+  "claims": [
+   {
+    "claim": "Looks like a pile of rocks until approached; returns to that form if you get far enough away",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Behavior)"
+   },
+   {
+    "claim": "Wild ones take only a tenth of most damage",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Abilities, Damage Reduction)"
+   },
+   {
+    "claim": "Only torpor from large projectiles such as cannonballs, to the head; body shots can kill it",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Taming)"
+   },
+   {
+    "claim": "Extraordinary Kibble, Sulfur, saddle at level 70",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Takes half damage when tamed",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Abilities)"
+   },
+   {
+    "claim": "Boulders damage stone",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Abilities)"
+   },
+   {
+    "claim": "Can disguise itself as a rock; moves in all directions",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Chalk Golem",
+  "batch": 7,
+  "species": "Colossus petram",
+  "time": "Unknown",
+  "diet": "Minerals",
+  "temperament": "Aggressive",
+  "taming": "Knockout, using cannons, Extraordinary Kibble",
+  "wild": "Pale cliffs, pale stones, and one pale stone that had been closer to the edge this morning. The Chalk Golem is the white cousin of the Rock Elemental, and it lives where white is no more than good sense. It rests in a pile until something comes near. After that it is very difficult to persuade it to rest again. Hardly any weapon marks a wild one. I took a chip of it home by accident, in my boot, and I have wondered ever since if it would like it back.",
+  "domesticated": "Bring cannon, and aim for the head and nothing else. The body only breaks. Once stunned, it wants extraordinary kibble. It serves as its cousins do, slamming, spinning, and flinging great stones that will damage a wall. It takes half the harm that another creature would. Order it to be still and it folds itself up, and by a chalk cliff nobody will ever know. In front of a dark one, it does stand out.",
+  "claims": [
+   {
+    "claim": "Same creature family as the Rock Elemental: a rock pile until approached",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Behavior)"
+   },
+   {
+    "claim": "Lives at the White Cliffs on Valguero",
+    "part": "Wild",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Wild ones take only a tenth of most damage",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Abilities, Damage Reduction)"
+   },
+   {
+    "claim": "Large projectiles to the head",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Taming)"
+   },
+   {
+    "claim": "Extraordinary Kibble, saddle at level 70",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Slam, spin and rock throw; half damage when tamed; can disguise itself as a rock",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Ice Golem",
+  "batch": 7,
+  "species": "Colossus petram",
+  "time": "Unknown",
+  "diet": "Minerals",
+  "temperament": "Aggressive (Boss)",
+  "taming": "Knockout, using cannons, Extraordinary Kibble",
+  "wild": "The snow had drifted against it, and icicles had formed, so I supposed that it had been there for years. Perhaps it had. The Ice Golem lies among frozen rocks looking exactly like one, and it does not feel the cold because it more or less is the cold. Approach, and it rises, shedding snow. Arrows bounce from it. Retreat, and by and by it gives up and settles down once more. When I came back the next day there was fresh snow on it. I pretended that I had not noticed.",
+  "domesticated": "Only heavy shot will bring it down, cannonballs for choice, each one to the head, and extraordinary kibble will see that it wakes up friendly. It is strong, slow, and very nearly indestructible. It throws boulders at stone walls and does them no good at all. When it is not needed it can curl up as a rock again. I ought to say that riding it is precisely as cold as you would imagine. I sit on a folded blanket. I sit on two.",
+  "claims": [
+   {
+    "claim": "Same creature family as the Rock Elemental: a rock pile until approached",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Behavior)"
+   },
+   {
+    "claim": "Lives in snowy areas, such as Valguero's Snow Desert",
+    "part": "Wild",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Wild ones take only a tenth of most damage",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Abilities, Damage Reduction)"
+   },
+   {
+    "claim": "Large projectiles to the head",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Taming)"
+   },
+   {
+    "claim": "Extraordinary Kibble, saddle at level 70",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Slam, spin and rock throw; half damage when tamed; can disguise itself as a rock",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Scrap Golem",
+  "batch": 7,
+  "species": "Colossus petram",
+  "time": "Unknown",
+  "diet": "Metal",
+  "temperament": "Aggressive (Territorial)",
+  "taming": "Not settled: we have no confirmed way to get one",
+  "wild": "Somebody had left a heap of old machinery out to rust. When I bent to look for a part number, it bent to look at me. The Scrap Golem behaves just as its stony relations do. It lies still, it looks like rubbish, and it rises in a fury if disturbed. I could find no flesh on it, nor any engine. I could not find out what moves it, and to tell the truth I did not stay to try. I have met it once only, and I have never met anyone who has met it twice.",
+  "domesticated": "Here my notes grow thin. I have been told that it eats metal, and that it can be ridden by those few who have one. How they came to have it I do not know. Two of them told me, and their stories did not match. It fights like the others of its kind, slamming and spinning and throwing whatever it can lift, and it is hard to harm. When I learn more I will put it here. I have left some space.",
+  "claims": [
+   {
+    "claim": "Same creature family as the Rock Elemental: a pile until approached",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Behavior)"
+   },
+   {
+    "claim": "Eats metal; rideable; saddle at level 70. No source found for how to get one, so the text says it is not known",
+    "part": "Domesticated",
+    "source": "Our data, unsourced"
+   },
+   {
+    "claim": "Slam, spin and rock throw; damage reduction, from the Rock Elemental page",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Abilities)"
+   }
+  ]
+ }
+]

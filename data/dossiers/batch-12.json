@@ -1,0 +1,835 @@
+[
+ {
+  "name": "Lightning Wyvern",
+  "batch": 12,
+  "species": "Draconis vipera",
+  "time": "Unknown",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Raised from a stolen egg, Wyvern Milk",
+  "wild": "There was one flash, and I waited for the thunder, and what came instead was a scream. The Lightning Wyvern hunts from the same high trenches as its burning kin, and with just the same spite. Its breath is a single narrow beam that pours out for several seconds and follows wherever it looks. Armor is no answer to that. It simply wears your armor away. I had always enjoyed a storm. I still enjoy one, but I do like to count the wings first.",
+  "domesticated": "The grown ones are beyond taming. An egg must be taken from the nest, with the whole flock behind you, and kept hot, and the hatchling brought up on Wyvern milk. There is no saddle to make. You will then be able to draw a line of lightning across a battlefield, steady as a pen, for as long as a slow breath. It strikes harder the stronger your Wyvern grows. It does not harm its rider. All my hair stands up regardless. In photographs I look permanently surprised.",
+  "claims": [
+   {
+    "claim": "Extremely aggressive; trenches and mountains",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Lightning_Wyvern (Behavior)"
+   },
+   {
+    "claim": "A 3.3 second beam that bypasses most armor and wears it down",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Lightning_Wyvern (Abilities, Breathe Lightning)"
+   },
+   {
+    "claim": "Adults cannot be tamed; steal and hatch a Fertilized Lightning Wyvern Egg",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Lightning_Wyvern (Taming)"
+   },
+   {
+    "claim": "Wyvern Milk; no saddle needed",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Beam damage grows with its melee stat",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Lightning_Wyvern (Abilities)"
+   },
+   {
+    "claim": "Rider is immune to its breath",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Lightning_Wyvern (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Poison Wyvern",
+  "batch": 12,
+  "species": "Draconis vipera",
+  "time": "Unknown",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Raised from a stolen egg, Wyvern Milk",
+  "wild": "A green cloud was sitting in the canyon. I had grown fond of green, up to that point. The Poison Wyvern spits a ball of vapor that bursts on whatever it strikes and hangs there, and no armor is the least use, because one still has to breathe. A gas mask helps. It is as aggressive as any of its family and just as quick to follow. I held my breath as I ran. I would guess that I managed a minute, and it felt like a career.",
+  "domesticated": "You must steal an egg, outrun the mothers, and raise the little one on Wyvern milk in great heat. It wears no saddle. It throws its poison farther and more often than the others can breathe, and the blast catches all who stand near. I must give you one caution, and it is important. Every other Wyvern spares its own rider, but the breath of another Poison Wyvern will hurt you, on the back of your own or not. Keep a mask upon your belt. I keep two.",
+  "claims": [
+   {
+    "claim": "Extremely aggressive",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Poison_Wyvern (Behavior)"
+   },
+   {
+    "claim": "Projectile explodes into a gas cloud; ignores armor; a Gas Mask reduces it",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Poison_Wyvern (Abilities, Shoot Poison)"
+   },
+   {
+    "claim": "Adults cannot be tamed; steal and hatch a Fertilized Poison Wyvern Egg",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Poison_Wyvern (Taming)"
+   },
+   {
+    "claim": "Wyvern Milk; no saddle needed",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Riders are not immune to another Poison Wyvern's breath",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Poison_Wyvern (Abilities, Breath immunity)"
+   }
+  ]
+ },
+ {
+  "name": "Crystal Wyvern",
+  "batch": 12,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Docile",
+  "taming": "Passive, Primal Crystal or Crystal",
+  "wild": "They were asleep on the ledges, dozens of them, sparkling, and not one lifted its head. The Crystal Wyverns are a mild race, unlike any other Wyvern that I know. There are three sorts, of ember, of blood, and of tropical water, each with its own breath. Let them alone and they will let you alone. The heirs are not like this. They guard the nests, and they pursue everything that moves. I admired the sleepers, and I kept one eye on the sky.",
+  "domesticated": "Hold out some crystal, the primal kind being much the better, and feed it by hand. That truly is all. I had brought armor. An egg taken from the nest of an heir may be hatched as well, by those who like to do things the hard way. It has no need of a saddle, and it can carry off another creature in its claws. Which breath you will have depends on which sort you choose. I chose by color. I expect that most people do and will not say so.",
+  "claims": [
+   {
+    "claim": "Passive unless provoked; Heirs are extremely aggressive",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Crystal_Wyvern (Behavior)"
+   },
+   {
+    "claim": "Hand-feed Primal Crystal or Crystal, or hatch an egg stolen from an Heir",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Crystal_Wyvern (Taming)"
+   },
+   {
+    "claim": "Rideable with no saddle",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Grabs creatures; breath depends on the type",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Crystal_Wyvern (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Crystal Wyvern Blood",
+  "batch": 12,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Passive (until approached on their back)",
+  "taming": "Passive, Primal Crystal",
+  "wild": "Red as garnets, and so still that a bird was sitting on its horn. The Blood Crystal Wyvern lives among scarlet trees, where one could walk straight past it. It is peaceful unless provoked. If it is provoked, one sees why it was given the name. Its breath does not burn or freeze. It draws. What leaves the victim arrives in the Wyvern, and it finishes the fight in better health than it began. The bird had flown by then. I had also.",
+  "domesticated": "It takes primal crystal from the hand like a horse with an apple, or plain crystal, at more length. No saddle is needed. It is the one to have in a long battle. Each breath drains its enemy and gives half of what it goes on to take back to the Wyvern as health, so that it outlasts things that ought to have beaten it. It never looks tired. I find that a bit unnerving. I have started wearing a scarf.",
+  "claims": [
+   {
+    "claim": "Passive unless provoked",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Crystal_Wyvern (Behavior)"
+   },
+   {
+    "claim": "Lives in the blood-red forests of Crystal Isles",
+    "part": "Wild",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Drains health to heal itself",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Crystal_Wyvern (Abilities, Lifesteal Breath)"
+   },
+   {
+    "claim": "Primal Crystal or Crystal",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Crystal_Wyvern (Taming)"
+   },
+   {
+    "claim": "Heals for half of the damage it deals over time",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Crystal_Wyvern (Abilities, Lifesteal Breath)"
+   }
+  ]
+ },
+ {
+  "name": "Crystal Wyvern Ember",
+  "batch": 12,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Passive (until approached on their back)",
+  "taming": "Passive, Primal Crystal",
+  "wild": "It glowed like the last coal in a grate, and I put out my hands to it before I thought. The Ember Crystal Wyvern is quite gentle if one is, and dozes away a great part of the day. Rouse it, however, and it breathes a flame that gets hotter each time that it finds you. The first touch is painful. By the third or fourth I would call it instructive. I had only wanted to warm my hands. I did, in a manner of speaking.",
+  "domesticated": "Offer primal crystal by hand and wait for it to finish. It will do as well with ordinary crystal, only more slowly. You ride it bareback. Its fire bathes everything in front of it, and each blast that lands makes the burning worse, so keep it steady upon one target. It can lift creatures in its claws as its sisters do. On cold nights the whole camp comes and sits near it. No one says why. It is polite enough to pretend that it is popular.",
+  "claims": [
+   {
+    "claim": "Passive unless provoked",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Crystal_Wyvern (Behavior)"
+   },
+   {
+    "claim": "Damage scales up with repeated hits",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Crystal_Wyvern (Abilities, Fire Breath)"
+   },
+   {
+    "claim": "Primal Crystal or Crystal",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Crystal_Wyvern (Taming)"
+   },
+   {
+    "claim": "Rideable with no saddle",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Fire breath; grabs creatures in the air",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Crystal_Wyvern (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Crystal Wyvern Tropical",
+  "batch": 12,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Passive (until approached on their back)",
+  "taming": "Passive, Primal Crystal",
+  "wild": "I heard surf, and there was no sea for a mile. The Tropical Crystal Wyvern is all blue and green, clear as a lagoon, and it is a peaceable animal. It breathes water. I laughed at that, and I would like to withdraw the laugh, for the water is boiling. It scalds, and it slows you, and it keeps on hurting for some time after. I retired behind a palm tree. It had already gone back to sleep. I sat there and steamed.",
+  "domesticated": "It comes to those who bring it primal crystal, or crystal if they have patience. It asks for no saddle. In battle it drenches the enemy in scalding water, which hurts them for a while afterward and drags at their legs, and that is often the difference when someone is running away. It can carry a creature off besides. I have asked it for a cup of tea, purely as an experiment. It was very good. It was slightly salty.",
+  "claims": [
+   {
+    "claim": "Passive unless provoked",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Crystal_Wyvern (Behavior)"
+   },
+   {
+    "claim": "Scalds over 4 seconds and slows by 12.5%",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Crystal_Wyvern (Abilities, Scalding Breath)"
+   },
+   {
+    "claim": "Primal Crystal or Crystal",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Crystal_Wyvern (Taming)"
+   },
+   {
+    "claim": "Rideable with no saddle",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Grabs creatures in the air",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Crystal_Wyvern (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Cosmo",
+  "batch": 12,
+  "species": "Cosmophasis Luxtextor",
+  "time": "Neogene",
+  "diet": "Carnivore",
+  "temperament": "Skittish",
+  "taming": "Passive, Plant Species Z Seed or Chitin",
+  "wild": "It was a spider, and it was charming, and I did not know what to do with that. The Cosmo hangs in dark places, giving off a soft light to discourage anything small and rude. If something large comes by it puts the light out and creeps away. It has big round eyes, and it observed me with all of them. I have spent a good deal of this book being unkind about spiders. I should like it to be noted that I waved.",
+  "domesticated": "It plays a game, and you will know the game. When it glows green, you may come closer. When it glows red, stand still. Move, and it will make a sad little noise, web you, and run off. Bring chitin, or better, the seed of Plant Species Z. Once it is yours it sits at your shoulder and shoots webs. With its special harness on your wrist it will swing you from place to place upon a line, reel you in, and let you down. I have not walked to breakfast in a week.",
+  "claims": [
+   {
+    "claim": "Hangs from ceilings and walls in dark areas; glows at small predators; hides its light and flees from big ones",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Cosmo (Behavior)"
+   },
+   {
+    "claim": "Red light, green light: approach on green, stand still on red; Chitin or Plant Species Z Seed",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Cosmo (Taming)"
+   },
+   {
+    "claim": "Not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Web slows targets",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Cosmo (Abilities)"
+   },
+   {
+    "claim": "Cosmo Wrist-Shooter: web line to swing, pull in and reel",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Cosmo (Abilities)"
+   },
+   {
+    "claim": "Shoulder pet; wears helmets",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Cosmo (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Concavenator",
+  "batch": 12,
+  "species": "Concavenator terrananti",
+  "time": "Early Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Territorial",
+  "taming": "Passive, by stunning it and riding it",
+  "wild": "Something rose out of the dune, turned over in the air like a dolphin, and went back in. I clapped. I ought not to have clapped. The Concavenator swims in sand and patrols it in packs. It comes up beneath you, tosses you with its tail, and may meet you again on your way down. It fills the air with dust that chokes and slows. The joy of it is quite plain to see. I am only sorry about what they use for a ball.",
+  "domesticated": "Find where one lies buried and set off a charge close by. It surfaces, stunned, and in that moment you must leap on. It will then want you to perform. Jump, and in the air follow the steps it calls for, one after another, without a mistake. The better you dance, the more it likes you. Afterward your tricks give it strength, and the sandstorm cannot touch you. It drags its enemies under and leaves them there. I am a poor dancer. It has been very forgiving.",
+  "claims": [
+   {
+    "claim": "Attacks on sight; dune packs; swims through the ground and ambushes",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Concavenator (Behavior)"
+   },
+   {
+    "claim": "Dust cloud slows and drains oxygen",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Concavenator (Abilities)"
+   },
+   {
+    "claim": "Tail Uppercut and Tail Smash",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Concavenator (Abilities)"
+   },
+   {
+    "claim": "Use an explosive near a buried one, mount it while stunned, match the arrow sequence in the air",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Concavenator (Taming)"
+   },
+   {
+    "claim": "Saddle at level 67",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Air Tricks build a boost",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Concavenator (Abilities)"
+   },
+   {
+    "claim": "Windshield protects from sandstorms",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Concavenator (Abilities)"
+   },
+   {
+    "claim": "Tail Smash buries the target for 10 seconds",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Concavenator (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Deinonychus",
+  "batch": 12,
+  "species": "Deinonychus magna pede",
+  "time": "Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Raised from a stolen egg, Raw Meat",
+  "wild": "It was clinging to the side of the Brontosaurus like a tick, and it was not the only one. The Deinonychus is smaller than a Raptor and a good deal more determined. It leaps, it takes hold, and it rides its victim until the bleeding has done the work. The wounds add up, one on top of the last. Around its nests it will attack anyone. I found that out because a nest looks so much like a pile of leaves. I would ask you all to look twice at leaves.",
+  "domesticated": "The adults cannot be tamed, so an egg it must be. They take no notice of a very large tame, such as a Rex, right until the moment that you touch the nest, and I would suggest that you arrive on one. The chick is happy with meat. It jumps up walls in bounds and never minds a fall. It will leap on a giant and hang there, biting, each wound deepening the last. The leader of a pack can rouse the rest. It has the sweetest little face. It is all lies.",
+  "claims": [
+   {
+    "claim": "Fiercely territorial; defends its nests",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Deinonychus (Behavior)"
+   },
+   {
+    "claim": "Attaches to large targets",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Deinonychus (Abilities)"
+   },
+   {
+    "claim": "Its bleed stacks 5 times",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Deinonychus (Abilities)"
+   },
+   {
+    "claim": "Steal and hatch an egg; not aggressive to large predators like Rexes until an egg is taken",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Deinonychus (Taming)"
+   },
+   {
+    "claim": "Raw Meat, saddle at level 32",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Climbs by jumping from spot to spot",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Deinonychus (Abilities)"
+   },
+   {
+    "claim": "No fall damage",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Deinonychus (Abilities)"
+   },
+   {
+    "claim": "Pack Leader and Pack Roar",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Deinonychus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Desmodus",
+  "batch": 12,
+  "species": "Desmodus Draculae",
+  "time": "Pleistocene",
+  "diet": "Sanguinivore",
+  "temperament": "Aggressive",
+  "taming": "Passive, Blood Pack",
+  "wild": "The ceiling dropped on me. It had fur. The Desmodus sleeps upside down in caves, a bat with the wings of a small ship, and it dislikes company. After dark it can make itself invisible. Its cry sends other beasts running, and leaves them ringing, so that it can always tell where they went. Then it takes hold of one, and drinks at its leisure, in the air. I was put down again after a while. I suppose that I was not to its taste. I have chosen to be offended.",
+  "domesticated": "Have a great many blood packs about you, and allow it to pick you up. It will empty them one by one, and when it is satisfied it is yours. I advise against looking down. It flies in any direction, and even in caves. It hangs from any ceiling and waits. By night it vanishes, rider and all. It gathers blood from its battles, mends itself with it, and can brew from it an elixir that makes other creatures far easier to win. I have grown very pale. We get along famously.",
+  "claims": [
+   {
+    "claim": "Hangs in caves and attacks when close",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Desmodus (Behavior)"
+   },
+   {
+    "claim": "Invisible at night or while latched",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Desmodus (Abilities)"
+   },
+   {
+    "claim": "Screech scares enemies and reveals them",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Desmodus (Abilities)"
+   },
+   {
+    "claim": "Drains grabbed creatures",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Desmodus (Abilities)"
+   },
+   {
+    "claim": "Carry many Blood Packs and let it grab you until they run out or it is tamed",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Desmodus (Taming)"
+   },
+   {
+    "claim": "Saddle at level 74",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Flies in all directions, and in caves",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Desmodus (Abilities)"
+   },
+   {
+    "claim": "Makes Blood Packs and heals from them",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Desmodus (Abilities)"
+   },
+   {
+    "claim": "Sanguine Elixir (200 Blood Packs) adds 30% to a tame or imprint, once per creature",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Desmodus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Dinopithecus",
+  "batch": 12,
+  "species": "Dinopithecus Anedmundius",
+  "time": "Pliocene-Pleistocene",
+  "diet": "Omnivore",
+  "temperament": "Aggressive in large groups, Skittish in small groups",
+  "taming": "Passive, after defeating its troop, Exceptional Kibble",
+  "wild": "They were sitting in a circle, grooming one another, and the little ones were playing with a skull. The Dinopithecus lives in troops, with its young about it, high in the forest. A small family will run from you. A large one will not. The leader points, screams, and they all come, from the ground and from the trees at the same time. They throw whatever is at hand. I shall leave it to you to guess what is most often at hand. I burned the coat.",
+  "domesticated": "It is a sad business. The leader is the one that you want, and it will not look at you while it has a troop to lead. Only when it is the last, and hurt, will it take food from you. Exceptional kibble is best. Then you will have a climber and a brawler that needs no saddle, that springs from tree to tree and shakes the earth with its fists, and that will gladly throw grenades. It leads up to nine more. I have never told it that I was sorry. I think that it knows.",
+  "claims": [
+   {
+    "claim": "Family troops of about 5 with juveniles; aggressive in large groups, skittish in small ones",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dinopithecus (Behavior)"
+   },
+   {
+    "claim": "Battlecry marks a target for the pack",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dinopithecus (Abilities)"
+   },
+   {
+    "claim": "Throws feces",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dinopithecus (Abilities)"
+   },
+   {
+    "claim": "Kill the whole troop except the alpha, wound it below 85% health, then feed it",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dinopithecus (Taming)"
+   },
+   {
+    "claim": "Exceptional Kibble; rideable with no saddle",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Climbs and leaps; uses zip-lines",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dinopithecus (Abilities)"
+   },
+   {
+    "claim": "Ground slam",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dinopithecus (Abilities)"
+   },
+   {
+    "claim": "Throws feces, grenades or both together",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dinopithecus (Abilities)"
+   },
+   {
+    "claim": "Commands up to 9 others",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dinopithecus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Dire Polar Bear",
+  "batch": 12,
+  "species": "Arctodus dirus",
+  "time": "Mid Pleistocene - Early Holocene",
+  "diet": "Omnivore",
+  "temperament": "Territorial",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "The snowbank yawned. The Dire Polar Bear is the white cousin of the Dire Bear, and it differs in nothing that matters except that one does not see it. It eats both berries and meat, and wishes for a large amount of room. If it does not get this, it begins to run, and it runs faster and faster. It is not to be confused with the bear of the Snow Cave, which nobody tames. I did confuse them once. I would not recommend it as a method.",
+  "domesticated": "Darts, distance, and superior kibble. It is every bit as good a mount as the brown one, and better dressed. It gains speed for as long as it keeps running. Standing still, it can take honey from a wild hive with its claws, and its rider need have no fear of bees. Best of all in that country, it is warm. I ride with my hands buried in its neck, and I have stopped packing gloves. It has very cold feet, though. It likes to warm them on me.",
+  "claims": [
+   {
+    "claim": "Same as the Dire Bear: omnivore, territorial, charges",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dire_Polar_Bear (Behavior)"
+   },
+   {
+    "claim": "Snow areas of Ragnarok and Valguero",
+    "part": "Wild",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Separate from the untameable Polar Bear of the Snow Cave",
+    "part": "Wild",
+    "source": "Your ruling, 2026-12-22"
+   },
+   {
+    "claim": "Superior Kibble, saddle at level 45",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Gains speed as it runs",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dire_Polar_Bear (Abilities)"
+   },
+   {
+    "claim": "Claw strike collects honey; rider immune to bees",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dire_Polar_Bear (Abilities)"
+   },
+   {
+    "claim": "Insulates people beside it",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dire_Polar_Bear (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Thrall",
+  "batch": 12,
+  "species": "Homo servilis",
+  "time": "Necrocene",
+  "diet": "Blood",
+  "temperament": "Neutral to Extremely Aggressive",
+  "taming": "Earned from outpost and stronghold missions",
+  "wild": "It was a man, and I called out to him. He turned around, and I stopped. A Thrall was once a survivor like the rest of us, until the Lost King's red Element got into the blood. Now there is only obedience. They will pass by anybody who carries the same taint. Kill enough of them and that courtesy ends. They cannot bear charged light, and grow weak in it. I have written about a great many monsters here. I found this the hardest page. I kept looking for someone that I knew.",
+  "domesticated": "You do not tame one. You win one, by breaking an outpost or a stronghold and opening its vault, and which kind walks out is a matter of chance. They live upon blood packs, or, oddly, sweet vegetable cake. They can carry weapons and wear armor, ride your creatures, guard a post, gather what you ask, or move goods from chest to chest. They will even let you see through their eyes. I give mine the cake. Once, I think, one of them said thank you.",
+  "claims": [
+   {
+    "claim": "Ignore survivors who carry the Red Element infection, until you kill too many of them",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Thrall (Behavior)"
+   },
+   {
+    "claim": "Survivors turned by the Lost King's Red Element",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Thrall (Dossier)"
+   },
+   {
+    "claim": "Weak to Charged Light",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Thrall (Abilities)"
+   },
+   {
+    "claim": "Earned from outpost and stronghold missions, and vaults up to level 350",
+    "part": "Domesticated",
+    "source": "Your answer, 2026-12-23"
+   },
+   {
+    "claim": "The type is random; needs Blood Packs or Sweet Vegetable Cake",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Taming)"
+   },
+   {
+    "claim": "Follower, Turret, Harvester and Logistics modes",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Abilities)"
+   },
+   {
+    "claim": "Can ride tamed creatures and be controlled directly",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Thrall Archer",
+  "batch": 12,
+  "species": "Homo servilis",
+  "time": "Necrocene",
+  "diet": "Blood",
+  "temperament": "Neutral to Extremely Aggressive",
+  "taming": "Earned from outpost and stronghold missions",
+  "wild": null,
+  "domesticated": "The Archer keeps its distance. The Lost trained these to catch beasts, not to slay people, and one can see it in how they watch your animals.",
+  "claims": [
+   {
+    "claim": "Its game file is the \"Tamer\" Thrall, the same file as the Marksman",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "Thrall Marksman",
+  "batch": 12,
+  "species": "Homo servilis",
+  "time": "Necrocene",
+  "diet": "Blood",
+  "temperament": "Neutral to Extremely Aggressive",
+  "taming": "Earned from outpost and stronghold missions",
+  "wild": null,
+  "domesticated": "As far as I can discover, the Marksman and the Archer are one and the same under two names. Neither has offered an opinion on it.",
+  "claims": [
+   {
+    "claim": "Uses the same game file as the Archer",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "Thrall Deadeye",
+  "batch": 12,
+  "species": "Homo servilis",
+  "time": "Necrocene",
+  "diet": "Blood",
+  "temperament": "Neutral to Extremely Aggressive",
+  "taming": "Earned from outpost and stronghold missions",
+  "wild": null,
+  "domesticated": "The Deadeye carries a sniper rifle. Give it a high place and a clear view, and do not walk in front of it.",
+  "claims": [
+   {
+    "claim": "Its game file is named \"With Sniper Rifle\"",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "Thrall Demolisher",
+  "batch": 12,
+  "species": "Homo servilis",
+  "time": "Necrocene",
+  "diet": "Blood",
+  "temperament": "Neutral to Extremely Aggressive",
+  "taming": "Earned from outpost and stronghold missions",
+  "wild": null,
+  "domesticated": "The Demolisher carries a rocket launcher. I ask it to stand a little farther from the tents. I ask this every day.",
+  "claims": [
+   {
+    "claim": "Its game file is named \"With Rocket Launcher\"",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "Thrall Enforcer",
+  "batch": 12,
+  "species": "Homo servilis",
+  "time": "Necrocene",
+  "diet": "Blood",
+  "temperament": "Neutral to Extremely Aggressive",
+  "taming": "Earned from outpost and stronghold missions",
+  "wild": null,
+  "domesticated": "The Enforcer was one of the Lost King's cultists. It has nothing to do with the machine that shares its name, and it is worse at small talk.",
+  "claims": [
+   {
+    "claim": "Its game file is the \"Cultist\" Thrall",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "Thrall Gunslinger",
+  "batch": 12,
+  "species": "Homo servilis",
+  "time": "Necrocene",
+  "diet": "Blood",
+  "temperament": "Neutral to Extremely Aggressive",
+  "taming": "Earned from outpost and stronghold missions",
+  "wild": null,
+  "domesticated": "The Gunslinger is a soldier with a pistol. It is quick, it is close at hand, and it never seems to put the thing away.",
+  "claims": [
+   {
+    "claim": "Its game file is named \"Soldier With Pistol\"",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "Thrall Herald",
+  "batch": 12,
+  "species": "Homo servilis",
+  "time": "Necrocene",
+  "diet": "Blood",
+  "temperament": "Neutral to Extremely Aggressive",
+  "taming": "Earned from outpost and stronghold missions",
+  "wild": null,
+  "domesticated": "The Herald carries a flamethrower, and yet it is among the best to send for wood, thatch, and fiber, all of which it carries lightly. I check the wood for scorching.",
+  "claims": [
+   {
+    "claim": "Its game file is named \"With Flamethrower\"",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Info box)"
+   },
+   {
+    "claim": "Early harvester of thatch, wood and fiber, with weight reduction for them",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Utility)"
+   }
+  ]
+ },
+ {
+  "name": "Thrall Marauder",
+  "batch": 12,
+  "species": "Homo servilis",
+  "time": "Necrocene",
+  "diet": "Blood",
+  "temperament": "Neutral to Extremely Aggressive",
+  "taming": "Earned from outpost and stronghold missions",
+  "wild": null,
+  "domesticated": "The Marauder is the common soldier of the Lost. Some of them carry grenades, and it is as well to find out which before you hug one.",
+  "claims": [
+   {
+    "claim": "Its game file is the \"Soldier\" Thrall, with a version that carries grenades",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "Thrall Piercer",
+  "batch": 12,
+  "species": "Homo servilis",
+  "time": "Necrocene",
+  "diet": "Blood",
+  "temperament": "Neutral to Extremely Aggressive",
+  "taming": "Earned from outpost and stronghold missions",
+  "wild": null,
+  "domesticated": "The Piercer uses a crossbow. It is quiet and it is patient, and its bolts are always very neatly arranged.",
+  "claims": [
+   {
+    "claim": "Its game file is named \"With Crossbow\"",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "Thrall Scattershot",
+  "batch": 12,
+  "species": "Homo servilis",
+  "time": "Necrocene",
+  "diet": "Blood",
+  "temperament": "Neutral to Extremely Aggressive",
+  "taming": "Earned from outpost and stronghold missions",
+  "wild": null,
+  "domesticated": "The Scattershot carries a shotgun. At close quarters there is little left to discuss.",
+  "claims": [
+   {
+    "claim": "Its game file is named \"With Shotgun\"",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "Thrall Snarer",
+  "batch": 12,
+  "species": "Homo servilis",
+  "time": "Necrocene",
+  "diet": "Blood",
+  "temperament": "Neutral to Extremely Aggressive",
+  "taming": "Earned from outpost and stronghold missions",
+  "wild": null,
+  "domesticated": "The Snarer throws bolas. It can hold a runaway in place while the rest of us catch up, which I value more than any rifle.",
+  "claims": [
+   {
+    "claim": "Its game file is named \"With Bola\"",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "Thrall Subjugator",
+  "batch": 12,
+  "species": "Homo servilis",
+  "time": "Necrocene",
+  "diet": "Blood",
+  "temperament": "Neutral to Extremely Aggressive",
+  "taming": "Earned from outpost and stronghold missions",
+  "wild": null,
+  "domesticated": "The Subjugator carries a whip. The animals do not care for it. I have asked it to leave the whip at home.",
+  "claims": [
+   {
+    "claim": "Its game file is named \"With Whip\"",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "Thrall Warden",
+  "batch": 12,
+  "species": "Homo servilis",
+  "time": "Necrocene",
+  "diet": "Blood",
+  "temperament": "Neutral to Extremely Aggressive",
+  "taming": "Earned from outpost and stronghold missions",
+  "wild": null,
+  "domesticated": "The Warden is a close fighter, and a fine early gatherer of wood, thatch, and fiber, which weigh less when it carries them. Some of them keep grenades.",
+  "claims": [
+   {
+    "claim": "Its game file is the \"Fighter\" Thrall, with a version that carries grenades",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Info box)"
+   },
+   {
+    "claim": "Early harvester of thatch, wood and fiber, with weight reduction for them",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thrall (Utility)"
+   }
+  ]
+ }
+]

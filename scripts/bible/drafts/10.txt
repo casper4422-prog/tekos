@@ -1,0 +1,128 @@
+# Palaeoctopus | Knockout by feeding it Bio Toxin or Narcotics, Exceptional Kibble
+W: The reef looked at me. I have replayed the moment often, and it was the reef. The Palaeoctopus makes itself the very color and shape of whatever it lies upon, under the sea or even ashore, and there it waits. If it is out in the open it is shy, and jets away to find a hiding place. Once hidden, it is shy no longer. An arm comes out and curls about you, and then a second one does, and you cannot reach your weapons. It is strong, and it is in no hurry at all.
+D: Put your darts away. Bio toxin or narcotics must be fed to it by hand until it swoons, and then exceptional kibble. It is worth the soaking. On land it climbs, grips a creature in each arm, squeezes, and throws them. In the water it darts at tremendous speed and lets out a pulse that slows all around it. It fades from sight when it is still. It also produces a wonderful, shimmering ink. This page was written with it. You must tilt it toward the light.
+w Behavior: Camouflages in the sea or on land and grabs victims; flees to hide when in the open
+w Abilities: Grabbed targets cannot use weapons
+d Taming: No tranquilizers; Bio Toxin or Narcotics build its torpor, plus taming food
+d @Our data, from the wiki: Exceptional Kibble, saddle at level 65
+d Abilities: Grabs with both arms, suffocates and throws / Pressure Pulse slows; Super Swim / Camouflage / Prismatic Ink Producer
+
+# Parrot | Passive, by earning its trust | diet=Omnivore
+W: 'Hello,' I said, and somebody said it back, rather better. The Parrot flies about the coast in no particular direction, and it can be charmed by the simplest things. I waved. It came. I bowed, and it bowed, and landed upon my shoulder, and there it began to examine my ear. It has no interest in being fed. What it appears to want is a story. I had several. It listened to the one about the Titanoboa twice and laughed in the wrong place.
+D: Greet a wild one, and when it is on your shoulder you have an hour to prove that you are interesting. Slay some mighty Alpha. Dig up a treasure from a letter in a bottle. Open the crates that fall out of the sky. If you are dull it will leave. If not, it becomes a treasure hunter without equal, and will show you hidden riches, great beasts, and passing ships. It wins feathers that make the care of other creatures easier. It wears a hat. Of course it does.
+w Behavior: Flies aimlessly; attracted by emotes
+d Taming: Use an emote so it perches; one hour to earn trust with alpha kills, treasure caches, supply drops
+d @Our data, from the wiki: Not rideable
+d Abilities: Treasure Hunter shows high-level creatures, ships, treasure and crates for 45 seconds / Bonding Feathers bypass some taming or imprinting needs / Wears helmets
+
+# Phoenix | Passive, by setting it on fire
+W: The heat had become unbearable, and then it became beautiful. The Phoenix appears only when the desert is at its worst, in the days when the air itself burns. It circles high above and never lands. When the heat breaks it does as well, falling into ash. I found the ashes. I watched them until the next great heat came, and I will not try to describe what I saw. I will say that I no longer feel so certain about endings.
+D: It wants fire. Flaming arrows, a flamethrower, or the breath of a Fire Wyvern will do. Everything that would kill another creature brings it closer to you. You have only as long as the heat lasts, but if it turns to ash, it will be the same bird that rises next time. It needs no saddle. It smelts metal and cooks meat within itself. It wraps itself in flame and becomes a comet, and fire heals it. It also leaves pearls behind. I did not ask from where.
+w Behavior: Only during Heat Waves on Scorched Earth; never lands; turns to ash when it ends and is reborn from it
+d Taming: Hit it with fire (flamethrower, flame arrows, Fire Wyvern breath) during a Heat Wave
+d @Our data, from the wiki: Rideable with no saddle
+d Abilities: Smelts metal and cooks meat in seconds / Flame Charge and fireball / Fire heals it / Poops silica pearls and sometimes black pearls
+
+# Pyraxus | Passive, with a Pyraxus Offering
+W: The mountain coughed, and something flew out of the smoke. The Pyraxus is a dragon of the crater's edge, and it does not wait to be offended. It sees you and it comes. The rocks beneath it were running like wax. I had chosen a good strong boulder to hide behind, and I noted with interest that the boulder was becoming shorter. I got away, in the end, by means of a steep slope and no dignity whatever. My eyebrows are coming back nicely.
+D: Five towers stand in the volcanic country. Wake each one with a hundred of the volcano's crystals, and you will learn how to make its offering out of metal and obsidian. Carry that to a Pyraxus and hold it out, which is the brave part. If it accepts, you ride it at once, and must prove yourself by burning everything it can reach. It has fire to throw and fire to breathe. There is a good deal more that it can learn. I am told so by people with no eyebrows.
+w Behavior: Lives in volcanic calderas; attacks players and creatures on sight
+d Taming: Unlock 5 watchtowers with 100 Volcano Alchemy Crystals each; offering of 150 Metal Ingots and 250 Obsidian; then burn creatures in a mini-game
+d @Our data, from the wiki: Saddle at level 52; flies
+d Taming: Fire projectile and fire breath
+d @ark.wiki.gg/wiki/Pyraxus (Abilities): Has a skill tree; its other moves are not listed there
+
+# Pyromane | Passive, by dousing and then riding it
+W: It is a lion, and it is on fire, and I do not know which I ought to have mentioned first. The Pyromane attacks on sight. Its bite kindles, and each bite after that burns a little hotter. It leaves flames in its footprints, and it can draw the fire out of its surroundings and into its own mane, brighter and brighter. I threw my canteen at it. It stopped, steamed, and looked so deeply insulted that I very nearly said I was sorry.
+D: You must put it out. Lead it into water, or use an extinguisher, and wear it down until its strength is half gone. It will then allow you on, grudgingly. Set other creatures alight and let it drink in the flames until it is satisfied. It needs no saddle, as its hide is armor enough. It cooks the dinner, feeds the fires at home, and warms the whole room. And whenever you wish it, it shrinks to the size of a cat and sits upon your shoulder. It is still slightly on fire.
+w Behavior: Attacks on sight
+w Abilities: Bites stack burning / Flame Trail; Flame Absorb
+d Taming: Needs the Doused debuff (water or Extinguisher Grenade) and under 50% health; mount it, burn creatures, absorb the flames
+d @Our data, from the wiki: Rideable with no saddle
+d Abilities: Natural armor / Cooks meat; fuels structures; insulates / Swaps to a shoulder pet form
+
+# Qilin | Passive, Rockarrot
+W: The grass did not bend where it walked. The Qilin is a dragon, or a deer, or perhaps a kind of music. It does not run from people, and it does not harm them. It goes by, scales shining like the inside of a shell, and the wind follows after it like a dog. I sat down, because it seemed impolite to be standing. It ate some berries from the bush beside me. After it had left, I found that I had not made one mark on the page.
+D: Walk up with a rockarrot in your hand, or berries, or some green algae, and ask. It will take you up. There are rings of wind in the sky, and it wants you to pass through each. Then dive, land in a wide place, keep your balance, and offer the food. Do it again, more quickly. It carries a saddle and flies like a thought. I cannot tell you all that it can do, for I have not finished learning. I am in no hurry. I hope that it takes me years.
+w Behavior: Passive and docile; can be approached
+d Taming: Approach with Rockarrot, vegetables, berries or Archelon Algae; fly through wind rings, land and win the balance game, feed, repeat
+d @Our data, from the wiki: Saddle at level 52; flies
+d @ark.wiki.gg/wiki/Qilin (Abilities): Has a skill tree; its moves are not listed there, so the text says so
+
+# Ravager | Knockout, Raw Mutton
+W: Hairless, blind-looking, and grinning, four of them came out of the dark together. The Ravager is the wolf of the world below. It hunts in packs of three to five, and each takes courage from the rest. A wound from those claws bleeds, and it leaves you nearly lame, which is of course the purpose. A single one is dangerous. It is simply not as sure of itself. I waded out into a pool until they became bored. The pool contained other things. It was that sort of day.
+D: Keep your distance, use water if they are pressing you, and offer mutton, since kibble means nothing to it. It is ugly, loyal, and invaluable. It can run along a zip-line, and hang from one, which makes nonsense of those terrible chasms. It halves the weight of a good many goods. In a pack the strongest leads, and all fight the better for it. I had it sleep outside at first. That lasted one night. It has the warm side of the bed, and I have the wall.
+w Behavior: Packs of 3 to 5; attacks most herbivores its size or smaller
+w Abilities, Claw Strike: Wild ones bleed and slow by 90%
+d Combat: Water sometimes makes it lose interest
+d @Our data, from the wiki: Knockout, Raw Mutton, no kibble, saddle at level 47
+d Abilities: Uses zip-lines and hangs from them / Pack Boost and Pack Leader / Weight Reduction
+
+# Reaper | Born after a Reaper Queen impregnates you
+W: The ground split, and an arm came up, and then a great deal more. The Reaper burrows beneath the poisoned country and rises wherever it is least wanted. In the dark its hide is almost proof against harm. But shine a charged light on it and glowing cracks appear, and it can bleed like anything else. It spits, it spins, and its bile clogs the wings of flyers. I had a Bulbdog with me. It was terrified. It kept on shining. I have not forgotten that.
+D: I shall be plain. No wild one can be tamed, and the tame ones do not breed. You must find a Queen in the deepest places, bring her nearly to death by charged light, put out the light, and let her sting you. What you carry away you must feed by hunting, and it will leave you when it is ready. If you live, you may claim it. It is a King, clad in armor, leaping, spinning, and spitting. It thinks that I am its mother. I have not been able to find a reason to disagree.
+w Behavior: Aggressive; Kings emerge from underground
+w Abilities, Natural armor: 80% less damage unless a Charged Light is near / Acid shrapnel slows and stops flying
+d Taming: Weaken a Reaper Queen with charge light to below 2,000 health, turn the light off, let her impregnate you; imprint on the baby
+d Taming: Tamed Reapers cannot be bred
+d @Our data, from the wiki: Rideable with no saddle
+d Abilities: Jump, spin and acid
+
+# Rock Drake | Raised from a stolen egg, Nameless Venom
+W: A pair of eyes opened in the bare wall, and the wall flew at me. The Rock Drake is a feathered dragon without real wings, and it is all but invisible when it wants to be. It clings, it leaps, and it glides from one cliff to the next. Usually there are two. Down where they nest there are dozens, and I counted those only because I could not make my legs go. When they see you they all come at once. Their feathers shimmer beautifully. It is a poor last thought, but it was mine.
+D: The eggs lie at the very bottom of the world, in poisoned air. Take a hazard suit, take another, and then steal one and climb. The hatchling will only drink the venom of the Nameless. I still say that there is no finer mount. It walks up walls, dashes from cliff to cliff, glides, and disappears from sight with its rider upon it. Another person may come along. When a Reaper is near its crest stands up. Mine stood up while I was writing this. I am going to stop now.
+w Behavior: Roams in pairs, hordes near the nests; attacks at once
+w Abilities: Camouflage; climbs and glides
+d Taming: Adults cannot be tamed; steal an egg from the Grave of the Lost, with hazard gear; babies eat Nameless Venom
+d @Our data, from the wiki: Saddle at level 75
+d Abilities: Climb, dash and glide / Camouflage hides it from wild creatures / Crest rises near Reapers / 1 passenger
+
+# Roll Rat | Passive, Giant Bee Honey
+W: It popped up, looked at me, put down a green stone, and went back for another. The Roll Rat is a vast, busy, short-sighted sort of creature that digs all day long. Up come gems, green mostly, and blue now and then, and on rare occasions red. It does not seem to want them for anything. It does, however, regard them as its own. I put one in my pocket, and was rolled over. I put it back. It inspected the stone, then me, and went on with its work.
+D: Honey is the way, and timing. Wait until it goes headfirst into its hole, with its tail in the air, and throw the honey in after it. Do this each time that it digs. Under a saddle it curls into a ball and flattens forests, and any rock that happens to be there, at some cost to the saddle. There are places for a rider and five others. It carries wood very lightly. All six of us were ill. We went round again the moment that we could stand.
+w Behavior: Passive; attacks if hit or if you take the gems it digs up; green, blue and red gems
+d Taming: Throw Giant Bee Honey into its hole when it burrows; repeat
+d @Our data, from the wiki: Saddle at level 58
+d Abilities: Rolling destroys trees and rocks but wears the saddle / 1 rider and 5 passengers / Wood weighs 80% less
+
+# Scout | Crafted from a blueprint | diet=None (it runs on Element Dust)
+W: A small round light came round the corner, paused on my face, and thought about it. The Scout drifts about the ruined city like a dog on its evening walk, looking into everything. It does no harm itself. It has friends for that. Whatever it notices the Enforcers know about, and they arrive very suddenly. I stood quite still with my hands where it could see them. It chirped. I chirped back. After a time it drifted off, satisfied, or else embarrassed on my behalf.
+D: One shoots a wild one down, takes the plans from the wreck, and builds one's own, and it will only fly for as long as there is Element dust to feed it. You then see what it sees, even by night, with every creature glowing. It marks whatever you point it at, so that your friends may find it. It mends machines nearby. You cannot ride anything while you are flying it. I flew mine over the camp and saw myself, sitting on a crate, looking very small.
+w Behavior: Patrols the city of Extinction with the Enforcers
+w @ark.wiki.gg/wiki/Enforcer (Behavior): Scouts alert Enforcers when they see you attack
+d Taming: Crafted; blueprints drop from destroyed Scouts; needs Element Dust to fly
+d @Our data, from the wiki: Not rideable
+d Abilities: Night and threat vision / Pings targets / Repairs nearby machines / You cannot mount a creature while it is deployed
+
+# Shadowmane | Passive, using a Fish Basket full of fish
+W: Three lions lay sleeping in the shade, and I thought them safely over there. Then I was on the ground, and they were over here. The Shadowmane does not cross a distance. It leaves it out. The strongest male leads, and when one of them strikes there is a shock that throws a rider down, stunned, among the rest. They glow as they fight, brighter with every blow. By day they doze. I now do all of my work in the daytime. I walk very softly indeed.
+D: It cannot resist fish. Bring a basket of them, the fatter the better, and come up behind it as it sleeps. Never from the front. It takes the gift and moves off, and you must find it and do it all over again. No saddle is needed. Its warp leaves enemies stunned and their riders on their backs. Blow follows blow until it is ready to finish, and that last one strikes with four times the force. It can swim, and it can sleep off its wounds. It snores. It has never once warned me first.
+w Behavior: Alone or up to 3; highest-level male leads; teleports and shocks, dismounting riders
+w Taming: Inactive during the day
+d Taming: Feed it a filled Fish Basket from behind while it sleeps; bigger fish are better
+d @Our data, from the wiki: Rideable with no saddle; land and water
+d Abilities: Warp Strike stuns and dismounts / Combo bar leads to a finishing strike of about 4 times damage / Sleep restores health up to 50%
+
+# Shastasaurus | Passive, using a tamed Ichthyosaurus, Extraordinary Kibble
+W: The light from above went out, and for a minute and a half it did not come back. The Shastasaurus is as long as a good street. It swims in the open sea, neither near the top nor near the bottom, quite calmly, and it lets one look. It is no danger to anyone who is civil. I put out my hand and touched it as it passed, and it went on passing. I have been asked how large it is. I have only ever seen some of it.
+D: It is fond of its small cousins. Bring a tame Ichthyosaurus or two and let them make the introductions, and bring a sickle to hold on with, and a very great deal of Extraordinary kibble. With its saddle on, it is a submarine. The crew ride within. It has sonar, a periscope, and torpedoes, and it can loose a pulse that throws back anything, or a flash that stuns. I sat at the little window with a cup of tea. A Mosasaurus went by. It was the one that looked nervous.
+w Behavior: Peaceful; swims calmly through deep ocean at mid depths
+d Taming: Needs 1 to 3 tamed Ichthyosaurus, a sickle and food, best Extraordinary Kibble
+d @Our data, from the wiki: Saddle at level 100
+d Abilities: Submarine Saddle / Sonar, flashbang, pulse, torpedoes and periscope
+
+# Shinehorn | Passive, Plant Species Z Seed
+W: I had been in the dark for so long that I cried when I saw it. I may as well say so. The Shinehorn is a tiny deer whose antlers glow, and it picks its way through a dreadful place on hooves no larger than my thumbnail. It harms nothing. It bolts at the least alarm, and well it might. But where it goes the Nameless do not like to follow. I went after it as quietly as I could. I think that it slowed down for me.
+D: Sit still and hold out a mushroom, or for preference the seed of Plant Species Z. It will take a little and think, and later take a little more. That is all there is to it. It rides upon your shoulder. When asked it shines, and that light strips the Nameless of their armor and keeps them few, though it interests Seekers. It feels trouble coming before I do. I have had offers of stronger creatures. They miss the point. It is not strength that one lacks down there.
+w Behavior: Passive and flighty; its glow scares away Nameless
+d Taming: Hand-fed; Plant Species Z Seed is best
+d @Our data, from the wiki: Not rideable
+d Abilities: Shoulder pet / Charged light weakens Nameless and Reapers but attracts Seekers / Detects threats
+
+# Silvanor | Passive, with a Silvanor Offering
+W: The forest was watching me, and when I bowed to it, it blinked. The Silvanor does not attack a stranger. It looks at them, steadily, and allows them to reconsider. I have seldom felt so well understood. If you do not take the hint, it sends seeds that burst into roots, and the roots take hold and drink, and what they drink goes back to the dragon. I took the hint. I set down my pack, showed it my empty hands, and withdrew one step at a time.
+D: There are five towers in the great woods. Open them with crystals of the grass, a hundred to each, and craft its offering. Then bring a shield, and a trap, and put the dragon to sleep, and lay the gift before it. You will ride it for two minutes and no more. Bind creatures in roots, and burst them, until it is persuaded. It is a flyer, and it wears a saddle. I have much to learn about the rest of its craft. It is patient with me. It is patient with everyone, once.
+w Behavior: Watches first; if provoked, fires projectiles that root and drain
+d Taming: Unlock 5 watchtowers with 100 Grass Alchemy Crystals each; craft the offering; trap and tranq it; then root and burst creatures within 2 minutes
+d @Our data, from the wiki: Saddle at level 52; flies
+d @ark.wiki.gg/wiki/Silvanor (Abilities): Has a skill tree; its other moves are not listed there

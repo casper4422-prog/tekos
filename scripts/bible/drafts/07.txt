@@ -1,0 +1,197 @@
+# Amargasaurus | Passive, Exceptional Kibble
+W: Its cousins are large and calm. This one is smaller, and I believe it has never got over it. The Amargasaurus carries twin rows of spines along its neck and an extraordinary temper, and it picks fights with anything that comes near. It may be alone, or there may be a small herd, all equally offended. The spines are not merely for display. They can wear down armor, set a creature alight, or freeze it solid. I had assumed that a neck like that was for reaching leaves.
+D: First you must match its warmth, by eating Fria Curry or Calien Soup, and only then may you walk up and feed it by hand. Exceptional kibble is best. You also need to survive it. Tamed, it has three moods to choose from. Its spikes can crumble an enemy's armor, burn it, or chill it until it cannot move, and they may be fired and left standing in the ground. It keeps its rider comfortable in any climate. It remains furious. It is now furious with others.
+w Behavior: Very aggressive; alone or in small herds
+w Abilities, Spikes: Armor spikes weaken armor, heat spikes ignite, cold spikes slow and freeze
+d Taming: Eat Calien Soup or Fria Curry to match its temperature, then hand-feed
+d @Our data, from the wiki: Passive, Exceptional Kibble, saddle at level 55
+d Abilities: Three spike modes; spikes can be fired / Insulation
+
+# Andrewsarchus | Passive, by riding it with Giant Bee Honey
+W: It was half asleep, and I had almost got by. The Andrewsarchus has the manner of a bear and the feet of something else, and it likes its own company, or that of one companion. It will not trouble with you at a distance. Come close and it takes a moment to make up its mind, which is all the warning there is. After that it kicks, it bites, and it covers ground at a rate that I had not expected from so heavy a creature. I threw it my honey. It was the right decision.
+D: That is indeed how it is done. Toss honey on the ground, and while it eats, climb on. It will try to throw you, and you must lean just as it wishes and get off before it loses patience. Do it again until it gives in. The saddle carries a gun, and the rider is nearly impossible to unseat or harm behind it. It bursts out of traps with a sudden rush, and it can walk along a riverbed. I feel that somebody planned this animal for a war.
+w Behavior: Alone or in pairs; attacks only when close, after a few seconds
+w Abilities, Kick: Stuns for 5 seconds
+d Taming: Throw honey near it, mount it while it eats, then play a left/right game and hop off before the red bar fills
+d Abilities: Saddle turret with rifle bullets / Rider is protected from dismounts and most weapons / Speed boost breaks traps / Walks underwater
+d @Our data, from the wiki: Saddle at level 74
+
+# Armadoggo | Passive, Superior Kibble
+W: I cannot be expected to be objective about this one. The Armadoggo is a small armored animal with an enormous heart. Go near a wild one and it barks, and that is as far as its hostility goes, provided you are on your own two feet. It dislikes other people's tames and will tell them so with its teeth. Then it digs, and is gone, and pops up a few yards away to see if you are still there. I was. We did this for an hour.
+D: Drop some food, superior kibble if you have it, and let it sniff about. When it has eaten you must pet it at once, before it burrows off. Repeat until it stays. It cannot be ridden. As a companion it follows, sits, comes to a whistle, and digs up what others have buried. If it falls while serving as your companion it is not lost, but finds its way back to you within the hour. I did not know that the first time. I would have liked to know.
+w Behavior: Barks at people but does not attack them; attacks small and medium tames you ride
+w Taming: Buries itself and reappears nearby
+d Taming: Drop food, let it eat, pet it quickly; repeat
+d @Our data, from the wiki: Superior Kibble, not rideable
+d Abilities: Companion mode with a whistle and commands / In companion mode it respawns after an hour instead of dying / Digs up a Hex-infected Junk Map; wears gear
+
+# Astrocetus | Knockout, Extraordinary Kibble
+W: There was no water. I should like to be clear on that point. The Astrocetus is a whale, and it was swimming through the dark between the stars above the lunar plains, slowly, as though the sea had simply not been told where to stop. It is calm unless one comes too near. It may hang motionless for a long while, and then it is somewhere else entirely, having folded the distance up. I have no theory. I held on to my rock and watched it go.
+D: It is not strong for its size, so take care not to kill it while trying to put it to sleep. Extraordinary kibble completes the matter. What follows is hardly a mount at all. It is a vessel. A tek saddle seats the crew, some of them at guns, and bombs made from ambergris can be dropped through its belly. It can leap across space in an instant, so long as its power holds. I asked for the seat by the window.
+w Behavior: Lives in the Lunar Biome; docile but territorial up close; stays still, then warps
+d Combat: Low health for its size, often killed by mistake
+d @Our data, from the wiki: Extraordinary Kibble; Astrocetus Tek Saddle
+d Abilities: Bomber mode with ambergris bombs / Teleports using Cosmic Power / Passengers fire tek turrets; platform saddle / Flies
+
+# Astrodelphis | Passive, Element
+W: One came over to look at me, upside down. The Astrodelphis plays among the stars as a dolphin plays about the bow of a ship, and it is every bit as curious. It will circle a survivor for the plain delight of it. The affection can be a little rough. It has a way of greeting you with its whole head, which does no harm but may send you a long distance in an unhelpful direction. Annoy it and it bites in earnest. I came home bruised and very happy.
+D: Pet it, pet it again, and then offer it Element, and be quick, for it is flighty between caresses and its friends may take exception. Under its saddle it is a fighter craft with a smile. While there is fuel it races along, fires beams, energy bolts, and torpedoes, and rolls out of the way of trouble. It is just as comfortable beneath the sea. I had it fly me in a loop. I regretted my breakfast, and nothing else.
+w Behavior: Curious, swims around people; bites if aggravated
+w Taming: Friendly headbutt does 1 damage but knocks you far
+d Taming: Pet it twice, then feed it Element; it may flee or attack in between; others nearby may turn hostile
+d Abilities: Saddle propulsion uses Element / Beams, homing energy shots and torpedoes; evasive moves / Flies and swims without losing abilities
+d @Our data, from the wiki: Saddle at level 135
+
+# Aureliax | Passive, by bringing it gifts
+W: It passed above the clouds and did not once look down. The Aureliax never lands. It soars at a height where the air is thin, long and gleaming, and it takes no notice of anything beneath it. It does not attack unless attacked, and it does not strike me as cruel. It strikes me as a creature with standards. I watched from a hilltop as it breathed upon a wounded animal, and the wounds closed. A moment later it breathed on a hunter, and I looked away.
+D: One flies up to it, sits on its back uninvited, and is told what to bring. It may want talons, or it may want an old metal pick. Leave pets at home, and pack a parachute. When it is satisfied it becomes an egg, which must be defended on the ground from waves of Neophytes and then hatched. It has two natures. The blue one heals, speeds, and shields its friends. The orange one freezes, slows, and wounds. Use one, and the other gathers strength.
+w Behavior: Neutral; does not attack unless provoked
+w Taming: Soars high and never lands
+w Abilities, Breath: Heals in the blue stance, damages in the orange stance
+d Taming: Mount it in the air, bring the gifts it asks for, no shoulder pets; it turns into an egg attacked by Neophytes
+d Abilities: Yin and Yang stances power each other up / Warp gates speed allies or slow enemies; ice pillars; grabs creatures up to Rex size
+d @Our data, from the wiki: Saddle at level 85
+
+# Drakeling | Passive, by doing the task it sets, then Exceptional Kibble | temp=Curious
+W: I had lit a torch to read by, and something small sat down on my shoulder to read with me. The Drakeling is a dragon that would fit in a hat. It is drawn to flame and to people, and while it is cross with other animals, it seems to find us interesting. It breathes a little fire of its own. There are four sorts, one for each season, and I have been told that I may not keep all of them. I did not agree to that.
+D: Go on foot with a torch in your hand and it will come to you. It then sets you a task, to gather, to build, or to hunt, and when that is done it will accept some food. Exceptional kibble is its favorite. The tasks vary. Afterward it rides on the shoulder, slows your falls, and stores up all that it learns in battle to give to you or to another creature. In return for its lessons it leaves you a small chest. It is a better teacher than I ever was.
+w Behavior: Friendly and curious with people; territorial with other creatures
+w Taming: Drawn to fire
+d Taming: Hold a torch on foot; do the harvest, craft or kill task, then feed it; repeat
+d @Our data, from the wiki: Exceptional Kibble, not rideable
+d Abilities: Shoulder pet / Slowfall / Stores up to 30,000 experience to share and gives a Hoard Chest / Fire breath
+
+# Autumn Drakeling | Passive, by doing the task it sets, then Exceptional Kibble | temp=Curious
+W: This one had leaves stuck to it, and I do not think that it minded. The Autumn Drakeling haunts forests in all the colors of a dying fire. It has the same good nature as its kin, coming to a torch as a moth does and looking you over with its head on one side. Other creatures it chases off. Of the four it is the busiest. I set down a basket of berries, and it picked through them and arranged them by size.
+D: Hold up a torch, finish the task that it sets, and feed it exceptional kibble until it consents to stay. It does all that the others do, slowing your falls and saving its experience to share. Its own gift is for the harvest. It lends a little strength to its owner's blows, and more to their gathering, and from your wrist its breath will harvest almost any kind of resource. I had the firewood in before noon. I had nothing left to complain about.
+w Behavior: Friendly with people, territorial with creatures
+w Taming: Drawn to fire
+d Taming: Torch, task, then food; repeat
+d @Our data, from the wiki: Exceptional Kibble, not rideable
+d Abilities, Unique Passive: +5% melee and +15% harvesting; its breath from your wrist harvests resource nodes
+d Abilities: Slowfall; stores and shares experience
+
+# Spring Drakeling | Passive, by doing the task it sets, then Exceptional Kibble | temp=Curious
+W: It sneezed, and I am almost sure that there was pollen. The Spring Drakeling is as green and bright as its name, and quite the most cheerful company that one could ask for in a dangerous place. It follows a flame. It follows people too, if they walk rather than ride. Where it had been sleeping I found petals. I pressed one in this book, and it has not faded yet.
+D: It is won like the rest of its family, with a torch, a task, and exceptional kibble, repeated until it is sure of you. It rides on the shoulder, softens falls, and passes on what it learns. What the spring one adds is vigor. Its owner heals faster and tires less. Give it seeds to look after and in time it will turn them into rare flowers, which is worth a good deal to anyone with a kitchen, or anyone with a bee.
+w Behavior: Friendly with people, territorial with creatures
+w Taming: Drawn to fire; not to mounted people
+d Taming: Torch, task, then food; repeat
+d @Our data, from the wiki: Exceptional Kibble, not rideable
+d Abilities, Unique Passive: Better health regeneration, 10% less stamina use; turns seeds into rare flowers
+d Abilities: Slowfall; stores and shares experience
+
+# Winter Drakeling | Passive, by doing the task it sets, then Exceptional Kibble | temp=Curious
+W: I took it for a snowflake until it yawned. The Winter Drakeling is the quiet one. It will come to a torch, as they all will, but it settles just beyond the edge of the warmth and thinks about it. It is kind to people and short with animals. I noticed that the fish I had left in the snow beside it was still fresh after several days. I noticed too that I was no longer shivering, and I could not remember when that had stopped.
+D: Bring a torch, do as it asks, and offer exceptional kibble, more than once. It does the family's usual work, breaking falls and sharing its experience. Beyond that, it protects. Whoever carries it suffers less from every blow and is better guarded against the weather. Whatever food it carries lasts ten times as long. I have taken to storing my lunch with it. I no longer mind the snow. I am not sure that I ever minded the snow.
+w Behavior: Friendly with people, territorial with creatures
+w Taming: Drawn to fire
+d Taming: Torch, task, then food; repeat
+d @Our data, from the wiki: Exceptional Kibble, not rideable
+d Abilities, Unique Passive: +10% damage resistance, +100 insulation; spoilage 10 times slower in its inventory
+d Abilities: Slowfall; stores and shares experience
+
+# Basilisk | Passive, Fertilized Rock Drake or Magmasaur Eggs
+W: There were three little prongs sticking out of the soil. I took them for a plant, and I am a trained biologist. The Basilisk is a serpent of dreadful size, and it buries itself with only the tip of its tail left showing. It can wait like that for days. When at last something walks across, it comes up all at once. Its bite brings on sleep, and it can spit a poison that bursts into gas. The gas pays no heed to armor. I pay a great deal of heed to plants now.
+D: Offer it a fertilized egg, that of a Rock Drake or a Magmasaur, set down close by when it is above ground and has lost interest in you. Then leave, for a long time, before trying another. It is not a quick friendship. But it is a potent one. It can carry its rider beneath the earth, unseen by strangers, though you must bring your own air. It spits poison gas on command. I closed my eyes the first time that we went under. I do so still.
+w Behavior: Waits underground for days with its forked tail showing, then ambushes
+w Abilities: Bite causes torpor / Poison projectile leaves a gas cloud that ignores armor
+d Taming: Drop fertilized Rock Drake eggs (Aberration) or Magmasaur eggs (Genesis) near it while unburied and calm
+d @Our data, from the wiki: Saddle at level 85
+d Abilities, Bury: Moves underground with its rider, who loses oxygen without gear; tamed ones are invisible to others while buried
+
+# Bison | Knockout, Superior Kibble
+W: The plain was brown, and then it lifted its many heads. Bison live in proper families, bulls and cows and shaggy calves, all of them following the strongest. They will let you admire them. They will not let you walk among them, and the point at which one becomes the other is not marked. When they come they come together, and each is the harder to stop for the others at its shoulder. I stood on a very small rock for a very long time.
+D: Pick one from the edge of the herd and keep your distance, then win it with superior kibble. Head up, it butts with enough force to stun. Head down, it hooks an enemy and throws it over its back. The longer it has been running the worse this is. It fights best in a herd of seven or more. A cow with a calf near her will also give milk, which I had missed more than I knew. I drank a cup of it in the rain, and I was not sorry about anything.
+w Behavior: Herds with young, following the highest level; calm at a distance, very aggressive up close
+w Abilities, Pack Boost: Up to a herd of 7
+d @Our data, from the wiki: Superior Kibble, saddle at level 50
+d Abilities: Head up stuns; head down throws targets backward; scales with charge speed / Females make milk when a young ally Bison is nearby
+
+# Bloodstalker | Passive, Blood Pack
+W: I was looking at a very lovely tree when I left the ground. The Bloodstalker hangs under branches and ledges, quite still, with its line ready. It shoots, it reels, and it holds you against itself while it drinks. Nearly anything its own size or smaller can be caught so, and few of them are put down again. It moves among those great trees by swinging, silently and at a terrible speed. It really is a very lovely tree. I now admire it from an open field.
+D: The way to tame one is to let it do exactly that. Fill your pack with bags of blood, and let it take you. It drinks from them rather than from you, for so long as they last, and if you have brought enough it changes its mind about you. No saddle is needed. It swings upon two lines at once like a stone from a sling, drifts down on spread skin, and can walk on water. It shows its rider every living thing nearby. When it is badly hurt, though, it helps itself to yours.
+w Behavior: Hides under ceilings, cliffs and trees; web-grabs prey its size or smaller and drains blood
+d Taming: Carry Blood Packs and let it latch on; about 10 packs per creature level
+d @Our data, from the wiki: Rideable with no saddle
+d Abilities: One or two web lines for swinging / Parachute membranes; no fall damage / Spider Vision shows threats / Drains its rider below 40% health unless you carry Blood Packs
+
+# Boaratos | Knockout, Extraordinary Kibble
+W: The trees were falling in a line, and the line was coming toward me. The Boaratos attacks everything it sees with a zeal that I would call religious in a person. Its tusks go through trunks as if they were wheat. Then, when it is properly angry, it catches fire. This does not hurt it in the least. It hurts everything else, and I have seen stone and even metal walls come down before a burning one. I jumped into a lake. I am told that this was exactly right.
+D: It can be knocked out, but it shakes off sleep faster than any beast I know, so carry more narcotics than you can possibly want. Extraordinary kibble works best. The rider is quite safe from flame and from cold. Call upon its wrath and it burns, breathing fire and slamming the ground hard enough to break any structure at all. Water puts it out. A Boaratos turns freely in any direction as well. I keep it far from the library.
+w Behavior: Attacks on sight; tusks carve through trees; when burning it can destroy any structure
+w Abilities, Hog's Wrath: Ends in water
+d Taming: Torpor drops extremely fast; keep narcotics or Bio Toxin going
+d @Our data, from the wiki: Extraordinary Kibble, saddle at level 66
+d Abilities: Rider is immune to fire and insulated / Fire breath and slams that damage any structure / Moves freely in all directions; harvests charcoal from trees
+
+# Bulbdog | Passive, Plant Species Z Seed
+W: Down there, in the dark, there was one small round light, and it wagged. The Bulbdog is the kindest thing that lives below. It has an ugly, folded, wonderful face, and a lamp that grows upon its head. It trusts people at once. It has no speed, no strength, and no means of protecting itself but to run, which it does badly. All sorts of horrors live beside it. I do not know how it has kept its good temper. I should like to learn.
+D: Hold out some mushrooms, or best of all the seed of Plant Species Z, and wait between bites. That is the whole of the difficulty. It sits on the shoulder and shines when asked. This is not only charming. Its light strips the armor from the Nameless and keeps their numbers down, though Seekers are drawn to it, and it perks up when danger is near. It wears little hats. I have been offered a great deal for mine. I did not even answer.
+w Behavior: Passive and social, accepts food from people; slow and weak; its light glows
+d Taming: Hand-fed; Plant Species Z Seed works best
+d @Our data, from the wiki: Not rideable
+d Abilities: Shoulder pet / Charged light weakens Nameless and Reapers but attracts Seekers / Detects threats / Wears helmets
+
+# Burrowbuck | Passive, Superior Kibble or Rockarrot
+W: I had time to write 'deer,' and then I had dirt in my eyes. The Burrowbuck is a nervous little creature, with antlers, and a good deal cleverer than it looks. The moment anything alarms it, it kicks up a cloud, and by the time one has finished coughing there is only a hole. I put my ear to the ground. I could hear it in there. I have an idea that it could hear me too, and that it was waiting for me to feel silly. It did not have to wait long.
+D: Wear a ghillie suit, drink cactus broth, and move as though you were not there, with superior kibble or rockarrots ready. I know of nothing like it for getting about unseen. It digs, and vanishes, and its rider with it. It can link up to six burrows, so that a person may step into one and come out of another. It can even make a hidden room below, to furnish as one pleases. Its jump can be doubled, then tripled. I moved in for a week.
+w Behavior: Skittish and clever; kicks up blinding dirt and burrows when threatened
+d Taming: Ghillie armor, Cactus Broth; Superior Kibble or Rockarrots in the last slot
+d @Our data, from the wiki: Saddle at level 33
+d Abilities: Cloak hides it and its rider for 10 seconds and blinds others / Up to 6 linked burrow gateways / Hidden room you can build in / Triple jump; less fall damage
+
+# Carcharodontosaurus | Passive, by bringing it fresh kills
+W: Three carcasses lay in the grass, and it had not eaten any of them. The Carcharodontosaurus kills on sight, and each kill makes it stronger. This is the terrible thing about it. It grows quicker, it strikes harder, its wounds mend, and it goes looking for the next. What it bites does not heal well afterward. I watched it move through a herd, gathering speed as a boulder does on a slope, and I came to understand that the herd was not a meal. It was fuel.
+D: Darts are no use to you. You must drag it a fresh body, the heavier the better, and when it lifts its head and scents the air, drop it and run. Clear away other hunters first, or they will steal the gift. If you have not brought enough, you are the rest. Once its trust is full you may climb on, briefly, and kill beside it. It is the finest butcher of crowds there is. Each death feeds its rage, and its roar hands that rage to your friends.
+w Behavior: Attacks creatures and people on sight
+w Abilities: Bloodrage: each kill adds healing and damage / Killing Frenzy: speed after a kill / Shredded: bitten targets heal less
+d Taming: Drag kills to it; drop when it rears and sniffs; bigger bodies fill more trust; it eats you if it was not enough
+d @Our data, from the wiki: Saddle at level 96
+d @Your answer, 2026-12-23: Passive tame
+d Abilities, Roar: Turns its Bloodrage into a buff for nearby allies
+
+# Cerberax | Knockout, Extraordinary Kibble
+W: I counted the heads twice, on the principle that fear exaggerates. There were three. The Cerberax attacks without hesitation, and can bring down a Rex in a fair fight, if one accepts that three against one is fair. Each head has its own poison. One burns, one saps the strength from your arm, and one leaves you open to the others. They do not quarrel. I had rather hoped that they would. They looked at me in turn, from left to right, and I began to walk backward.
+D: You will want a very great beast of your own to wear it down before you put it to sleep, and extraordinary kibble. In the saddle one chooses which head to command, and companions may take the reins of the others. The red breathes fire. The green breathes venom. The blue one roars, after which the other two may devour the harm that they have done, to heal the beast or to wound its victim all at once. It does not mind a fall. I feed them equally. I would not dare not to.
+w Behavior: Highly aggressive apex with three heads that work together; can take down a Rex
+w Abilities, Bite: Blue raises damage taken, green lowers damage dealt, red burns
+d Combat: Bring a high-level Giganotosaurus or Carcharodontosaurus
+d @Our data, from the wiki: Extraordinary Kibble, saddle at level 74
+d Abilities: Switch heads; other riders control the side heads / Dominion Roar, Devour Burn (heals) and Devour Venom (burst damage) / Venom and burn breath; no fall damage
+
+# Rock Elemental | Knockout, using cannons, Extraordinary Kibble or Sulfur
+W: I ate my lunch on it. In my defense, it was an excellent rock. The Rock Elemental lies in a heap for as long as nobody comes close, and there is nothing whatever to distinguish it from the landscape. Then the landscape stands up. Blades and arrows do almost nothing to a wild one. If you run far enough it loses interest, goes back to its place, and is a rock again. I left the sandwich. I have not been able to bring myself to sit down outdoors since.
+D: No dart ever made will trouble it. It must be struck in the head with cannonballs, and only the head, since blows to the body will break it rather than stun it. Trap it first. Extraordinary kibble brings it round, and it is also partial to sulfur. A tamed one still shrugs off half of all it receives, hurls boulders that crack stone walls, and can sit down by your gate and be scenery. I have warned my visitors. They laugh, and they lean on it.
+w Behavior: Looks like a pile of rocks until approached; returns to that form if you get far enough away
+w Abilities, Damage Reduction: Wild ones take only a tenth of most damage
+d Taming: Only torpor from large projectiles such as cannonballs, to the head; body shots can kill it
+d @Our data, from the wiki: Extraordinary Kibble, Sulfur, saddle at level 70
+d Abilities: Takes half damage when tamed / Boulders damage stone / Can disguise itself as a rock; moves in all directions
+
+# Chalk Golem | Knockout, using cannons, Extraordinary Kibble | diet=Minerals | page=Rock_Elemental
+W: Pale cliffs, pale stones, and one pale stone that had been closer to the edge this morning. The Chalk Golem is the white cousin of the Rock Elemental, and it lives where white is no more than good sense. It rests in a pile until something comes near. After that it is very difficult to persuade it to rest again. Hardly any weapon marks a wild one. I took a chip of it home by accident, in my boot, and I have wondered ever since if it would like it back.
+D: Bring cannon, and aim for the head and nothing else. The body only breaks. Once stunned, it wants extraordinary kibble. It serves as its cousins do, slamming, spinning, and flinging great stones that will damage a wall. It takes half the harm that another creature would. Order it to be still and it folds itself up, and by a chalk cliff nobody will ever know. In front of a dark one, it does stand out.
+w Behavior: Same creature family as the Rock Elemental: a rock pile until approached
+w @Our data, from the wiki: Lives at the White Cliffs on Valguero
+w Abilities, Damage Reduction: Wild ones take only a tenth of most damage
+d Taming: Large projectiles to the head
+d @Our data, from the wiki: Extraordinary Kibble, saddle at level 70
+d Abilities: Slam, spin and rock throw; half damage when tamed; can disguise itself as a rock
+
+# Ice Golem | Knockout, using cannons, Extraordinary Kibble | diet=Minerals | page=Rock_Elemental
+W: The snow had drifted against it, and icicles had formed, so I supposed that it had been there for years. Perhaps it had. The Ice Golem lies among frozen rocks looking exactly like one, and it does not feel the cold because it more or less is the cold. Approach, and it rises, shedding snow. Arrows bounce from it. Retreat, and by and by it gives up and settles down once more. When I came back the next day there was fresh snow on it. I pretended that I had not noticed.
+D: Only heavy shot will bring it down, cannonballs for choice, each one to the head, and extraordinary kibble will see that it wakes up friendly. It is strong, slow, and very nearly indestructible. It throws boulders at stone walls and does them no good at all. When it is not needed it can curl up as a rock again. I ought to say that riding it is precisely as cold as you would imagine. I sit on a folded blanket. I sit on two.
+w Behavior: Same creature family as the Rock Elemental: a rock pile until approached
+w @Our data, from the wiki: Lives in snowy areas, such as Valguero's Snow Desert
+w Abilities, Damage Reduction: Wild ones take only a tenth of most damage
+d Taming: Large projectiles to the head
+d @Our data, from the wiki: Extraordinary Kibble, saddle at level 70
+d Abilities: Slam, spin and rock throw; half damage when tamed; can disguise itself as a rock
+
+# Scrap Golem | Not settled: we have no confirmed way to get one | diet=Metal | page=Rock_Elemental
+W: Somebody had left a heap of old machinery out to rust. When I bent to look for a part number, it bent to look at me. The Scrap Golem behaves just as its stony relations do. It lies still, it looks like rubbish, and it rises in a fury if disturbed. I could find no flesh on it, nor any engine. I could not find out what moves it, and to tell the truth I did not stay to try. I have met it once only, and I have never met anyone who has met it twice.
+D: Here my notes grow thin. I have been told that it eats metal, and that it can be ridden by those few who have one. How they came to have it I do not know. Two of them told me, and their stories did not match. It fights like the others of its kind, slamming and spinning and throwing whatever it can lift, and it is hard to harm. When I learn more I will put it here. I have left some space.
+w Behavior: Same creature family as the Rock Elemental: a pile until approached
+d @Our data, unsourced: Eats metal; rideable; saddle at level 70. No source found for how to get one, so the text says it is not known
+d Abilities: Slam, spin and rock throw; damage reduction, from the Rock Elemental page

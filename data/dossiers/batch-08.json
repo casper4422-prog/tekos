@@ -1,0 +1,945 @@
+[
+ {
+  "name": "Drathorak",
+  "batch": 8,
+  "species": null,
+  "time": null,
+  "diet": "Not known",
+  "temperament": "Aggressive",
+  "taming": "Earned by defeating Drathorak",
+  "wild": "I had taken shelter beneath a carved arch, and the arch turned its head. Drathorak is a dragon the size of a cathedral, and it is made of stone. Old, broken stone, with a violet fire burning in the cracks. It lives in an arena of its own that nobody finds by accident. It is hostile. It cannot be put to sleep. I would write more about its habits, but a creature like this does not have habits. It has visitors, and then it does not.",
+  "domesticated": "No one tames Drathorak in the wild. One defeats it, and perhaps defeats it again, until at last one of its kind is given up as the prize. It takes a platform saddle, and it flies, and so a tribe might fairly say that it owns a mountain that goes where it is told. I have found no one who could tell me what it eats, or all that it can do. Those who own one seem disinclined to linger on such questions. They seem disinclined to linger on anything.",
+  "claims": [
+   {
+    "claim": "Huge stone dragon with glowing purple energy",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Drathorak (Appearance)"
+   },
+   {
+    "claim": "Lives in its own arena; aggressive; cannot be tranquilized",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Drathorak (Info box)"
+   },
+   {
+    "claim": "Only by defeating Drathorak until you get one",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Drathorak (Taming)"
+   },
+   {
+    "claim": "Drathorak Platform Saddle; flies",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Drathorak (Info box)"
+   },
+   {
+    "claim": "Saddle at level 97",
+    "part": "Domesticated",
+    "source": "Your answer, 2026-12-23"
+   },
+   {
+    "claim": "Its diet and abilities are not known, and the text says so",
+    "part": "Domesticated",
+    "source": "Find-out-later list"
+   }
+  ]
+ },
+ {
+  "name": "Dreadmare",
+  "batch": 8,
+  "species": "Umbris phasmequester",
+  "time": "Unknown",
+  "diet": "Carnivore",
+  "temperament": "Aggressive near carcasses",
+  "taming": "Passive, by offering tributes at its altar, at night",
+  "wild": "It came down beside the carcass without a sound, a black horse with wings, and it looked across at me with something that I can only call resentment. The Dreadmare does not go hunting for quarrels. Let there be a dead thing on the ground, though, and it will guard the place against anybody. The wind it raises can cut, and wounds cut by it feed the Dreadmare when they ought to be healing. I had only wanted to look at the bones. I left them to their owner.",
+  "domesticated": "First it must die. I dislike that sentence, but there is no way round it. Its body leaves an altar behind, and by night, and only by night, the altar demands the claws, horns, and hearts of other creatures. Offer what it asks for, or it will send you the creature instead. When it is content you have a mount to frighten kings. It shoots blades of wind, drinks the healing of its enemies, and hides behind a shield of terror. It accepts exceptional kibble. I think that it is being polite.",
+  "claims": [
+   {
+    "claim": "Not aggressive by nature, but reacts aggressively to carcasses",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dreadmare (Behavior)"
+   },
+   {
+    "claim": "Steals the health its target would heal",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dreadmare (Abilities, Wind Blade)"
+   },
+   {
+    "claim": "Kill it, place its altar, give the tributes it asks for at night; a missed tribute summons that creature",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dreadmare (Taming)"
+   },
+   {
+    "claim": "Exceptional Kibble; rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Terror Shield blocks a hit and returns part of it",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dreadmare (Abilities)"
+   },
+   {
+    "claim": "Aura of Hate drains nearby enemies",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dreadmare (Abilities)"
+   },
+   {
+    "claim": "Dark Wind blocks special abilities; flies in every direction",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dreadmare (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Dreadnoughtus",
+  "batch": 8,
+  "species": "Dreadnoughtus recalcitrans",
+  "time": "Late Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Territorial",
+  "taming": "Passive, using Element and an element vein",
+  "wild": "I had mistaken its legs for a ruined colonnade, which gives you the scale. The Dreadnoughtus walks the wasteland, and the twisted things that live there leave it alone. It is gentle enough unless provoked, although it takes a dislike to large tames. It does not seem to notice anything the size of a person. I was glad of that. Its neck, when it swings, can send a creature of several tons clean across a road, and I watched one land. It bounced.",
+  "domesticated": "Come on something small, feed it Element, and lead it, a minute at a time, to an element vein. It will eat, and there you must defend it. In the end you will have a siege engine that breathes. It swings its neck and tail like falling towers, coughs up acid cannonballs, and lets out a roar that silences every tek device in reach. Near another giant it grows stronger. A platform fits upon its back. I live in fear of its sneezing.",
+  "claims": [
+   {
+    "claim": "Wasteland creatures ignore it; gentle unless provoked; tends to ignore small creatures",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dreadnoughtus (Behavior)"
+   },
+   {
+    "claim": "Neck and tail swings cause massive knockback",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dreadnoughtus (Abilities)"
+   },
+   {
+    "claim": "Feed Element so it follows you for a minute, lead it to an element vein and defend it; hostile to larger tames",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dreadnoughtus (Taming)"
+   },
+   {
+    "claim": "Saddle at level 100",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Vomit Cannon uses cannonballs",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dreadnoughtus (Abilities)"
+   },
+   {
+    "claim": "EMP Roar disables tek",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dreadnoughtus (Abilities)"
+   },
+   {
+    "claim": "Titan Slayer near big creatures",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dreadnoughtus (Abilities)"
+   },
+   {
+    "claim": "Platform saddle",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dreadnoughtus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Elderclaw",
+  "batch": 8,
+  "species": "Osto silvanimus",
+  "time": "Unknown",
+  "diet": "Omnivore",
+  "temperament": "Docile",
+  "taming": "Passive, by growing its seed or raising a wild baby",
+  "wild": "Moss, I thought, and roots, and a nice dry place to sit. Then it moved its arm, and I apologized to it out loud. The Elderclaw is half beast and half woodland. It is no danger to anyone who is no danger to it, though the hunters that share its forest keep putting this to the test, and I have seen them come away much the worse. When it strikes the ground, roots come up and hold you by the ankles. It did not strike the ground at me. I believe that was the apology.",
+  "domesticated": "A grown one will not be tamed. There are two ways to come by one, and both begin with a death. The first is to raise an orphan. The second is to plant the seed that a fallen Elderclaw leaves behind, and tend it, giving it honey, sap, pearls, or whatever else it calls for, in good time. It fights with claws and with roots, hardens its own bark, and plants a totem that strengthens its friends more with each blow it lands. Bees do not trouble it. Birds do. They keep nesting.",
+  "claims": [
+   {
+    "claim": "Neutral unless provoked; fights with carnivores in its biome",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Elderclaw (Behavior)"
+   },
+   {
+    "claim": "Holds targets completely still for 5 seconds",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Elderclaw (Abilities, Root Burst)"
+   },
+   {
+    "claim": "Adults cannot be tamed; claim a baby after killing its parent, or plant and tend its seed (Ammonite Bile, Bio Toxin, Black Pearl, Giant Bee Honey, Leech Blood or Sap)",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Elderclaw (Taming)"
+   },
+   {
+    "claim": "Bark Shield cuts damage by 35% but costs food",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Elderclaw (Abilities)"
+   },
+   {
+    "claim": "Spirit Totem gives allies 5 to 25% damage; detonate it for an Empowered buff",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Elderclaw (Abilities)"
+   },
+   {
+    "claim": "Bee Protection",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Elderclaw (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Enforcer",
+  "batch": 8,
+  "species": null,
+  "time": null,
+  "diet": "None (it is a machine)",
+  "temperament": "Reactive",
+  "taming": "Crafted from a blueprint",
+  "wild": "It stepped out of the air next to me, examined me, and stepped back into it. The Enforcer patrols the last city, a sleek mechanical thing with claws and no visible face. It wants nothing with those who behave themselves. If you strike one, or if you should do harm where one of its Scouts can see, you will find that it is not very far away. It is never very far away. Distance does not mean the same to it as it does to you and me.",
+  "domesticated": "It cannot be tamed, for there is nobody in there to befriend. You must destroy a wandering one, take the plans that it leaves behind, and build your own. The better the machine you defeat, the better the plan. It needs no saddle. It runs straight up walls, leaps from any height unhurt, and blinks from place to place, rider and all, several times before it must recover. Against the corrupted it strikes with four times its force. I still hold my breath each time. It does not help.",
+  "claims": [
+   {
+    "claim": "Wanders the Sanctuary peacefully; retaliates if attacked or if a Scout sees you attack",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Enforcer (Behavior)"
+   },
+   {
+    "claim": "Teleports",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Enforcer (Abilities)"
+   },
+   {
+    "claim": "Craft it; blueprints drop from destroyed Enforcers; quality follows its level",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Enforcer (Taming)"
+   },
+   {
+    "claim": "Rideable with no saddle",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Climbs by sprinting at walls",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Enforcer (Abilities)"
+   },
+   {
+    "claim": "Blinks up to 5 charges",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Enforcer (Abilities)"
+   },
+   {
+    "claim": "Four times damage to corrupted creatures",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Enforcer (Abilities)"
+   },
+   {
+    "claim": "No fall damage; stun burst",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Enforcer (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Enigmasaur",
+  "batch": 8,
+  "species": "Proteus mutabilis",
+  "time": "Unknown",
+  "diet": "Insectivore",
+  "temperament": "Evasive",
+  "taming": "Passive, by showing it your own tame",
+  "wild": "I would have sworn that it was a Parasaur, and then the Parasaur flickered. The Enigmasaur goes about disguised as its neighbors, down to the walk. Now and then a shimmer passes across it, and one sees that something underneath is not quite right. It is no hunter of people. As far as I can tell it eats insects and minds its own business, or rather, somebody else's. I have been looking very hard at everything since. My own mount has begun to look uneasy.",
+  "domesticated": "See what it is pretending to be. Go home. Fetch your own tame of that very same kind, saddle and all, and ride it up close, and sit still while you are examined. The better the example you bring, the more impressed it is. Its talent is then yours. It can remember five creatures at once, and become any of them, borrowing nearly all that they can do. In its own shape it lashes out with a very long tongue. I asked it to do me. It declined.",
+  "claims": [
+   {
+    "claim": "Mimics local wildlife; shimmers now and then; generally passive or neutral",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Enigmasaur (Behavior)"
+   },
+   {
+    "claim": "Bring a tamed, saddled creature of the species it is copying and let it scan; higher levels give more progress",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Enigmasaur (Taming)"
+   },
+   {
+    "claim": "Saddle at level 50",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Mimic stores up to 5 species for an hour each",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Enigmasaur (Abilities)"
+   },
+   {
+    "claim": "Uses nearly all their abilities",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Enigmasaur (Abilities)"
+   },
+   {
+    "claim": "Tongue lash",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Enigmasaur (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Exo-mek",
+  "batch": 8,
+  "species": null,
+  "time": null,
+  "diet": "None (it is a machine)",
+  "temperament": "Programmed (Tool)",
+  "taming": "Crafted",
+  "wild": "You will not meet one grazing. The Exo-mek is not an animal, and strictly speaking it does not belong in this book, but it does walk about, and I have had complaints. It is a working suit, large and plain, made for people who had to mend a ship while standing on the outside of it. There is a dignity to it. Someone built this in order to be useful. After so many years among claws and teeth I looked at those big careful hands, and I was unexpectedly moved.",
+  "domesticated": "One builds it. The plan for it is won from the last battle with Rockwell Prime, and after that it is a question of materials and a tek replicator, or another Exo-mek, as it can craft for itself. You climb inside, and it lifts and carries and endures. It was meant for repairs, heavy loads, and work where there is no air. I have not learned the full extent of what it can do. I did carry a boulder across a field and back again, for no reason at all.",
+  "claims": [
+   {
+    "claim": "Does not spawn; it is crafted and deployed",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Exo-mek (Info box)"
+   },
+   {
+    "claim": "Built for repairs, heavy lifting and work outside the ship",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Exo-mek (Info text)"
+   },
+   {
+    "claim": "Tekgram from the Rockwell Prime fight; crafted at a Tek Replicator or another Exo-Mek",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Exo-mek (Acquiring)"
+   },
+   {
+    "claim": "Rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Its abilities are not known, and the text says so",
+    "part": "Domesticated",
+    "source": "Find-out-later list"
+   }
+  ]
+ },
+ {
+  "name": "Fasolasuchus",
+  "batch": 8,
+  "species": "Fasolasuchus sabulonatator",
+  "time": "Late Triassic",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, by riding it into rocks, Exceptional Kibble",
+  "wild": "The dune beside me had a pulse. The Fasolasuchus swims beneath the sand as a crocodile does beneath a river, and it chases down whatever comes too near. Each bite eats a little further into your protection, so that the tenth is a great deal worse than the first. It will also flick sand in the eyes of an enemy with its tail, and I have seen grown beasts turn and run from this. Even its hide bites back. I would advise you to stay on hard ground. I would advise stone.",
+  "domesticated": "Wait for it to bury itself, then set off a grenade or a charge on top of it. It comes up quite bewildered, and at that moment you must get on. Drive it into rocks, headfirst, until it has had enough. I did not say that it was dignified. Exceptional kibble will make amends. It can then carry you beneath the ground, unseen when it is still, although you must mind your breath. Its thrown sand turns wild beasts to flight, and leaves tame ones unable to strike.",
+  "claims": [
+   {
+    "claim": "Aggressive; chases and attacks anything too close",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Fasolasuchus (Behavior)"
+   },
+   {
+    "claim": "Bites stack Armor Corrode",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Fasolasuchus (Abilities)"
+   },
+   {
+    "claim": "Tailwhip makes wild creatures flee",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Fasolasuchus (Abilities)"
+   },
+   {
+    "claim": "Spikes hurt melee attackers",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Fasolasuchus (Abilities)"
+   },
+   {
+    "claim": "Explode it while buried, ride it and steer into rocks to build torpor",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Fasolasuchus (Taming)"
+   },
+   {
+    "claim": "Exceptional Kibble, saddle at level 70",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Buries and moves underground; hidden after 3 seconds of stillness; rider loses oxygen",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Fasolasuchus (Abilities)"
+   },
+   {
+    "claim": "Tailwhip stops tamed creatures from attacking",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Fasolasuchus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Featherlight",
+  "batch": 8,
+  "species": "Microluminis alectryon",
+  "time": "Unknown",
+  "diet": "Omnivore",
+  "temperament": "Passive",
+  "taming": "Passive, Plant Species Z Seed",
+  "wild": "A little lantern was hanging in the air, and it sang. The Featherlight flits about in the glow of the caves, all plumage and soft light, harming nobody. If something goes for it, it flies away, and that is the entire extent of its defense. I sat with my back against a wet stone and watched it preen. There were noises in the tunnel below that I will not describe. It preened, and it glowed, and for some time neither of us paid any attention to them.",
+  "domesticated": "It lands seldom and startles easily, so build a small box around it when it does, with a way in for yourself. Then feed it by hand, a bit at a time. It loves the seeds of Plant Species Z above everything. It will sit on your shoulder and light your way. The Nameless fear the glow, which takes away their armor, though it does bring Seekers. It grows restless when danger is about. It weighs nothing at all. I keep checking that it is still there.",
+  "claims": [
+   {
+    "claim": "Passive; flies away when attacked",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Featherlight (Behavior)"
+   },
+   {
+    "claim": "Hand-fed with waits; best boxed in when it lands",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Featherlight (Taming)"
+   },
+   {
+    "claim": "Plant Species Z Seed, not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Shoulder pet",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Featherlight (Abilities)"
+   },
+   {
+    "claim": "Charged light weakens Nameless and Reapers but attracts Seekers",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Featherlight (Abilities)"
+   },
+   {
+    "claim": "Detects threats",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Featherlight (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Ferox",
+  "batch": 8,
+  "species": null,
+  "time": null,
+  "diet": "Omnivore",
+  "temperament": "Reactive",
+  "taming": "Passive, Element",
+  "wild": "It was the sweetest thing that I had ever seen, and it wanted to know what was in my pockets. The small Ferox trots after survivors, sniffing, hoping. If you carry no Element it loses interest. If you do, take care. I offered it a piece. It ate. It shivered, and it looked up at me, almost as though it was sorry, and then it grew. What stood over me had six limbs and no memory of having been sweet at all. I ran. It ended after a while. It always does, it seems.",
+  "domesticated": "You must feed it Element, survive what that does to it, and wait for it to become itself again. Do it again, and then again. It cannot be won while it is large. When it is small it will ride on your shoulder and sniff out Element dust. When it is large, it climbs, leaps, slams the ground, and hurls boulders. But it comes to need the stuff. Each dose leaves it stronger, and wears off sooner. I give it none now. It still checks my pockets. I still find that hard.",
+  "claims": [
+   {
+    "claim": "Approaches survivors and sniffs; leaves if they carry no Element; sometimes transforms into its giant form",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Ferox (Behavior)"
+   },
+   {
+    "claim": "Feed it Element, then survive its large form until it reverts; repeat",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Ferox (Taming)"
+   },
+   {
+    "claim": "Rideable with no saddle",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Small form is a shoulder pet that finds Element Dust",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Ferox (Abilities)"
+   },
+   {
+    "claim": "Large form climbs, super-jumps, slams and throws rocks",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Ferox (Abilities)"
+   },
+   {
+    "claim": "Addiction: more Element raises its damage and shortens how long the large form lasts",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Ferox (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Fire Wyvern",
+  "batch": 8,
+  "species": "Draconis vipera",
+  "time": "Unknown",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Raised from a stolen egg, Wyvern Milk",
+  "wild": "The rocks were still warm from the last visitor. Fire Wyverns nest in deep trenches, and they patrol above them, spoiling for a fight. They are frightfully quick for their size. The flame ignores armor and goes on burning long after the beast itself has passed. If you take an egg they will know, every one of them, and they will all come. I was only there to sketch the nest. I would like to have been given the chance to explain that.",
+  "domesticated": "No grown Wyvern will ever be tamed. You must steal an egg, escape with it, keep it very warm, and then raise what hatches on Wyvern milk, which is a separate adventure. I do not know that I would do it a second time. I do know that I would not give up the first. It needs no saddle. It bites, it seizes creatures in its claws, and it breathes a fire that cannot harm its own rider. The first time that it did so, over a dark sea, I shouted out loud.",
+  "claims": [
+   {
+    "claim": "Extremely aggressive; nests in trenches; among the most dangerous creatures of Scorched Earth",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Fire_Wyvern (Behavior)"
+   },
+   {
+    "claim": "Burns for 6 seconds and ignores armor",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Fire_Wyvern (Abilities, Breathe Fire)"
+   },
+   {
+    "claim": "Adults cannot be tamed; steal and hatch a Fertilized Fire Wyvern Egg; the whole flock chases",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Fire_Wyvern (Taming)"
+   },
+   {
+    "claim": "Wyvern Milk; no saddle needed",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Grabs creatures in the air; wing taunt",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Fire_Wyvern (Abilities)"
+   },
+   {
+    "claim": "Rider is immune to its fire",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Fire_Wyvern (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Ice Wyvern",
+  "batch": 8,
+  "species": "Draconis vipera",
+  "time": "Unknown",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Raised from a stolen egg, Wyvern Milk",
+  "wild": "White against white, it was nothing but a pair of eyes and a fall of snow. The Ice Wyvern keeps to frozen heights, and its temper is quite as bad as that of its burning cousins. It does not set you alight. It slows you, until lifting a foot becomes a project, and it has all the time that it needs. One should wear furs for the cold, and I had. They are not much help when it is the cold that is chasing you.",
+  "domesticated": "As with all of its family, only the egg can be won, and only by theft. Hatch it, feed it the milk of a Wyvern, and be patient. You will then have a flyer without need of a saddle, strong enough to carry off a large animal, and with a breath that stops pursuit altogether. Its victims are caught at half speed and cannot get away. The great guardians do not seem to feel it. The rider does not either. I do wear two pairs of gloves, but that is just the altitude.",
+  "claims": [
+   {
+    "claim": "Extremely aggressive, found around mountains",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Ice_Wyvern (Behavior)"
+   },
+   {
+    "claim": "Slows targets by 50% for 10 seconds",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Ice_Wyvern (Abilities, Ice breath)"
+   },
+   {
+    "claim": "Adults cannot be tamed; steal and hatch a Fertilized Ice Wyvern Egg",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Ice_Wyvern (Taming)"
+   },
+   {
+    "claim": "Wyvern Milk; no saddle needed",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Grabs creatures in the air",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Ice_Wyvern (Abilities)"
+   },
+   {
+    "claim": "Its slow does not work on bosses",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Ice_Wyvern (Abilities)"
+   },
+   {
+    "claim": "Rider is immune to its breath",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Ice_Wyvern (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Fjordhawk",
+  "batch": 8,
+  "species": "Parabuteo veðrfölnir",
+  "time": "Mid-late Anthropocene",
+  "diet": "Carnivore",
+  "temperament": "Calculating",
+  "taming": "Passive, by letting it eat your kills",
+  "wild": "It followed me for two days, and I assumed that it liked me. The Fjordhawk circles above survivors from a great distance and with great patience. It will not attack. It simply waits, on the sound assumption that where a survivor goes, something will shortly be dead. It is not particular about what. I have never felt so thoroughly assessed. I sat down to eat, and it landed. I got up again, and I could swear that it sighed.",
+  "domesticated": "Hunt, and share. When something falls, stand away and allow the bird to feed, and do it again until it has grown used to you. A stray blow will spoil everything. It is too small to ride. It is worth more than most mounts regardless. Should you die, it gathers your belongings and brings them to wherever you wake. It points out the wounded and the bags of the fallen, and shrugs off the first blow against it. It was waiting for me to die, you see. I had only misunderstood why.",
+  "claims": [
+   {
+    "claim": "Follows survivors and circles overhead; neutral; swoops in on corpses",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Fjordhawk (Behavior)"
+   },
+   {
+    "claim": "Let it feed on fresh carcasses; injuring it sets back the tame",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Fjordhawk (Taming)"
+   },
+   {
+    "claim": "Not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Loot Recovery: returns your items when you die, once an hour",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Fjordhawk (Abilities)"
+   },
+   {
+    "claim": "Wound Detection and Bag Detection",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Fjordhawk (Abilities)"
+   },
+   {
+    "claim": "Ignores the first hit, about once a minute; fetches loot bags",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Fjordhawk (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Gacha",
+  "batch": 8,
+  "species": "Macrodryadis crystallinus",
+  "time": "Post-Holocene",
+  "diet": "Omnivore",
+  "temperament": "Docile",
+  "taming": "Passive, by dropping items for it to eat",
+  "wild": "It ate my gloves. It ate the bag that the gloves had been in. It then smiled. The Gacha is a great, soft, slow creature of the deep forest, swiping at rocks and trees and sitting down to consider the results. It will put anything at all in its mouth. There is one shadow upon its happiness, and that is another Gacha of its own sex. Set two together and both sink into a gloom from which nothing can move them. I have been to conferences like that.",
+  "domesticated": "Make sure that it is alone and in good spirits, then drop things on the ground. It eats everything, but it is most impressed by whole stacks of finely made building parts, and its delight is greatest over Snow Owl pellets. In return it turns what it swallows into crystals, and in the crystals are resources, dust, or even weapons and armor. Each Gacha has its own list. It is a workshop, a lottery, and a very good pillow. I never did get the gloves back. I got a better pair.",
+  "claims": [
+   {
+    "claim": "Slow, wanders the deep forest, swipes at rocks, trees and bushes, then sits to eat",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Gacha (Behavior)"
+   },
+   {
+    "claim": "Sad near another of the same sex, and stops working",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Gacha (Abilities, Gender Rivalry)"
+   },
+   {
+    "claim": "Only a happy one; drop items for it; stacks of high-tier structures work best",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gacha (Taming)"
+   },
+   {
+    "claim": "Snow Owl Pellet, saddle at level 38",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Makes a crystal for every 20 of one item eaten; crystals hold resources or gear",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gacha (Abilities, Crystal Production)"
+   }
+  ]
+ },
+ {
+  "name": "Gargantar",
+  "batch": 8,
+  "species": null,
+  "time": null,
+  "diet": "Omnivore",
+  "temperament": "Neutral",
+  "taming": "Passive, by being swallowed and feeding it armor",
+  "wild": "I had always wondered what the inside looked like. I had not meant that as a request. The Gargantar is a dragon with the build of a barrel, and it wanders about quite peaceably until it is annoyed. Then it is sick on you. The bile burns, and while you are occupied with that it takes a very deep breath, and in you go. I am able to report that it is dark, and warm, and that one is not alone in there. Somebody had left a boot.",
+  "domesticated": "Being eaten is the first step. Let it draw you in, and once you are inside, feed it pieces of armor until it is at ease with you. Then ride it, and gather the things that it takes a fancy to. It flies, rolls, and turns with a grace that nobody would predict. It spits acid, vacuums up stone and wood and metal, and can swallow a creature and return it. The fuller it is, the harder it is to hurt. It curls up in a cocoon when pressed. So would I.",
+  "claims": [
+   {
+    "claim": "Wanders peacefully; when provoked it vomits acid and inhales its target",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Gargantar (Behavior)"
+   },
+   {
+    "claim": "Aggro it, get inhaled, feed it armor, mount it, then gather what it asks for",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gargantar (Taming)"
+   },
+   {
+    "claim": "Saddle at level 52",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Acid spit, inhale resources (skill tree), swallow and spit out a creature",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gargantar (Abilities)"
+   },
+   {
+    "claim": "Stomach Shield: fuller means tougher",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gargantar (Abilities)"
+   },
+   {
+    "claim": "Fortress Mode cocoon; barrel rolls",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gargantar (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Gasbags",
+  "batch": 8,
+  "species": "Mopsechiniscus fluitobesus",
+  "time": "Post-Holocene",
+  "diet": "Herbivore",
+  "temperament": "Docile",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "It puffed itself up to twice its size, and it looked so hopeful that I took a step back, just to be kind. The Gasbags is as round and as mild as a cushion. When something threatens, it swells to look fearsome. If that fails it lets go, and off it sails across the sky, trailing an unhappy noise. The bite could not trouble a biscuit. It has, however, found the perfect defense, which is to be somewhere else, slowly, by air.",
+  "domesticated": "Do not let it fill itself first, since a full one hardly feels a blow, and mind that it does not drift off and leave you behind. It is fond of superior kibble. A rider needs no saddle, although the one made for it holds a second person. Draw in a breath, and it floats. Let it go, and it blows your enemies backward, or carries you along. And however much is packed on it, it weighs nothing to a larger flyer that picks it up. We make terrible time. I have never minded less.",
+  "claims": [
+   {
+    "claim": "Docile; puffs up to scare predators, then floats away; very weak bite",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Gasbags (Behavior)"
+   },
+   {
+    "claim": "Up to 80% less damage when full of air",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Gasbags (Abilities, Inflation)"
+   },
+   {
+    "claim": "Fast to flee; do not let it inflate",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gasbags (Combat)"
+   },
+   {
+    "claim": "Superior Kibble",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Rideable without a saddle; the saddle adds a passenger seat",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gasbags (Abilities)"
+   },
+   {
+    "claim": "Inhale, float, and blast air to push targets back",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gasbags (Abilities)"
+   },
+   {
+    "claim": "Weightless Carry: weighs nothing when another creature carries it",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gasbags (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Gigadesmodus",
+  "batch": 8,
+  "species": "Gigadesmodus regius",
+  "time": "Necrocene",
+  "diet": "Blood",
+  "temperament": "Aggressive",
+  "taming": "Hatched from an egg won in the Lost King and Lost Queen fight",
+  "wild": "There are none in the wild, and I have slept a little better since I learned that. The Gigadesmodus is a bat as large as a house. It serves the Lost King and the Lost Queen, and it is only near them that any traveler could see one. It feeds on blood. It finishes the dying with a stroke of its tail, and seems to grow stronger for having done it. I saw its shadow, spread over the whole of a hall. I looked at the shadow, and I did not look up.",
+  "domesticated": "Overcome the King and the Queen, and each survivor still standing receives an egg sac. Hatch it and bring it up, and you will have an engine of war with ears. It feeds itself from every wound that it deals, and it passes some of that health to its rider. The hide of a Neophyte is no protection from it at all. It spits its own blood as a weapon, flies faster by night, and may carry a platform. Mine hangs from the great oak. Nothing nests there now.",
+  "claims": [
+   {
+    "claim": "Not found in the wild; comes from the Lost King and Lost Queen",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Gigadesmodus (Taming)"
+   },
+   {
+    "claim": "Finishes targets below 10% health and gains 25% damage for 20 seconds",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Gigadesmodus (Abilities, Execution)"
+   },
+   {
+    "claim": "Each surviving player gets one fertilized egg sac for beating them; hatch and raise it",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gigadesmodus (Taming)"
+   },
+   {
+    "claim": "Its saddle is a Tekgram",
+    "part": "Domesticated",
+    "source": "Your answer, 2026-12-23"
+   },
+   {
+    "claim": "Heals itself for 15% of damage dealt and the rider for 5%",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gigadesmodus (Abilities)"
+   },
+   {
+    "claim": "Ignores Neophyte resistance",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gigadesmodus (Abilities)"
+   },
+   {
+    "claim": "Blood spit costs health; 25% faster at night; optional platform saddle",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gigadesmodus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Gloon",
+  "batch": 8,
+  "species": "Microluminis pupulis",
+  "time": "Necrocene",
+  "diet": "Omnivore",
+  "temperament": "Aggressive",
+  "taming": "Passive, Plant Proto Species R Seed or Basic Kibble",
+  "wild": "Two lamps drifted through the wreckage, and they were looking for something. The Gloon hovers about fallen towers, where the dead gather underneath. Its eyes are swollen with light, and what those eyes fall upon has usually been found. It is hostile, and I could see that it was, but it bobbed along so gently, like a toy let go at a fair. I kept low. I have met a good many creatures that were beautiful or dreadful. I had not thought that one could be both and also slightly ridiculous.",
+  "domesticated": "Keep beneath its gaze and deal first with the dead below. Then put a shot into each eye. They deflate. It sinks to the ground, dimmed and rather meek, and may be fed by hand with the seeds of Plant Proto Species R, or basic kibble. Carried along, it hides its keeper from wild creatures and lights the path, and slows a fall. Its stare has three settings. One burns, one calms a beast entirely, and one marks it, so that every wild thing nearby will attack it. I use the second.",
+  "claims": [
+   {
+    "claim": "Floats around corrupted towers with Revenants; aggressive until its eyes are deflated",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Gloon (Behavior)"
+   },
+   {
+    "claim": "Stay out of its sight, clear the Revenants, shoot its eyes so it sinks, then hand-feed",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gloon (Taming)"
+   },
+   {
+    "claim": "Plant Proto Species R Seed, Basic Kibble, not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Camo: wild creatures ignore you unless provoked",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gloon (Abilities)"
+   },
+   {
+    "claim": "Light and Slowfall",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gloon (Abilities)"
+   },
+   {
+    "claim": "Eyebeam, Mesmerize (calms for 30 seconds), Necrotic Mark (draws attacks)",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gloon (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Glowtail",
+  "batch": 8,
+  "species": "Microluminis psykhe",
+  "time": "Unknown",
+  "diet": "Omnivore",
+  "temperament": "Passive",
+  "taming": "Passive, Plant Species Z Seed",
+  "wild": "It was stuck to the wall like a dropped sweet, and it glowed. The Glowtail is a small, soft lizard of the caves, with webbed toes, and flaps along its sides by which it can steer itself as it drops. I had put it down as a meal for everything with an appetite. I have since watched large and hungry things go past it without a glance, and I am not able to say why. I like to think that it is loved. It is more probable that it tastes terrible.",
+  "domesticated": "Hold out a mushroom from the caverns, or better, the seed of Plant Species Z, and make certain that it is not sitting in water, for it will not eat there. Once won, it curls about your neck and lights the way. The glow strips the Nameless of their armor and thins their numbers, but it calls to the Seekers as well. It stiffens when there is danger near. It wears a helmet with a good grace. In the dark, that small weight on the shoulder is worth more than a sword.",
+  "claims": [
+   {
+    "claim": "Clings to rock walls; often left alone by predators; webbed feet and side flaps",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Glowtail (Behavior)"
+   },
+   {
+    "claim": "Hand-fed; Plant Species Z Seed is best; cannot be fed in water",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Glowtail (Taming)"
+   },
+   {
+    "claim": "Not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Shoulder pet",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Glowtail (Abilities)"
+   },
+   {
+    "claim": "Charged light weakens Nameless and Reapers but attracts Seekers",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Glowtail (Abilities)"
+   },
+   {
+    "claim": "Detects threats; wears helmets",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Glowtail (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Grand Tortugar",
+  "batch": 8,
+  "species": null,
+  "time": null,
+  "diet": "Omnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "I know turtles. I have sat beside them for whole afternoons. This one tried to bite me in half. The Grand Tortugar is no gentle old soul. It attacks people and creatures that stray too near, and though it is slow on dry land, being underneath one is quite as bad as being in front. The top of its shell turns aside almost anything. Its belly does not. It is as at home on the riverbed as on the bank. I have moved my afternoons elsewhere.",
+  "domesticated": "Stay out in the open, where it cannot catch you, and aim for the head or belly, never the shell. Superior kibble answers. Then you will see what the shell is for. The sides fold up around the rider and as many as three companions, and inside, nothing may pull you out and very little may hurt you. It can walk along the bottom of a lake while you sit there and play cards. It picks black pearls from the clams as it goes. We lost track of the time entirely.",
+  "claims": [
+   {
+    "claim": "Attacks survivors and creatures that get too close",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Grand_Tortugar (Behavior)"
+   },
+   {
+    "claim": "Shell is very resistant; head and belly are weak points; can crush you underneath; slow on land",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Grand_Tortugar (Combat)"
+   },
+   {
+    "claim": "Superior Kibble, saddle at level 43",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Closing the shell protects 1 rider and 3 passengers from dismounts and most weapons",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Grand_Tortugar (Abilities)"
+   },
+   {
+    "claim": "Walks underwater",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Grand_Tortugar (Abilities)"
+   },
+   {
+    "claim": "Bite harvests black pearls from black clams",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Grand_Tortugar (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Griffin",
+  "batch": 8,
+  "species": "Gryphon magnificum",
+  "time": "Unknown",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Extraordinary Kibble",
+  "wild": "I took off my spectacles and cleaned them. It was still there, half eagle and half lion, sunning itself on the ruin of a tower. The Griffin is hostile and rather easily distracted, and it banks so widely that a quick person can keep out of its way. What it does best it does from above. It folds its wings and it falls, and it comes out of that dive like a thrown spear. I did not have a page for mythical animals when I began this book. I have had to add several.",
+  "domesticated": "It is tougher than it appears and cares little for arrows, so bring a strong trap and extraordinary kibble. No saddle is needed. In level flight it is agile and nothing more. Point it at the ground and it is another matter. It gathers a tremendous speed that it holds for some while after pulling up, and to strike with the claws at that moment is devastating. Or it may strike the earth itself. There is room for one passenger. Mine kept her arms around me and said a great many things that I could not hear.",
+  "claims": [
+   {
+    "claim": "Aggressive and easily distracted",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Griffin (Behavior)"
+   },
+   {
+    "claim": "Resilient, takes no bonus damage from ranged weapons, wide turning circle",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Griffin (Combat)"
+   },
+   {
+    "claim": "Extraordinary Kibble; no saddle needed",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Diving builds speed that lasts; diving claw swipe 188 damage; hitting the ground deals area damage",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Griffin (Abilities)"
+   },
+   {
+    "claim": "Flies in every direction",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Griffin (Abilities)"
+   },
+   {
+    "claim": "1 passenger",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Griffin (Abilities)"
+   }
+  ]
+ }
+]

@@ -1,0 +1,652 @@
+[
+ {
+  "name": "Sinomacrops",
+  "batch": 11,
+  "species": "Sinomacrops bondei",
+  "time": "Mid-Late Jurassic",
+  "diet": "Insectivore",
+  "temperament": "Reactive",
+  "taming": "Passive, Chitin",
+  "wild": "Something the size of a kitten landed in front of me, folded up its wings, and stared. The Sinomacrops is a friendly little jungle flyer that seems to like people. It comes up and sits. But run, or jump, and it is off. There is one other thing. It lives on insects, and if you are dressed in chitin, then as far as it can tell, that is what you are. I was dressed in chitin. We each got rather a surprise, and I got the worst of it.",
+  "domesticated": "Change your clothes, bring chitin in your hand, and let it come. It eats, flies off, and returns when it is hungry again, with little hearts about it. You need only follow and be gentle. Then you may put it on your shoulder and, in a manner of speaking, wear it. It will flap you upward, carry you on a glide, and let you down like a parachute. Its scream sends small creatures fleeing, and it is death to insects. I have jumped from everything I own.",
+  "claims": [
+   {
+    "claim": "Friendly, sits in front of survivors; spooked by sprinting; attacks people in Chitin Armor",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Sinomacrops (Behavior)"
+   },
+   {
+    "claim": "Hand-feed Chitin; it flies off between feedings and comes back; no sprinting or jumping",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Sinomacrops (Taming)"
+   },
+   {
+    "claim": "Not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Worn on the shoulder: burst upward, glide and parachute",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Sinomacrops (Abilities)"
+   },
+   {
+    "claim": "Scream scares small creatures",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Sinomacrops (Abilities)"
+   },
+   {
+    "claim": "Bug Killer; wears helmets",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Sinomacrops (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Snow Owl",
+  "batch": 11,
+  "species": "Bubo chinookus",
+  "time": "Post-Holocene",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "Night fell on the ice, and I felt safe, being unable to see anything at all. The Snow Owl could see me perfectly well. It sees heat, and so there is no hiding from it, however white one's coat. It is a huge, soundless, splendid bird, and it will attack almost anything. It folds its wings, and drops, and strikes, and there is no warning in between. I heard only a sort of absence. Then the Direwolf beside me was gone, and I was not cold anymore. I was running.",
+  "domesticated": "Shoot for the body, as its head seems to feel very little, and win it over with superior kibble. You will have gained a hunter, a scout, and a doctor. It gives its rider its own eyes, which show every warm body in the dark. It dives at great speed and crashes to the earth in a burst of ice. Best of all, it can wrap friends in frost, and beneath that frost they are safe from most harm and their wounds close. A Gacha will do anything for its pellets. I still do not hear it land.",
+  "claims": [
+   {
+    "claim": "Attacks nearly everything; finds hidden animals by heat vision",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Snow_Owl (Behavior)"
+   },
+   {
+    "claim": "Dives and crashes to the ground in ice",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Snow_Owl (Abilities, Ice Crash)"
+   },
+   {
+    "claim": "Takes less damage from headshots; aim for the body",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Snow_Owl (Taming)"
+   },
+   {
+    "claim": "Superior Kibble, saddle at level 61",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Predator Vision shows heat sources",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Snow_Owl (Abilities)"
+   },
+   {
+    "claim": "Glides and gains speed",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Snow_Owl (Abilities)"
+   },
+   {
+    "claim": "Encapsulate freezes nearby creatures, heals them and cuts damage by 87.5%",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Snow_Owl (Abilities)"
+   },
+   {
+    "claim": "Makes Snow Owl Pellets",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Snow_Owl (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Solwyn",
+  "batch": 11,
+  "species": "Vulpes angelicus",
+  "time": "Necrocene",
+  "diet": "Omnivore",
+  "temperament": "Aggressive",
+  "taming": "Evolved from a Veilwyn, with Pristine Vulpite",
+  "wild": "A fox had stopped upon the ridge, white as a held breath, and all the air around it glittered. The Solwyn guards its country fiercely, against people and beasts alike. Its bite puts frost into the blood, a little more every time. And yet it is not without pity. There was a young Veilwyn at my heel, and when the Solwyn saw it the anger went out of its shoulders, and it let us by. I looked back once. It was still watching the little one.",
+  "domesticated": "It cannot be tamed, only become. Take a Veilwyn for your companion, travel with it until its heart is full, and give it Pristine Vulpite, which only a wild Solwyn can provide. It goes away, and it comes back as this. It climbs, slides, and throws cones of frost. It can lay a bridge of ice across a gulf, heal itself, quicken its pace, or gather strength for one great bite. I had been afraid that it would not remember me. It brought me my glove.",
+  "claims": [
+   {
+    "claim": "Aggressive to players, tames and wild creatures; neutral if you have a Veilwyn companion",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Solwyn (Behavior)"
+   },
+   {
+    "claim": "Frosting stacks up to 30",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Solwyn (Abilities, Bite)"
+   },
+   {
+    "claim": "Evolves from a companion Veilwyn at 100% \"Adventure!\" when fed Pristine Vulpite, collected from a Solwyn",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Solwyn (Taming)"
+   },
+   {
+    "claim": "Saddle at level 58",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Climbs and slides",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Solwyn (Abilities)"
+   },
+   {
+    "claim": "Cone of Frost",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Solwyn (Abilities)"
+   },
+   {
+    "claim": "Ice Bridge",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Solwyn (Abilities)"
+   },
+   {
+    "claim": "Glacial Endurance heals, Power adds 25% to a bite, Swiftness adds 15% speed",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Solwyn (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Thorny Dragon",
+  "batch": 11,
+  "species": "Moloch sagittarius",
+  "time": "Holocene",
+  "diet": "Carnivore",
+  "temperament": "Territorial",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "I sat down heavily on what I thought was a cactus, and it was a relief to find that it was not. It was a relief for perhaps one second. The Thorny Dragon keeps to the desert, in twos and threes. Come too close and it bites, and if you will not come close, it flicks its tail and sends the quills to you. They hurt hardly at all. It is what is on them. My legs went first. Other hunters it leaves alone, out of what I can only suppose is professional courtesy.",
+  "domesticated": "Stay behind a rock, shoot between its volleys, and offer regular kibble. You will never need to carry a workbench again. Its saddle is a smithy, and it cuts down trees by itself while you get on with something else. Wood, thatch, fiber, and stone all weigh half as much when it carries them. Its quills will put a creature to sleep from a safe distance, so it is a help in taming the next one. It is not a cuddly animal. I have looked for the place.",
+  "claims": [
+   {
+    "claim": "Groups of 2 or 3; attacks smaller creatures that come close; ignores other carnivores; launches quills",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Thorny_Dragon (Behavior)"
+   },
+   {
+    "claim": "1 damage, but causes torpor",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Thorny_Dragon (Abilities, Shoot Spines)"
+   },
+   {
+    "claim": "Use cover from its quills",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thorny_Dragon (Combat)"
+   },
+   {
+    "claim": "Regular Kibble, saddle at level 40",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Smithy Saddle",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thorny_Dragon (Abilities)"
+   },
+   {
+    "claim": "Harvests trees with no rider",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thorny_Dragon (Abilities)"
+   },
+   {
+    "claim": "Halves the weight of wood, thatch, fiber and stone",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thorny_Dragon (Abilities)"
+   },
+   {
+    "claim": "Spines cause torpor",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Thorny_Dragon (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Tidepup",
+  "batch": 11,
+  "species": "Axolotl medicaemicus",
+  "time": "Holocene",
+  "diet": "Carnivore",
+  "temperament": "Curious",
+  "taming": "Passive, by being healed by it, Regular Kibble",
+  "wild": "I had cut my foot rather badly, and I was sitting in the surf feeling sorry for myself, and something came and leaned on me. The Tidepup is a small, round, seagoing pup that will follow a person a long way out of plain interest. If you are hurt, it does not merely follow. It curls up against you and closes its eyes, and it mends you. It asked for nothing. I had only known it for a minute. I have known some people for years.",
+  "domesticated": "It comes to the injured, so somebody must be injured, and nearly fatally, whether you or a creature of yours. It will curl up, and it will heal, and then it naps, and that is the moment to feed it regular kibble. Do so again. When small it clings to your arm, so that another pet may have the shoulder, and it speeds your healing, spares your breath, and lifts away sickness. It may be raised up to be ridden, or kept little and made stronger. I kept mine little.",
+  "claims": [
+   {
+    "claim": "Very curious; follows players from far away",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Tidepup (Behavior)"
+   },
+   {
+    "claim": "Get yourself or a tame under 10% health; it heals you, naps, then feed it; repeat",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Tidepup (Taming)"
+   },
+   {
+    "claim": "Regular Kibble, saddle at level 36",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Second shoulder pet, sits on your arm",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Tidepup (Abilities)"
+   },
+   {
+    "claim": "+250% health regeneration, 80% less oxygen use",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Tidepup (Abilities)"
+   },
+   {
+    "claim": "Health Buffer and Dispell",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Tidepup (Abilities)"
+   },
+   {
+    "claim": "Large rideable form, or Neotenic Stabilization keeps it small with +500% regeneration",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Tidepup (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Tropeognathus",
+  "batch": 11,
+  "species": "Tropeognathus mesembrinus",
+  "time": "Cretaceous",
+  "diet": "Piscivore",
+  "temperament": "Neutral",
+  "taming": "Passive, using a Chain Bola, Exceptional Kibble",
+  "wild": "It landed beside me, preened, and paid me no attention at all. The Tropeognathus is a fine, big, keel-billed flyer of the coast, with no malice in it. Strike one, however, by accident or otherwise, and you have struck them all, and they take turns. I had only been trying to shoo it away from my sandwich. One learns that a flock can hold an opinion. I spent the rest of the afternoon in the sea, coming up for air whenever theirs seemed to have changed.",
+  "domesticated": "An ordinary bola is of no use. It takes a chain bola, fired out of a great harpoon, and then the bird is furious, and must be fed while it is held fast. Exceptional kibble is best. The reward is astonishing. It has a jet engine on its saddle. It burns gasoline, it fires grenades, and it rolls and swerves like nothing else alive. The saddle also grinds things down. Its wings blow enemies back. I had thought the island prehistoric. I had thought a good many things.",
+  "claims": [
+   {
+    "claim": "Not aggressive until hit; then it and nearby ones attack",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Tropeognathus (Behavior)"
+   },
+   {
+    "claim": "Only a Chain Bola holds it; feed it while held",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Tropeognathus (Taming)"
+   },
+   {
+    "claim": "Exceptional Kibble, saddle at level 65",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Saddle propulsion uses gasoline; shoots grenades; acrobatics",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Tropeognathus (Abilities)"
+   },
+   {
+    "claim": "Grinder Saddle",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Tropeognathus (Abilities)"
+   },
+   {
+    "claim": "Wing flap pushes targets back; flies in every direction",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Tropeognathus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Umbra",
+  "batch": 11,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Neutral",
+  "taming": "Passive, using a Drake Claw and four trials, Extraordinary Kibble",
+  "wild": "Between one star and the next something had moved. The Umbra flies by night. It is quick and slender and black, and when it notices that it has been noticed it does one of two things, and it does not tell you which. It throws a bolt of dark fire, and the farther the bolt goes the harder it hits. Then it is where the bolt was. By sunrise there is not one to be found in all the sky. I slept that morning with the curtains open.",
+  "domesticated": "Leave the darts at home. When one has landed, use a Drake Claw to catch hold, and have extraordinary kibble with you, or cooked lamb. It will put you through its trials, over and over. You must copy its dance in the air. You must fight off its minions without being touched. You must cross the sky in the time it allows, and only then will it eat. In battle it builds a fury, spoiled by the first wound, and at the peak of it nothing living can hurt it. It strikes best from far away. So would I.",
+  "claims": [
+   {
+    "claim": "Agile and nocturnal; attacks or flees when spotted",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Umbra (Behavior)"
+   },
+   {
+    "claim": "Plasma Projectile does more damage the farther it flies; Plasma Teleport",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Umbra (Abilities)"
+   },
+   {
+    "claim": "Use a Drake Claw on a landed Umbra; repeating phases: copy its moves, deal damage without being hit, travel a distance in time, then feed it",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Umbra (Taming)"
+   },
+   {
+    "claim": "Extraordinary Kibble, Cooked Lamb Chop, saddle at level 65",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Draco Fury: 10 seconds of invulnerability at full fury, lost when hit",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Umbra (Abilities)"
+   },
+   {
+    "claim": "Tamed plasma does up to 3 times damage at long range",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Umbra (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Veilwyn",
+  "batch": 11,
+  "species": "Vulpes frigus",
+  "time": "Necrocene",
+  "diet": "Omnivore",
+  "temperament": "Skittish (Aggressive in Groups)",
+  "taming": "Passive, by sneaking up behind it",
+  "wild": "There was a fox. There were two foxes, and then there were six, and all of them were laughing at me. The Veilwyn slips in and out of the world as we might go in and out of a room, and it leaves copies of itself behind for the joke of it. It is a playful thing, for the most part. But when there are enough of them the game changes, and I would not be there for the end of it. I dropped my lunch. I believe that this was the correct answer.",
+  "domesticated": "Come from behind, crouched low, and simply claim it before it knows. Should it see you there will be copies everywhere, and it is best to go away and return when it has calmed down. It is a companion, not a mount. It answers a whistle, and if it falls it only fades, and is back within the hour. It strikes from beyond the veil and leaves frost on its victims. Take it on enough adventures and it may one day become something greater. I told it that there was no rush.",
+  "claims": [
+   {
+    "claim": "Alone or in pairs; teleports and clones itself; usually passive, sometimes attacks",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Veilwyn (Behavior)"
+   },
+   {
+    "claim": "Crouch-walk up behind it and claim it; if it clones itself 5 or more times, leave and try later",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Veilwyn (Taming)"
+   },
+   {
+    "claim": "Passive tame",
+    "part": "Domesticated",
+    "source": "Your answer, 2026-12-23"
+   },
+   {
+    "claim": "Not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Companion Mode with a whistle; respawns after an hour instead of dying",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Veilwyn (Abilities)"
+   },
+   {
+    "claim": "Surprise Attack applies Freeze stacks",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Veilwyn (Abilities)"
+   },
+   {
+    "claim": "Evolves into Solwyn or Malwyn",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Veilwyn (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Velonasaur",
+  "batch": 11,
+  "species": "Velonasaurus spinavultus",
+  "time": "Post-Holocene",
+  "diet": "Carnivore",
+  "temperament": "Territorial",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "Its frill opened like a parasol, and I admired it, and it fired. The Velonasaur walks the desert dome in search of plant eaters, and it has no need to catch them. At middle range the quills come out in a stream, quite as fast as rain. I have two in my hat. If you are far enough away it cannot reach you, and if you stand right up against it, it can hardly aim. It is only everywhere in between that is the trouble. I was in between.",
+  "domesticated": "Get behind a rock or a shield, let it spend itself, and then shoot. Regular kibble will do. Its rider commands what is very nearly a cannon on legs. It plants its feet, opens that frill, and pours out quills, and enough of them will bring a flyer down out of the sky. It can also be left to guard a gate alone. It scatters spines all round if it is surrounded. It is also quite affectionate, but it does forget that it is a pincushion.",
+  "claims": [
+   {
+    "claim": "Wanders the desert dome attacking herbivores; shoots spines at mid range",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Velonasaur (Behavior)"
+   },
+   {
+    "claim": "Cannot fire at you from far enough away; cover and shields help",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Velonasaur (Combat)"
+   },
+   {
+    "claim": "Regular Kibble, saddle at level 27",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Turret Mode, ridden or not",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Velonasaur (Abilities)"
+   },
+   {
+    "claim": "Repeated hits knock flyers out of the air",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Velonasaur (Abilities)"
+   },
+   {
+    "claim": "Shoots spikes all around it",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Velonasaur (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Vitryon",
+  "batch": 11,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Passive, with a Vitryon Offering",
+  "wild": "My hair stood on end, and I had just time to think how odd that was. The Vitryon is the dragon of the storm islands. It is hostile to everyone, always, and at once. The air about it crackles, and even the sand had melted here and there into little twists of glass. I threw away my knife, my buttons, and a rather good compass, and I lay flat upon the ground. It passed over. When I got up I found that I was laughing. I believe that it was fear, getting out.",
+  "domesticated": "Wake the towers on the electric islands, with their crystals, a hundred for each, and make the offering. A modest gift will do for a young dragon, but only the finest will serve for a great one. Keep it at hand. Put the Vitryon to sleep from as far off as you are able, and offer it. For three minutes you will ride, and it will tell you what to destroy, and how. It flies, and it takes a saddle. The rest of its skills I am learning gradually, in rubber boots.",
+  "claims": [
+   {
+    "claim": "Strictly hostile, attacks nearby survivors at once",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Vitryon (Behavior)"
+   },
+   {
+    "claim": "Unlock the electric island watchtowers with 100 crystals each; Gamma offering to level 50, Beta to 99, Alpha any; tranq it, use the offering, 180 seconds of kill tasks",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Vitryon (Taming)"
+   },
+   {
+    "claim": "Saddle at level 52; flies",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Has a skill tree; its moves are not listed there, so the text says so",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Vitryon (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Voidwyrm",
+  "batch": 11,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Passive, Mutagen",
+  "wild": "It had the shape of a Wyvern and the manners of one, but it hummed. The Voidwyrm is a thing of metal plates and cold light. It drifts across the emptiness, looking for something to attack. It breathes lightning, and the first touch of that will have you out of your saddle, with a very long way to go. I had been under the impression that machines had no tempers. I wrote that down, and then I crossed it out, and by then it had turned around for another go.",
+  "domesticated": "It must be hurt first, brought down to a certain weakness, but not beyond. A net fired from a harpoon gun is the kindest way to hold it. Then feed it Mutagen, and nothing except Mutagen, until it is won. No saddle is required. It is far less trouble than its living cousins, since it needs neither a stolen egg nor Wyvern milk, and its own young are happy with plain meat. It flies like a Wyvern does. It hums the whole time. I have started to find the note.",
+  "claims": [
+   {
+    "claim": "Flies around attacking those in range; electric breath dismounts you",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Voidwyrm (Behavior)"
+   },
+   {
+    "claim": "Damage it to a certain health, hold it with a net projectile, feed it Mutagen only",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Voidwyrm (Taming)"
+   },
+   {
+    "claim": "Its babies eat meat, not Wyvern Milk",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Voidwyrm (Taming)"
+   },
+   {
+    "claim": "Rideable with no saddle",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "Vulture",
+  "batch": 11,
+  "species": "Torgos arcam",
+  "time": "Early Pleistocene",
+  "diet": "Carrion",
+  "temperament": "Docile",
+  "taming": "Passive, Spoiled Meat",
+  "wild": "They were standing around like relatives at the reading of a will. The Vulture waits. In the desert it never has to wait for long. It is quite calm, and you may walk among a group of them, as long as there is nothing dead nearby. If there is, it is theirs, and they will fly at anybody who comes close. I had only wished to identify the body. In the end I identified it from its feet, through a telescope, from the far side of a dune.",
+  "domesticated": "Bring spoiled meat and wait until there are no carcasses about. Feed it, let it wander, find it again, and do not let it out of your sight. It will sit on your shoulder and it smells just as you would expect. In a fight it ignores the beast and goes straight for the rider. It heals itself with what has gone rotten. It also has one very useful gift, which is that the meat it gathers keeps for ages. I have never understood how it can bear to wait.",
+  "claims": [
+   {
+    "claim": "Waits near carcasses; docile, but attacks anything near its food",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Vulture (Behavior)"
+   },
+   {
+    "claim": "Hand-feed raw or spoiled meat, away from corpses; it flies off now and then",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Vulture (Taming)"
+   },
+   {
+    "claim": "Not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Shoulder pet",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Vulture (Abilities)"
+   },
+   {
+    "claim": "Attacks riders instead of mounts",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Vulture (Abilities)"
+   },
+   {
+    "claim": "Meat it harvests lasts 15 times longer",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Vulture (Abilities)"
+   },
+   {
+    "claim": "Heals from spoiled meat",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Vulture (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Xeranox",
+  "batch": 11,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Extremely Aggressive",
+  "taming": "Passive, by feeding it your tames",
+  "wild": "Most hunters stop when they have eaten. I kept waiting for this one to stop. The Xeranox has four wings, and it uses every one of them to get to you. It is not guarding a nest. It is not hungry. It goes in search of fights as a drunkard goes in search of doors. I am not a slow runner. It passed me, turned around, and seemed disappointed. A herd of something large came over the hill just then, and it forgot all about me. I have never forgotten about it.",
+  "domesticated": "What it wants is slaughter, and you must supply it. Bring it strong creatures of your own and let it kill them. When it has had its fill, hook on with a Drake Claw. It will then choose its victims, one after another, and you must bring each of them down before time is up, or be thrown. Avoid anything that hides in a shell. Afterward it is yours, saddled, and as swift as a curse. I have not learned all that it can do. I am not sure that I have asked it to do any of it.",
+  "claims": [
+   {
+    "claim": "Hyper-aggressive, four-winged, seeks combat; very hard to outrun",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Xeranox (Behavior)"
+   },
+   {
+    "claim": "Let it kill strong tames until its bar fills, mount with a Drake Claw, kill marked targets in order before time runs out",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Xeranox (Taming)"
+   },
+   {
+    "claim": "Saddle at level 58; flies",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Its moves are not listed on the wiki, so the text says so",
+    "part": "Domesticated",
+    "source": "Find-out-later list"
+   }
+  ]
+ },
+ {
+  "name": "Yi Ling",
+  "batch": 11,
+  "species": "Yi Ling",
+  "time": "Late Jurassic",
+  "diet": "Omnivore",
+  "temperament": "Extremely Aggressive",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "A shower of feathers came down, and every one of them stuck in the tree. The Yi Ling clings to trunks and cliffs, glides between them on wings of skin and plume, and is extremely disagreeable to all who pass by below. It throws its feathers as another creature might throw a dart. When it is truly annoyed it dives, and lets go of the whole lot together. The forest was full of color, and I was full of holes. It is really a very handsome bird.",
+  "domesticated": "Drive it in among close trees or canyon walls, where it cannot swoop, and let a sturdy beast take its temper before you use your darts. It is partial to exceptional kibble. What you feed it decides what its feathers will do. Bio toxin makes them soporific, sap makes them sticky, venom poisons, and gas makes them eat away armor. It will fire from a glide or from a perch. I feed mine sap. Nobody gets hurt, and they all look so surprised.",
+  "claims": [
+   {
+    "claim": "Highly aggressive, gliding, wall-climbing; dive-bombs",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Yi_Ling (Behavior)"
+   },
+   {
+    "claim": "Dive that throws out all its feathers",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Yi_Ling (Abilities, Rupture)"
+   },
+   {
+    "claim": "Fight it in tight spaces with a big, healthy mount",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Yi_Ling (Combat)"
+   },
+   {
+    "claim": "Exceptional Kibble, saddle at level 50",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Razor by default; Bio Toxin for sleep, Sap for slime, Nameless or Titanoboa Venom for poison, Congealed Gas Ball for armor damage",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Yi_Ling (Abilities, Feather types)"
+   },
+   {
+    "claim": "Fires only while gliding or latched",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Yi_Ling (Abilities, Feather types)"
+   }
+  ]
+ },
+ {
+  "name": "Zuffin",
+  "batch": 11,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Evasive",
+  "taming": "Passive, any meat",
+  "wild": "It was on the wall, and it was about to say something, and then it was gone. The Zuffin never begins a fight and never stays for one. It is small, bright, and airborne, and it treats every person as a possible net. If you are carrying something good to eat, however, one can see it struggle. It would come a little nearer. It would think better of it. I held out a sausage, and I looked in another direction, and I waited. After an hour there was no sausage.",
+  "domesticated": "Lay some meat on the ground and stand back. When it has eaten, pick it up and put it on your shoulder, and now it will want to play. There are three games. First you fly together. Then it shows you colors, and you must remember them, and choose the eggs to match. Last, you throw it at something, which it adores. Then feed it more meat and begin again. Kibble does not amuse it. I have asked what else it can do, and it showed me the colors again.",
+  "claims": [
+   {
+    "claim": "Does not start fights; flies away without bait",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Zuffin (Behavior)"
+   },
+   {
+    "claim": "Drop meat, pick it up, play flight, color memory and throw games, feed meat, repeat; kibble does not work",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Zuffin (Taming)"
+   },
+   {
+    "claim": "Not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Its abilities are not known, and the text says so",
+    "part": "Domesticated",
+    "source": "Find-out-later list"
+   }
+  ]
+ }
+]

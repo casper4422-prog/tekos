@@ -1,0 +1,169 @@
+# Lightning Wyvern | Raised from a stolen egg, Wyvern Milk
+W: There was one flash, and I waited for the thunder, and what came instead was a scream. The Lightning Wyvern hunts from the same high trenches as its burning kin, and with just the same spite. Its breath is a single narrow beam that pours out for several seconds and follows wherever it looks. Armor is no answer to that. It simply wears your armor away. I had always enjoyed a storm. I still enjoy one, but I do like to count the wings first.
+D: The grown ones are beyond taming. An egg must be taken from the nest, with the whole flock behind you, and kept hot, and the hatchling brought up on Wyvern milk. There is no saddle to make. You will then be able to draw a line of lightning across a battlefield, steady as a pen, for as long as a slow breath. It strikes harder the stronger your Wyvern grows. It does not harm its rider. All my hair stands up regardless. In photographs I look permanently surprised.
+w Behavior: Extremely aggressive; trenches and mountains
+w Abilities, Breathe Lightning: A 3.3 second beam that bypasses most armor and wears it down
+d Taming: Adults cannot be tamed; steal and hatch a Fertilized Lightning Wyvern Egg
+d @Our data, from the wiki: Wyvern Milk; no saddle needed
+d Abilities: Beam damage grows with its melee stat / Rider is immune to its breath
+
+# Poison Wyvern | Raised from a stolen egg, Wyvern Milk
+W: A green cloud was sitting in the canyon. I had grown fond of green, up to that point. The Poison Wyvern spits a ball of vapor that bursts on whatever it strikes and hangs there, and no armor is the least use, because one still has to breathe. A gas mask helps. It is as aggressive as any of its family and just as quick to follow. I held my breath as I ran. I would guess that I managed a minute, and it felt like a career.
+D: You must steal an egg, outrun the mothers, and raise the little one on Wyvern milk in great heat. It wears no saddle. It throws its poison farther and more often than the others can breathe, and the blast catches all who stand near. I must give you one caution, and it is important. Every other Wyvern spares its own rider, but the breath of another Poison Wyvern will hurt you, on the back of your own or not. Keep a mask upon your belt. I keep two.
+w Behavior: Extremely aggressive
+w Abilities, Shoot Poison: Projectile explodes into a gas cloud; ignores armor; a Gas Mask reduces it
+d Taming: Adults cannot be tamed; steal and hatch a Fertilized Poison Wyvern Egg
+d @Our data, from the wiki: Wyvern Milk; no saddle needed
+d Abilities, Breath immunity: Riders are not immune to another Poison Wyvern's breath
+
+# Crystal Wyvern | Passive, Primal Crystal or Crystal
+W: They were asleep on the ledges, dozens of them, sparkling, and not one lifted its head. The Crystal Wyverns are a mild race, unlike any other Wyvern that I know. There are three sorts, of ember, of blood, and of tropical water, each with its own breath. Let them alone and they will let you alone. The heirs are not like this. They guard the nests, and they pursue everything that moves. I admired the sleepers, and I kept one eye on the sky.
+D: Hold out some crystal, the primal kind being much the better, and feed it by hand. That truly is all. I had brought armor. An egg taken from the nest of an heir may be hatched as well, by those who like to do things the hard way. It has no need of a saddle, and it can carry off another creature in its claws. Which breath you will have depends on which sort you choose. I chose by color. I expect that most people do and will not say so.
+w Behavior: Passive unless provoked; Heirs are extremely aggressive
+d Taming: Hand-feed Primal Crystal or Crystal, or hatch an egg stolen from an Heir
+d @Our data, from the wiki: Rideable with no saddle
+d Abilities: Grabs creatures; breath depends on the type
+
+# Crystal Wyvern Blood | Passive, Primal Crystal | page=Crystal_Wyvern
+W: Red as garnets, and so still that a bird was sitting on its horn. The Blood Crystal Wyvern lives among scarlet trees, where one could walk straight past it. It is peaceful unless provoked. If it is provoked, one sees why it was given the name. Its breath does not burn or freeze. It draws. What leaves the victim arrives in the Wyvern, and it finishes the fight in better health than it began. The bird had flown by then. I had also.
+D: It takes primal crystal from the hand like a horse with an apple, or plain crystal, at more length. No saddle is needed. It is the one to have in a long battle. Each breath drains its enemy and gives half of what it goes on to take back to the Wyvern as health, so that it outlasts things that ought to have beaten it. It never looks tired. I find that a bit unnerving. I have started wearing a scarf.
+w Behavior: Passive unless provoked
+w @Our data, from the wiki: Lives in the blood-red forests of Crystal Isles
+w Abilities, Lifesteal Breath: Drains health to heal itself
+d Taming: Primal Crystal or Crystal
+d Abilities, Lifesteal Breath: Heals for half of the damage it deals over time
+
+# Crystal Wyvern Ember | Passive, Primal Crystal | page=Crystal_Wyvern
+W: It glowed like the last coal in a grate, and I put out my hands to it before I thought. The Ember Crystal Wyvern is quite gentle if one is, and dozes away a great part of the day. Rouse it, however, and it breathes a flame that gets hotter each time that it finds you. The first touch is painful. By the third or fourth I would call it instructive. I had only wanted to warm my hands. I did, in a manner of speaking.
+D: Offer primal crystal by hand and wait for it to finish. It will do as well with ordinary crystal, only more slowly. You ride it bareback. Its fire bathes everything in front of it, and each blast that lands makes the burning worse, so keep it steady upon one target. It can lift creatures in its claws as its sisters do. On cold nights the whole camp comes and sits near it. No one says why. It is polite enough to pretend that it is popular.
+w Behavior: Passive unless provoked
+w Abilities, Fire Breath: Damage scales up with repeated hits
+d Taming: Primal Crystal or Crystal
+d @Our data, from the wiki: Rideable with no saddle
+d Abilities: Fire breath; grabs creatures in the air
+
+# Crystal Wyvern Tropical | Passive, Primal Crystal | page=Crystal_Wyvern
+W: I heard surf, and there was no sea for a mile. The Tropical Crystal Wyvern is all blue and green, clear as a lagoon, and it is a peaceable animal. It breathes water. I laughed at that, and I would like to withdraw the laugh, for the water is boiling. It scalds, and it slows you, and it keeps on hurting for some time after. I retired behind a palm tree. It had already gone back to sleep. I sat there and steamed.
+D: It comes to those who bring it primal crystal, or crystal if they have patience. It asks for no saddle. In battle it drenches the enemy in scalding water, which hurts them for a while afterward and drags at their legs, and that is often the difference when someone is running away. It can carry a creature off besides. I have asked it for a cup of tea, purely as an experiment. It was very good. It was slightly salty.
+w Behavior: Passive unless provoked
+w Abilities, Scalding Breath: Scalds over 4 seconds and slows by 12.5%
+d Taming: Primal Crystal or Crystal
+d @Our data, from the wiki: Rideable with no saddle
+d Abilities: Grabs creatures in the air
+
+# Cosmo | Passive, Plant Species Z Seed or Chitin
+W: It was a spider, and it was charming, and I did not know what to do with that. The Cosmo hangs in dark places, giving off a soft light to discourage anything small and rude. If something large comes by it puts the light out and creeps away. It has big round eyes, and it observed me with all of them. I have spent a good deal of this book being unkind about spiders. I should like it to be noted that I waved.
+D: It plays a game, and you will know the game. When it glows green, you may come closer. When it glows red, stand still. Move, and it will make a sad little noise, web you, and run off. Bring chitin, or better, the seed of Plant Species Z. Once it is yours it sits at your shoulder and shoots webs. With its special harness on your wrist it will swing you from place to place upon a line, reel you in, and let you down. I have not walked to breakfast in a week.
+w Behavior: Hangs from ceilings and walls in dark areas; glows at small predators; hides its light and flees from big ones
+d Taming: Red light, green light: approach on green, stand still on red; Chitin or Plant Species Z Seed
+d @Our data, from the wiki: Not rideable
+d Abilities: Web slows targets / Cosmo Wrist-Shooter: web line to swing, pull in and reel / Shoulder pet; wears helmets
+
+# Concavenator | Passive, by stunning it and riding it
+W: Something rose out of the dune, turned over in the air like a dolphin, and went back in. I clapped. I ought not to have clapped. The Concavenator swims in sand and patrols it in packs. It comes up beneath you, tosses you with its tail, and may meet you again on your way down. It fills the air with dust that chokes and slows. The joy of it is quite plain to see. I am only sorry about what they use for a ball.
+D: Find where one lies buried and set off a charge close by. It surfaces, stunned, and in that moment you must leap on. It will then want you to perform. Jump, and in the air follow the steps it calls for, one after another, without a mistake. The better you dance, the more it likes you. Afterward your tricks give it strength, and the sandstorm cannot touch you. It drags its enemies under and leaves them there. I am a poor dancer. It has been very forgiving.
+w Behavior: Attacks on sight; dune packs; swims through the ground and ambushes
+w Abilities: Dust cloud slows and drains oxygen / Tail Uppercut and Tail Smash
+d Taming: Use an explosive near a buried one, mount it while stunned, match the arrow sequence in the air
+d @Our data, from the wiki: Saddle at level 67
+d Abilities: Air Tricks build a boost / Windshield protects from sandstorms / Tail Smash buries the target for 10 seconds
+
+# Deinonychus | Raised from a stolen egg, Raw Meat
+W: It was clinging to the side of the Brontosaurus like a tick, and it was not the only one. The Deinonychus is smaller than a Raptor and a good deal more determined. It leaps, it takes hold, and it rides its victim until the bleeding has done the work. The wounds add up, one on top of the last. Around its nests it will attack anyone. I found that out because a nest looks so much like a pile of leaves. I would ask you all to look twice at leaves.
+D: The adults cannot be tamed, so an egg it must be. They take no notice of a very large tame, such as a Rex, right until the moment that you touch the nest, and I would suggest that you arrive on one. The chick is happy with meat. It jumps up walls in bounds and never minds a fall. It will leap on a giant and hang there, biting, each wound deepening the last. The leader of a pack can rouse the rest. It has the sweetest little face. It is all lies.
+w Behavior: Fiercely territorial; defends its nests
+w Abilities: Attaches to large targets / Its bleed stacks 5 times
+d Taming: Steal and hatch an egg; not aggressive to large predators like Rexes until an egg is taken
+d @Our data, from the wiki: Raw Meat, saddle at level 32
+d Abilities: Climbs by jumping from spot to spot / No fall damage / Pack Leader and Pack Roar
+
+# Desmodus | Passive, Blood Pack
+W: The ceiling dropped on me. It had fur. The Desmodus sleeps upside down in caves, a bat with the wings of a small ship, and it dislikes company. After dark it can make itself invisible. Its cry sends other beasts running, and leaves them ringing, so that it can always tell where they went. Then it takes hold of one, and drinks at its leisure, in the air. I was put down again after a while. I suppose that I was not to its taste. I have chosen to be offended.
+D: Have a great many blood packs about you, and allow it to pick you up. It will empty them one by one, and when it is satisfied it is yours. I advise against looking down. It flies in any direction, and even in caves. It hangs from any ceiling and waits. By night it vanishes, rider and all. It gathers blood from its battles, mends itself with it, and can brew from it an elixir that makes other creatures far easier to win. I have grown very pale. We get along famously.
+w Behavior: Hangs in caves and attacks when close
+w Abilities: Invisible at night or while latched / Screech scares enemies and reveals them / Drains grabbed creatures
+d Taming: Carry many Blood Packs and let it grab you until they run out or it is tamed
+d @Our data, from the wiki: Saddle at level 74
+d Abilities: Flies in all directions, and in caves / Makes Blood Packs and heals from them / Sanguine Elixir (200 Blood Packs) adds 30% to a tame or imprint, once per creature
+
+# Dinopithecus | Passive, after defeating its troop, Exceptional Kibble
+W: They were sitting in a circle, grooming one another, and the little ones were playing with a skull. The Dinopithecus lives in troops, with its young about it, high in the forest. A small family will run from you. A large one will not. The leader points, screams, and they all come, from the ground and from the trees at the same time. They throw whatever is at hand. I shall leave it to you to guess what is most often at hand. I burned the coat.
+D: It is a sad business. The leader is the one that you want, and it will not look at you while it has a troop to lead. Only when it is the last, and hurt, will it take food from you. Exceptional kibble is best. Then you will have a climber and a brawler that needs no saddle, that springs from tree to tree and shakes the earth with its fists, and that will gladly throw grenades. It leads up to nine more. I have never told it that I was sorry. I think that it knows.
+w Behavior: Family troops of about 5 with juveniles; aggressive in large groups, skittish in small ones
+w Abilities: Battlecry marks a target for the pack / Throws feces
+d Taming: Kill the whole troop except the alpha, wound it below 85% health, then feed it
+d @Our data, from the wiki: Exceptional Kibble; rideable with no saddle
+d Abilities: Climbs and leaps; uses zip-lines / Ground slam / Throws feces, grenades or both together / Commands up to 9 others
+
+# Dire Polar Bear | Knockout, Superior Kibble
+W: The snowbank yawned. The Dire Polar Bear is the white cousin of the Dire Bear, and it differs in nothing that matters except that one does not see it. It eats both berries and meat, and wishes for a large amount of room. If it does not get this, it begins to run, and it runs faster and faster. It is not to be confused with the bear of the Snow Cave, which nobody tames. I did confuse them once. I would not recommend it as a method.
+D: Darts, distance, and superior kibble. It is every bit as good a mount as the brown one, and better dressed. It gains speed for as long as it keeps running. Standing still, it can take honey from a wild hive with its claws, and its rider need have no fear of bees. Best of all in that country, it is warm. I ride with my hands buried in its neck, and I have stopped packing gloves. It has very cold feet, though. It likes to warm them on me.
+w Behavior: Same as the Dire Bear: omnivore, territorial, charges
+w @Our data, from the wiki: Snow areas of Ragnarok and Valguero
+w @Your ruling, 2026-12-22: Separate from the untameable Polar Bear of the Snow Cave
+d @Our data, from the wiki: Superior Kibble, saddle at level 45
+d Abilities: Gains speed as it runs / Claw strike collects honey; rider immune to bees / Insulates people beside it
+
+# Thrall | Earned from outpost and stronghold missions | diet=Blood
+W: It was a man, and I called out to him. He turned around, and I stopped. A Thrall was once a survivor like the rest of us, until the Lost King's red Element got into the blood. Now there is only obedience. They will pass by anybody who carries the same taint. Kill enough of them and that courtesy ends. They cannot bear charged light, and grow weak in it. I have written about a great many monsters here. I found this the hardest page. I kept looking for someone that I knew.
+D: You do not tame one. You win one, by breaking an outpost or a stronghold and opening its vault, and which kind walks out is a matter of chance. They live upon blood packs, or, oddly, sweet vegetable cake. They can carry weapons and wear armor, ride your creatures, guard a post, gather what you ask, or move goods from chest to chest. They will even let you see through their eyes. I give mine the cake. Once, I think, one of them said thank you.
+w Behavior: Ignore survivors who carry the Red Element infection, until you kill too many of them
+w Dossier: Survivors turned by the Lost King's Red Element
+w Abilities: Weak to Charged Light
+d @Your answer, 2026-12-23: Earned from outpost and stronghold missions, and vaults up to level 350
+d Taming: The type is random; needs Blood Packs or Sweet Vegetable Cake
+d Abilities: Follower, Turret, Harvester and Logistics modes / Can ride tamed creatures and be controlled directly
+
+# Thrall Archer | Earned from outpost and stronghold missions | diet=Blood | page=Thrall
+D: The Archer keeps its distance. The Lost trained these to catch beasts, not to slay people, and one can see it in how they watch your animals.
+d Info box: Its game file is the "Tamer" Thrall, the same file as the Marksman
+
+# Thrall Marksman | Earned from outpost and stronghold missions | diet=Blood | page=Thrall
+D: As far as I can discover, the Marksman and the Archer are one and the same under two names. Neither has offered an opinion on it.
+d Info box: Uses the same game file as the Archer
+
+# Thrall Deadeye | Earned from outpost and stronghold missions | diet=Blood | page=Thrall
+D: The Deadeye carries a sniper rifle. Give it a high place and a clear view, and do not walk in front of it.
+d Info box: Its game file is named "With Sniper Rifle"
+
+# Thrall Demolisher | Earned from outpost and stronghold missions | diet=Blood | page=Thrall
+D: The Demolisher carries a rocket launcher. I ask it to stand a little farther from the tents. I ask this every day.
+d Info box: Its game file is named "With Rocket Launcher"
+
+# Thrall Enforcer | Earned from outpost and stronghold missions | diet=Blood | page=Thrall
+D: The Enforcer was one of the Lost King's cultists. It has nothing to do with the machine that shares its name, and it is worse at small talk.
+d Info box: Its game file is the "Cultist" Thrall
+
+# Thrall Gunslinger | Earned from outpost and stronghold missions | diet=Blood | page=Thrall
+D: The Gunslinger is a soldier with a pistol. It is quick, it is close at hand, and it never seems to put the thing away.
+d Info box: Its game file is named "Soldier With Pistol"
+
+# Thrall Herald | Earned from outpost and stronghold missions | diet=Blood | page=Thrall
+D: The Herald carries a flamethrower, and yet it is among the best to send for wood, thatch, and fiber, all of which it carries lightly. I check the wood for scorching.
+d Info box: Its game file is named "With Flamethrower"
+d Utility: Early harvester of thatch, wood and fiber, with weight reduction for them
+
+# Thrall Marauder | Earned from outpost and stronghold missions | diet=Blood | page=Thrall
+D: The Marauder is the common soldier of the Lost. Some of them carry grenades, and it is as well to find out which before you hug one.
+d Info box: Its game file is the "Soldier" Thrall, with a version that carries grenades
+
+# Thrall Piercer | Earned from outpost and stronghold missions | diet=Blood | page=Thrall
+D: The Piercer uses a crossbow. It is quiet and it is patient, and its bolts are always very neatly arranged.
+d Info box: Its game file is named "With Crossbow"
+
+# Thrall Scattershot | Earned from outpost and stronghold missions | diet=Blood | page=Thrall
+D: The Scattershot carries a shotgun. At close quarters there is little left to discuss.
+d Info box: Its game file is named "With Shotgun"
+
+# Thrall Snarer | Earned from outpost and stronghold missions | diet=Blood | page=Thrall
+D: The Snarer throws bolas. It can hold a runaway in place while the rest of us catch up, which I value more than any rifle.
+d Info box: Its game file is named "With Bola"
+
+# Thrall Subjugator | Earned from outpost and stronghold missions | diet=Blood | page=Thrall
+D: The Subjugator carries a whip. The animals do not care for it. I have asked it to leave the whip at home.
+d Info box: Its game file is named "With Whip"
+
+# Thrall Warden | Earned from outpost and stronghold missions | diet=Blood | page=Thrall
+D: The Warden is a close fighter, and a fine early gatherer of wood, thatch, and fiber, which weigh less when it carries them. Some of them keep grenades.
+d Info box: Its game file is the "Fighter" Thrall, with a version that carries grenades
+d Utility: Early harvester of thatch, wood and fiber, with weight reduction for them

@@ -1,0 +1,171 @@
+# Jerboa | Knockout, Plant Species Y Seed
+W: The sky was perfectly clear, and it was looking at the sky. The Jerboa is a tiny thing of the desert, all ears and tail. It has no weapons and no illusions. When something frightens it, it runs, and as everything in the desert is larger than a Jerboa it does this for most of the day. This one stopped, sniffed, and vanished under a stone. A few minutes later I could not see my own hand for sand. I have paid close attention to them ever since.
+D: Take care, as the smallest knock is quite enough. It likes the seeds of Plant Species Y better than anything. It is a companion for the shoulder and no kind of mount. Its worth is in its nose. It knows when the weather will turn, minutes in advance, and says so, and in the desert that is the difference between a tent and a grave. It will put up with a helmet. Mine has only been wrong once, and I believe that it was joking.
+w Behavior: Shy and harmless; runs when attacked
+w Abilities, Weather Detection: Senses weather changes
+d @Our data, from the wiki: Knockout, Plant Species Y Seed, not rideable
+d Abilities: Shoulder pet / Warns minutes before the weather changes / Wears helmets
+
+# Karkinos | Knockout, Exceptional Kibble
+W: I had thought of crabs as something that happened to other, smaller creatures. The Karkinos is as tall as a Spinosaurus and often stands beside one. It lives about the water, any water, in numbers I did not care for, and it attacks all that walks on land. The claws can each hold a grown animal. I watched it pick up two at once, seem to compare them, and throw them both away. I have not eaten shellfish since. It seemed best not to give offense.
+D: Its shell cares little for darts, and it takes something with real weight, a cannon or a catapult, to put it to sleep. Do not let it notice you, or it will pluck you from the saddle. It likes exceptional kibble. As a mount it leaps great distances and lands on its feet, all of them. It can carry a creature in each claw, hurl them where you please, or bring both claws down at once. Turrets barely scratch it. It walks sideways only when it is in a mood.
+w Behavior: Lives near water, aggressive to land creatures, often beside Spinosaurus
+w Abilities: Grabs a creature in each claw and throws them
+d Combat: It can pull you off your mount if you draw its attention
+d @ark.wiki.gg/wiki/Dreadnoughtus (Abilities): Karkinos needs "hard" damage such as cannonballs to be knocked out
+d @Our data, from the wiki: Exceptional Kibble, saddle at level 65
+d Abilities: Aimed long jump / Takes 80% less damage from Auto Turrets
+
+# Khoron | Passive, by knocking out one head at a time
+W: It argued with itself about which of them should have me. The Khoron has two heads. One is all venom, and what the other looks upon turns slowly to stone. It lives in a sanctum where the elements run wild, and it regards that as its own, along with everything that enters. It does not warn, or circle, or wait. I got behind a pillar. A moment later the pillar was a good deal greener on one side, and a good deal heavier upon the other.
+D: Quiet one head, and then deal with its brother. The poisonous one falls to tranquilizers, and the stony one to explosives, or to a proper dragon's shield. Hook on to it and climb up while it is half asleep, and prove yourself with whichever power you hold, turning creatures to stone and breaking them, or bringing down domes. Then do the other. It flies, and it takes a saddle. It has more skills to learn than I have yet seen. I speak to both heads. It is only fair.
+w Behavior: Aggressive, territorial two-headed dragon in the Elemental Sanctum; attacks at once
+w Taming: One poison head, one stone head that petrifies
+d Taming: Tranqs for the poison head, explosives or a Draconic Shield for the stone head; mount with a grapple or Drake Claw; finish both mini-games
+d @Our data, from the wiki: Saddle at level 68; flies
+d @ark.wiki.gg/wiki/Khoron (Abilities): Has a skill tree; its moves are not listed there, so the text says so
+
+# Lamprey | Fish Basket
+W: It jumped. I had not known that they could jump. The Lamprey waits in dark water, wriggling, and when it senses warmth it flings itself out, and it will even come after you on land. Once attached it stays. It weakens the limbs and the breath, and it brings a fever. And yet it glows, and while it clung to me I glowed too, and I noticed that the poisoned air of the depths did me no harm. I have never been so unsure whether to pull something off.
+D: Some do keep them, and I will tell you why. Its touch makes one proof against radiation, and lends one that strange light, for some ten minutes. People have walked where nobody should walk with a Lamprey on their neck and a grimace on their face. A fish basket will catch one, though it may well break the basket. It cannot be trained. Once it has latched on it does not come back. Mine and I parted by mutual consent, and with some force.
+w Behavior: Waits in water, leaps and attaches; follows onto land
+w Abilities, Bite: Poison lowers health, melee, stamina and weight by 20%; causes Mega Rabies / Charge makes you glow and immune to radiation
+d Taming: Caught with a Fish Basket; often breaks it; will not return after it latches on
+d Abilities: Effects last 10 minutes
+d @Our data, from the wiki: Not rideable
+
+# Lumina | Passive, by weakening it and winning three trials, Superior Kibble
+W: At dawn there was a second light in the sky. The Lumina flies only by day. It is a dragon of white and gold, calm so long as nobody troubles it, and hard to find even then. I am told that as the sun goes down it is simply no longer there. When provoked it leaves traps of light hanging in the air behind it, so that whatever gives chase flies into them. I did not give chase. I sat where I was with my face turned up, like a flower.
+D: Wound it from a distance, until only about a fifth of its strength remains. It will cry out and snatch you up, and there the real tame begins. It flies a pattern, and you must remember it. It asks you to destroy lights with its breath. Last, it dives, and you must steer. It likes superior kibble. In battle it gathers a fury that is lost at the first blow it takes, but if it keeps clear, then for ten seconds nothing living can hurt it. I have never flown so carefully in my life.
+w Behavior: Appears only in the day; docile until provoked
+w Abilities, Celestial Trap: Leaves light traps for pursuers
+d Taming: Shoot it down to about 20% health; it grabs you; Simon Says, target practice, then a dive with obstacles
+d @Our data, from the wiki: Superior Kibble, saddle at level 65
+d Abilities: Draco Fury: full fury gives 10 seconds of invulnerability (except structures), +25% damage; lost when hit / Dash claw, light flash, barrel rolls
+
+# Lymantria | Knockout, Regular Kibble
+W: Something enormous settled on my lamp and put it out. The Lymantria is a desert moth, broad as a tent, and it wishes nobody ill. It would rather be left to flutter. Should you annoy it, it lets go a green dust, and in that dust one can hardly lift one's feet, and one's strength just runs away. By the time it clears the moth is a speck. I lay in it for quite a while. It was rather peaceful, apart from the scorpions.
+D: Keep out of the green mist and shoot from far off, and give it regular kibble. It is a gentle, middling sort of flyer. It will never win a race or a battle. What it does is get a new traveler over the canyon that they could not climb, and leave a cloud behind to discourage whatever was following. The wings are quite silent. I was offered something faster last week. I said that I would think about it, and I went home by moth.
+w Behavior: Passive; releases green spores that slow by 90% and drain stamina, then flees
+d Combat: Avoid the green mist
+d @Our data, from the wiki: Regular Kibble, saddle at level 36
+d Utility: Beginner's flying mount, not very fast, weak attack
+d Abilities, Expelling Poison: Drops a poison cloud under it
+
+# Maeguana | Knockout, Basic Kibble
+W: I looked up, and there was a lizard in the sky with its arms out, looking delighted. The Maeguana ambles about the islands with nothing particular in mind. It is not a fighter. When danger comes it gives one great bound into the air, spreads its skin like a sail, and is carried off at a surprising rate. I have seen a whole family do it, one after another, off the same rock. I am nearly certain that nothing had frightened them. I am nearly certain that it was a game.
+D: Pen it in before you begin, or you will be chasing it over the horizon, and offer basic kibble. It will carry you a long way through the air for the price of a jump. But it was born to be a parent. It gathers up to four babies on its back, claims the lost ones, and feeds all of the young that are near it. It also lays eggs at a remarkable rate. I came to it with an orphan and no idea what to do. It looked at me with great kindness and took over.
+w Behavior: Docile, wanders Astraeos; jumps and glides away fast when threatened
+d Combat: Trap it first or it glides away
+d @Our data, from the wiki: Basic Kibble, saddle at level 19
+d Abilities: Glides like a glider suit; parachute / Carries up to 4 babies and claims unclaimed ones / Nursing feeds nearby babies / Egg production
+
+# Maewing | Knockout, Basic Kibble
+W: It was paddling on its back in the lake, kicking its feet, with no apparent aim. The Maewing lives in the gentlest valley of a not very gentle world, wandering through the meadows and swimming in the streams. It fears nearly everything and forgives it soon after. If something comes too close, it leaps, unfolds, and glides off at quite a speed. It is part otter, part duck, and part flying carpet. I began to classify it, and then I had a biscuit instead.
+D: Surround it before you use your darts, since it will take to the air at the first of them. Basic kibble is all that it asks. As a mount it runs, swims, and glides for miles. As a nursemaid it has no rival. It scoops up as many as four infants, settles them on its back, and feeds any hungry child within reach. It has no speed to train. It becomes a better parent instead. I never saw one lose its patience. I lost mine several times, on its behalf.
+w Behavior: Docile, wanders the Eden biome, swims in its lakes and rivers; glides away when threatened
+d Combat: Trap it first or it glides away
+d @Our data, from the wiki: Basic Kibble, saddle at level 19
+d Abilities: Glide and parachute / Carries up to 4 babies / Nursing feeds nearby babies; its nursing stat replaces movement speed
+
+# Magmasaur | Raised from a stolen egg, Ambergris
+W: It climbed out of the lava, shook itself, and it was not hot at all. I was. The Magmasaur is a beast of the volcano, swimming about in molten rock as others do in a pond. Water it cannot abide. When it is threatened it glows brighter and brighter, and one should not wait to learn what for. It flings a ball of fire that breaks into burning pools. They guard their nests with their lives. My boots melted. I note this purely for the sake of science.
+D: Do not think of taming a grown one. You must take an egg from the volcano, hatch it in fearsome heat, and feed the infant on ambergris, which comes from the moon. I did say that it was not simple. But then you may ride through lava in complete comfort, since its saddle protects you. It breaks stone for metal, carries metal at a quarter of the weight, and smelts it in its own belly. It is a miner, a cart, and a forge. It is a poor choice for a boat.
+w Behavior: Loves lava and swims in it; dislikes water; charges up with heat
+w Abilities, Searing Spit: Magma ball breaks into lava pools
+d @Our data, from the wiki: Hatched from an egg; Ambergris; saddle at level 95
+d Abilities: Saddle protects the rider from lava and fire / Harvests metal and stone from rocks / Smelts metal and cooks meat inside / Metal weighs 75% less
+
+# Malwyn | Evolved from a Veilwyn, with Corrupted Vulpite
+W: It wore the shape of something gentle, and it had been put to other uses. The Malwyn is not born. It is made. The only ones abroad belong to the Lost, and go about at the side of their Thralls, attacking or ignoring a stranger according to how matters stand with their masters. Each bite takes something and gives it to the Malwyn. Then it is not in front of you any longer. I have looked into its eyes. I do believe that some part of the other creature is still in there.
+D: There is no taming one. You must have a Veilwyn, go adventuring together until its spirits are as high as they will go, and give it Corrupted Vulpite. It passes out of this world and returns like this. It fights with three curses, to heal itself, to deepen wounds, or to weigh down flyers until they drop. It leaps through space to reach its prey. Charged light is its weakness. I must tell you that it still knew its name. I had been afraid to try.
+w Behavior: Only found wild as Thrall-controlled Lost Malwyn; aggressive or neutral depending on your standing with the Lost
+w Abilities: Teleport Attack; Sanguine stacks
+d Taming: Evolves from a companion Veilwyn at 100% "Adventure!" when fed Corrupted Vulpite
+d @Our data, from the wiki: Saddle at level 65
+d Abilities: Malediction heals it, Vulnerability adds damage, Fatigue slows and grounds flyers / Teleports 100 m in the air / Weak to Charged Light
+
+# Managarmr | Knockout, Exceptional Kibble
+W: It looked as if a wolf had quarreled with a dragon and neither had won. The Managarmr throws itself at everything in sight without a moment's thought. It bounds up, dives, dashes sideways in the air, and breathes out a cold that stops the blood. It is dazzling. It is also not very wise, and I have seen several come to grief by flinging themselves at a herd of Mammoths. I kept low in a drift, admired it for an hour, and could not feel my toes.
+D: Run in circles beside it, since it does badly against what is not in front of it, and bring it down with darts and exceptional kibble. Riding one is a sort of argument with the ground. It springs three times without landing, dashes any way you like, and floats while it breathes ice. Each trick in the air costs more than the last, so mind its strength. No fall can harm it. A friend may ride behind. I would warn the friend.
+w Behavior: Attacks anything it sees; very agile; often killed by mammoth herds
+w Abilities, Ice Breath: Slows and freezes
+d Taming: Running in a circle beside it works; it struggles to hit sideways
+d @Our data, from the wiki: Exceptional Kibble, saddle at level 66
+d Abilities: Three jumps without landing; dashes; ice breath keeps it airborne / Each jump or dash costs more stamina / No fall damage; 1 passenger
+
+# Mantis | Passive, Deathworm Horn or Woolly Rhino Horn
+W: It turned its head to follow me. Insects should not be able to do that. The Mantis attacks anything of middling size or less that enters its reach, and that reach is long, as it can leap farther than I can throw. It is cleverer than its kind has any right to be. I left a hatchet lying on the sand and came back for it. The Mantis had picked it up. It was not chewing on it. It was holding it by the proper end.
+D: This one is fed by hand, with the horn of a Deathworm or, if you must, that of a Woolly Rhino. Wear bug repellent, wait between horns, and do not stand too close. You will then have the only mount that can use tools. Give it a hatchet, and it cuts wood. Give it a pick and it mines. Give it swords, or a pair of clubs, and I need say no more. Spoiled meat restores it. I once handed it my pencil. It gave me a very thoughtful look.
+w Behavior: Attacks medium-sized or smaller creatures in range
+w Abilities, Leap: 120 damage
+d Taming: Hand-feed Deathworm or Woolly Rhino Horns with waits; Bug Repellant needed; too close makes it aggressive
+d @Our data, from the wiki: Saddle at level 45
+d Abilities: Holds melee weapons and tools in its forelegs and uses them / Heals from spoiled meat
+
+# Megachelon | Passive, using a Parakeet Fish School
+W: The island was not on the chart, and by the following morning it was not there either. The Megachelon is a sea turtle beyond all sense of scale, with a garden growing on its back. It drifts through the deep, harming nobody. Bubbles rise from its shell as it goes. I swam alongside, and then I got tired and simply stood on it, and picked a flower. I do not think that it knew. I have thought about that flower more than about many discoveries.
+D: It cannot be fed or fought. You must find a swarm of tiny fish, let them decide to chase you, and lead them slowly to the turtle, as they are what it likes to eat. Once it is yours, you own land. One can build on its shell, whether it wears a saddle or not, and the saddle seats seven. Those who stand upon it can breathe below the waves. Flowers and mushrooms grow by themselves. I have never lived anywhere that I liked so well, or that moved so little when I hung a picture.
+w Behavior: Shell can be built on and grows resources; makes air bubbles when submerged
+d Taming: Get a Parakeet Fish School to target you (not your mount) and lead it to the Megachelon
+d @Our data, from the wiki: Saddle at level 45
+d Abilities: 1 rider and 6 passengers / Refills oxygen on its shell / Produces rare flowers, rare mushrooms and seeds / Blows bubbles that lift targets
+
+# Megaraptor | Knockout, Exceptional Kibble
+W: A green fog had come up, and there had been no fog that morning. The Megaraptor hunts alone. It chooses one victim, clouds its sight, and runs it down with claws like sickles, and if that victim is also alone things go much worse for it. It cannot stand its own kind. With none of them near it is far stronger. Wild ones crash through rocks and trees without slowing, and can knock an arrow out of the air. I have stopped going for walks by myself. I had thought that they cleared the head.
+D: Bring company, bring something that strikes hard from afar, and choose your moment, for it will parry a careless shot. Exceptional kibble works, but it adores Battle Tartare. Keep only one, as two would ruin each other. By itself it hits far harder and shrugs off more. It leaps, leaps again, and pounces, and an enemy caught alone suffers double. When its prey dies, it gains a shield. We are alike in this. We both do our best work with nobody watching.
+w Behavior: Attacks everything in sight; does not tolerate other big predators
+w Abilities: Toggle Hunt covers its prey's sight in fog / Double damage to lone targets / Wild ones break rocks and trees and parry projectiles
+d @Our data, from the wiki: Exceptional Kibble, Battle Tartare, saddle at level 60
+d Abilities: Solitary Hunter: 66% more damage and 33% resistance with no other Megaraptor nearby / Double jump and stunning pounce / Invigoration shield when a target dies; no mate boost
+
+# Mek | Crafted | diet=Element (as fuel) | temp=None (it is a machine)
+W: You will only find a Mek where somebody has left one. It stands twice the height of a Rex, one arm a sword and the other a gun, with its head bowed, waiting. It is not alive, and I hope that this is so, as I have never been stared at like that by anything that was. It does not hunt or eat or sleep. Yet I found one alone on a hillside, quite rusted, with a bird's nest in the crook of its elbow. It had not moved. I would like to think that it could have.
+D: One assembles it, step by step, at a tek replicator, climbs in, and gives it Element to run on. It cuts, it shoots, and its attacks can harm any kind of building. Its boots carry it over the ground, until they overheat and it falls. It accepts modules for its shoulders: a shield, a cannon, a rack of missiles, and more. It can mend itself when nobody is inside. It is the most powerful thing that I have ever driven into a tree. It did not blame me. The tree did.
+w Behavior: Only exists where survivors deploy it; stares while idle or fighting
+d Taming: Yours at once when you deploy an Unassembled Mek
+d @Our data, from the wiki: Rideable; crafted
+d Abilities: Sword and gun; damages any structure / Jet Boots build heat and drop at 100% / Runs on Element / Modules (M.D.S.M., M.O.M.I., M.R.L.M., M.S.C.M.) / Self-repair with no operator
+
+# Morellatops | Knockout, Simple Kibble
+W: I was thirsty enough to be talking to it, and it was listening. The Morellatops is a mild thing with horns, and three great humps where it keeps its water. It drifts from oasis to oasis with two or three friends. Alone it runs from trouble. In company it will stand and fight, to the last but one. The last one runs. I understood that. I was sitting in the shade of its flank at the time, and I do not know which of us was the more glad of the other.
+D: Get up on a ledge if there are several, and be ready for a chase if there is one. Simple kibble satisfies it. No one ought to enter the desert without a Morellatops. It fills its humps from any pool, from rain, or even from berries, and you may drink from it whenever you need to. It also waters the crops around it entirely of its own accord. The saddle is easily made. It has saved my life four times. I named it after a fountain at home.
+w Behavior: Passive; defensive in groups, fighting until one is left, which flees
+d Combat: Shoot from a ledge if there are several; a lone one runs
+d @Our data, from the wiki: Simple Kibble, saddle at level 11
+d Abilities: Stores water from pools, rain, berries or cactus sap; allies can drink from it / Waters nearby crop plots
+
+# Nanuqo | Passive, with a Nanuqo Offering
+W: It rained, and the rain froze on the way down, and I knew that I was not alone. The Nanuqo is the dragon of the scarlet snows. It calls up storms of ice and drives spikes through the drifts until its prey is locked where it stands. Then it bites, and I am told that the sound is like a window breaking. I heard a window break that night. I was a very long way from any window. I went back at first light and followed my own footprints home.
+D: The towers of that country must be opened first, five of them, each at a cost in glacier crystals. Then you may craft its offering, and fulfill the tasks that go with it, which may be hides, or fish, or furs. Only after all this do you seek the dragon, and put it to sleep, and set the gift before it. The better the offering, the greater the dragon. It bears a rider and flies. It has many skills to be learned. I shall write them here when I have learned them.
+w Behavior: Roams the Scarlet Frost Lands of Dragontopia; freezing rain and ice spikes, then a bite that shatters frozen prey
+d Taming: Unlock 5 watchtowers with 100 Glacier Alchemy Crystals each, craft the offering, do its tasks, tranq the Nanuqo, then use it
+d @Our data, from the wiki: Saddle at level 52; flies
+d @ark.wiki.gg/wiki/Nanuqo (Abilities): Has a skill tree; its moves are not listed there, so the text says so
+
+# Noglin | Passive, by letting it control your tames | diet=Minds
+W: I had the most peculiar wish to walk into the river. The Noglin is a small, damp, wrinkled object, and it is the most dangerous thing that I have ever mistaken for a mushroom. It leaps for the head. When it lands it takes charge, and its victim, whether person or beast, does as it is told. I have seen a Rex led about by one. Afterward the host usually dies. I came to myself with wet shoes. My notes for that hour are in a hand that is not mine.
+D: You offer it your own creatures, sturdy and harmless ones, and you allow it to wear them. With each that it has mastered it grows a little fonder of you. It can take a long time to begin. In return you may send it out to seize any beast weaker than itself, for five minutes or so, and see through that creature's eyes. Turrets pay it no notice. It sits on my shoulder, near my ear. I talk aloud when I think now. I want it to be clear which thoughts are my own.
+w Behavior: Controls the minds of survivors and creatures, even a Rex
+w Abilities, Brain Control: Controls a lower-level target for 5 minutes; ending control kills it
+d Taming: Offer your tames; progress comes with each full control session; use durable, low-damage creatures
+d @Our data, from the wiki: Not rideable
+d Abilities: Shoulder pet; you can control the target remotely / Not on bosses / Ignored by Auto and Heavy Auto Turrets
+
+# Oasisaur | Passive, by reviving a creature on its back
+W: There was a pool, and there were palms, and the whole of it was walking. The Oasisaur wanders the dunes with a garden on its shoulders. Nothing in that cruel desert troubles it, and it will not lift a foot against you, even should you be foolish enough to strike it. I followed it for a day, going from thirst to disbelief. In the evening I climbed up, and lay by the water, and looked at the stars. I had been unwell. In the morning I was not.
+D: You will need the essence of a creature that you have lost. Climb onto the Oasisaur, lay the essence in its pool, and defend what comes forth, as it is only a baby, and there are many who will come for it. After that it is your friend, and it is able to do this again. Once a day it will give back one that has died, small and new. It heals the sick, and gives water to whatever is built on it. It can fly. I brought it somebody, that first time. I would rather not say who.
+w Behavior: Peaceful; does not retaliate; roams the dunes of Scorched Earth
+w Abilities, Fountain of Youth: Its pool cures diseases
+d Taming: Place a Death Essence in the oasis and defend the reborn baby through waves
+d Abilities: Resurrects a tame as a baby once every 24 hours, once per creature / Gives endless water to structures on it / Flies
+d @Our data, from the wiki: Rideable with no saddle
+
+# Ossidon | Passive, by riding it while drowsy, Exceptional Kibble
+W: I had come to look at the snow, and some of it had claws. The Ossidon keeps to the coldest places, and it ignores what passes at a distance, as a landlord might. Go closer and it is upon you at once. Two strikes, and then both claws together. It throws down spears of ice to hem you in, and it rolls up great balls of snow with whatever happens to be in the way. I was, for some seconds, in the way. It is very quiet inside a snowball.
+D: Do not put it wholly to sleep. Bring it halfway there, until it nods, and then ride. Roll up a snowball, and gather creatures into it, and above all gather the icicles that it throws. You will have to do this several times. Exceptional kibble helps matters along. It then grows fond of its rider, of that one rider, a little more with each journey, and does better for them. It fights with claws, ice, and rolling stones. Mine will not let my sister on at all.
+w Behavior: Cold biomes; ignores others unless close, then turns aggressive fast
+w Abilities: Third swipe becomes a double-claw clap / Icicle Rain / Bolus rolls up creatures and players
+d Taming: Tranq to 50% torpor, ride it at least 4 times, roll the bolus, catch icicles and creatures
+d @Our data, from the wiki: Exceptional Kibble, saddle at level 74
+d Abilities, Monstrous Affection: Gains trust with each rider separately, by riding time
