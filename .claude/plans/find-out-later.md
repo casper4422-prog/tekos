@@ -8,6 +8,7 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 2. Saddle levels nobody has published: S-Direwolf, S-Griffin, S-Titanoscorpius, Minotaurus, Cyclops.
 3. The full move list for both **Moro Gen 2s**. The author says they have "some different abilities" from Gen 1 but doesn't list them.
 4. What S-Titanoscorpius's **new stinger attack** is. A player asked in Nekatus's Discord on 2026-12-23; check for a reply.
+5. **How do you tame a regular Araneo now?** The wiki says it is a knockout tame in ASA; ARK Smart Breeding says passive. The site says passive. S-Araneo is knockout in the mod's own numbers.
 
 # Creatures you can own
 
