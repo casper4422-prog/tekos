@@ -70,13 +70,13 @@ Checked and fine as they are: Lamprey (passive, caught with a Fish Basket), S-Me
 
 # Wild and bosses
 
-## No stats at all (29)
+## No stats at all (28)
 
-- Alpha Gargantar, Alpha Khoron, Alpha Lumina, Alpha Nanuqo, Alpha Pyraxus, Alpha Qilin, Alpha Silvanor, Alpha Umbra, Alpha Vitryon, Alpha Zuffin, Alpha Ice Wyvern, Alpha Lightning Wyvern, Alpha Poison Wyvern, Astral Pulmonoscorpius Monarch, Lightning Deathworm, Lightning Fire Wyvern, Bloodstalker Ghost, Burrowbuck Ghost, Gargantar Ghost, Megaraptor Ghost, Therizinosaur Ghost, Tidepup Ghost, Abominable Snowman, Santa's Big Helper, Jerboa Elf, Pegomastax Grouch, Flovis, Stone Juggernaut, Stone Sentinel
+- Alpha Gargantar, Alpha Khoron, Alpha Lumina, Alpha Nanuqo, Alpha Pyraxus, Alpha Qilin, Alpha Silvanor, Alpha Umbra, Alpha Vitryon, Alpha Zuffin, Alpha Ice Wyvern, Alpha Lightning Wyvern, Alpha Poison Wyvern, Lightning Deathworm, Lightning Fire Wyvern, Bloodstalker Ghost, Burrowbuck Ghost, Gargantar Ghost, Megaraptor Ghost, Therizinosaur Ghost, Tidepup Ghost, Abominable Snowman, Santa's Big Helper, Jerboa Elf, Pegomastax Grouch, Flovis, Stone Juggernaut, Stone Sentinel
 
-## Only base melee missing (55)
+## Only base melee missing (56)
 
-- Alpha Hulking Revenant, Lost King, Lost Queen, Astral Argentavis, Astral Carnotaurus, Astral Deinosuchus, Astral Direwolf, Astral Mammoth, Astral Megalodon, Astral Mosasaurus, Astral Raptor, Astral Rock Drake, Astral Rex, Astral Tusoteuthis, Lightning Infused Rex, Lightning Arthropluera, Lightning Carnotaurus, Lightning Chalicotherium, Lightning Dilophosaur, Lightning Dimorphodon, Lightning Giganotosaurus, Lightning Paraceratherium, Lightning Pteranodon, Lightning Raptor, Lightning Reaper King, Lightning Rock Drake, Lightning Spinosaurus, Lightning Stegosaurus, Colossus, Kroaratos, Bloated Revenant, Hulking Revenant, Anglerfish Ghost, Ankylosaurus Ghost, Argentavis Ghost, Cat Ghost, Ceratosaurus Ghost, Deinonychus Ghost, Gigantoraptor Ghost, Megalodon Ghost, Otter Ghost, Spinosaurus Ghost, Veilwyn Ghost, Yi Ling Ghost, Autumn Drakeling Ghost, Spring Drakeling Ghost, Summer Drakeling Ghost, Winter Drakeling Ghost, S-Reaper Queen, Lightning Triceratops, Rhyniognatha Drone, Diseased Leech, Thrall Bounty Hunter, Thrall Cavalry Commander, Thrall Forgemaster
+- Astral Pulmonoscorpius Monarch, Alpha Hulking Revenant, Lost King, Lost Queen, Astral Argentavis, Astral Carnotaurus, Astral Deinosuchus, Astral Direwolf, Astral Mammoth, Astral Megalodon, Astral Mosasaurus, Astral Raptor, Astral Rock Drake, Astral Rex, Astral Tusoteuthis, Lightning Infused Rex, Lightning Arthropluera, Lightning Carnotaurus, Lightning Chalicotherium, Lightning Dilophosaur, Lightning Dimorphodon, Lightning Giganotosaurus, Lightning Paraceratherium, Lightning Pteranodon, Lightning Raptor, Lightning Reaper King, Lightning Rock Drake, Lightning Spinosaurus, Lightning Stegosaurus, Colossus, Kroaratos, Bloated Revenant, Hulking Revenant, Anglerfish Ghost, Ankylosaurus Ghost, Argentavis Ghost, Cat Ghost, Ceratosaurus Ghost, Deinonychus Ghost, Gigantoraptor Ghost, Megalodon Ghost, Otter Ghost, Spinosaurus Ghost, Veilwyn Ghost, Yi Ling Ghost, Autumn Drakeling Ghost, Spring Drakeling Ghost, Summer Drakeling Ghost, Winter Drakeling Ghost, S-Reaper Queen, Lightning Triceratops, Rhyniognatha Drone, Diseased Leech, Thrall Bounty Hunter, Thrall Cavalry Commander, Thrall Forgemaster
 
 ## Abilities (105)
 

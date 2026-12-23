@@ -113262,13 +113262,13 @@
   },
   "specialRequirements": "Untameable wild encounter",
   "baseStats": {
-   "health": null,
+   "health": 30000,
    "stamina": null,
    "oxygen": null,
    "food": null,
    "weight": null,
    "melee": null,
-   "speed": null,
+   "speed": 100,
    "torpor": null
   },
   "statScaling": {
@@ -113348,7 +113348,7 @@
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
-    "sources": "none",
+    "sources": "ark.wiki.gg",
     "disputes": [],
     "resolved": [],
     "stillOpen": null

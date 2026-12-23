@@ -156,6 +156,7 @@ def rep(n,h,st,to,ox,fo,we,me,src):
 for n in('Scrap Golem','Chalk Golem','Ice Golem'): rep(n,25000,300,5000,150,6000,660,120,WK+' + '+W)
 for n in('Spring Drakeling','Winter Drakeling','Autumn Drakeling'): rep(n,150,150,100,150,1000,65,10,WK)
 import copy
+a=d['Astral Pulmonoscorpius Monarch']; a['baseStats'].update(health=30000,speed=100); a['audit']['numbers']['sources']=WK
 for n in('Scrap Golem','Chalk Golem','Ice Golem'):
     for f in('statScaling','statScalingTamed','torpor'): d[n][f]=copy.deepcopy(d['Rock Elemental'][f])
 for n in('Spring Drakeling','Winter Drakeling','Autumn Drakeling'): d[n]['torpor']['baseValue']=100
