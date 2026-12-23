@@ -340,27 +340,33 @@ w Behavior: Fights back with a stomp or kick if attacked
 d Taming: Hack it with Mutagel after clearing enough missions; match the codes while staying close; failing resets progress
 d Behavior: Attachments make it a harvester or a fighter
 
-# Skeletal Brontosaurus | Cannot be tamed
+# Skeletal Brontosaurus | During the Fear Evolved event
+d @Your answer, 2026-12-22: Can be tamed during Fear Evolved (the wiki, ARK Smart Breeding and wikily say it can't)
 W: On the darkest nights of the year the hills give back what is buried in them. I heard it first, a great slow clacking, and saw the stars between its ribs.
 w @Our data, from the wiki: Fear Evolved event; cannot be tamed
 
-# Skeletal Carnotaurus | Cannot be tamed
+# Skeletal Carnotaurus | During the Fear Evolved event
+d @Your answer, 2026-12-22: Can be tamed during Fear Evolved (the wiki, ARK Smart Breeding and wikily say it can't)
 W: The horns are the only part of it that has not changed. It comes with the autumn, it is stronger than the living Alpha, and it has nothing left to bleed.
 w Variants: Skeletal version of the Alpha Carnotaurus in Fear Evolved events; stronger; not tameable
 
-# Skeletal Raptor | Cannot be tamed
+# Skeletal Raptor | During the Fear Evolved event
+d @Your answer, 2026-12-22: Can be tamed during Fear Evolved (the wiki, ARK Smart Breeding and wikily say it can't)
 W: It ran at me with its jaw hanging open. It did not have much choice as to the jaw. It is a dead Alpha, up for the holidays, and stronger than it ever was alive.
 w Variants: Skeletal version of the Alpha Raptor in Fear Evolved events; stronger; not tameable
 
-# Skeletal Rex | Cannot be tamed
+# Skeletal Rex | During the Fear Evolved event
+d @Your answer, 2026-12-22: Can be tamed during Fear Evolved (the wiki, ARK Smart Breeding and wikily say it can't)
 W: I had seen one before, in a museum, when I was six. There was a rope in front of that one.
 w Variants: Skeletal version of the Alpha T-Rex in Fear Evolved events; stronger; not tameable
 
-# Skeletal Stegosaurus | Cannot be tamed
+# Skeletal Stegosaurus | During the Fear Evolved event
+d @Your answer, 2026-12-22: Can be tamed during Fear Evolved (the wiki, ARK Smart Breeding and wikily say it can't)
 W: Bones, plates, and spikes, swaying through the pumpkins with no idea that it was dead. I did not feel that it was my place to say.
 w Variants: Skeletal version of the Stegosaurus in Fear Evolved events; stronger; not tameable
 
-# Skeletal Triceratops | Cannot be tamed
+# Skeletal Triceratops | During the Fear Evolved event
+d @Your answer, 2026-12-22: Can be tamed during Fear Evolved (the wiki, ARK Smart Breeding and wikily say it can't)
 W: Three horns and a frill, and the moon shining straight through. It charged quite as well as it did in life. I would say that it was lighter on its feet.
 w Variants: Skeletal version of the Triceratops in Fear Evolved events; stronger; not tameable
 

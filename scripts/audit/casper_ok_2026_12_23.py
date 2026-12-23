@@ -10,4 +10,5 @@ t=d['S-Deinonychus']['dossierText']
 for a,b in((", but the most significant change is its nature. Unlike the wild originals, which can only be propagated by stealing their eggs, this variant can be rendered unconscious and tamed through conventional means. The accessibility of the S-Deinonychus is its greatest asset. Being a knockout tame makes it far easier to acquire for tribes on any map, and its ability",". Like the wild originals, it can only be had by stealing an egg and raising the young. Its ability"),("While it does not receive the bonus levels from taming effectiveness—a curious balancing act of this world's strange mechanics—its widespread availability","Its widespread availability"),("breedability make it","breedability make it")):
     assert a in t,a[:40]; t=t.replace(a,b)
 d['S-Deinonychus'].update(dossierText=t,specialRequirements='Must steal eggs from nests')
+for n in('Brontosaurus','Carnotaurus','Raptor','Rex','Stegosaurus','Triceratops'): up('Skeletal '+n,'Casper 2026-12-22',tamingMethod='Fear Evolved event')
 json.dump(d,open(R+'data/species.json','w'),indent=1,ensure_ascii=False)

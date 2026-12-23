@@ -12,7 +12,7 @@
 		tamingMethod?: string;
 		realWorldBasis?: string;
 		habitat?: string;
-		dossierText?: string;
+		dossier?: { wild?: string | null; domesticated?: string | null } | null;
 		baseStats?: Record<string, number>;
 		spawnMaps?: string[];
 		[k: string]: unknown;
@@ -275,8 +275,8 @@
 						{#if s.temperament}<span class="chip">{s.temperament}</span>{/if}
 						{#if s.tamingMethod}<span class="chip">{s.tamingMethod}</span>{/if}
 					</div>
-					{#if s.dossierText}
-						<p class="dex-excerpt">{excerpt(s.dossierText)}</p>
+					{#if s.dossier?.wild || s.dossier?.domesticated}
+						<p class="dex-excerpt">{excerpt(s.dossier.wild || s.dossier.domesticated || '')}</p>
 					{/if}
 					<div class="dex-footer">
 						{#if owned > 0}

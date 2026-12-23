@@ -1331,10 +1331,15 @@
   "time": "Late Cretaceous",
   "diet": "Herbivore",
   "temperament": "Docile",
-  "taming": "Cannot be tamed",
+  "taming": "During the Fear Evolved event",
   "wild": "On the darkest nights of the year the hills give back what is buried in them. I heard it first, a great slow clacking, and saw the stars between its ribs.",
   "domesticated": null,
   "claims": [
+   {
+    "claim": "Can be tamed during Fear Evolved (the wiki, ARK Smart Breeding and wikily say it can't)",
+    "part": "Domesticated",
+    "source": "Your answer, 2026-12-22"
+   },
    {
     "claim": "Fear Evolved event; cannot be tamed",
     "part": "Wild",
@@ -1349,10 +1354,15 @@
   "time": null,
   "diet": "Carnivore",
   "temperament": "Aggressive",
-  "taming": "Cannot be tamed",
+  "taming": "During the Fear Evolved event",
   "wild": "The horns are the only part of it that has not changed. It comes with the autumn, it is stronger than the living Alpha, and it has nothing left to bleed.",
   "domesticated": null,
   "claims": [
+   {
+    "claim": "Can be tamed during Fear Evolved (the wiki, ARK Smart Breeding and wikily say it can't)",
+    "part": "Domesticated",
+    "source": "Your answer, 2026-12-22"
+   },
    {
     "claim": "Skeletal version of the Alpha Carnotaurus in Fear Evolved events; stronger; not tameable",
     "part": "Wild",
@@ -1367,10 +1377,15 @@
   "time": null,
   "diet": "Carnivore",
   "temperament": "Aggressive",
-  "taming": "Cannot be tamed",
+  "taming": "During the Fear Evolved event",
   "wild": "It ran at me with its jaw hanging open. It did not have much choice as to the jaw. It is a dead Alpha, up for the holidays, and stronger than it ever was alive.",
   "domesticated": null,
   "claims": [
+   {
+    "claim": "Can be tamed during Fear Evolved (the wiki, ARK Smart Breeding and wikily say it can't)",
+    "part": "Domesticated",
+    "source": "Your answer, 2026-12-22"
+   },
    {
     "claim": "Skeletal version of the Alpha Raptor in Fear Evolved events; stronger; not tameable",
     "part": "Wild",
@@ -1385,10 +1400,15 @@
   "time": null,
   "diet": "Carnivore",
   "temperament": "Aggressive",
-  "taming": "Cannot be tamed",
+  "taming": "During the Fear Evolved event",
   "wild": "I had seen one before, in a museum, when I was six. There was a rope in front of that one.",
   "domesticated": null,
   "claims": [
+   {
+    "claim": "Can be tamed during Fear Evolved (the wiki, ARK Smart Breeding and wikily say it can't)",
+    "part": "Domesticated",
+    "source": "Your answer, 2026-12-22"
+   },
    {
     "claim": "Skeletal version of the Alpha T-Rex in Fear Evolved events; stronger; not tameable",
     "part": "Wild",
@@ -1403,10 +1423,15 @@
   "time": "Late Jurassic",
   "diet": "Herbivore",
   "temperament": "Docile",
-  "taming": "Cannot be tamed",
+  "taming": "During the Fear Evolved event",
   "wild": "Bones, plates, and spikes, swaying through the pumpkins with no idea that it was dead. I did not feel that it was my place to say.",
   "domesticated": null,
   "claims": [
+   {
+    "claim": "Can be tamed during Fear Evolved (the wiki, ARK Smart Breeding and wikily say it can't)",
+    "part": "Domesticated",
+    "source": "Your answer, 2026-12-22"
+   },
    {
     "claim": "Skeletal version of the Stegosaurus in Fear Evolved events; stronger; not tameable",
     "part": "Wild",
@@ -1421,10 +1446,15 @@
   "time": "Late Cretaceous",
   "diet": "Herbivore",
   "temperament": "Short-Tempered",
-  "taming": "Cannot be tamed",
+  "taming": "During the Fear Evolved event",
   "wild": "Three horns and a frill, and the moon shining straight through. It charged quite as well as it did in life. I would say that it was lighter on its feet.",
   "domesticated": null,
   "claims": [
+   {
+    "claim": "Can be tamed during Fear Evolved (the wiki, ARK Smart Breeding and wikily say it can't)",
+    "part": "Domesticated",
+    "source": "Your answer, 2026-12-22"
+   },
    {
     "claim": "Skeletal version of the Triceratops in Fear Evolved events; stronger; not tameable",
     "part": "Wild",

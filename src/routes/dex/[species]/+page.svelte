@@ -160,6 +160,7 @@
 		{@const saddle = (s.saddle && typeof s.saddle === 'object') ? s.saddle as { items?: string[]; levels?: Record<string, number | null>; tekgram?: boolean } : null}
 		{@const saddleItems = saddle?.items ?? []}
 		{@const saddleLevels = saddle?.levels ?? {}}
+		{@const dossier = (s.dossier && typeof s.dossier === 'object') ? s.dossier as { diet?: string | null; temperament?: string | null; taming?: string | null; wild?: string | null; domesticated?: string | null } : null}
 		{@const attacks = Array.isArray(s.attackTypes) ? (s.attackTypes as string[]) : []}
 		{@const passives = Array.isArray(s.specialAbilities) ? (s.specialAbilities as string[]) : []}
 		{@const variantNotes = Array.isArray(s.variantNotes) ? (s.variantNotes as string[]) : []}
@@ -265,12 +266,48 @@
 
 				<div class="compact-list">
 
-					{#if s.diet}
+					{#if dossier?.diet || s.diet}
 						<div class="compact {catClass}">
 							<span class="cmp-tier">Diet</span>
 							<div class="cmp-identity">
-								<div class="cmp-species">{String(s.diet)}</div>
-								<div class="cmp-nick">Food preferences</div>
+								<div class="cmp-species">{dossier?.diet || String(s.diet)}</div>
+							</div>
+						</div>
+					{/if}
+
+					{#if dossier?.temperament}
+						<div class="compact {catClass}">
+							<span class="cmp-tier">Temperament</span>
+							<div class="cmp-identity">
+								<div class="cmp-species">{dossier.temperament}</div>
+							</div>
+						</div>
+					{/if}
+
+					{#if dossier?.taming || s.tamingMethod}
+						<div class="compact {catClass} dossier">
+							<span class="cmp-tier">Taming</span>
+							<div class="cmp-identity wide">
+								<div class="cmp-species wrap">{dossier?.taming || String(s.tamingMethod)}</div>
+								{#if s.tamingNotes}<div class="cmp-nick dossier-text">{String(s.tamingNotes)}</div>{/if}
+							</div>
+						</div>
+					{/if}
+
+					{#if dossier?.wild}
+						<div class="compact {catClass} dossier prose">
+							<div class="cmp-identity wide helena">
+								<h2>Wild</h2>
+								<p>{dossier.wild}</p>
+							</div>
+						</div>
+					{/if}
+
+					{#if dossier?.domesticated}
+						<div class="compact {catClass} dossier prose">
+							<div class="cmp-identity wide helena">
+								<h2>Domesticated</h2>
+								<p>{dossier.domesticated}</p>
 							</div>
 						</div>
 					{/if}
@@ -281,18 +318,6 @@
 							<div class="cmp-identity">
 								<div class="cmp-species">{String(s.habitat)}</div>
 								<div class="cmp-nick">Native biome</div>
-							</div>
-						</div>
-					{/if}
-
-					{#if s.tamingMethod}
-						<div class="compact {catClass}">
-							<span class="cmp-tier">Taming</span>
-							<div class="cmp-identity">
-								<div class="cmp-species">{String(s.tamingMethod)}</div>
-								{#if s.preferredKibble}<div class="cmp-nick">Kibble · {String(s.preferredKibble)}</div>
-								{:else if s.favoriteFood}<div class="cmp-nick">Fav · {String(s.favoriteFood)}</div>{/if}
-								{#if s.tamingNotes}<div class="cmp-nick dossier-text">{String(s.tamingNotes)}</div>{/if}
 							</div>
 						</div>
 					{/if}
@@ -375,15 +400,6 @@
 							<div class="cmp-identity">
 								<div class="cmp-species">{maps.map((m) => String(m)).join(' · ')}</div>
 								<div class="cmp-nick">{maps.length} spawn {maps.length === 1 ? 'map' : 'maps'}</div>
-							</div>
-						</div>
-					{/if}
-
-					{#if s.dossierText}
-						<div class="compact {catClass} dossier">
-							<span class="cmp-tier">Dossier</span>
-							<div class="cmp-identity wide">
-								<div class="cmp-nick dossier-text">{String(s.dossierText)}</div>
 							</div>
 						</div>
 					{/if}
@@ -939,6 +955,25 @@
 	white-space: normal;
 }
 
+.cmp-species.wrap { white-space: normal; overflow: visible; text-overflow: clip; }
+/* Helena's dossier: long prose, so bigger and brighter than the fact rows */
+.helena { grid-column: 1 / -1; }
+.helena h2 {
+	font-family: var(--tek-display);
+	font-size: 0.85rem;
+	letter-spacing: 0.06em;
+	color: rgb(var(--cat-rgb));
+	margin: 0 0 8px;
+}
+.helena p {
+	font-family: var(--tek-font);
+	font-size: 1rem;
+	line-height: 1.65;
+	color: #cbd5e1;
+	margin: 0;
+	max-width: 68ch;
+}
+
 .extras { margin: 0; padding-left: 16px; }
 .carry-list { margin-top: 8px; }
 .carry-list summary {
@@ -1063,5 +1098,11 @@
 	color: var(--tek-text-faint);
 	white-space: nowrap;
 	z-index: 5;
+}
+
+/* Dossier prose uses the full width of its row (must stay after the phone rules above) */
+.compact.dossier.prose { display: block; }
+@media (max-width: 640px) {
+	.compact:not(.prose) { column-gap: 10px; grid-template-columns: 92px minmax(0, 1fr); }
 }
 </style>

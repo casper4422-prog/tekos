@@ -57,7 +57,7 @@ def src(x):
     if not x: return None
     if isinstance(x,str): return SRC.get(x,x)
     return ' + '.join(dict.fromkeys(SRC.get(i,i) for i in x))
-LEFT=['dossierText','habitat','rarity','sizeClass','primaryRole','secondaryRoles','uniqueMechanics','gatheringEfficiency','packBehavior','territorialBehavior','pvpMeta','maintenanceLevel','resourceInvestment','breedingNotes','tips']
+LEFT=['habitat','rarity','sizeClass','primaryRole','secondaryRoles','uniqueMechanics','gatheringEfficiency','packBehavior','territorialBehavior','pvpMeta','maintenanceLevel','resourceInvestment','breedingNotes','tips']
 rows=[]
 for n in names:
     e=d[n]; a=e.get('audit') or {}
