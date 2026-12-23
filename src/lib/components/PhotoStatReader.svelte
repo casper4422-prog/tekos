@@ -1,8 +1,8 @@
 <script lang="ts">
     // Photo / screenshot → stats. Engine: src/lib/ocr/engine.ts (PaddleOCR on-device).
     // Parser + level check: src/lib/ocr/statText.ts.
-    import { readPicture, loadOcrEngine } from '$lib/ocr/engine';
-    import { readStatText, type ReadResult, type StatName } from '$lib/ocr/statText';
+    import { readStats, loadOcrEngine } from '$lib/ocr/engine';
+    import type { ReadResult, StatName } from '$lib/ocr/statText';
     import SPECIES from '$lib/import/tekosSpecies.json';
 
     export type PhotoApply = {
@@ -55,8 +55,7 @@
         try {
             await loadOcrEngine();
             phase = 'reading';
-            const lines = await readPicture(file);
-            result = readStatText(lines);
+            result = await readStats(file);
             phase = result.layout && Object.keys(result.stats).length ? 'done' : 'error';
             if (phase === 'error') error = result.notes[0] ?? "Couldn't read any stats from that picture.";
         } catch (err) {

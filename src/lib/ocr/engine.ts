@@ -17,6 +17,7 @@
 
 import wasmUrl from 'onnxruntime-web/ort-wasm-simd-threaded.wasm?url';
 import { findTextLines } from './lineBoxes';
+import { findPanel, readStatText, type Area, type ReadResult } from './statText';
 
 const MODELS = 'https://cdn.jsdelivr.net/npm/@gutenye/ocr-models@1.4.2/assets/';
 const MAX_SIDE = 2000; // phone photos are 12 MP+; this keeps memory and time sane
@@ -93,18 +94,50 @@ export function loadOcrEngine(): Promise<Engine> {
 	return enginePromise;
 }
 
-/** Read every text line in a picture, top to bottom. */
-export async function readPicture(file: Blob): Promise<OcrLine[]> {
+async function readBitmap(bmp: ImageBitmap, area: Area, scale: number): Promise<OcrLine[]> {
 	const engine = await loadOcrEngine();
-	const bmp = await createImageBitmap(file);
-	const scale = Math.min(1, MAX_SIDE / Math.max(bmp.width, bmp.height));
-	const w = Math.round(bmp.width * scale), h = Math.round(bmp.height * scale);
+	const w = Math.max(1, Math.round(area.w * scale)), h = Math.max(1, Math.round(area.h * scale));
 	const canvas = document.createElement('canvas');
 	canvas.width = w; canvas.height = h;
 	const ctx = canvas.getContext('2d', { willReadFrequently: true })!;
-	ctx.drawImage(bmp, 0, 0, w, h);
-	bmp.close();
+	ctx.imageSmoothingQuality = 'high';
+	ctx.drawImage(bmp, area.x, area.y, area.w, area.h, 0, 0, w, h);
 	const img = ctx.getImageData(0, 0, w, h);
 	const res = await engine.detect({ data: img.data, width: w, height: h });
 	return (res.texts ?? []).map(t => ({ text: t.text, score: t.mean, box: t.box }));
+}
+
+const RANK = { verified: 3, repaired: 2, unchecked: 1, mismatch: 0 } as const;
+const count = (r: ReadResult) => Object.keys(r.stats).length;
+// Up close beats far away when neither could be checked.
+const better = (a: ReadResult, b: ReadResult) => (RANK[a.check] !== RANK[b.check] ? RANK[a.check] > RANK[b.check] : count(a) >= count(b));
+
+/**
+ * Picture → stats. Reads the whole picture once; unless that already adds up, it finds the
+ * stat panel, cuts it out of the full-size original and reads it again up close. That handles
+ * whole-screen photos, a second panel on screen, and panels only a few hundred pixels wide.
+ */
+export async function readStats(file: Blob): Promise<ReadResult> {
+	await loadOcrEngine();
+	const bmp = await createImageBitmap(file);
+	try {
+		const scale = Math.min(1, MAX_SIDE / Math.max(bmp.width, bmp.height));
+		const lines = await readBitmap(bmp, { x: 0, y: 0, w: bmp.width, h: bmp.height }, scale);
+		let best = readStatText(lines);
+		if (best.check === 'verified') return best;
+		const found = findPanel(lines);
+		if (!found) return best;
+		const x = Math.max(0, found.x / scale), y = Math.max(0, found.y / scale);
+		const area = { x, y, w: Math.min(bmp.width, (found.x + found.w) / scale) - x, h: Math.min(bmp.height, (found.y + found.h) / scale) - y };
+		if (area.w < 20 || area.h < 20) return best;
+		for (const width of [700, 1000]) {
+			const close = readStatText(await readBitmap(bmp, area, width / (found.w / scale)));
+			if (better(close, best)) best = close;
+			if (best.check === 'verified') break;
+		}
+		if (best.check !== 'verified' && best.check !== 'repaired' && found.w / scale < 300) {
+			best.notes.unshift('The stat panel is tiny in this picture. Get closer to the screen, or use the original photo instead of one saved from a chat.');
+		}
+		return best;
+	} finally { bmp.close(); }
 }

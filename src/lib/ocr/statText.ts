@@ -53,7 +53,7 @@ function norm(s: string): string {
 		.trim();
 }
 // Letters the engine uses for digits inside number groups
-const digitize = (s: string) => s.replace(/[Oo]/g, '0').replace(/[Il]/g, '1');
+const digitize = (s: string) => s.replace(/[Oo]/g, '0').replace(/[Il]/g, '1').replace(/S(?=\d)/g, '5');
 
 // ── candidates for one cell ─────────────────────────────────────────────────
 type Cand = { t: Triple; cost: number };
@@ -124,7 +124,7 @@ function findLevel(lines: string[], layout: Layout | null): number | null {
 		return null;
 	}
 	for (const l of lines) {
-		const m = l.match(/level\s*:?\s*(\d{1,4})/i) ?? l.match(/(\d{1,4})\s*lvl\b/i) ?? l.match(/\blvl\s*:?\s*(\d{1,4})/i);
+		const m = l.match(/\bleve\w\s*:?\s*(\d{1,4})/i) ?? l.match(/(\d{1,4})\s*lvl\b/i) ?? l.match(/\blvl\s*:?\s*(\d{1,4})/i);
 		if (m) return +m[1];
 	}
 	return null;
@@ -170,7 +170,7 @@ function gridRows(lines: string[], layout: Layout): string[][] {
 }
 
 // ── cells by position ───────────────────────────────────────────────────────
-type Cell = { tok: string; x: number; y: number; h: number; odd: boolean };
+type Cell = { tok: string; partial: boolean; x: number; y: number; h: number; odd: boolean };
 
 /** Every token that looks like a stat cell, with its position after straightening the picture. */
 function placedCells(lines: Line[], layout: Layout): Cell[] {
@@ -191,11 +191,13 @@ function placedCells(lines: Line[], layout: Layout): Cell[] {
 		for (const m of q.text.matchAll(/\S+/g)) {
 			const tok = layout === 'vertical' ? m[0] : digitize(m[0]);
 			const fits = layout === 'egg' ? /^\d{1,3}(\(\d{0,3}\)?)?$/.test(tok) : /^\d[\d/|]*\/[\d/|]*\d$/.test(tok);
-			if (!fits) continue;
+			// half-read cells ("/2/0") can't be used, but they still show that a row is there
+			const partial = layout === 'twoCol' && !fits && (tok.match(/\//g)?.length ?? 0) === 2;
+			if (!fits && !partial) continue;
 			const f = (m.index + m[0].length / 2) / q.text.length;
 			const x = q.left[0] + (q.right[0] - q.left[0]) * f, y = q.left[1] + (q.right[1] - q.left[1]) * f;
 			// a box at its own angle has swallowed something beside the text, so its height can't be trusted
-			out.push({ tok, x: x * cos - y * sin, y: x * sin + y * cos, h, odd: Math.abs(q.angle - tilt) > 0.06 && q.w > q.h * 3 });
+			out.push({ tok, partial, x: x * cos - y * sin, y: x * sin + y * cos, h, odd: Math.abs(q.angle - tilt) > 0.06 && q.w > q.h * 3 });
 		}
 	}
 	return out;
@@ -229,7 +231,7 @@ function gridByPosition(lines: Line[], layout: 'egg' | 'twoCol'): Array<string |
 	const gaps = grid.slice(1).map((r, i) => r.y - grid[i].y);
 	const step = Math.min(...gaps);
 	const out: Array<string | null> = Array(8).fill(null);
-	const place = (row: number, c: Cell) => { const i = row * 2 + (c.x < mid ? 0 : 1); if (i < 8 && out[i] === null) out[i] = c.tok; };
+	const place = (row: number, c: Cell) => { const i = row * 2 + (c.x < mid ? 0 : 1); if (i < 8 && out[i] === null && !c.partial) out[i] = c.tok; };
 	let at = 0;
 	const used = new Set<number>();
 	grid.forEach((r, i) => {
@@ -241,6 +243,27 @@ function gridByPosition(lines: Line[], layout: 'egg' | 'twoCol'): Array<string |
 	const free = [0, 1, 2, 3].filter(r => !used.has(r));
 	if (odd.length && odd.length <= 2 && free.length === 1) odd.forEach(c => place(free[0], c));
 	return out;
+}
+
+// ── where the panel is ──────────────────────────────────────────────────────
+export type Area = { x: number; y: number; w: number; h: number };
+
+/**
+ * The "35/0/63" stat panel (binoculars / Super Spyglass) inside a bigger picture, so it can be
+ * cut out and read again up close. Everything on the panel scales with its row spacing.
+ */
+export function findPanel(lines: Line[]): Area | null {
+	const rows = lines
+		.filter(l => l.box?.length === 4 && /(^|\s)\d{1,3}\/\d{1,3}\/\d{1,3}(\s|$)/.test(norm(l.text)))
+		.map(l => ({ x: Math.min(l.box![0][0], l.box![3][0]), y: (l.box![0][1] + l.box![3][1]) / 2 }))
+		.sort((a, b) => a.y - b.y);
+	if (rows.length < 2) return null;
+	const gaps = rows.slice(1).map((r, i) => r.y - rows[i].y).filter(g => g > 4).sort((a, b) => a - b);
+	if (!gaps.length) return null;
+	const step = gaps[gaps.length >> 1];
+	const left = Math.min(...rows.map(r => r.x));
+	// stat rows sit about 9 row-heights below the name, and the panel is about 11.5 wide
+	return { x: left - step * 2.6, y: rows[0].y - step * 11, w: step * 13.4, h: step * 17 };
 }
 
 // ── checksum solver ─────────────────────────────────────────────────────────
@@ -272,7 +295,7 @@ function solve(cells: Cand[][], target: number | null): { picks: Cand[]; ok: boo
 export function readStatText(input: Line[] | string[]): ReadResult {
 	const lines = input.map(l => norm(typeof l === 'string' ? l : l.text)).filter(Boolean);
 	const layout = detectLayout(lines);
-	const res: ReadResult = { layout, level: null, speciesHint: null, title: lines[0] ?? null, gender: null, stats: {}, check: 'unchecked', flagged: [], notes: [] };
+	const res: ReadResult = { layout, level: null, speciesHint: null, title: lines.slice(0, 3).find(l => /[a-z]{2}/i.test(l) && !/^\W*(leve\w|lat)\b/i.test(l) && !/^\W*lat\s*:/i.test(l)) ?? null, gender: null, stats: {}, check: 'unchecked', flagged: [], notes: [] };
 	if (!layout) { res.notes.push("Couldn't find a stat panel or egg tooltip in this picture."); return res; }
 
 	res.level = findLevel(lines, layout);
@@ -318,7 +341,7 @@ export function readStatText(input: Line[] | string[]): ReadResult {
 		const usual = bases[bases.length >> 1] ?? 0;
 		known.forEach((i, k) => {
 			const b = picks[k].t[0];
-			if (!res.flagged.includes(names[i]) && ((missing && target !== null) || (b > 0 && b < usual / 4))) res.flagged.push(names[i]);
+			if (!res.flagged.includes(names[i]) && ((missing && target !== null) || (target === null && layout !== 'egg') || (b > 0 && b < usual / 4))) res.flagged.push(names[i]);
 		});
 	}
 	if (known.length < names.length - 2) res.notes.push(`Only found ${known.length} of ${names.length} stats.`);
