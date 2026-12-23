@@ -104,14 +104,14 @@ d @Our data: Tamed like the normal one unless noted, and has its abilities
 w @S-Dino mod page: Starts with Rex-level stats
 d @S-Dino mod page: Hits an area; does not heal
 
-# S-Deinonychus | Not settled: our data and the mod's numbers disagree
+# S-Deinonychus | Raised from a stolen egg
 W: It was on the wall, and then the roof, and then my hat.
-D: How one comes to own this one I have heard told two ways, by darts and by egg, and I have not settled it. It wears the ordinary saddle, though it has one of its own as well.
+D: Darts are no use. It must be hatched from an egg, as with all its kind, and the parents will have views about that. It wears the ordinary saddle, though it has one of its own as well.
 w @S-Dino mod page: About a 10% chance to appear in place of the normal version
 d @S-Dino mod page: Immune to radiation
 d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
-d @Our data and the mod's own numbers: The site says knockout; the mod's file says it cannot be tamed directly, which points to an egg
 d @S-Dino mod page: Also has its own saddle
+d @The mod's own file, and the mod's Steam change log (S-Deinonychus eggs): Can't be tamed directly, exactly like the normal one, which is hatched from a stolen egg
 
 # S-Deinosuchus | Passive, Superior Kibble
 W: The log on the bank had its mouth open, and flies going in and out. I had been fooled by an ordinary one. I was not going to be fooled by a good one.
@@ -374,7 +374,7 @@ d @S-Dino mod page: Immune to radiation
 d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
 d @Our data: Tamed like the normal one unless noted, and has its abilities
 d @S-Dino mod page: Triple damage when hunting alone instead of double; regenerates from corpses like an Argentavis; weapons can be used while riding
-d @Mod's own numbers: Knockout tame (the site says "Altar Challenge", with no source)
+d @The mod's own file: Knockout tame, same as the normal one
 
 # S-Mosasaurus | Knockout, Exceptional Kibble
 W: It rose out of the deep with its mouth open, like a cellar door, and it rose fast.

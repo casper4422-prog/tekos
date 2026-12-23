@@ -717,7 +717,7 @@
   "temperament": "Aggressive (Warrior Beast)",
   "taming": "Knockout, Superior Kibble",
   "wild": "I know this story, and so I looked for a maze. There was only a field. The Minotaurus stands in open grassland, half bull and half something that studies you in return, and it does not seem to belong to the same world as the Dodo grazing behind it. It is a meat eater and it is aggressive, and that is as much as I could set down before we parted company. Whoever first told tales about such a creature did not, I now suspect, make very much up.",
-  "domesticated": "Those who have done it say that it can be knocked out like any other great beast, and that superior kibble will win it. It takes a saddle of its own. Beyond that I must be honest. I have not seen enough of it in service to say what it can do. I will leave this page half empty until I have. In my experience the empty half is where the trouble is.",
+  "domesticated": "Those who have done it say that it can be knocked out like any other great beast, and that superior kibble will win it. It will breed. It takes a saddle of its own, but do not go to your workbench for one. They come down in the island's supply drops, and one must be lucky. Its maker calls it a strong mount, and says no more than that. I have not seen enough of it in service to add to the account. In my experience the empty half of a page is where the trouble is.",
   "claims": [
    {
     "claim": "Spawns in grassland areas",
@@ -738,6 +738,16 @@
     "claim": "Its abilities are not known, so the text says so",
     "part": "Domesticated",
     "source": "Find-out-later list"
+   },
+   {
+    "claim": "A strong mount; knockout tame; breeds",
+    "part": "Domesticated",
+    "source": "Astraeos Mythological mod page"
+   },
+   {
+    "claim": "Saddles are found in blue, purple and yellow drops on The Island",
+    "part": "Domesticated",
+    "source": "Astraeos Mythological mod page"
    }
   ]
  },
@@ -750,7 +760,7 @@
   "temperament": "Extremely Aggressive (Colossal Predator)",
   "taming": "Knockout, Extraordinary Kibble",
   "wild": "One eye is enough. I can report that it was enough to see me across a valley. The Cyclops keeps company with the greatest predators on the island, appearing in the same places as the Giganotosaurus, and I can think of no other creature that might feel at home there. It eats meat. It is colossal, and it is in a very bad temper. I made my sketch in some haste, and the hand shakes so much that you may count the eyes as you like.",
-  "domesticated": "That such a thing may be knocked out seems impossible, but it can be, and extraordinary kibble will bring it to your side. It accepts a saddle and a rider. What it does with them I cannot yet tell you, as I have found nobody willing to stand near one and take notes. I went so far as to volunteer. Then it looked at me, and I remembered another appointment.",
+  "domesticated": "That such a thing may be knocked out seems impossible, but it can be, and extraordinary kibble will bring it to your side. It is said to be as strong as a Giganotosaurus, and to keep going for longer, which is not a sentence I enjoyed writing. It will breed. Its saddle cannot be had for the asking. One must find it in a supply drop. I went so far as to volunteer for the first ride. Then it looked at me, and I remembered another appointment.",
   "claims": [
    {
     "claim": "Uses the Giganotosaurus spawn areas",
@@ -768,9 +778,14 @@
     "source": "Our data, from ARK Smart Breeding and the mod"
    },
    {
-    "claim": "Its abilities are not known, so the text says so",
+    "claim": "Strong as a Giga with better stamina; knockout tame; breeds",
     "part": "Domesticated",
-    "source": "Find-out-later list"
+    "source": "Astraeos Mythological mod page"
+   },
+   {
+    "claim": "Saddles are found in blue, purple and yellow drops on The Island",
+    "part": "Domesticated",
+    "source": "Astraeos Mythological mod page"
    }
   ]
  },
@@ -783,7 +798,7 @@
   "temperament": "Defensive",
   "taming": "Knockout, Regular Kibble",
   "wild": "I had always thought of them as something one might find in a jar. This one could have worn a harness, and before the month was out it did. The Seahorse lives in the open ocean among far less delicate neighbors. It eats plants, bothers no one, and defends itself when it must. I drifted alongside it for as long as my breath allowed. Of all the beasts here that seem to have swum out of a legend, it is the only one that has not tried to kill me.",
-  "domesticated": "It has to be knocked out, which felt like a crime, and regular kibble helped us both to get past it. The saddle is not difficult to make. I have ridden it about the reefs, very happily, and found it an agreeable companion. As for special talents, I have none to record yet. I am still watching. If it has any, it is too polite to have mentioned them.",
+  "domesticated": "It has to be knocked out, which felt like a crime, and regular kibble helped us both to get past it. Look for its saddle in the island's supply drops. I have ridden it about the reefs, very happily, and it turns out to be useful as well as polite. It gathers pearls. It goes along the seabed nosing among the shells, and comes up with a fortune, and does not seem to think anything of it. It will breed, too. I have named the foals after jewels.",
   "claims": [
    {
     "claim": "Spawns in ocean areas",
@@ -801,9 +816,14 @@
     "source": "Our data, from ARK Smart Breeding and the mod"
    },
    {
-    "claim": "Its abilities are not known, so the text says so",
+    "claim": "Harvests pearls; knockout tame; breeds",
     "part": "Domesticated",
-    "source": "Find-out-later list"
+    "source": "Astraeos Mythological mod page"
+   },
+   {
+    "claim": "Saddles are found in blue, purple and yellow drops on The Island",
+    "part": "Domesticated",
+    "source": "Astraeos Mythological mod page"
    }
   ]
  },

@@ -20,13 +20,14 @@ w @Our data, from the wiki's spawn tables: Found on Aberration
 d @Our data: Tamed the same way and has the same abilities as the normal one
 w Variants: Immune to radiation in ARK: Survival Ascended
 
-# Aberrant Araneo | Not settled: our sources disagree
+# Aberrant Araneo | Knockout, Superior Kibble
 W: At last, a spider that one can see coming. I had thought that this would help. There were eleven of them.
-D: It webs, swings, and climbs like the common sort, and radiation does it no harm. The taming of it is a matter that my sources still argue over.
+D: It webs, swings, and climbs like the common sort, and radiation does it no harm. Knock it out, as you would the other, and offer superior kibble.
 w Variants: Aberrant variant of the Araneo; the same creature with a glowing body
 w @Our data, from the wiki's spawn tables: Found on Aberration
 d @Our data: Tamed the same way and has the same abilities as the normal one
 w Variants: Immune to radiation
+d @ARK Smart Breeding's ASA file: Knockout tame, same as the normal one
 
 # Aberrant Arthropluera | Passive, Broth of Enlightenment
 W: It poured itself along the tunnel like a string of lanterns at a festival, and then it spat. The acid glows as well. It does not help one to dodge.

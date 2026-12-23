@@ -1,12 +1,14 @@
 # Drathorak | Earned by defeating Drathorak | diet=Not known
 W: I had taken shelter beneath a carved arch, and the arch turned its head. Drathorak is a dragon the size of a cathedral, and it is made of stone. Old, broken stone, with a violet fire burning in the cracks. It lives in an arena of its own that nobody finds by accident. It is hostile. It cannot be put to sleep. I would write more about its habits, but a creature like this does not have habits. It has visitors, and then it does not.
-D: No one tames Drathorak in the wild. One defeats it, and perhaps defeats it again, until at last one of its kind is given up as the prize. It takes a platform saddle, and it flies, and so a tribe might fairly say that it owns a mountain that goes where it is told. I have found no one who could tell me what it eats, or all that it can do. Those who own one seem disinclined to linger on such questions. They seem disinclined to linger on anything.
+D: No one tames Drathorak in the wild. One defeats it, and perhaps one of its kind is given up as the prize. A greater victory brings a better chance, though never a certain one. It takes a platform saddle, and so a tribe might fairly say that it owns a mountain that goes where it is told. It goes slowly. Its fire comes in one narrow, terrible line, its tail falls on those beneath it, and when it grows tired of a place it can simply be somewhere else. I have found no one who could tell me what it eats.
 w Appearance: Huge stone dragon with glowing purple energy
 w Info box: Lives in its own arena; aggressive; cannot be tranquilized
 d Taming: Only by defeating Drathorak until you get one
 d Info box: Drathorak Platform Saddle; flies
 d @Your answer, 2026-12-23: Saddle at level 97
 d @Find-out-later list: Its diet and abilities are not known, and the text says so
+d @arkpvp.app/asa/pvp-dinos/ark-dragontopia (patch v101.19): Chance to get one: 25% Gamma, 50% Beta, 75% Alpha
+d @cixgaming.com/articles/ark-dragontopia-dragons (from a player's test): Laser-like fire breath / Tail attack from the air / Can teleport / Slow to travel on
 
 # Dreadmare | Passive, by offering tributes at its altar, at night | temp=Aggressive near carcasses
 W: It came down beside the carcass without a sound, a black horse with wings, and it looked across at me with something that I can only call resentment. The Dreadmare does not go hunting for quarrels. Let there be a dead thing on the ground, though, and it will guard the place against anybody. The wind it raises can cut, and wounds cut by it feed the Dreadmare when they ought to be healing. I had only wanted to look at the bones. I left them to their owner.

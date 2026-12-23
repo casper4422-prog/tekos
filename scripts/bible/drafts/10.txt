@@ -25,12 +25,14 @@ d Abilities: Smelts metal and cooks meat in seconds / Flame Charge and fireball 
 
 # Pyraxus | Passive, with a Pyraxus Offering
 W: The mountain coughed, and something flew out of the smoke. The Pyraxus is a dragon of the crater's edge, and it does not wait to be offended. It sees you and it comes. The rocks beneath it were running like wax. I had chosen a good strong boulder to hide behind, and I noted with interest that the boulder was becoming shorter. I got away, in the end, by means of a steep slope and no dignity whatever. My eyebrows are coming back nicely.
-D: Five towers stand in the volcanic country. Wake each one with a hundred of the volcano's crystals, and you will learn how to make its offering out of metal and obsidian. Carry that to a Pyraxus and hold it out, which is the brave part. If it accepts, you ride it at once, and must prove yourself by burning everything it can reach. It has fire to throw and fire to breathe. There is a good deal more that it can learn. I am told so by people with no eyebrows.
+D: Five towers stand in the volcanic country. Wake each with a hundred of the volcano's crystals, and you will learn to make its offering out of metal, obsidian and hide. Put the Pyraxus to sleep and lay the gift before it. You ride at once, and must prove yourself by burning everything in reach. It throws fire and breathes it, and one great strike will end a creature already well alight, and heal the dragon too. At its height it erupts. All of this makes it very hungry. So does nearly nothing.
 w Behavior: Lives in volcanic calderas; attacks players and creatures on sight
 d Taming: Unlock 5 watchtowers with 100 Volcano Alchemy Crystals each; offering of 150 Metal Ingots and 250 Obsidian; then burn creatures in a mini-game
 d @Our data, from the wiki: Saddle at level 52; flies
 d Taming: Fire projectile and fire breath
-d @ark.wiki.gg/wiki/Pyraxus (Abilities): Has a skill tree; its other moves are not listed there
+d @Studio Wildcard's Dragontopia launch post (Steam): Spreads fire across groups / Volcanic eruption
+d @wikily.gg/ark-survival-ascended/dragon-skill-tree: Heavy Fire consumes full Fire Charges, heals it and finishes weakened enemies / Fire attacks cost Food
+d @gamesomg.com/ark-dragontopia-dragons: Offering also needs 250 Hide; knock it out, then use the offering
 
 # Pyromane | Passive, by dousing and then riding it
 W: It is a lion, and it is on fire, and I do not know which I ought to have mentioned first. The Pyromane attacks on sight. Its bite kindles, and each bite after that burns a little hotter. It leaves flames in its footprints, and it can draw the fire out of its surroundings and into its own mane, brighter and brighter. I threw my canteen at it. It stopped, steamed, and looked so deeply insulted that I very nearly said I was sorry.
@@ -43,11 +45,12 @@ d Abilities: Natural armor / Cooks meat; fuels structures; insulates / Swaps to 
 
 # Qilin | Passive, Rockarrot
 W: The grass did not bend where it walked. The Qilin is a dragon, or a deer, or perhaps a kind of music. It does not run from people, and it does not harm them. It goes by, scales shining like the inside of a shell, and the wind follows after it like a dog. I sat down, because it seemed impolite to be standing. It ate some berries from the bush beside me. After it had left, I found that I had not made one mark on the page.
-D: Walk up with a rockarrot in your hand, or berries, or some green algae, and ask. It will take you up. There are rings of wind in the sky, and it wants you to pass through each. Then dive, land in a wide place, keep your balance, and offer the food. Do it again, more quickly. It carries a saddle and flies like a thought. I cannot tell you all that it can do, for I have not finished learning. I am in no hurry. I hope that it takes me years.
+D: Walk up with a rockarrot, or berries, or some green algae, and ask. It will take you up. There are rings of wind, and it wants you to pass through each, then land, keep your balance, and offer the food. Do it again, more quickly. It gallops over land and cloud, and the straighter it runs, the faster. It raises bridges out of wind that anyone may cross. In time it learns to turn a blow aside as it dashes. One can even work at one's crafting in the saddle. I mostly forget to.
 w Behavior: Passive and docile; can be approached
 d Taming: Approach with Rockarrot, vegetables, berries or Archelon Algae; fly through wind rings, land and win the balance game, feed, repeat
 d @Our data, from the wiki: Saddle at level 52; flies
-d @ark.wiki.gg/wiki/Qilin (Abilities): Has a skill tree; its moves are not listed there, so the text says so
+d @Studio Wildcard's Dragontopia launch post (Steam): Gallops over land and cloud / Conjures wind bridges / Deflects blows in mid dash / Lets you craft from its saddle
+d @wikily.gg/ark-survival-ascended/dragon-skill-tree: Gale Gallop: running straight builds speed; Wind Bridge can be crossed by anyone; Dash Parry and Flight are learned
 
 # Ravager | Knockout, Raw Mutton
 W: Hairless, blind-looking, and grinning, four of them came out of the dark together. The Ravager is the wolf of the world below. It hunts in packs of three to five, and each takes courage from the rest. A wound from those claws bleeds, and it leaves you nearly lame, which is of course the purpose. A single one is dangerous. It is simply not as sure of itself. I waded out into a pool until they became bored. The pool contained other things. It was that sort of day.
@@ -121,8 +124,9 @@ d Abilities: Shoulder pet / Charged light weakens Nameless and Reapers but attra
 
 # Silvanor | Passive, with a Silvanor Offering
 W: The forest was watching me, and when I bowed to it, it blinked. The Silvanor does not attack a stranger. It looks at them, steadily, and allows them to reconsider. I have seldom felt so well understood. If you do not take the hint, it sends seeds that burst into roots, and the roots take hold and drink, and what they drink goes back to the dragon. I took the hint. I set down my pack, showed it my empty hands, and withdrew one step at a time.
-D: There are five towers in the great woods. Open them with crystals of the grass, a hundred to each, and craft its offering. Then bring a shield, and a trap, and put the dragon to sleep, and lay the gift before it. You will ride it for two minutes and no more. Bind creatures in roots, and burst them, until it is persuaded. It is a flyer, and it wears a saddle. I have much to learn about the rest of its craft. It is patient with me. It is patient with everyone, once.
+D: There are five towers in the great woods. Open them with crystals of the grass, a hundred to each, and craft its offering. Bring a shield and a trap, put the dragon to sleep, and lay the gift before it. You will ride for two minutes. Bind creatures in roots, and burst them, until it is persuaded. Then you have a healer. It spreads an aura that mends its friends at the cost of its own health, drinks from enemies through its roots, and drops potions from above. It is patient with everyone, once.
 w Behavior: Watches first; if provoked, fires projectiles that root and drain
 d Taming: Unlock 5 watchtowers with 100 Grass Alchemy Crystals each; craft the offering; trap and tranq it; then root and burst creatures within 2 minutes
 d @Our data, from the wiki: Saddle at level 52; flies
-d @ark.wiki.gg/wiki/Silvanor (Abilities): Has a skill tree; its other moves are not listed there
+d @Studio Wildcard's Dragontopia launch post (Steam): Roots drain attackers / Heals allies with an aura / Drops potions from above
+d @wikily.gg/ark-survival-ascended/dragon-skill-tree: Heal Aura is paid for with its own health and halves its speed while on

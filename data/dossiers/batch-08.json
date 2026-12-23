@@ -8,7 +8,7 @@
   "temperament": "Aggressive",
   "taming": "Earned by defeating Drathorak",
   "wild": "I had taken shelter beneath a carved arch, and the arch turned its head. Drathorak is a dragon the size of a cathedral, and it is made of stone. Old, broken stone, with a violet fire burning in the cracks. It lives in an arena of its own that nobody finds by accident. It is hostile. It cannot be put to sleep. I would write more about its habits, but a creature like this does not have habits. It has visitors, and then it does not.",
-  "domesticated": "No one tames Drathorak in the wild. One defeats it, and perhaps defeats it again, until at last one of its kind is given up as the prize. It takes a platform saddle, and it flies, and so a tribe might fairly say that it owns a mountain that goes where it is told. I have found no one who could tell me what it eats, or all that it can do. Those who own one seem disinclined to linger on such questions. They seem disinclined to linger on anything.",
+  "domesticated": "No one tames Drathorak in the wild. One defeats it, and perhaps one of its kind is given up as the prize. A greater victory brings a better chance, though never a certain one. It takes a platform saddle, and so a tribe might fairly say that it owns a mountain that goes where it is told. It goes slowly. Its fire comes in one narrow, terrible line, its tail falls on those beneath it, and when it grows tired of a place it can simply be somewhere else. I have found no one who could tell me what it eats.",
   "claims": [
    {
     "claim": "Huge stone dragon with glowing purple energy",
@@ -39,6 +39,31 @@
     "claim": "Its diet and abilities are not known, and the text says so",
     "part": "Domesticated",
     "source": "Find-out-later list"
+   },
+   {
+    "claim": "Chance to get one: 25% Gamma, 50% Beta, 75% Alpha",
+    "part": "Domesticated",
+    "source": "arkpvp.app/asa/pvp-dinos/ark-dragontopia (patch v101.19)"
+   },
+   {
+    "claim": "Laser-like fire breath",
+    "part": "Domesticated",
+    "source": "cixgaming.com/articles/ark-dragontopia-dragons (from a player's test)"
+   },
+   {
+    "claim": "Tail attack from the air",
+    "part": "Domesticated",
+    "source": "cixgaming.com/articles/ark-dragontopia-dragons (from a player's test)"
+   },
+   {
+    "claim": "Can teleport",
+    "part": "Domesticated",
+    "source": "cixgaming.com/articles/ark-dragontopia-dragons (from a player's test)"
+   },
+   {
+    "claim": "Slow to travel on",
+    "part": "Domesticated",
+    "source": "cixgaming.com/articles/ark-dragontopia-dragons (from a player's test)"
    }
   ]
  },

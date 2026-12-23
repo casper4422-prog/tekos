@@ -5,23 +5,25 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 ## Check in-game
 
 1. **Alpha Ice, Lightning and Poison Wyverns**: they are in Dragontopia's files but not on its spawn map. Does anything in game bring them out?
-2. Saddle levels nobody has published: S-Direwolf, S-Griffin, S-Titanoscorpius, Minotaurus, Cyclops.
+2. Saddle levels nobody has published: S-Direwolf, S-Griffin, S-Titanoscorpius, Minotaurus, Cyclops (the last two find their saddles in drops).
 3. The full move list for both **Moro Gen 2s**. The author says they have "some different abilities" from Gen 1 but doesn't list them.
 4. What S-Titanoscorpius's **new stinger attack** is. A player asked in Nekatus's Discord on 2026-12-23; check for a reply.
-5. **How do you tame a regular Araneo now?** The wiki says it is a knockout tame in ASA; ARK Smart Breeding says passive. The site says passive. S-Araneo is knockout in the mod's own numbers.
-6. **How do you get an S-Deinonychus?** The site says knockout; the mod's own file says it can't be tamed directly, which points to an egg.
-7. **How do you get a Scrap Golem?** No source at all.
+5. **Exo-mek**: the wiki lists its modes (combat, storage, carry, RTS), but that page only covers the old game. Is it the same in ASA?
 
-## The site and the sources disagree (found while writing the dossiers, nothing changed yet)
+## Skeletal creatures: Casper's memory and the sources disagree
 
-1. **Anglerfish**: site says Opportunistic, wiki says it attacks on sight.
-2. **Archelon**: site says omnivore, wiki says it eats jellyfish.
-3. **Lamprey**: site says passive tame, wiki says Fish Basket.
-4. **S-Megaraptor**: site says "Altar Challenge", the mod's numbers say knockout.
-5. **S-Carcharodontosaurus**: site says passive, the mod's numbers say knockout.
-6. **Skeletal Bronto, Carno, Raptor, Rex, Stego and Trike** are in the vault, but the wiki says they can't be tamed.
-7. **Fenrir** is on Wild & Bosses, but you can own one: it's the prize for beating Fenrisulfr.
-8. **The four Titans** are on Wild & Bosses; the wiki calls Desert, Forest and Ice temporary tames.
+Casper said on 2026-12-22 that Skeletal Bronto, Carno, Raptor, Rex, Stego and Trike can be tamed during Fear Evolved. The wiki, ARK Smart Breeding and wikily.gg all say they can't. Left in the vault until he decides.
+
+## The site needs fixing (researched 2026-12-23, waiting for Casper's OK)
+
+1. **Araneo and Aberrant Araneo**: knockout with Superior Kibble since the May 2026 rework. The site says passive.
+2. **S-Deinonychus**: hatched from an egg, like the normal one. The site says knockout.
+3. **Scrap Golem**: rare reward for beating the Mad Mark mission on Alpha (Club ARK, needs Bob's Tall Tales). The site only says "Special".
+4. **Minotaurus, Cyclops, Seahorse**: saddles are found in blue, purple and yellow drops.
+5. **Dragontopia dragons**: moves for Khoron, Xeranox, Zuffin, Qilin, Silvanor, Vitryon, Nanuqo, Pyraxus and Drathorak are blank on the site and now known.
+6. **Fenrir**: ownable as the Fenrisulfr reward, but listed on Wild & Bosses. The Desert, Forest and Ice Titans are temporary tames.
+
+Checked and fine as they are: Lamprey (passive, caught with a Fish Basket), S-Megaraptor (the torch fight is how you knock it out), S-Carcharodontosaurus (same as the normal one), Anglerfish and Archelon (the wiki's own page says both things).
 
 # Creatures you can own
 
@@ -33,9 +35,9 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 
 - S-Magmasaur (more than 120), S-Titanoscorpius (more than 62), Moro Raptor Gen 2
 
-## Abilities (26)
+## Abilities (16)
 
-- Voidwyrm, Aberrant Trilobite, Minotaurus, Seahorse, Cyclops, S-Queen Bee, S-Unicorn, Exo-mek, Tek Stryder, Trilobite, Unicorn, Xeranox, Khoron, Zuffin, Vitryon, Silvanor, Nanuqo, Pyraxus, Qilin, Drathorak, S-Khoron, S-Qilin, S-Xeranox, S-Zuffin, Moro Rex Gen 2, Moro Raptor Gen 2
+- Voidwyrm, Aberrant Trilobite, Minotaurus, Cyclops, S-Queen Bee, S-Unicorn, Exo-mek, Tek Stryder, Trilobite, Unicorn, S-Khoron, S-Qilin, S-Xeranox, S-Zuffin, Moro Rex Gen 2, Moro Raptor Gen 2
 
 ## What can pick it up (28)
 

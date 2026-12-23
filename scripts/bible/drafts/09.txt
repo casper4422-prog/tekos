@@ -18,12 +18,13 @@ d Abilities: Aimed long jump / Takes 80% less damage from Auto Turrets
 
 # Khoron | Passive, by knocking out one head at a time
 W: It argued with itself about which of them should have me. The Khoron has two heads. One is all venom, and what the other looks upon turns slowly to stone. It lives in a sanctum where the elements run wild, and it regards that as its own, along with everything that enters. It does not warn, or circle, or wait. I got behind a pillar. A moment later the pillar was a good deal greener on one side, and a good deal heavier upon the other.
-D: Quiet one head, and then deal with its brother. The poisonous one falls to tranquilizers, and the stony one to explosives, or to a proper dragon's shield. Hook on to it and climb up while it is half asleep, and prove yourself with whichever power you hold, turning creatures to stone and breaking them, or bringing down domes. Then do the other. It flies, and it takes a saddle. It has more skills to learn than I have yet seen. I speak to both heads. It is only fair.
+D: Quiet one head, then its brother. The poisonous one falls to tranquilizers, the stony one to explosives or a dragon's shield. Climb up while it is half asleep, and prove yourself with whichever power you hold. Afterward two may ride, a rider to each head. The stone head slows and freezes with its beam, grows walls and domes, and sets traps. The other breathes poison, and spits a ball of it that one may steer through the air. I speak to both heads. It is only fair.
 w Behavior: Aggressive, territorial two-headed dragon in the Elemental Sanctum; attacks at once
 w Taming: One poison head, one stone head that petrifies
 d Taming: Tranqs for the poison head, explosives or a Draconic Shield for the stone head; mount with a grapple or Drake Claw; finish both mini-games
 d @Our data, from the wiki: Saddle at level 68; flies
-d @ark.wiki.gg/wiki/Khoron (Abilities): Has a skill tree; its moves are not listed there, so the text says so
+d @wikily.gg/ark-survival-ascended/dragon-skill-tree: Quartz Beam slows then freezes / Quartz walls, domes and traps / Toxic Cone Breath and a guided toxic projectile (learned through the skill tree)
+d Utility: One rider can handle poison while another handles traps
 
 # Lamprey | Fish Basket
 W: It jumped. I had not known that they could jump. The Lamprey waits in dark water, wriggling, and when it senses warmth it flings itself out, and it will even come after you on land. Once attached it stays. It weakens the limbs and the breath, and it brings a fever. And yet it glows, and while it clung to me I glowed too, and I noticed that the poisoned air of the depths did me no harm. I have never been so unsure whether to pull something off.
@@ -138,11 +139,12 @@ d Abilities: Stores water from pools, rain, berries or cactus sap; allies can dr
 
 # Nanuqo | Passive, with a Nanuqo Offering
 W: It rained, and the rain froze on the way down, and I knew that I was not alone. The Nanuqo is the dragon of the scarlet snows. It calls up storms of ice and drives spikes through the drifts until its prey is locked where it stands. Then it bites, and I am told that the sound is like a window breaking. I heard a window break that night. I was a very long way from any window. I went back at first light and followed my own footprints home.
-D: The towers of that country must be opened first, five of them, each at a cost in glacier crystals. Then you may craft its offering, and fulfill the tasks that go with it, which may be hides, or fish, or furs. Only after all this do you seek the dragon, and put it to sleep, and set the gift before it. The better the offering, the greater the dragon. It bears a rider and flies. It has many skills to be learned. I shall write them here when I have learned them.
+D: The towers of that country must be opened first, five of them, each at a cost in glacier crystals. Then craft its offering, and fulfill the tasks that go with it. Only after all this do you seek the dragon, put it to sleep, and set the gift before it. The better the offering, the greater the dragon. It spits spikes and calls down frozen rain, and every hit chills its enemy further, until the creature stands locked in ice. One bite then does the rest. I have learned to look away for the bite.
 w Behavior: Roams the Scarlet Frost Lands of Dragontopia; freezing rain and ice spikes, then a bite that shatters frozen prey
 d Taming: Unlock 5 watchtowers with 100 Glacier Alchemy Crystals each, craft the offering, do its tasks, tranq the Nanuqo, then use it
 d @Our data, from the wiki: Saddle at level 52; flies
-d @ark.wiki.gg/wiki/Nanuqo (Abilities): Has a skill tree; its moves are not listed there, so the text says so
+d @Studio Wildcard's Dragontopia launch post (Steam): Freezing rain and icy spikes, then a bite that shatters the frozen
+d @wikily.gg/ark-survival-ascended/dragon-skill-tree: Hits build Frost; full Frost freezes; the next bite shatters the ice for heavy damage
 
 # Noglin | Passive, by letting it control your tames | diet=Minds
 W: I had the most peculiar wish to walk into the river. The Noglin is a small, damp, wrinkled object, and it is the most dangerous thing that I have ever mistaken for a mushroom. It leaps for the head. When it lands it takes charge, and its victim, whether person or beast, does as it is told. I have seen a Rex led about by one. Afterward the host usually dies. I came to myself with wet shoes. My notes for that hour are in a hand that is not mine.

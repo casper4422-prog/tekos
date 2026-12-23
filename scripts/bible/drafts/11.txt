@@ -77,11 +77,12 @@ d Abilities: Turret Mode, ridden or not / Repeated hits knock flyers out of the 
 
 # Vitryon | Passive, with a Vitryon Offering
 W: My hair stood on end, and I had just time to think how odd that was. The Vitryon is the dragon of the storm islands. It is hostile to everyone, always, and at once. The air about it crackles, and even the sand had melted here and there into little twists of glass. I threw away my knife, my buttons, and a rather good compass, and I lay flat upon the ground. It passed over. When I got up I found that I was laughing. I believe that it was fear, getting out.
-D: Wake the towers on the electric islands, with their crystals, a hundred for each, and make the offering. A modest gift will do for a young dragon, but only the finest will serve for a great one. Keep it at hand. Put the Vitryon to sleep from as far off as you are able, and offer it. For three minutes you will ride, and it will tell you what to destroy, and how. It flies, and it takes a saddle. The rest of its skills I am learning gradually, in rubber boots.
+D: Wake the towers on the electric islands, with their crystals, a hundred for each, and make the offering. Only the finest will serve for a great one. Put the Vitryon to sleep from as far off as you are able, and offer it. For three minutes you will ride, and it will tell you what to destroy, and how. It gathers crystals out of the air and throws them, some to leave a crackling field, others to seek their target and stun it. It can also shock everything near. I ride in rubber boots.
 w Behavior: Strictly hostile, attacks nearby survivors at once
 d Taming: Unlock the electric island watchtowers with 100 crystals each; Gamma offering to level 50, Beta to 99, Alpha any; tranq it, use the offering, 180 seconds of kill tasks
 d @Our data, from the wiki: Saddle at level 52; flies
-d @ark.wiki.gg/wiki/Vitryon (Abilities): Has a skill tree; its moves are not listed there, so the text says so
+d @Studio Wildcard's Dragontopia launch post (Steam): Shatters orbs for crystals / Fires homing lightning that stuns
+d @wikily.gg/ark-survival-ascended/dragon-skill-tree: Electric Crystal leaves a shocking field; Storm Crystal fires homing shards; Static Aura shocks nearby enemies
 
 # Voidwyrm | Passive, Mutagen
 W: It had the shape of a Wyvern and the manners of one, but it hummed. The Voidwyrm is a thing of metal plates and cold light. It drifts across the emptiness, looking for something to attack. It breathes lightning, and the first touch of that will have you out of your saddle, with a very long way to go. I had been under the impression that machines had no tempers. I wrote that down, and then I crossed it out, and by then it had turned around for another go.
@@ -100,11 +101,12 @@ d Abilities: Shoulder pet / Attacks riders instead of mounts / Meat it harvests 
 
 # Xeranox | Passive, by feeding it your tames
 W: Most hunters stop when they have eaten. I kept waiting for this one to stop. The Xeranox has four wings, and it uses every one of them to get to you. It is not guarding a nest. It is not hungry. It goes in search of fights as a drunkard goes in search of doors. I am not a slow runner. It passed me, turned around, and seemed disappointed. A herd of something large came over the hill just then, and it forgot all about me. I have never forgotten about it.
-D: What it wants is slaughter, and you must supply it. Bring it strong creatures of your own and let it kill them. When it has had its fill, hook on with a Drake Claw. It will then choose its victims, one after another, and you must bring each of them down before time is up, or be thrown. Avoid anything that hides in a shell. Afterward it is yours, saddled, and as swift as a curse. I have not learned all that it can do. I am not sure that I have asked it to do any of it.
+D: What it wants is slaughter, and you must supply it. Let it kill strong creatures of your own until it has had its fill, then hook on with a Drake Claw. It will choose its victims, one after another, and each must fall before time is up. Afterward it is yours, saddled, and as swift as a curse. It taunts its enemies, and every wound feeds a fury that it spends on dives and shockwaves. Then it grows calm, and in that calm it can heal. I wait for the calm.
 w Behavior: Hyper-aggressive, four-winged, seeks combat; very hard to outrun
 d Taming: Let it kill strong tames until its bar fills, mount with a Drake Claw, kill marked targets in order before time runs out
 d @Our data, from the wiki: Saddle at level 58; flies
-d @Find-out-later list: Its moves are not listed on the wiki, so the text says so
+d @Studio Wildcard's Dragontopia launch post (Steam): Taunts enemies, wounds feed its fury, crushing dives and shockwaves / Calms itself to cure its rider's ailments
+d @cixgaming.com/articles/ark-dragontopia-dragons (patch v104.5): Its heal has a 45 second cooldown
 
 # Yi Ling | Knockout, Exceptional Kibble
 W: A shower of feathers came down, and every one of them stuck in the tree. The Yi Ling clings to trunks and cliffs, glides between them on wings of skin and plume, and is extremely disagreeable to all who pass by below. It throws its feathers as another creature might throw a dart. When it is truly annoyed it dives, and lets go of the whole lot together. The forest was full of color, and I was full of holes. It is really a very handsome bird.
@@ -117,9 +119,8 @@ d Abilities, Feather types: Razor by default; Bio Toxin for sleep, Sap for slime
 
 # Zuffin | Passive, any meat
 W: It was on the wall, and it was about to say something, and then it was gone. The Zuffin never begins a fight and never stays for one. It is small, bright, and airborne, and it treats every person as a possible net. If you are carrying something good to eat, however, one can see it struggle. It would come a little nearer. It would think better of it. I held out a sausage, and I looked in another direction, and I waited. After an hour there was no sausage.
-D: Lay some meat on the ground and stand back. When it has eaten, pick it up and put it on your shoulder, and now it will want to play. There are three games. First you fly together. Then it shows you colors, and you must remember them, and choose the eggs to match. Last, you throw it at something, which it adores. Then feed it more meat and begin again. Kibble does not amuse it. I have asked what else it can do, and it showed me the colors again.
+D: Lay some meat on the ground and stand back. When it has eaten, put it on your shoulder, and it will want to play. First you fly together. Then it shows you colors, and you must choose the eggs to match. Last, you throw it at something, which it adores. Feed it and begin again. Once yours, it will steal an egg from a wild nest unseen, and put up a shield about you. It will also explode, if thrown, and then fly back looking delighted. Kibble does not amuse it.
 w Behavior: Does not start fights; flies away without bait
 d Taming: Drop meat, pick it up, play flight, color memory and throw games, feed meat, repeat; kibble does not work
 d @Our data, from the wiki: Not rideable
-d @Find-out-later list: Its abilities are not known, and the text says so
-
+d @Studio Wildcard's Dragontopia launch post (Steam): Steals wild eggs unseen / Shields its rider / Launches as an explosive quill bomb and flies back

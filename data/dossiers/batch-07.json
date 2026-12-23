@@ -984,9 +984,9 @@
   "time": "Unknown",
   "diet": "Metal",
   "temperament": "Aggressive (Territorial)",
-  "taming": "Not settled: we have no confirmed way to get one",
+  "taming": "Rare reward from the Mad Mark mission on Alpha",
   "wild": "Somebody had left a heap of old machinery out to rust. When I bent to look for a part number, it bent to look at me. The Scrap Golem behaves just as its stony relations do. It lies still, it looks like rubbish, and it rises in a fury if disturbed. I could find no flesh on it, nor any engine. I could not find out what moves it, and to tell the truth I did not stay to try. I have met it once only, and I have never met anyone who has met it twice.",
-  "domesticated": "Here my notes grow thin. I have been told that it eats metal, and that it can be ridden by those few who have one. How they came to have it I do not know. Two of them told me, and their stories did not match. It fights like the others of its kind, slamming and spinning and throwing whatever it can lift, and it is hard to harm. When I learn more I will put it here. I have left some space.",
+  "domesticated": "No one finds this one by walking. It is a prize. There is an arena, kept by a person named Mad Mark, and those who beat him at his hardest are now and then given a golem for their trouble. Bob tells the story better than I do. It eats metal, and it can be ridden. It fights like the others of its kind, slamming and spinning and throwing whatever it can lift, and it is hard to harm. I asked how one wins against Mad Mark. I was told, by several people in bandages, to bring friends.",
   "claims": [
    {
     "claim": "Same creature family as the Rock Elemental: a pile until approached",
@@ -994,14 +994,19 @@
     "source": "ark.wiki.gg/wiki/Rock_Elemental (Behavior)"
    },
    {
-    "claim": "Eats metal; rideable; saddle at level 70. No source found for how to get one, so the text says it is not known",
-    "part": "Domesticated",
-    "source": "Our data, unsourced"
-   },
-   {
     "claim": "Slam, spin and rock throw; damage reduction, from the Rock Elemental page",
     "part": "Domesticated",
     "source": "ark.wiki.gg/wiki/Rock_Elemental (Abilities)"
+   },
+   {
+    "claim": "Rare reward for finishing the Club ARK mission Mad Mark on Alpha; needs Bob's Tall Tales",
+    "part": "Domesticated",
+    "source": "ARK patch notes v59.4 (Steam) and the Bob's Tall Tales store page"
+   },
+   {
+    "claim": "Eats metal; rideable",
+    "part": "Domesticated",
+    "source": "Our data, from ARK Smart Breeding and the wiki"
    }
   ]
  }

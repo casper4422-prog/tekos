@@ -1,6 +1,6 @@
-# Araneo | Not settled: our sources disagree
+# Araneo | Knockout, Superior Kibble
 W: I heard nothing at all, which with spiders is the worst possible news. The Araneo waits in dark caves, usually in a swarm, and it is quite content on walls. Its bite brings on sleep, and every strike leaves more webbing behind. Enough of it, and a victim can neither run nor jump. Worst of all is the one hanging from a thread overhead, for it hits hardest in the moments after it lets go. I now look up when entering a cave. It has not made me any happier.
-D: As a mount it changes how one thinks about a cave. A saddle lets me cling to walls, swing on lines of web, and drop from any height without a scratch. It can step in any direction without turning. Its webs bind whatever it fights, and creatures that die wrapped in them give up silk. It feeds on spoiled meat, and heals a little with every piece. I have grown fond of mine, provided I do not catch sight of it unexpectedly.
+D: It has to be knocked out first, and superior kibble is best, though spoiled meat will do. As a mount it changes how one thinks about a cave. A saddle lets me cling to walls, swing on lines of web, and drop from any height without a scratch. Its webs bind whatever it fights, and creatures that die wrapped in them give up silk. Every piece of spoiled meat heals it a little. I have grown fond of mine, provided I do not catch sight of it unexpectedly.
 w Abilities, Active: Bite causes torpor
 w Abilities, Webbed: Attacks stack webbing that slows; at full stacks the target cannot jump or sprint
 w Abilities, Ambush: Hits 50% harder just after dropping from a wall or web line
@@ -8,6 +8,8 @@ w Behavior: Lives in cave swarms
 d Abilities: Climbs, web lines, no fall damage, moves in every direction / Webbed kills give silk
 d Abilities, Carrion Feeder: Heals from spoiled meat
 d @Our data, from the wiki: Saddle at level 40
+d @ARK Smart Breeding's ASA file: Knockout tame
+d @Sportskeeda and DinoIndex on the May 2026 rework: Changed from passive to a standard knockout tame; Superior Kibble is best
 
 # Basilosaurus | Passive, Exceptional Kibble
 W: Something the size of a ship drifted beneath me, and I waited to be eaten. It went past. The Basilosaurus is among the gentlest giants in these waters, strolling through the shallows and tolerating anything that does not attack it. The difficulty is its company. Mantas follow it about in numbers, and sharks are seldom far behind them. It keeps near the surface for good reason, since its wounds close quickly there, while the depths slowly do it harm. I envy it the one habit and share the other.

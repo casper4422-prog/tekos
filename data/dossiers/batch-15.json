@@ -452,9 +452,9 @@
   "time": null,
   "diet": "Carnivore",
   "temperament": "Aggressive",
-  "taming": "Not settled: our data and the mod's numbers disagree",
+  "taming": "Raised from a stolen egg",
   "wild": "It was on the wall, and then the roof, and then my hat.",
-  "domesticated": "How one comes to own this one I have heard told two ways, by darts and by egg, and I have not settled it. It wears the ordinary saddle, though it has one of its own as well.",
+  "domesticated": "Darts are no use. It must be hatched from an egg, as with all its kind, and the parents will have views about that. It wears the ordinary saddle, though it has one of its own as well.",
   "claims": [
    {
     "claim": "About a 10% chance to appear in place of the normal version",
@@ -472,14 +472,14 @@
     "source": "S-Dino mod page"
    },
    {
-    "claim": "The site says knockout; the mod's file says it cannot be tamed directly, which points to an egg",
-    "part": "Domesticated",
-    "source": "Our data and the mod's own numbers"
-   },
-   {
     "claim": "Also has its own saddle",
     "part": "Domesticated",
     "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Can't be tamed directly, exactly like the normal one, which is hatched from a stolen egg",
+    "part": "Domesticated",
+    "source": "The mod's own file, and the mod's Steam change log (S-Deinonychus eggs)"
    }
   ]
  },
@@ -1596,9 +1596,9 @@
     "source": "S-Dino mod page"
    },
    {
-    "claim": "Knockout tame (the site says \"Altar Challenge\", with no source)",
+    "claim": "Knockout tame, same as the normal one",
     "part": "Domesticated",
-    "source": "Mod's own numbers"
+    "source": "The mod's own file"
    }
   ]
  },

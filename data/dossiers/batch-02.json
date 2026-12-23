@@ -6,9 +6,9 @@
   "time": "Seemingly Recent",
   "diet": "Carnivore",
   "temperament": "Aggressive",
-  "taming": "Not settled: our sources disagree",
+  "taming": "Knockout, Superior Kibble",
   "wild": "I heard nothing at all, which with spiders is the worst possible news. The Araneo waits in dark caves, usually in a swarm, and it is quite content on walls. Its bite brings on sleep, and every strike leaves more webbing behind. Enough of it, and a victim can neither run nor jump. Worst of all is the one hanging from a thread overhead, for it hits hardest in the moments after it lets go. I now look up when entering a cave. It has not made me any happier.",
-  "domesticated": "As a mount it changes how one thinks about a cave. A saddle lets me cling to walls, swing on lines of web, and drop from any height without a scratch. It can step in any direction without turning. Its webs bind whatever it fights, and creatures that die wrapped in them give up silk. It feeds on spoiled meat, and heals a little with every piece. I have grown fond of mine, provided I do not catch sight of it unexpectedly.",
+  "domesticated": "It has to be knocked out first, and superior kibble is best, though spoiled meat will do. As a mount it changes how one thinks about a cave. A saddle lets me cling to walls, swing on lines of web, and drop from any height without a scratch. Its webs bind whatever it fights, and creatures that die wrapped in them give up silk. Every piece of spoiled meat heals it a little. I have grown fond of mine, provided I do not catch sight of it unexpectedly.",
   "claims": [
    {
     "claim": "Bite causes torpor",
@@ -49,6 +49,16 @@
     "claim": "Saddle at level 40",
     "part": "Domesticated",
     "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Knockout tame",
+    "part": "Domesticated",
+    "source": "ARK Smart Breeding's ASA file"
+   },
+   {
+    "claim": "Changed from passive to a standard knockout tame; Superior Kibble is best",
+    "part": "Domesticated",
+    "source": "Sportskeeda and DinoIndex on the May 2026 rework"
    }
   ]
  },

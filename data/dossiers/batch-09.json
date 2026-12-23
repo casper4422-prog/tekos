@@ -99,7 +99,7 @@
   "temperament": "Extremely Territorial",
   "taming": "Passive, by knocking out one head at a time",
   "wild": "It argued with itself about which of them should have me. The Khoron has two heads. One is all venom, and what the other looks upon turns slowly to stone. It lives in a sanctum where the elements run wild, and it regards that as its own, along with everything that enters. It does not warn, or circle, or wait. I got behind a pillar. A moment later the pillar was a good deal greener on one side, and a good deal heavier upon the other.",
-  "domesticated": "Quiet one head, and then deal with its brother. The poisonous one falls to tranquilizers, and the stony one to explosives, or to a proper dragon's shield. Hook on to it and climb up while it is half asleep, and prove yourself with whichever power you hold, turning creatures to stone and breaking them, or bringing down domes. Then do the other. It flies, and it takes a saddle. It has more skills to learn than I have yet seen. I speak to both heads. It is only fair.",
+  "domesticated": "Quiet one head, then its brother. The poisonous one falls to tranquilizers, the stony one to explosives or a dragon's shield. Climb up while it is half asleep, and prove yourself with whichever power you hold. Afterward two may ride, a rider to each head. The stone head slows and freezes with its beam, grows walls and domes, and sets traps. The other breathes poison, and spits a ball of it that one may steer through the air. I speak to both heads. It is only fair.",
   "claims": [
    {
     "claim": "Aggressive, territorial two-headed dragon in the Elemental Sanctum; attacks at once",
@@ -122,9 +122,24 @@
     "source": "Our data, from the wiki"
    },
    {
-    "claim": "Has a skill tree; its moves are not listed there, so the text says so",
+    "claim": "Quartz Beam slows then freezes",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Khoron (Abilities)"
+    "source": "wikily.gg/ark-survival-ascended/dragon-skill-tree"
+   },
+   {
+    "claim": "Quartz walls, domes and traps",
+    "part": "Domesticated",
+    "source": "wikily.gg/ark-survival-ascended/dragon-skill-tree"
+   },
+   {
+    "claim": "Toxic Cone Breath and a guided toxic projectile (learned through the skill tree)",
+    "part": "Domesticated",
+    "source": "wikily.gg/ark-survival-ascended/dragon-skill-tree"
+   },
+   {
+    "claim": "One rider can handle poison while another handles traps",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Khoron (Utility)"
    }
   ]
  },
@@ -736,7 +751,7 @@
   "temperament": "Aggressive",
   "taming": "Passive, with a Nanuqo Offering",
   "wild": "It rained, and the rain froze on the way down, and I knew that I was not alone. The Nanuqo is the dragon of the scarlet snows. It calls up storms of ice and drives spikes through the drifts until its prey is locked where it stands. Then it bites, and I am told that the sound is like a window breaking. I heard a window break that night. I was a very long way from any window. I went back at first light and followed my own footprints home.",
-  "domesticated": "The towers of that country must be opened first, five of them, each at a cost in glacier crystals. Then you may craft its offering, and fulfill the tasks that go with it, which may be hides, or fish, or furs. Only after all this do you seek the dragon, and put it to sleep, and set the gift before it. The better the offering, the greater the dragon. It bears a rider and flies. It has many skills to be learned. I shall write them here when I have learned them.",
+  "domesticated": "The towers of that country must be opened first, five of them, each at a cost in glacier crystals. Then craft its offering, and fulfill the tasks that go with it. Only after all this do you seek the dragon, put it to sleep, and set the gift before it. The better the offering, the greater the dragon. It spits spikes and calls down frozen rain, and every hit chills its enemy further, until the creature stands locked in ice. One bite then does the rest. I have learned to look away for the bite.",
   "claims": [
    {
     "claim": "Roams the Scarlet Frost Lands of Dragontopia; freezing rain and ice spikes, then a bite that shatters frozen prey",
@@ -754,9 +769,14 @@
     "source": "Our data, from the wiki"
    },
    {
-    "claim": "Has a skill tree; its moves are not listed there, so the text says so",
+    "claim": "Freezing rain and icy spikes, then a bite that shatters the frozen",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Nanuqo (Abilities)"
+    "source": "Studio Wildcard's Dragontopia launch post (Steam)"
+   },
+   {
+    "claim": "Hits build Frost; full Frost freezes; the next bite shatters the ice for heavy damage",
+    "part": "Domesticated",
+    "source": "wikily.gg/ark-survival-ascended/dragon-skill-tree"
    }
   ]
  },

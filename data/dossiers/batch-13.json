@@ -95,9 +95,9 @@
   "time": "Seemingly Recent",
   "diet": "Carnivore",
   "temperament": "Aggressive (Web Ambush)",
-  "taming": "Not settled: our sources disagree",
+  "taming": "Knockout, Superior Kibble",
   "wild": "At last, a spider that one can see coming. I had thought that this would help. There were eleven of them.",
-  "domesticated": "It webs, swings, and climbs like the common sort, and radiation does it no harm. The taming of it is a matter that my sources still argue over.",
+  "domesticated": "It webs, swings, and climbs like the common sort, and radiation does it no harm. Knock it out, as you would the other, and offer superior kibble.",
   "claims": [
    {
     "claim": "Aberrant variant of the Araneo; the same creature with a glowing body",
@@ -118,6 +118,11 @@
     "claim": "Immune to radiation",
     "part": "Wild",
     "source": "ark.wiki.gg/wiki/Araneo (Variants)"
+   },
+   {
+    "claim": "Knockout tame, same as the normal one",
+    "part": "Domesticated",
+    "source": "ARK Smart Breeding's ASA file"
    }
   ]
  },
