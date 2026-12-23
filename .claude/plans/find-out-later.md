@@ -9,8 +9,8 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 3. Do **Alpha Ice, Lightning and Poison Wyverns** spawn on Dragontopia?
 4. Do **Aberrant Deinosuchus** and **Scorched Acrocanthosaurus** exist?
 5. **Carcharodontosaurus** and **Veilwyn**: the game files say knockout, Dododex says passive. TekOS says passive for now.
-6. Saddle levels nobody has published: Gigadesmodus, Drathorak, S-Direwolf, S-Griffin, S-Titanoscorpius.
-7. What is the custom kibble for **S-Dreadmare** called?
+6. Saddle levels nobody has published: Gigadesmodus, Drathorak, S-Direwolf, S-Griffin, S-Titanoscorpius, S-Mammoth, S-Andrewsarchus, S-Deinonychus, S-Desmodus, S-Fenrir, S-Maewing.
+7. Does the normal saddle also fit S-Mammoth, S-Andrewsarchus, S-Deinonychus, S-Desmodus and S-Maewing? The mod gives each its own.
 8. **S-Reaper Queen**: still in Wild & Bosses, no notes on the mod page.
 
 # Creatures you can own
@@ -41,9 +41,9 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 - Coelacanth, Giant Bee, Ichthyosaurus, Scout, Oasisaur, Aberrant Coelacanth, Aberrant Piranha, Aberrant Purlovia, Aberrant Salmon, Acrocanthosaurus, Moro Rex Gen 1, Moro Raptor Gen 1, Maeguana, Minotaurus, Seahorse, Cyclops, S-Maeguana, S-Queen Bee, Exo-mek, Liopleurodon, Pachyrhinosaurus, Piranha, Purlovia, Sabertooth Salmon, X-Ichthyosaurus, X-Sabertooth Salmon, Solwyn, Malwyn, Gloon, Aureliax, Thrall, S-Acrocanthosaurus, Zuffin, Vitryon, Silvanor, Nanuqo, Pyraxus, Qilin, Tidepup, Parrot, Burrowbuck, Drathorak, Palaeoctopus, X-Acrocanthosaurus, S-Qilin, S-Zuffin, S-Titanoscorpius, Moro Rex Gen 2, Moro Raptor Gen 2
 - **Thrall types** (13): Archer, Marksman, Deadeye, Demolisher, Enforcer, Gunslinger, Herald, Marauder, Piercer, Scattershot, Snarer, Subjugator, Warden
 
-## Taming food (7)
+## Taming food (6)
 
-- Titanosaur, Fjordhawk, Lamprey, S-Dreadmare (custom kibble), S-Titanoscorpius, Moro Rex Gen 2, Moro Raptor Gen 2
+- Titanosaur, Fjordhawk, Lamprey, S-Titanoscorpius, Moro Rex Gen 2, Moro Raptor Gen 2
 
 ## How it moves (3)
 

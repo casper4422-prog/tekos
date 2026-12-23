@@ -56865,8 +56865,8 @@
    "melee": 1.5,
    "speed": 0
   },
-  "saddleLevel": 32,
-  "saddleType": "Deinonychus Saddle",
+  "saddleLevel": null,
+  "saddleType": "S-Deinonychus Saddle",
   "saddleArmor": 25,
   "platformLimit": 0,
   "specialAbilities": [
@@ -56997,16 +56997,20 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "saddleSheet": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus S-Dino code sheet"
    }
   },
   "saddle": {
    "items": [
-    "Deinonychus Saddle"
+    "S-Deinonychus Saddle"
    ],
    "levels": {
-    "Deinonychus Saddle": 32
+    "S-Deinonychus Saddle": null
    },
-   "level": 32
+   "level": null
   },
   "rideable": true,
   "dododexTags": [
@@ -57036,7 +57040,8 @@
   ],
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
-   "Immune to radiation"
+   "Immune to radiation",
+   "Has its own saddle"
   ]
  },
  "S-Deinosuchus": {
@@ -58002,7 +58007,7 @@
    "speed": 0
   },
   "saddleLevel": null,
-  "saddleType": null,
+  "saddleType": "S-Fenrir Saddle",
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": [
@@ -58141,9 +58146,21 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "saddleSheet": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus S-Dino code sheet"
    }
   },
-  "saddle": null,
+  "saddle": {
+   "items": [
+    "S-Fenrir Saddle"
+   ],
+   "levels": {
+    "S-Fenrir Saddle": null
+   },
+   "level": null
+  },
   "rideable": true,
   "dododexTags": [
    "Battle Creatures",
@@ -58167,7 +58184,8 @@
    "Immune to radiation",
    "Can be bred",
    "Lives in snow",
-   "Keeps its abilities from the original ARK"
+   "Keeps its abilities from the original ARK",
+   "Has its own saddle, from yellow and purple supply drops"
   ]
  },
  "S-Fire Wyvern": {
@@ -58688,6 +58706,10 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "saddleSheet": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus S-Dino code sheet"
    }
   },
   "saddle": {
@@ -58717,7 +58739,7 @@
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
    "Flies backwards faster",
-   "Has its own saddle"
+   "Has its own saddle, from red supply drops"
   ]
  },
  "S-Ice Wyvern": {
@@ -59576,8 +59598,8 @@
    "melee": 1.0,
    "speed": 0
   },
-  "saddleLevel": 19,
-  "saddleType": "Maewing Saddle",
+  "saddleLevel": null,
+  "saddleType": "S-Maewing Saddle",
   "saddleArmor": 25,
   "platformLimit": 0,
   "specialAbilities": [
@@ -59718,16 +59740,20 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "saddleSheet": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus S-Dino code sheet"
    }
   },
   "saddle": {
    "items": [
-    "Maewing Saddle"
+    "S-Maewing Saddle"
    ],
    "levels": {
-    "Maewing Saddle": 19
+    "S-Maewing Saddle": null
    },
-   "level": 19
+   "level": null
   },
   "rideable": true,
   "dododexTags": [
@@ -59749,7 +59775,8 @@
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
-   "Weapons can be used while riding"
+   "Weapons can be used while riding",
+   "Has its own saddle, from yellow and purple supply drops"
   ]
  },
  "S-Mantis": {
@@ -101178,9 +101205,9 @@
   "realWorldBasis": "Dark horse / nightmare (mythological)",
   "sizeClass": "Large",
   "tamingMethod": "Knockout",
-  "tamingType": "Knockout, with its own custom kibble (unlocked at level 30)",
+  "tamingType": "Knockout, with Cursed Pegasus Food (unlocked at level 30)",
   "preferredKibble": null,
-  "favoriteFood": null,
+  "favoriteFood": "Cursed Pegasus Food",
   "tamingSpeed": "Moderate",
   "torpor": {
    "baseValue": 600,
@@ -101365,7 +101392,7 @@
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
-   "Tamed with its own custom kibble, unlocked at level 30"
+   "Tamed with Cursed Pegasus Food, unlocked at level 30"
   ]
  },
  "S-Acrocanthosaurus": {
@@ -101634,8 +101661,8 @@
    "melee": 2.05,
    "speed": 0
   },
-  "saddleLevel": 74,
-  "saddleType": "Andrewsarchus Saddle",
+  "saddleLevel": null,
+  "saddleType": "S-Andrewsarchus Saddle",
   "saddleArmor": 30,
   "platformLimit": 0,
   "specialAbilities": [
@@ -101777,16 +101804,20 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "saddleSheet": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus S-Dino code sheet"
    }
   },
   "saddle": {
    "items": [
-    "Andrewsarchus Saddle"
+    "S-Andrewsarchus Saddle"
    ],
    "levels": {
-    "Andrewsarchus Saddle": 74
+    "S-Andrewsarchus Saddle": null
    },
-   "level": 74
+   "level": null
   },
   "rideable": true,
   "dododexTags": [
@@ -101816,7 +101847,7 @@
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
    "Lives in grassland",
-   "Its saddle comes from yellow and red supply drops"
+   "Has its own saddle, from yellow and red supply drops"
   ],
   "tamingNotes": "The original honey ride also works."
  },
@@ -102858,8 +102889,8 @@
    "melee": 2.0,
    "speed": 0
   },
-  "saddleLevel": 74,
-  "saddleType": "Desmodus_Saddle",
+  "saddleLevel": null,
+  "saddleType": "S-Desmodus Saddle",
   "saddleArmor": 20,
   "platformLimit": 0,
   "specialAbilities": [
@@ -103048,18 +103079,20 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "saddleSheet": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus S-Dino code sheet"
    }
   },
   "saddle": {
    "items": [
-    "Desmodus_Saddle",
-    "Desmodus Saddle"
+    "S-Desmodus Saddle"
    ],
    "levels": {
-    "Desmodus_Saddle": 74,
-    "Desmodus Saddle": 74
+    "S-Desmodus Saddle": null
    },
-   "level": 74
+   "level": null
   },
   "rideable": true,
   "dododexTags": [
@@ -103075,7 +103108,8 @@
   ],
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
-   "Immune to radiation"
+   "Immune to radiation",
+   "Has its own saddle"
   ]
  },
  "S-Managarmr": {
@@ -138017,5 +138051,516 @@
   "saddle": null,
   "movement": "land",
   "carriedBy": null
+ },
+ "S-Mammoth": {
+  "id": "S_MAMMOTH_2530",
+  "name": "S-Mammoth",
+  "icon": "🐘",
+  "category": "harvesting",
+  "rarity": "common",
+  "source": "S-Dino Variants (Nekatus mod)",
+  "variants": [
+   "Standard",
+   "S-Variant"
+  ],
+  "dossierText": "I heard the herd before I saw it, and then I saw the one that did not belong. It stood nearly a third taller than the others, with tusks I first took for fallen trees and a faint shimmer in its coat. I expected to be trampled. Instead it took food from my hand, once it judged me experienced enough to offer it. The cold itself seems to retreat around it, whether it is wild or tamed, and its trumpet leaves attackers noticeably weaker than a common Mammoth's would. Tribes fit it with a platform saddle and build upon its back.",
+  "temperament": "Docile",
+  "diet": "herbivore",
+  "habitat": "Snow biomes, tundra, frozen mountains",
+  "realWorldBasis": "Woolly Mammoth",
+  "sizeClass": "Massive",
+  "tamingMethod": "Passive",
+  "tamingType": "Passive, with the same food as a normal Mammoth",
+  "preferredKibble": "Superior Kibble",
+  "favoriteFood": "Superior Kibble",
+  "tamingSpeed": "Slow",
+  "torpor": {
+   "baseValue": 550,
+   "depleteRate": "Slow"
+  },
+  "specialRequirements": "You need to be level 80 to tame it.",
+  "baseStats": {
+   "health": 1020,
+   "stamina": 330,
+   "oxygen": 150,
+   "food": 5000,
+   "weight": 500,
+   "melee": 48.0,
+   "speed": 100,
+   "torpor": 550
+  },
+  "statScaling": {
+   "health": 204.0,
+   "stamina": 33.0,
+   "oxygen": 15.0,
+   "food": 500.0,
+   "weight": 10.0,
+   "melee": 2.4,
+   "speed": 0
+  },
+  "saddleLevel": null,
+  "saddleType": "S-Mammoth Saddle (platform)",
+  "saddleArmor": 25,
+  "platformLimit": 0,
+  "specialAbilities": [
+   "Ready For War",
+   "Weight Reduction"
+  ],
+  "attackTypes": [
+   "Swing",
+   "Grab",
+   "Intimidate",
+   "Stomp"
+  ],
+  "canCarry": [],
+  "primaryRole": "Premier wood harvester",
+  "secondaryRoles": [
+   "Heavy transport",
+   "battle mount",
+   "thatch gatherer"
+  ],
+  "gatheringResources": [
+   "Wood",
+   "Thatch",
+   "Berries"
+  ],
+  "gatheringEfficiency": {
+   "Wood": 10,
+   "Thatch": 8
+  },
+  "environmentalResistances": [
+   "Cold immunity",
+   "Radiation immunity"
+  ],
+  "preferredBiome": "Snow biomes, tundra",
+  "oxygenRequirement": "Air breathing",
+  "breeding": {
+   "method": "gestation",
+   "eggTempMin": null,
+   "eggTempMax": null,
+   "incubationSeconds": null,
+   "gestationSeconds": 28571.4,
+   "maturationSeconds": 296296.3,
+   "matingCooldownMin": 64800,
+   "matingCooldownMax": 172800,
+   "colorRegionNames": [
+    "Body",
+    "Fur",
+    "Tusks",
+    "Underside"
+   ],
+   "colorRegions": 4
+  },
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "buffAuras": [
+   "Insulation"
+  ],
+  "debuffAbilities": [
+   "Trumpet cuts enemy damage by 40%"
+  ],
+  "uniqueMechanics": [
+   "Stronger trumpet debuff",
+   "insulation for nearby survivors",
+   "platform saddle"
+  ],
+  "spawnMaps": [
+   "Astraeos",
+   "Crystal Isles",
+   "Dragontopia",
+   "Extinction",
+   "Fjordur",
+   "Genesis Part 1",
+   "Genesis Part 2",
+   "Lost Colony",
+   "Lost Island",
+   "Ragnarok",
+   "The Center",
+   "The Island",
+   "Valguero"
+  ],
+  "spawnZones": [
+   "Snow biomes",
+   "Tundra"
+  ],
+  "rarityRating": "Common",
+  "levelRange": "1-150",
+  "packBehavior": "Herds (3-6)",
+  "territorialBehavior": "Defensive, protects its herd",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": false,
+  "bossFightCapable": true,
+  "pvpMeta": "Medium",
+  "resourceInvestment": "Medium",
+  "maintenanceLevel": "Medium",
+  "badgeCategories": [
+   "harvesting",
+   "combat",
+   "boss",
+   "mod"
+  ],
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "ASB asb-mod:912815",
+  "statScalingTamed": {
+   "health": 0.27,
+   "stamina": 0.1,
+   "oxygen": 0.1,
+   "food": 0.1,
+   "weight": 0.04,
+   "torpor": 0,
+   "melee": 0.1,
+   "speed": 0.015
+  },
+  "speedsCmPerSec": {
+   "walk": 150.0,
+   "walkSprintTamed": 360.0,
+   "swim": 300.0
+  },
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-23",
+    "sources": "ASB",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
+   },
+   "facts": {
+    "checkedAt": "2026-12-23",
+    "sources": [
+     "mod page"
+    ],
+    "fields": []
+   },
+   "maps": {
+    "checkedAt": "2026-12-23",
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
+   },
+   "fill": {
+    "checkedAt": "2026-12-23",
+    "sameAsNormal": "Mammoth"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-23",
+    "source": "curseforge.com s-dino-variants"
+   },
+   "saddleSheet": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus S-Dino code sheet"
+   }
+  },
+  "rideable": true,
+  "saddle": {
+   "items": [
+    "S-Mammoth Saddle (platform)"
+   ],
+   "levels": {
+    "S-Mammoth Saddle (platform)": null
+   },
+   "level": null
+  },
+  "dododexTags": [
+   "Pack Mules",
+   "Midgame"
+  ],
+  "carriedBy": [
+   "Gigadesmodus",
+   "Quetzal",
+   "Rhyniognatha",
+   "Aureliax",
+   "Tusoteuthis",
+   "Karkinos",
+   "Megalosaurus",
+   "Kaprosuchus",
+   "Procoptodon"
+  ],
+  "movement": "land",
+  "roles": [
+   "combat",
+   "boss",
+   "tank",
+   "support",
+   "transport",
+   "utility"
+  ],
+  "tamingNotes": "You need to be level 80 to tame it.",
+  "variantNotes": [
+   "Once tamed: 20% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "30% bigger, with larger tusks",
+   "Trumpet weakens enemy damage by 40% instead of 25%",
+   "Gives insulation to those near it, wild or tamed",
+   "Its body gives far more resources when harvested",
+   "Has its own saddle, from yellow supply drops"
+  ]
+ },
+ "S-Dunkleosteus": {
+  "id": "S_DUNKLEO_2531",
+  "name": "S-Dunkleosteus",
+  "icon": "🐟",
+  "category": "aquatic",
+  "rarity": "uncommon",
+  "source": "S-Dino Variants (Nekatus mod)",
+  "variants": [
+   "Standard",
+   "S-Variant"
+  ],
+  "dossierText": "Something glimmered below me in the dark water, and I assumed it was another Angler. Then the glimmer turned and showed me its armor. This Dunkleosteus keeps to the deepest, blackest parts of the sea, and it does something I have never seen its common cousin do: it swims backward. I once watched it drift straight through a swarm of jellyfish without so much as a shudder. Miners prize it above the ordinary kind, for ore, stone and oil weigh even less in its keeping.",
+  "temperament": "Territorial",
+  "diet": "carnivore",
+  "habitat": "Deep, dark water where Anglers live",
+  "realWorldBasis": "Dunkleosteus terrelli",
+  "sizeClass": "Large",
+  "tamingMethod": "Knockout",
+  "tamingType": "Violent taming with tranquilizers",
+  "preferredKibble": "Superior Kibble",
+  "favoriteFood": "Raw Mutton",
+  "tamingSpeed": "Slow",
+  "torpor": {
+   "baseValue": 1150,
+   "depleteRate": "Moderate"
+  },
+  "specialRequirements": "Deep ocean taming, excellent for oil and black pearl gathering",
+  "baseStats": {
+   "health": 710,
+   "stamina": 200,
+   "oxygen": 150,
+   "food": 2000,
+   "weight": 910,
+   "melee": 60.0,
+   "speed": 100,
+   "torpor": 1150
+  },
+  "statScaling": {
+   "health": 142.0,
+   "stamina": 20.0,
+   "oxygen": 15.0,
+   "food": 200.0,
+   "weight": 18.2,
+   "melee": 3.0,
+   "speed": 0
+  },
+  "saddleLevel": 44,
+  "saddleType": "Dunkleosteus Saddle",
+  "saddleArmor": 25,
+  "platformLimit": 0,
+  "specialAbilities": [
+   "Harvest Only",
+   "Weight Reduction"
+  ],
+  "attackTypes": [
+   "Bite"
+  ],
+  "canCarry": [],
+  "primaryRole": "Deep sea resource gatherer (oil, black pearls)",
+  "secondaryRoles": [
+   "Deep ocean exploration",
+   "underwater combat"
+  ],
+  "gatheringResources": [
+   "Oil",
+   "black pearls",
+   "raw fish meat",
+   "hide"
+  ],
+  "gatheringEfficiency": {
+   "Oil": 10,
+   "Black Pearls": 10,
+   "Fish Meat": 7
+  },
+  "speeds": {
+   "land": 0,
+   "flying": 0,
+   "swimming": 25,
+   "climbing": 0
+  },
+  "environmentalResistances": [
+   "Radiation immunity"
+  ],
+  "preferredBiome": "Deep ocean",
+  "oxygenRequirement": "Water breathing only",
+  "breeding": {
+   "method": "gestation",
+   "eggTempMin": null,
+   "eggTempMax": null,
+   "incubationSeconds": null,
+   "gestationSeconds": 28571.4,
+   "maturationSeconds": 296296.3,
+   "matingCooldownMin": 64800,
+   "matingCooldownMax": 172800,
+   "colorRegionNames": [
+    "Body",
+    "plates",
+    "fins",
+    "stripes",
+    "belly",
+    "head"
+   ],
+   "colorRegions": 6
+  },
+  "workstation": null,
+  "resourceProduction": null,
+  "structureFunctions": null,
+  "buffAuras": [
+   "None"
+  ],
+  "debuffAbilities": [
+   "None"
+  ],
+  "uniqueMechanics": [
+   "Swims backward",
+   "immune to jellyfish stun and dismount",
+   "extra weight reduction"
+  ],
+  "spawnMaps": [
+   "Astraeos",
+   "Ragnarok",
+   "The Island",
+   "Valguero"
+  ],
+  "spawnZones": [
+   "Deep, dark water where Anglers live"
+  ],
+  "rarityRating": "Uncommon",
+  "levelRange": "1-150",
+  "packBehavior": "Solitary",
+  "territorialBehavior": "Docile until threatened, then aggressive",
+  "difficultyRating": null,
+  "beginnerFriendly": false,
+  "endGameViable": false,
+  "bossFightCapable": false,
+  "pvpMeta": "Medium",
+  "resourceInvestment": "Medium",
+  "maintenanceLevel": "Low",
+  "badgeCategories": [
+   "harvesting",
+   "combat",
+   "utility",
+   "mod"
+  ],
+  "tameable": true,
+  "obtain": "tame",
+  "obtainNote": "ASB asb-mod:912815",
+  "statScalingTamed": {
+   "health": 0.27,
+   "stamina": 0.1,
+   "oxygen": 0.1,
+   "food": 0.1,
+   "weight": 0.04,
+   "torpor": 0,
+   "melee": 0.1,
+   "speed": 0.01
+  },
+  "audit": {
+   "numbers": {
+    "checkedAt": "2026-12-23",
+    "sources": "ASB",
+    "disputes": [],
+    "resolved": [],
+    "stillOpen": null
+   },
+   "facts": {
+    "checkedAt": "2026-12-23",
+    "sources": [
+     "mod page"
+    ],
+    "fields": []
+   },
+   "maps": {
+    "checkedAt": "2026-12-23",
+    "source": "mod page spawn rules + wiki Data:Spawn Map of the normal version"
+   },
+   "fill": {
+    "checkedAt": "2026-12-23",
+    "sameAsNormal": "Dunkleosteus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-23",
+    "source": "curseforge.com s-dino-variants"
+   }
+  },
+  "equipment": [
+   "Dunkleosteus Saddle"
+  ],
+  "saddle": {
+   "items": [
+    "Dunkleosteus Saddle"
+   ],
+   "levels": {
+    "Dunkleosteus Saddle": 44
+   },
+   "level": 44
+  },
+  "rideable": true,
+  "riderWeapons": false,
+  "shoulderPet": false,
+  "harvests": [
+   "Ammonite Bile",
+   "AnglerGel",
+   "Bio Toxin",
+   "Black Pearl",
+   "Cactus Sap",
+   "Chitin",
+   "Crystal",
+   "Hide",
+   "Keratin",
+   "Leech Blood",
+   "Metal",
+   "Obsidian",
+   "Oil",
+   "Organic Polymer",
+   "Pelt",
+   "Rare Mushroom",
+   "Raw Fish Meat",
+   "Raw Meat",
+   "Raw Prime Meat",
+   "Sand",
+   "Silica Pearls",
+   "Silk",
+   "Spoiled Meat",
+   "Stone",
+   "Sulfur",
+   "Thatch",
+   "Wood"
+  ],
+  "canDamage": [
+   "Stone",
+   "Adobe",
+   "Wood",
+   "Thatch",
+   "Greenhouse"
+  ],
+  "colorRegionNames": [
+   "Body",
+   null,
+   null,
+   null,
+   "Spots",
+   "Head"
+  ],
+  "dododexTags": [
+   "Gatherers",
+   "Midgame"
+  ],
+  "carriedBy": [
+   "Tusoteuthis"
+  ],
+  "movement": "water",
+  "roles": [
+   "combat",
+   "tank",
+   "transport",
+   "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Swims backward",
+   "Jellyfish can't stun or dismount it",
+   "Cuts metal, crystal, obsidian, stone and oil weight by 25% more than a normal one",
+   "Lives in dark, deep water with Anglers"
+  ]
  }
 }
