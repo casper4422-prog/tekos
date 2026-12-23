@@ -104,13 +104,13 @@ d @Our data: Tamed like the normal one unless noted, and has its abilities
 w @S-Dino mod page: Starts with Rex-level stats
 d @S-Dino mod page: Hits an area; does not heal
 
-# S-Deinonychus | Knockout, Exceptional & Extraordinary Kibble
+# S-Deinonychus | Not settled: our data and the mod's numbers disagree
 W: It was on the wall, and then the roof, and then my hat.
-D: There is no need to rob a nest for this one. Darts will do, and exceptional kibble or better. It wears the ordinary saddle, though it has one of its own as well.
+D: How one comes to own this one I have heard told two ways, by darts and by egg, and I have not settled it. It wears the ordinary saddle, though it has one of its own as well.
 w @S-Dino mod page: About a 10% chance to appear in place of the normal version
 d @S-Dino mod page: Immune to radiation
 d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
-d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @Our data and the mod's own numbers: The site says knockout; the mod's file says it cannot be tamed directly, which points to an egg
 d @S-Dino mod page: Also has its own saddle
 
 # S-Deinosuchus | Passive, Superior Kibble
@@ -366,7 +366,7 @@ d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
 d @Our data: Tamed like the normal one unless noted, and has its abilities
 w @S-Dino mod page: Stays awake in daytime, still stronger at night
 
-# S-Megaraptor | Special, Exceptional Kibble
+# S-Megaraptor | Knockout, Exceptional Kibble
 W: The fog came up, and there was no sound in it whatever, and I thought: the good one.
 D: Exceptional kibble. Alone, it does threefold harm to a lone enemy. A carcass mends it at once. And you may shoot from the saddle, if it leaves you anything.
 w @S-Dino mod page: About a 10% chance to appear in place of the normal version
@@ -374,6 +374,7 @@ d @S-Dino mod page: Immune to radiation
 d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
 d @Our data: Tamed like the normal one unless noted, and has its abilities
 d @S-Dino mod page: Triple damage when hunting alone instead of double; regenerates from corpses like an Argentavis; weapons can be used while riding
+d @Mod's own numbers: Knockout tame (the site says "Altar Challenge", with no source)
 
 # S-Mosasaurus | Knockout, Exceptional Kibble
 W: It rose out of the deep with its mouth open, like a cellar door, and it rose fast.

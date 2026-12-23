@@ -452,9 +452,9 @@
   "time": null,
   "diet": "Carnivore",
   "temperament": "Aggressive",
-  "taming": "Knockout, Exceptional & Extraordinary Kibble",
+  "taming": "Not settled: our data and the mod's numbers disagree",
   "wild": "It was on the wall, and then the roof, and then my hat.",
-  "domesticated": "There is no need to rob a nest for this one. Darts will do, and exceptional kibble or better. It wears the ordinary saddle, though it has one of its own as well.",
+  "domesticated": "How one comes to own this one I have heard told two ways, by darts and by egg, and I have not settled it. It wears the ordinary saddle, though it has one of its own as well.",
   "claims": [
    {
     "claim": "About a 10% chance to appear in place of the normal version",
@@ -472,9 +472,9 @@
     "source": "S-Dino mod page"
    },
    {
-    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "claim": "The site says knockout; the mod's file says it cannot be tamed directly, which points to an egg",
     "part": "Domesticated",
-    "source": "Our data"
+    "source": "Our data and the mod's own numbers"
    },
    {
     "claim": "Also has its own saddle",
@@ -813,11 +813,6 @@
   "wild": "There is an old story in which a wolf swallows the sun. I met it in the snow, and it had not made up its mind yet.",
   "domesticated": "Darts, and superior kibble. I would never have believed it. It keeps all of its ancient powers, it can be bred, and it takes a saddle, from the yellow crates and the purple.",
   "claims": [
-   {
-    "claim": "About a 10% chance to appear in place of the normal version",
-    "part": "Wild",
-    "source": "S-Dino mod page"
-   },
    {
     "claim": "Immune to radiation",
     "part": "Domesticated",
@@ -1571,7 +1566,7 @@
   "time": null,
   "diet": "Carnivore",
   "temperament": "Aggressive (solitary, attacks everything)",
-  "taming": "Special, Exceptional Kibble",
+  "taming": "Knockout, Exceptional Kibble",
   "wild": "The fog came up, and there was no sound in it whatever, and I thought: the good one.",
   "domesticated": "Exceptional kibble. Alone, it does threefold harm to a lone enemy. A carcass mends it at once. And you may shoot from the saddle, if it leaves you anything.",
   "claims": [
@@ -1599,6 +1594,11 @@
     "claim": "Triple damage when hunting alone instead of double; regenerates from corpses like an Argentavis; weapons can be used while riding",
     "part": "Domesticated",
     "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Knockout tame (the site says \"Altar Challenge\", with no source)",
+    "part": "Domesticated",
+    "source": "Mod's own numbers"
    }
   ]
  },

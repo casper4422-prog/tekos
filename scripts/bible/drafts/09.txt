@@ -120,15 +120,16 @@ d @Our data, from the wiki: Exceptional Kibble, Battle Tartare, saddle at level 
 d Abilities: Solitary Hunter: 66% more damage and 33% resistance with no other Megaraptor nearby / Double jump and stunning pounce / Invigoration shield when a target dies; no mate boost
 
 # Mek | Crafted | diet=Element (as fuel) | temp=None (it is a machine)
-W: You will only find a Mek where somebody has left one. It stands twice the height of a Rex, one arm a sword and the other a gun, with its head bowed, waiting. It is not alive, and I hope that this is so, as I have never been stared at like that by anything that was. It does not hunt or eat or sleep. Yet I found one alone on a hillside, quite rusted, with a bird's nest in the crook of its elbow. It had not moved. I would like to think that it could have.
+W: You will only find a Mek where somebody has left one. It stands more than ten meters tall, one arm a sword and the other a gun, waiting. It is not alive, and I hope that this is so, as I have never been stared at like that by anything that was. It does not hunt or eat or sleep. Yet I found one alone on a hillside, quite rusted, with a bird's nest in the crook of its elbow. It had not moved. I would like to think that it could have.
 D: One assembles it, step by step, at a tek replicator, climbs in, and gives it Element to run on. It cuts, it shoots, and its attacks can harm any kind of building. Its boots carry it over the ground, until they overheat and it falls. It accepts modules for its shoulders: a shield, a cannon, a rack of missiles, and more. It can mend itself when nobody is inside. It is the most powerful thing that I have ever driven into a tree. It did not blame me. The tree did.
 w Behavior: Only exists where survivors deploy it; stares while idle or fighting
+w Info box: 10.5 meters tall
 d Taming: Yours at once when you deploy an Unassembled Mek
 d @Our data, from the wiki: Rideable; crafted
 d Abilities: Sword and gun; damages any structure / Jet Boots build heat and drop at 100% / Runs on Element / Modules (M.D.S.M., M.O.M.I., M.R.L.M., M.S.C.M.) / Self-repair with no operator
 
 # Morellatops | Knockout, Simple Kibble
-W: I was thirsty enough to be talking to it, and it was listening. The Morellatops is a mild thing with horns, and three great humps where it keeps its water. It drifts from oasis to oasis with two or three friends. Alone it runs from trouble. In company it will stand and fight, to the last but one. The last one runs. I understood that. I was sitting in the shade of its flank at the time, and I do not know which of us was the more glad of the other.
+W: I was thirsty enough to be talking to it, and it was listening. The Morellatops is a mild thing with horns, and great humps where it keeps its water. It drifts from oasis to oasis with two or three friends. Alone it runs from trouble. In company it will stand and fight, to the last but one. The last one runs. I understood that. I was sitting in the shade of its flank at the time, and I do not know which of us was the more glad of the other.
 D: Get up on a ledge if there are several, and be ready for a chase if there is one. Simple kibble satisfies it. No one ought to enter the desert without a Morellatops. It fills its humps from any pool, from rain, or even from berries, and you may drink from it whenever you need to. It also waters the crops around it entirely of its own accord. The saddle is easily made. It has saved my life four times. I named it after a fountain at home.
 w Behavior: Passive; defensive in groups, fighting until one is left, which flees
 d Combat: Shoot from a ledge if there are several; a lone one runs

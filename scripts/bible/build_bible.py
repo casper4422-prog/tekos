@@ -86,15 +86,19 @@ log=[x.split('|',3) for x in subprocess.run(['git','-C',R,'log','--format=%h|%ad
 ws=wb.active; ws.title='Start here'; ws.sheet_view.showGridLines=False
 nC,nS,nU=len(cre)+1,len(rows)+1,len(U)+1
 cl=[[b['name'],c['part'],c['claim'],c['source'],None,None] for b in dos.values() for c in b['claims']]
-dr=[[n,dos[n]['batch'] if n in dos else None,'Draft, waiting for you' if n in dos else 'Not started',dos[n]['wild'] if n in dos else None,dos[n]['domesticated'] if n in dos else None,None,None] for n in names if d[n]['obtain']!='hidden']
-dr.sort(key=lambda r:(r[1] is None,r[1] or 0,r[0].lower()))
+ap=json.load(open(R+'/scripts/bible/approvals.json'))
+GR=lambda b:None if not b else 'The Island' if b<=6 else 'Rest of the vault' if b<=12 else 'Variants' if b<=15 else 'Wild & Bosses'
+dr=[[n,GR(dos[n]['batch']) if n in dos else None,('Approved' if n in ap else 'Draft, waiting for you') if n in dos else 'Not started',' · '.join(x for x in (dos[n]['diet'],dos[n]['temperament'],dos[n]['taming']) if x and x!='None') if n in dos else None,dos[n]['wild'] if n in dos else None,dos[n]['domesticated'] if n in dos else None,*ap.get(n,[None,None])] for n in names if d[n]['obtain']!='hidden']
+dr.sort(key=lambda r:(dos[r[0]]['batch'] if r[0] in dos else 99,r[0].lower()))
+order={'The Island':0,'Rest of the vault':1,'Variants':2,'Wild & Bosses':3,None:4}
+dr.sort(key=lambda r:(order[r[1]],r[0].lower()))
 nD,nK=len(dr)+1,len(cl)+1
 T=[('TekOS creature bible',None),(f'Built from data/species.json, commit {log[0][0]} ({log[0][1]}). It is a copy: changing a cell here does not change the site.',None),(None,None),
 ('The count',None),
 ('Creatures in the database',f"=COUNTA(Creatures!A2:A{nC})"),('In the vault',f'=COUNTIF(Creatures!B2:B{nC},"Vault")'),('Wild & Bosses',f'=COUNTIF(Creatures!B2:B{nC},"Wild & Bosses")'),('Hidden from the site',f'=COUNTIF(Creatures!B2:B{nC},"Hidden")'),
 (None,None),('What is not solid yet',None),
 ('Creatures with no stats published',f'=COUNTIF(Sources!C2:C{nS},"No stats published")'),('Creatures with stats but no recorded source',f'=COUNTIF(Sources!C2:C{nS},"No source")'),('Creatures whose basic facts have no recorded source',f'=COUNTIF(Sources!D2:D{nS},"No source")'),('Creatures whose maps have no recorded source',f'=COUNTIF(Sources!E2:E{nS},"No source")'),('Creatures still holding old text nobody has checked',f'=COUNTIF(Sources!J2:J{nS},"?*")'),('Gaps on the find-out-later list',f'=COUNTA(Unknowns!B2:B{nU})'),
-(None,None),('Dossiers',None),('Drafts waiting for you',f'=COUNTIF(Dossiers!C2:C{nD},"Draft*")'),('Approved by you',f'=COUNTIF(Dossiers!F2:F{nD},"OK")'),('Not started',f'=COUNTIF(Dossiers!C2:C{nD},"Not started")'),('Claims in the drafts',f"=COUNTA('Dossier claims'!C2:C{nK})"),('Claims with no source',f"=COUNTA('Dossier claims'!C2:C{nK})-COUNTA('Dossier claims'!D2:D{nK})"),
+(None,None),('Dossiers',None),('Drafts waiting for you',f'=COUNTIF(Dossiers!C2:C{nD},"Draft*")'),('Approved by you',f'=COUNTIF(Dossiers!G2:G{nD},"OK")'),('Not started',f'=COUNTIF(Dossiers!C2:C{nD},"Not started")'),('Claims in the drafts',f"=COUNTA('Dossier claims'!C2:C{nK})"),('Claims with no source',f"=COUNTA('Dossier claims'!C2:C{nK})-COUNTA('Dossier claims'!D2:D{nK})"),
 (None,None),('How to catch me',None),
 ('Making things up: find the creature on Sources or the line on Dossier claims. No source there means do not trust it.',None),('Doing too much: check what I did against Rules and Your rulings. If it is on neither, I should have asked.',None),('Quiet changes: every change to the data is on Change log. Totals above should only move when a change there explains it.',None),('Yellow cells are yours. Pick OK or Fix on Dossiers, and Right or Wrong on Dossier claims. For example: Fix, "Argys do not live there on Island".',None)]
 for a,b in T: ws.append([a,b])
@@ -107,8 +111,8 @@ for r in ws.iter_rows(min_row=1,max_row=len(T)):
 ws.column_dimensions['A'].width=88; ws.column_dimensions['B'].width=12; ws.page_setup.fitToWidth=1; ws.page_setup.fitToHeight=0; ws.sheet_properties.pageSetUpPr.fitToPage=True
 sheet('Rules',['Rule','What it covers','Where it came from'],rules,[80,22,34])
 sheet('Your rulings',['Date','You decided','About'],rulings,[13,90,24])
-x=sheet('Dossiers',['Creature','Batch','Status','Wild','Domesticated','Your call','Your notes'],dr,[24,8,22,70,70,12,36],(6,7))
-dv=DataValidation(type='list',formula1='"OK,Fix"',allow_blank=True); x.add_data_validation(dv); dv.add(f'F2:F{nD}')
+x=sheet('Dossiers',['Creature','Group','Status','Diet, temperament, taming','Wild','Domesticated','Your call','Your notes'],dr,[24,17,22,34,70,70,12,36],(7,8))
+dv=DataValidation(type='list',formula1='"OK,Fix"',allow_blank=True); x.add_data_validation(dv); dv.add(f'G2:G{nD}')
 x=sheet('Dossier claims',['Creature','Section','What the dossier says','Source','Your check','Your notes'],cl,[20,15,64,58,12,36],(5,6))
 dv=DataValidation(type='list',formula1='"Right,Wrong"',allow_blank=True); x.add_data_validation(dv); dv.add(f'E2:E{nK}')
 sheet('Creatures',ch,cre,[26,15,14,18,14,24,10,30,12]+[10]*len(keys)+[36,44,44,60])

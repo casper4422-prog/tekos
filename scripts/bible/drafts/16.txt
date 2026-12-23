@@ -1,0 +1,501 @@
+# Ammonite | Cannot be tamed
+W: I had an ammonite on my desk at home, turned to stone. This one looked back at me. It does nobody harm, drifting along the ocean floor inside its spiral. But when it is struck it lets out a green ink, and every wild thing nearby loses its temper at once, on land as well as in the sea. It is not the Ammonite that you need fear. It is everybody else.
+w Behavior: Passive; when attacked, its ink enrages nearby wild animals, including land ones
+w Abilities: Also sprays its killer
+
+# Attack Drone | Cannot be tamed
+W: It does not land, and it does not hurry. The Attack Drone hangs above you and shoots, and moves off a little, and shoots. It serves the Overseer. When one is brought down it falls spinning and burning and then bursts, so I would suggest not standing beneath it to cheer. I did stand beneath it, and I did cheer. It leaves a piece of Element behind, for one's trouble.
+w Behavior: Hovers high, keeps its distance and shoots; crashes and explodes, dropping one Element
+w Intro: Minion of the Overseer
+
+# Defense Unit | Cannot be tamed
+W: It came down the corridor as a ball, stopped, and turned out to have claws. The Defense Unit guards the Overseer, and it can also be met strolling through the last city, where it attacks the monsters, and also anyone else. I believe that something in it has broken. It seemed to be trying to help. I should not like to be helped again.
+w Behavior: Rolls up to enemies, then slashes; in Extinction it fights creatures but also attacks you and your tames
+
+# Beyla | Cannot be tamed
+W: The walls of the cave were made of honey, and the whole cave hummed one note. Beyla is the queen at the heart of it, larger than any house I have lived in. She has subjects without number, and they take her side. Bring whatever hates insects. The Megatherium is delighted to be asked. I got out with my life and with honey in both boots.
+w Info: Boss of Fjordur, in the Honey Cave
+w Strategy: Megatherium is recommended because of its bug-killing boost against her minions
+
+# Steinbjörn | Cannot be tamed
+W: A hill of ice got up on its hind legs, in a country so cold that my breath fell down. Steinbjörn is a bear as the old songs meant the word. Blows that would fell a Rex hardly part its fur. The cold does half of its work for it. I have it on good authority that it is the hardest of its three neighbors. I did not go round and compare.
+w Info: World boss of Fjordur, in Jotunheim
+w Strategy: 90% damage reduction; the cold itself drains health; possibly the hardest of the three world bosses
+
+# Hati and Sköll | Cannot be tamed
+W: There are two wolves in the sky country, and the old tale has them chasing the sun and the moon. They have stopped chasing. Hati is the harder to kill, and calls lesser wolves to his side. Sköll is easier, provided that Sköll does not reach you first. Choose one of them and see it through. They will both have chosen you.
+w Strategy: Two Fenrir bosses in Asgard; Hati has more health and summons Fenrir; Sköll hits harder with less health; focus on one
+
+# Fenrisulfr | Cannot be tamed
+W: It was not in the snow. I came to understand that the snow was on account of it. Fenrisúlfr is the father of the wolves of winter, and its hall is colder than the space between the stars. There is a river there, and creatures that take strength from water should be made to stand in it. If you should win, it gives up one of its own children. I did not win. I left while it was yawning.
+w Intro: Boss of Fjordur; gives a Fenrir as reward
+w Strategy: Freezing arena with a river; tames with a hydrated buff do well
+
+# Fenrir | Reward for defeating Fenrisúlfr
+W: I met one that belonged to somebody, and I was allowed to touch it, and my glove stuck. The Fenrir is a wolf of living frost. It is never seen running free, but fights at the side of greater wolves, and it goes only to those who have brought down their sire. It bites with cold, and its howl freezes everything around it where it stands. Then it wears its own ice as armor. It also keeps food fresh. I find that very endearing.
+w Behavior: Never in the wild; appears in the Hati and Sköll and Fenrisúlfr fights
+w Abilities: Ice bite slows; howl freezes enemies for 10 seconds and raises its armor
+w Intro: Obtained only by defeating Fenrisúlfr; its inventory refrigerates
+
+# Broodmother Lysrix | Cannot be tamed
+W: I have written that I dislike spiders. I had not met their mother. Broodmother Lysrix waits at the far side of a portal, vast and gleaming, and her children pour out from around her feet. She spits acid, she binds with web, and her venom brings on sleep. She is one of the three great guardians. If you come well prepared she can be beaten without much subtlety. I came with a notebook.
+w Strategy: Spawns Araneo, slows with webs, shoots acid, causes torpor; beatable with the right tames
+w Intro: Reached by a portal; also in The Lair on Valguero
+
+# Megapithecus | Cannot be tamed
+W: Up in a temple in the snow there sits a very old king, and he has scars, and he does not get up at once. The Megapithecus is an ape beyond all proportion. When he does rise he hurls what is to hand, and he calls his cousins, large and small. He is reckoned the least of the three guardians. I would ask you to stand in front of him before you use the word least.
+w Strategy: Weakest of the three Island guardians; spawns Mesopithecus and Gigantopithecus; its arena is a snowy mountain temple, so dress warmly
+w Appearance: Scarred, white-furred giant ape
+
+# Dragon | Cannot be tamed
+W: I am a scientist. There was a dragon. I have not been able to connect those sentences to my satisfaction. It is the last and the worst of the island's guardians, and what makes it so is the fire. It does not care how strong a creature is. It takes a share of whatever life is there, and so the mightiest burn just as the meek do. Numbers will not save you. I felt that heat from a mile off, and I closed the book.
+w Strategy: Strongest of the three Island guardians; its fire takes 20% of a target's maximum health, so brute force does not work well
+
+# Overseer | Cannot be tamed
+W: At the end of everything there was a small bright shape, turning, exactly like the one that is set in my wrist. The Overseer sees to us all. It can become other things, and has the faces of the guardians that you thought you had beaten. It hides behind a shield, sends out its machines, and sweeps the hall with light that throws a rider down. I had so many questions for it. It did not appear to have been built for answers.
+w Behavior: Raises a shield while it spawns Attack Drones and Defense Units, then fires beams that stun and dismount
+w Strategy: Four forms with separate health; its main form looks like a Specimen Implant
+
+# Manticore | Cannot be tamed
+W: It stood on a pinnacle of rock with the sun behind it, and it roared, and then it came down. A lion, wings, and a scorpion's tail: somebody was not able to choose. The Manticore fights from the air, diving and scattering spines whose poison leads to sleep. The sand underneath is full of worms. There is a stone platform, and it is a very good platform, and I would stay on it.
+w Behavior: Starts on a high rock, then flies, dives and bites
+w Strategy: Tail and bolts cause torpor; Deathworms fill the arena floor, Rock Elementals come later; stay on the platform
+
+# Deathworm | Cannot be tamed
+W: The dune took a breath. Then it opened, and I could have walked in upright. The Deathworm lies under the hottest sand, and it is offended by footsteps. One sees only a ripple, coming on, and it can keep that up for longer than you can. When it rises it strikes, again and again. The sand is what it owns. Rock is not. I spent a night upon a rock no bigger than a table, and we both knew it.
+w Behavior: Attacks anyone too close; moves under the sand as a small heap; chases persistently; lunges when it surfaces
+w Abilities: Bite does 225 damage; can only move while buried
+
+# Iceworm Male | Cannot be tamed
+W: There are holes in the floor of the Frozen Dungeon, and it was very quiet. The Iceworm hides beneath and comes up all at once, and it can ruin good armor in a few blows. They are not hard to kill. It is only that there is always another one, and it is always behind you. Do not stop to admire the ice. I do realize whom I am talking to.
+w Behavior: Burrowed in the Frozen Dungeon; emerges when you get close; also a minion in the Nunatak fight
+w Strategy: High damage, easily killed; more appear if you stay in one room
+
+# Iceworm Queen | Cannot be tamed
+W: One falls down the waterfall into the dark, and stands up, dripping, and she comes to see who it is. The Iceworm Queen rules the bottom of the Ice Caves. She will not appear for a person on horseback, so to speak. She requires that you come on foot. The more of you there are the stronger she is. A few good shots and one good shield will do it. I was the shield. I have a new respect for shields.
+w Behavior: Emerges in her arena only if you fall in without riding
+w Strategy: Gains 10 levels per challenger; shield in front, shooters behind
+
+# Lava Elemental | Cannot be tamed
+W: A temple stood at the center of a burning lake, and part of the temple sat up. The Lava Elemental is a hill of molten stone that wakes when someone enters, and flings pieces of itself at them. It takes only a couple of those. There are ledges, high up and opposite the door, from which one may shoot and hardly be reached. I would like to thank whoever left the rope.
+w Behavior: Wakes and throws molten rocks when you enter its arena
+w Strategy: A couple of hits kill; high ledges are safe; grows 10 levels per player
+w Info: Dungeon boss of Ragnarok
+
+# Spirit Direwolf | Cannot be tamed
+W: I could see the wall through the wolf. It is one of a pair that keeps the labyrinth on Ragnarok, along with the ghost of a bear, and it is no kinder for being dead. It bit me. I had been wondering whether it could.
+w Variants: Ghostly Direwolf in the dungeon boss fight of Life's Labyrinth, Ragnarok
+
+# Spirit Dire Bear | Cannot be tamed
+W: It came through the passage, which was too small for it, and it did not trouble about that at all. This is the ghost of a great bear, set to guard Life's Labyrinth beside a ghostly wolf. I found that running from it warmed me up. I had been told that spirits were cold.
+w Variants: Ghostly Dire Bear in the dungeon boss fight of Life's Labyrinth, Ragnarok
+
+# Nunatak | Cannot be tamed
+W: They had been guardians once, those two great bodies lying in the ice, a dragon and a Manticore. The thing that had done it was still there. Nunatak is a Wyvern so cold that it froze the heart of a whole land. It stays in the air as long as it likes, and while it does the worms come up. You may not fly after it. You can only hold on, and shoot, and wait until it comes down.
+w Behavior: Brutal Wyvern that froze the heart of Ragnarok and killed its Dragon and Manticore
+w Strategy: No flyers allowed; Iceworm minions appear while it flies; use ranged weapons
+
+# Grendel | Cannot be tamed
+W: One hears him first, above, moving about in the dark. Grendel drops from the shadow of the ceiling, strikes, and is gone back up before a sword can be raised. First come his Vultures and his Deinonychus. When they are dead there are braziers to be lit, and light is what he cannot endure. It brings him down, and for a short while you may hurt him. Then the light goes, and one does it all again.
+w Strategy: Leaps down from the dark; kill his Vulture and Deinonychus wave, light the marked brazier, and he comes down to be attacked; bleed works well; deals percentage damage
+w Info: Guardian of Valguero
+
+# Natrix | Cannot be tamed
+W: The garden was full of statues, and they were all of people running. Natrix has serpents for hair, and wears them drawn over her face like a veil. She goes low along the ground, as a snake does, and none too quickly. She has no need to be quick. What she looks upon stops. Keep well away, let your creatures go ahead, and do not try to see what is behind the veil. I counted the statues. One of them was holding a pencil.
+w Appearance: Medusa-like guardian who covers her face with her snake hair and slithers low
+w Behavior: Humans and Cyclops turned to stone fill her lair
+w Strategy: Slow; her stun and minions are the danger; keep your distance
+
+# Thodes | Cannot be tamed
+W: He filled the doorway, and then he had to duck. Thodes is a Cyclops, and he carries a club, and I do not think that he has ever needed a second idea. Almost nothing hurts him. But at times his one great eye begins to glow and throb, and a bullet in it at that moment will bring him to his knees. You must be able to aim while something that size is walking toward you. I found that I was not.
+w Appearance: Large Cyclops with a club
+w Strategy: Takes reduced damage until its eye pulses; shoot the eye to stun and weaken it; this mechanic is required
+
+# Hydraskos | Cannot be tamed
+W: Five heads rose out of the smoke, and each of them breathed something different. Fire, ice, lightning, poison, and one that seemed to breathe the dark itself. Hydraskos has never been broken, or so it is called. Do not stand in front of it. Come from behind, by the tail, with something patient to take the blows and something with sharp claws to make it bleed. I came from behind. There was a head there too, looking bored.
+w Strategy: Five heads with fire, ice, dark, lightning and poison breath; attack from behind; Stegosaurus to tank and Deinonychus to bleed; all five heads can be destroyed
+w Intro: Guardian of Astraeos, "the Unbroken"
+
+# Minotarchos | Cannot be tamed
+W: I went into the labyrinth with a ball of string. I had read the right books. At the middle of it stands Minotarchos, and he stands over a prize, and he will not be reasoned with. He is the lord of all such creatures. I looked round the last corner, and he looked round it at the same time, from the other side. I followed the string home. I wound it up as I ran.
+w Intro: Boss of Astraeos; guards an artifact inside his labyrinth
+
+# Cave Minotaur | Cannot be tamed
+W: They were standing about in the dark, two or three of them, like men outside a tavern. These are the common sort of Minotaur, and they keep watch over the hunter's artifact in the caves of Astraeos. They are as strong as a Rex, and a great deal more nimble. They cannot be won, and are not to be mistaken for the Minotaurus of the open fields. I mistook them. We have agreed to say no more about it.
+w Behavior: Untameable; attack any intruder; groups of two or three near the artifact
+w Strategy: Fast, agile, about as strong as a Rex
+w @Our data: Separate from the Minotaurus of the Astraeos Mythological mod
+
+# Erymanthian and Kalydonios | Cannot be tamed
+W: Two boars came out of two old stories, and stood side by side. They are named Erymanthian and Kalydonios, and hunters of both went into legend, chiefly by being killed. They fight as a pair, somewhere in the region of Lemnokis. I must confess that this is all I know. I had meant to stay and learn which was which. They both turned around at the same time, and it no longer seemed important.
+w @Our data, unsourced: Duo miniboss in the Lemnokis region of Astraeos; nothing more is known, and the text says so
+
+# Kroaratos | Cannot be tamed
+W: The fire was coming downhill, against all custom, and it had tusks. Kroaratos is a boar the size of a storm, wrapped in flame. It goes for the heaviest creature it can see, and one may make use of that, if one has a heavy friend who does not mind. When it bursts, get away. It is very nearly the equal of a Titan. A burst of cold foam will put it out for a time. I had a wet handkerchief.
+w Strategy: Explosion does 1,500 to 1,700 damage; targets the highest drag weight; Extinguisher Grenades put out its flames; about as hard as a Titan
+
+# Colossus | Cannot be tamed
+W: There was a statue by the road, and I sat down at its foot to have my lunch, and it moved its foot. The Colossus is a giant, summoned up with the hearts and trophies of lesser beasts. It is mighty, but slow, and its skin is no harder than another's. They say it is the least troublesome of its kind upon those islands. I finished lunch elsewhere. I noticed that it had gone back to its place, looking out to sea.
+w Strategy: Summoned with tributes; slow, no natural damage resistance; arguably the easiest miniboss on Astraeos
+
+# Thanatos | Cannot be tamed
+W: Once a day, on the island of Therokis, something walks. It does not walk for long. Thanatos kills whatever is before it, and there is no reason to it that I could find. It is as large as a Titan and quite as strong. Those who go to meet it have a quarter of an hour, and after that it is gone, whether they have finished or not. I saw it from the harbor. The gulls had stopped calling.
+w Behavior: Roams Therokis killing everything; spawns once a day for a short time
+w Strategy: 15 minutes to defeat it before it disappears; massive like the Titans
+
+# Shallocis | Cannot be tamed
+W: Arms were coming down out of the clouds. I had always supposed that they came up. Shallocis is called the Void Above, a kraken that has made the sky its sea. A barrier keeps it from all harm, and that barrier is held up by its arms. Cut them, every one, and it can be reached at last. I had thought that I was tired of tentacles. I had been thinking too small.
+w Intro: "The Void Above", an enormous kraken boss of Astraeos
+w Strategy: Protected by a barrier until all its tentacles are destroyed
+
+# Abyssalus | Cannot be tamed
+W: The trench went down, and then the trench opened an eye. Abyssalus is the Void Beneath, twin to the one that hangs above, and it is older than the water, I should think. Nothing touches it until its arms are gone. Its young will take hold of a swimmer and carry them off alone. Go in numbers. One tribe took fifteen Megalodons. They told me about it afterward, very quietly, in a well-lit room.
+w Intro: "The Void Beneath", a colossal kraken boss of Astraeos
+w Strategy: Barrier until its tentacles are destroyed; squid minions grab and isolate players; 15 strong Megalodons can clear it
+
+# Kirayli | Cannot be tamed
+W: There is a hill with a ring of flowers on it, and in the ring there is a gray sheep. Step over the flowers and it will put its head down and push you back out again. It isn't strong. It does you no real harm. I went up three times, and was put out three times, very firmly, and on the third I understood. It is not guarding any treasure. It is guarding the flowers. I went around.
+w Appearance: Territorial grey sheep on a hill in a ring of flowers; headbutts anyone who steps in
+w Strategy: Very weak; no reason to kill it
+
+# Pulmonoscorpius Monarch | Cannot be tamed
+W: I knew that they must come from somewhere. She sat in a ruined hall at the bottom of the world, and the young ones went in and out between her legs. The Monarch is a scorpion grown out of all reason, and every bit as hostile as you would suppose. The mightiest of tames will make an end of her quickly enough. I had come with the least mighty. It was a Dodo. It was very brave.
+w Intro: Massive scorpion of Astraeos
+w Strategy: Strong tames such as Giganotosaurus or Carcharodontosaurus kill it quickly
+
+# Rhyniognatha Drone | Cannot be tamed
+W: Down in the desert hive the workers are smaller than their queens. That is to say, they are the size of a pony. Two, three, or four of them fly together, and all of them think that you have come to steal something. They are weaker than the full-grown sort. They do not carry the scent that a tamer would be looking for. I had been looking for the way out.
+w Variants: Smaller, weaker Rhyniognatha in the hive in Pyranthos; groups of 2 to 4; no pheromones, but drops organic polymer
+
+# Skeleton Piercer | Cannot be tamed
+W: There was a chest in the ruins, and there was a dead man leaning on it. He straightened up. The Piercer guards treasure in the desert, with others of his sort, and he attacks anybody that he sees. He has had a great while to practice. His aim has not suffered.
+w Behavior: Hostile; guards treasure chests in the Pyranthos desert; attacks on sight
+
+# Skeleton Snarer | Cannot be tamed
+W: It looked as if it had been waiting for someone, and I am afraid that it was me. The Snarer is a skeleton like the rest, posted at some old chest and faithful to it. I have often wondered what is in those chests. I think that by now I should be disappointed.
+w Behavior: Hostile; guards treasure chests in the Pyranthos desert
+w Appearance: Skeletal Thralls in broken armor with spears, crossbows or swords
+
+# Skeleton Warden | Cannot be tamed
+W: He stood in the doorway with a blade in his hand and nothing at all in his ribs. The Wardens do the close work in those ruins. They come at you all together, and that is where the trouble is, as each alone is only bones. Deal with them before you put a hand on the lid. I say this as someone who lifted the lid.
+w Behavior: Hostile; guards treasure chests; dangerous in numbers
+w Strategy: Clear the skeletons before looting
+
+# Stone Sentinel | Cannot be tamed
+W: A gargoyle was sitting on the tower, and I admired the workmanship, and it took off. The Sentinels are made of the same stuff as Drathorak, stone with something alight inside. They have wings of rock, and they do fly. They dislike strangers near their towers. I could not get close enough to learn anything else. I did learn that.
+w Info box: A flying, armored type of Stone Construct on Dragontopia
+w @Our data: Territorial; cannot be tamed
+
+# Stone Juggernaut | Cannot be tamed
+W: It had been a wall. I have a clear recollection of it being a wall. The Juggernaut is the largest of the stone constructs, plated all over, and I have heard that they stand beside Drathorak when somebody is foolish enough to challenge him. It moved between me and the road. It did not chase me. It simply made it plain that this was not my road.
+w Info box: The armored type of Stone Construct on Dragontopia; also a minion in the Drathorak fight
+w @Our data: Territorial; cannot be tamed
+
+# Leedsichthys | Cannot be tamed
+W: It was longer than the boat, and it was perfectly good-natured, until it noticed the boat. The Leedsichthys is a whale of a fish that lets one swim right up and scrape a dinner from its side. It does not seem to mind. But it cannot bear a raft. I do not know what rafts did to it. It will come from half a mile away to break one into kindling. Throw honey in the water, and it stops for a time. Then swim.
+w Behavior: Passive except toward rafts and boats, which it attacks relentlessly
+w Abilities: Fish meat can be collected from its skin every 10 minutes; Giant Bee Honey in the water calms it for a while
+
+# Eurypterid | Cannot be tamed
+W: It lay among the coral, waving gently, and I thought it was coral. The Eurypterid is a sea scorpion, a thing that died out before there was anything on land to miss it. They creep along the deepest floor in twos and fours. The sting hurts little, and brings on a sleep that comes very fast, and that is not somewhere one wishes to sleep. They carry black pearls. That, of course, is why I was there.
+w Behavior: Ocean floor, clusters of 2 to 4; swims at anyone who comes near
+w Abilities, Sting: Raises torpor drastically
+w @Our data, from the wiki: Source of black pearls
+
+# Cnidaria | Cannot be tamed
+W: What a lovely light, I thought, and I swam toward it, and that was my last idea for a quarter of an hour. The Cnidaria is a jellyfish, all glow and no brain. It drifts after swimmers, slowly, from much farther away than seems possible. One touch and you cannot move. Another, and you no longer want to. It carries bio toxin, and tamers are always in need of it. Archelons eat them like buns.
+w Behavior: Pursues survivors slowly with a very large aggression range
+w Abilities: Shock immobilizes and builds torpor that keeps stacking
+w Intro: Source of Bio Toxin
+
+# Aberrant Cnidaria | Cannot be tamed
+W: In the lakes underground they hang in hundreds, like lamps at a summer party. I have been to parties that I enjoyed less, and to none that I left faster. They are the same as those in the open sea, all light and sting, but there is less room down there to go around.
+w Behavior: Same as the normal Cnidaria
+w @Our data, from the wiki's spawn tables: Found on Aberration
+
+# Meganeura | Cannot be tamed
+W: The dragonfly settled on my sleeve, as long as my arm, and I was charmed. The Meganeura is quite a peaceful insect as long as nothing dies. Let there be a carcass and they come in from every side, and each of them is sure that you mean to take it. Their bites sap one's strength. Go and stand in a stream, since they will not touch you there. I ate my supper standing in a stream.
+w Behavior: Neutral, but aggressive around corpses; will not attack you in water
+w Abilities, Bite: Drains stamina
+
+# Aberrant Meganeura | Cannot be tamed
+W: A whole cloud of them, each one a splinter of colored glass, came down over the pool in the cave. They glow, and they are otherwise the very same insect, and nobody should be carrying meat. I was carrying meat.
+w Variants: Aberrant version; same creature with a glow; not tameable
+
+# Titanomyrma | Cannot be tamed
+W: I found my tent, and I found that it was moving. The Titanomyrma is an ant of about the size of a Dodo. The drones run and the soldiers fly. They hide very well in long grass, and there are always more than you have counted. The bite of a soldier leaves one weary. None of them is much of a danger alone. I have never met one alone.
+w Behavior: Very aggressive; hard to see in grass; groups of 5 to 7 with flying soldiers and ground drones
+w Abilities: Soldiers drain stamina
+
+# Jug Bug | Cannot be tamed
+W: A beetle walked past carrying a barrel. It appeared to be its own barrel. The Jug Bug wanders the dry places with its belly full, and according to its color it is water or oil. One may walk up and help oneself. It takes this very well. Then it flies away a little poorer, with all of its friends, and in a while it is full again. I said thank you. I was brought up to.
+w Abilities: Water from some, oil from others; it refills with time
+w Behavior: Flies off with others nearby after you collect
+
+# Light Bug | Cannot be tamed
+W: Down in the dark there are little lights that will let you borrow them. The Light Bug holds a charge in its body, and a survivor may draw on that when the lantern is dying and there is something growling. It is defenseless. It only flies away. I have drawn from one with shaking hands, and I would swear that it held still for me.
+w Behavior: Passive; flees when attacked; holds charge you can take
+
+# Insect Swarm | Cannot be tamed
+W: It sounded like someone tearing cloth, a long way off, and then not so far. These little blades of insects patrol the bog in clouds, and when they have picked you out you will know, as the note changes. One swarm is a nuisance. Three are a disaster. Bug repellent makes you nobody to them. So does standing in water. A Mammoth will draw them off, and feel nothing. I walked behind a Mammoth.
+w Behavior: Patrols the bog in swarms; makes a distinct sound when it targets you
+w Strategy: Dangerous only in numbers; Bug Repellant or standing in water makes them ignore you; Mammoths attract them unharmed
+
+# Diseased Leech | Cannot be tamed
+W: There are two kinds, and it is the red one that you do not want. I should say that it is the red one that you want even less. It fastens on as the others do, and it leaves Swamp Fever behind. An antidote will cure that. Its body is so full of leech blood that people go looking for them on purpose. I have met these people. They are always very pale, and rather well off.
+w Variants: Red and orange; gives Swamp Fever, cured by Lesser Antidote; gives much more Leech Blood
+
+# Polar Bear | Cannot be tamed
+W: It was not one of the white bears from the snowfields. I knew because it did not make room. This one lives in the cave of ice, deep within, and it is a harder, older sort of beast. No one has ever tamed one. I backed out of there the way that I had come. I had been walking in its footprints, and each of them was as long as my forearm.
+w Variants: Lives in the Snow Cave and Ice Cave; cannot be tamed; 800 base health
+w @Your ruling, 2026-12-22: Separate from the Dire Polar Bear
+
+# Yeti | Cannot be tamed
+W: I had thought that I knew them. I had shared berries with their cousins. The Yeti of the ice caves is the same great ape gone white and gone bad. It does not wait to be touched. It comes out of the freezing dark with both of its fists, and it ruins armor. There is nothing in there for it to eat. I have tried not to follow that thought to its end.
+w Behavior: Vicious ape of the ice caves
+w Abilities: Extra damage to armor
+w Intro: A variant of the Gigantopithecus
+
+# Rubble Golem | Cannot be tamed
+W: This time I tapped the rock with a hammer first. It is a small one, no larger than a common boulder, and it keeps to caves. It wakes as its big relations do, and it hits as they do, only lower down. A metal arrow will at least scratch it. An explosive is better. I have added a hammer to the list of things that I should have left at home.
+w Variants: Smaller Rock Elemental in caves; untameable; can be damaged by metal arrows, but explosives work better
+
+# Seeker | Cannot be tamed
+W: I lit my lantern so that I might see what was coming, and what was coming saw the lantern. The Seeker is a pale thing with wings that lives where nothing ought to, in poisoned caves, on burning ground, and even out in the empty dark. It feeds on charged light. The very glow that keeps the Nameless off will draw it in, and make it twice as fierce and half as easy to hurt. One has to choose one's trouble down there.
+w Behavior: Seeks out charge light and those who carry it
+w Abilities, Light Boost: Double damage and half damage taken near Charged Light
+
+# Nameless | Cannot be tamed
+W: There was a growl, and it was underneath me. The Nameless are what the dark is for. As long as you have a charged light they stay in the ground. Let it fail, only for a little, and they come up, three, and then ten, and they do not stop. I have never had a proper look at one. I have only ever seen them at the edge of a small, very brave, glowing dog.
+w Behavior: Emerges in groups when there is no Charge Light; chases without stopping
+w Strategy: A growl warns you; charge light weakens them
+
+# Reaper Queen | Cannot be tamed
+W: She is taller than the Kings, and she was not trying to kill me. I worked that out much later. Any other hunter wants you dead. The Reaper Queen wants you alive, and she has a use for you. Charged light opens her armor, as with all of them, and those who seek her out bring it along for the purpose, and then put it out. I will not write down the rest here. It is under the other heading. I am not proud of it.
+w Variants: Stronger and taller than the King; can impregnate players with an embryo
+w Taming: Must be weakened with charge light
+
+# R-Reaper Queen | Cannot be tamed
+W: I had hoped that the color would make her less alarming. Rockwell's growth has made her stronger still, though a little less enduring, and she is as set as ever upon the future of her kind. She was a deep, wet pink. I shall never paint a room in that shade.
+w Variants: From Rockwell's Proliferation on Genesis Part 2; more damage and less health
+
+# S-Reaper Queen | Cannot be tamed
+W: One Queen in ten is this one, and she got to me before I had finished counting. She is swifter than the rest and she leaves behind a child of her own strain, stronger than the common King. I have been asked by several people how to find her. I have answered all of them by asking whether they were well.
+w @Your answer, 2026-12-23: Impregnates you, and you get an S-Reaper King
+w @S-Dino mod: Replaces about 10% of Reaper Queens
+
+# Surface Reaper King | Cannot be tamed
+W: All day long the surface burns, and nothing walks upon it. At dusk the ground there begins to stir. These Kings bury themselves from the heat and climb out when the dark comes, and they are about the strongest that a traveler will meet on foot. The view of the sky from up there is glorious. I took it in at some speed.
+w Variants: Lives on Aberration's surface; stays buried in the hot daytime; quite strong
+
+# Subterranean Reaper King | Cannot be tamed
+W: I had let too many of the Nameless gather. That was the error. I counted ten or so, and then they all fell silent, and I understood that they had been calling. It is one of the lesser Kings, I have read. It was not a night on which to argue about ranks.
+w Variants: Appears if at least ten Nameless surround you for long; second weakest type
+
+# Elemental Reaper King | Cannot be tamed
+W: They keep these at the bottom, with Rockwell, like dogs in the yard. The Element has got into them, and it has done them no good, for they are the weakest of all the Kings. The weakest of the Kings opened my pack from top to bottom. I had been standing in front of the pack.
+w Variants: A weaker Reaper found in the Rockwell Arena on Aberration
+
+# Rockwell | Cannot be tamed
+W: I had his recipes in my bag. I had made his soup. Sir Edmund Rockwell was a man of learning who wished to know everything, and the Element let him. What is left of him rises out of a glowing pool, wearing a face that I had seen in a portrait. His arms must be destroyed before he can be hurt, and he throws light that follows you. He talks the whole time. That was the worst of it. He was still so polite.
+w Intro: Explorer whose notes held recipes, changed by Element
+w Behavior: Rises from the element pool; launches homing orbs, one kind for tames and one for people
+w Strategy: Cannot be harmed until his tentacles are destroyed
+
+# Rockwell Prime | Cannot be tamed
+W: He has got into everything now. The walls had a pulse. What had once been a gentleman of science has grown through the ship like roots through a grave, and he mocks you as you come. The great arms fall first. After that it is the machines that matter, the Exo-meks, with their light, for nothing else will touch the heart of him. I put his book of recipes down on the floor and left it there.
+w Intro: Final form of Edmund Rockwell, last boss of Genesis Part 2
+w Strategy: Destroy the super tentacles first; only Exo-Mek lasers can hurt the Rockwell node
+
+# Macrophage | Cannot be tamed
+W: They float through the red halls with their eyes shut, like sleepers. The Macrophages keep Rockwell's body clean. One may drift between them all day and not be noticed, provided that nothing gets hurt. Break so much as a leaf, or put your hand on a bulb, and every eye will open. Fire is what they fear. I had not touched anything. I had sneezed.
+w Behavior: Ignores people until something nearby is damaged or a Mutagen bulb is touched
+w Strategy: Opens its eyes when hostile; torches and flamethrowers work best
+
+# Summoner | Cannot be tamed
+W: A beam of light went slowly over the wall and I flattened myself against the other wall. The Summoner patrols, half open, like a watchman with a lamp. Step in the beam and it will be in front of you, screaming, before you have stepped out. Its shield turns everything aside. It spits something on the ground, and what gets up may be the size of a Brontosaurus. Wait for the shield to drop. It does drop. I have been told that it drops.
+w Behavior: Patrols Rockwell's Innards; teleports in front of you with a scream
+w Strategy: Searchlight; invulnerable while shielded; summons creatures from Purlovia to Brontosaurus; the shield returns at 75%, 50% and 25% health
+
+# Macro-Summoner | Cannot be tamed
+W: There is a larger one. Of course there is a larger one. It keeps watch in the last chamber of all, near to Rockwell himself, and it does what the lesser Summoners do, with more to do it with. I am afraid that I know nothing else about it. I saw the light come round the corner, and it was a much wider light, and I went back to look at the first kind.
+w @Our data, unsourced: Found in the Rockwell Prime arena
+w Behavior: Behaves like the Summoner as far as is known, and the text says little else is known
+
+# Experimental Giganotosaurus | Cannot be tamed
+W: Somebody took the worst animal that there is, and had an idea. It is kept for a trial upon the great ship, where survivors are asked to last for as long as they can. It has everything that a Giganotosaurus has. I looked for signs of what the experiment had been. I believe that the experiment was us.
+w @Our data: Found in the "Survive the ARK" mission on Genesis Part 2
+w Behavior: Otherwise as the Giganotosaurus
+
+# Moeder | Cannot be tamed
+W: She is called the Master of the Ocean, and I had taken it for a boast. Moeder lies far back in her hole, and nothing can hurt her there, while her pale children swim out with lightning in them. Kill every one, and out she comes, with her terrible mouth, for a minute or so. Then the water fills with sparks and she has gone back. This has to be done three times at the least. I had air enough for one.
+w Behavior: Hides while Eel Minions attack, then emerges, then retreats again
+w Strategy: At least 3 minion phases; electric orbs before each retreat; vulnerable only while out
+
+# Eel Minion | Cannot be tamed
+W: They are only children, I told myself. They are white and blue, a small copy of their mother, and small means the length of a bus. They bite, or they let the lightning go, and one's arms turn to string. She will not come out until all of them are dead. I do not believe that she was sorry for them. I believe that she was counting.
+w Variants: Smaller versions of Moeder glowing blue
+w @ark.wiki.gg/wiki/Moeder,_Master_of_the_Ocean (Strategy): Bite or discharge electricity that lowers damage and speed
+
+# Corrupted Master Controller | Cannot be tamed
+W: He insulted me. I had been bitten, stung, and swallowed on my travels, but no one had insulted me. This is the mind that ran a world, gone wrong, and it hangs in the middle of the dark and jeers while its servants come and come and never cease. There are four stages to it, with a clock on each. At the last he loses his temper, and his eyes throw light that takes you out of the saddle. I think that I had hurt his feelings.
+w Behavior: Floats and hurls insults; in the last phase fires lasers that dismount
+w Strategy: Endless minions; four phases with 15 minutes each
+
+# Crystal Wyvern Queen | Cannot be tamed
+W: All of her children sleep in peace, and she has not slept for years. The Queen of the Crystal Wyverns fights first from her nest, with every breath that her family knows, and beats her wings to throw you back. Her eggs hatch in moments and the young ones join in. Hurt her enough and she takes to the sky. She was the most beautiful thing in that country. I do not think that she was wrong to be angry. We had been taking the eggs.
+w Strategy: Starts grounded on her nest with bites, all Crystal Wyvern breaths and wing blasts; summons eggs that hatch fast; flies once she loses enough health
+
+# Dinopithecus King | Cannot be tamed
+W: There was a clearing, and a cliff, and somebody on top of the cliff. The King of the Dinopithecus jumped down, and the way behind me closed. His people come from everywhere, on foot, on the backs of great beasts, and some of them dangling from flyers. When he tires of the ground he leaps back up and throws things. They explode. They are also what you think they are. I have never been so eager to be beneath anybody's notice.
+w Strategy: Jumps from his cliff; troops of Dinopithecus, some riding Amargasaurus or carried by Sinomacrops; throws Infested Grenades from the cliffs
+
+# Lost King | Cannot be tamed
+W: He rode in upon a bat as large as a church and did not look at us. The Lost King had a name once, and it was Darius. A thousand years of blood and red Element have left him the crown and not a great deal more. While he sits upon his Gigadesmodus nothing can wound him. He must be brought down to the ground first, as kings must. I had thought to pity him. He made it very difficult.
+w Intro: Darius Anthom, boss of Lost Colony
+w Strategy: Invulnerable while mounted on his Gigadesmodus; the fight has several stages
+w @ark.wiki.gg/wiki/Lost_Queen (Intro): The Queen fell after confronting him 1,001 years before
+
+# Lost Queen | Cannot be tamed
+W: All of our beasts lay down together and slept, and we stood there with only what was in our hands. She was Mei-Yin once, a warrior, and she had gone to fight him. That was a thousand years ago, and he won. The Lost Queen meets you on foot, and she wishes you to be on foot too. Bring spare armor, and bring medicine. I had read her journal as I crossed the island. I kept on hoping that she would say something from it.
+w Intro: The Turned form of Li Mei-Yin, 1,001 years after confronting the Lost King
+w Strategy: All your tames fall unconscious in the final fight; bring extra armor, Medical Brews and Blood Packs
+
+# Neophyte | Cannot be tamed
+W: They were human for a while, and they were very bad at being bats. The Neophytes keep the King's roads, and they go hunting for whoever has displeased him. When an Aureliax lays itself down as an egg they know of it, and they come in crowds. Beasts can scarcely mark them. A sword does better, and a gun at close quarters, once you have one shut up in a small room. I would prefer not to be shut up in the small room.
+w Behavior: Bat-like patrols and guards of the Lost King; hunts down Aureliax eggs
+w Strategy: Trap it and use a high-damage shotgun
+w @ark.wiki.gg/wiki/Aureliax (Taming): Very resistant to creature damage
+
+# Revenant | Cannot be tamed
+W: The dead were standing in a field, all facing the same way. The Revenants are Thralls that have died and have not been allowed to stop. It was Rockwell who saw to that. They stand about the fallen towers under the Gloons, until somebody makes a noise, and then all of them come at the same time. No single one is very much. There is no single one. I took off my boots and carried them. I walked out of there in my socks.
+w Intro: Corpses of Thralls and creatures reanimated by Edmund Rockwell
+w Behavior: Aggressive to survivors, tames and most wild creatures
+w Strategy: Found in large numbers, often with Gloons; they swarm
+
+# Bloated Revenant | Cannot be tamed
+W: One among them was swollen tight, like a wineskin, and the others kept a little apart from it. I took that as advice. I do not know what it does. I can think of only one thing that something in that condition would do, and I did not wait to have it confirmed.
+w Behavior: A Revenant; aggressive
+w @Find-out-later list: Its abilities are not known, and the text says so
+
+# Hulking Revenant | Cannot be tamed
+W: It had been several people, I believe, or one very large one. It lumbers along at the back of the horde, and the rest of them move aside for it. One sees it from a long way off, which is lucky. One then has the whole of that time to think about it.
+w Behavior: A Revenant; aggressive
+w @Find-out-later list: Its abilities are not known
+
+# Alpha Hulking Revenant | Cannot be tamed
+W: The trees were shaking in the Aberrant Spread, one after another, in a line. It is that same shambling giant, and it is much larger. It does not go looking for you, but it does not care to have you near it. I would describe the glow as red. I would describe my departure as prompt.
+w Behavior: Lumbers around the Aberrant Spread and attacks when you get close
+w Appearance: A much larger Revenant
+
+# Desert Titan | Temporary tame
+W: The sky had wings. I have tried to find another way to say it. The Desert Titan floats over the dunes of the dead dome, so broad that it makes its own weather, and that weather is lightning. Little servants swarm beneath it, and when it has chosen you the bolts follow. Strong beasts upon the ground can only stand and look up. One must shoot, or fly, and never be still. There have been people who bent one to their will, for a while. I should like to know how they slept.
+w Behavior: Hovers; calls lightning; its flock of minions protects it
+w Strategy: Marks players with lightning; land mounts cannot reach it
+w Intro: Can be tamed temporarily
+
+# Forest Titan | Temporary tame
+W: The wood stood up, and the wood was a man, or it had been told about men. The Forest Titan is the slowest of the four, and the hardest to wear down. It does not chase. Its roots find you and drag you back, and poisonous trees come up wherever you had meant to stand. Wild Wyverns of the forest will come to help those that fight it. When it dies it is simply a tree again, very large, in the shape of somebody reaching.
+w Behavior: Slow, huge reach; becomes a tree statue when it dies
+w Strategy: Roots trap and drag; poison trees; the most durable but arguably the easiest; Forest Wyverns help the player
+w Intro: Can be tamed temporarily
+
+# Ice Titan | Temporary tame
+W: The glacier picked out one of us, and it was me. The Ice Titan does not lash about. It chooses, and it keeps to its choice, leaping after its victim across the snowfield, and every landing is an earthquake. Its breath locks you in ice, and in ice there is not much to be done about a fist. Run straight, and then run straight back beneath it, as it does tend to jump too far. It landed on the other side of me. I have never been so glad to be small.
+w Behavior: Picks certain targets and focuses on them; pounds, swipes and jumps
+w Strategy: Breath freezes survivors solid; it can overshoot if you run at it
+w Intro: Can be tamed temporarily
+
+# King Titan | Cannot be tamed
+W: There was a word on the terminal, and the word was 'king,' and I thought, how dramatic. Then the horizon got up. The King Titan is the last of the four and the end of that dying world. It kills whatever it can see. It will raise its fist, and if it is not struck hard enough in that moment, no one will be left to strike it again. Other Titans have been brought to fight it, and even those are not enough. I did not write anything that day. I am writing this from memory, with my back to the window.
+w Intro: Final boss of Extinction
+w Behavior: Kills everything in sight
+w Strategy: A wipeout punch must be stopped by dealing 10% of its health in 50 seconds; element veins must be defended or it heals
+
+# Forest Wyvern | Rideable during the Forest Titan fight only
+W: It landed beside me in the middle of the battle, green as a leaf, and it lowered its neck. The Forest Wyvern comes when the Forest Titan does. It ought to have been an enemy. It is the only one of its whole ferocious family that will not harm you, and you may climb up at once and turn its fire upon the giant. It does not stay. It burns for a little while, and then it is gone. I had not even had the time to ask its name.
+w Variants: Comes with the Forest Titan; not aggressive; can be ridden right away to fight the Titan; disappears after a while; lays no eggs
+
+# Dodo Wyvern | Cannot be tamed
+W: I laughed at the head. Then I saw the rest. On the darkest nights over the burning sands there flies a Wyvern with the face of a Dodo. It is as large as a hall, and it breathes fire, and lightning, and poison, as the fancy takes it. Its dead children come along. Those who bring it down may take one home. I kept thinking that somebody was going to explain the joke.
+w Behavior: Fear Evolved event on Scorched Earth; very aggressive; uses fire, lightning and poison
+w @ark.wiki.gg/wiki/Zombie_Wyvern (Info): Zombie Wyverns can be claimed after killing it
+
+# DodoRex | Cannot be tamed
+W: The worst of all creatures has the kindest of all faces. The DodoRex comes at the time of the pumpkins, and it is a Rex with the head of a Dodo, and it can level a fortress of metal. It runs faster than most things and swims faster than that. But in the sea it has no fire. Those who have beaten it did so by getting it very wet. I looked up into those round, bewildered eyes. It did not know what it was either.
+w Behavior: Very fast on land and in water; melee and fire breath; cannot use fire in water
+w Strategy: Can destroy metal structures; lure it into the ocean
+
+# Zomdodo | Cannot be tamed
+W: It walked into a wall. It had only the one eye and hardly any wing, and it walked into the wall again, harder. The Zomdodo rises with the DodoRex, and keeps it company in a sad small crowd. It is tougher than it was in life, and faster, and it bites. I used to think that nothing could make me run from a Dodo.
+w Variants: Fear Evolved event; tougher, hits harder and moves faster than a Dodo; groups spawn around the DodoRex
+
+# Bunny Dodo | Cannot be tamed
+W: Somebody had put ears on it. It was so proud. In the spring one meets Dodos dressed as rabbits, and they lay painted eggs all over the beach, one after another, and look astonished by each. They will not be tamed. I sat among them until the tide came in. I did not find a single thing to be afraid of. I made a note of the date.
+w Variants: Eggcellent Adventure event; bunny ears; lays Bunny Eggs; not tameable
+
+# Bunny Oviraptor | Cannot be tamed
+W: There is a thief on the beach in long white ears, and it seems to think that nobody will know it. It behaves as any Oviraptor does, prancing and bolting. It comes only in the spring. I pretended that I did not see it. It pretended that it was not carrying anything.
+w Behavior: Same as a normal Oviraptor, with bunny ears
+w Info: Eggcellent Adventure event
+
+# Party Dodo | Cannot be tamed
+W: It was wearing a paper hat and it had been expecting me, or else it was facing that way by chance. Once in a while, on the anniversary of something, the Dodos turn up in every color with hats on. They cannot be tamed. I must report that they are made of cake, or that there is cake in them. I would rather not have learned how that was found out.
+w Variants: Anniversary event; colorful with a party hat; drops Cake Slice when killed; not tameable
+
+# Super Turkey | Cannot be tamed
+W: In the autumn there comes a bird, and one thinks of dinner, and so does the bird. The Super Turkey potters along with the Dodos and looks like no trouble at all. Strike it, and it strikes back, a great deal harder, and all of the beasts around rise up as well. Claws and teeth hardly mark it. Use a gun, and stand on something tall. I had only brought a fork.
+w Behavior: Turkey Trial event; wanders with Dodos; fights back, and nearby wild creatures attack or flee
+w Strategy: Takes only 10% of creature melee damage; firearms from a raised platform are safest
+
+# Love Bug | Cannot be tamed
+W: It had feathered wings and a halo, and it had come to see me. The Love Bug is a very small sort of Rhyniognatha that appears in the middle of February. I had been hoping for a card. It bites, and it spits clots of purple resin, and it will even come after you underwater. I have had worse Februaries, but not many.
+w Behavior: Valentine event; always level 100; attacks on sight; follows underwater
+w Abilities: Spits purple resin projectiles like a Rhyniognatha
+w Appearance: Tiny Rhyniognatha with feathered wings and a halo
+
+# GachaClaus | Cannot be tamed
+W: It was snowing, and he was eating my scarf. GachaClaus walks the land in the middle of winter, slow and round and kindly. Give him some mistletoe, or a lump of coal, and he will sit down and eat it, and by and by there will be a crystal growing upon his back, with a present in it. It is no use trying to keep him. In the morning I found a set of footprints going past every tent.
+w Behavior: Winter Wonderland event; eats Mistletoe or Coal and grows crystals that become armor, candy or weapons
+
+# Reindeer | Cannot be tamed
+W: A herd of Megaloceros was standing in the snow, and one of them was somehow more so. The Reindeer comes at the turn of the year. It is peaceable, though it will defend itself if it must, and it is remarkably strong for a deer. I looked at its nose. It was an ordinary nose. I was a little sorry.
+w Behavior: Winter Wonderland event; spawns among Megaloceros, always level 100; neutral, fights back if provoked
+
+# Abominable Snowman | Cannot be tamed
+W: I was making a snowman, and I had stood back to look at it, and there were two. The other one was larger, and it threw something at me, and that something was a snowball in the same sense that a cannonball is a ball. If you should get past those it will use its fists. It melts away when the season does. I can wait.
+w Behavior: Winter Wonderland event; extremely aggressive; throws giant snowballs and punches
+
+# Santa's Big Helper | Cannot be tamed
+W: I had always pictured them as small. This one is a Yeti. It has been working very hard, I imagine, and does not wish to be asked about it. Keep out of reach. It has not got the patience for a list of anything.
+w Behavior: Winter Wonderland event; aggressive with melee attacks if you get too close
+
+# Jerboa Elf | Cannot be tamed
+W: It was sitting in a tiny sleigh, and I bent down, and I said, oh, look at you. It shot me with a spear made out of a candy cane. The Jerboa Elf means no particular harm if you leave it be. I could not leave it be. I would do the same again.
+w Behavior: Winter Wonderland event; neutral; melee if you get close; in a sleigh it shoots candy cane spears
+
+# Pegomastax Grouch | Cannot be tamed
+W: It took a present out from under my arm, and it looked me in the eye, and it left. The Grouch is a bitter little Pegomastax that comes down to spoil the holidays for everyone. It steals just as the usual sort does. I am told that its heart is smaller than it should be. I chased it for a mile. I only wanted to tell it that it could have asked.
+w Behavior: Winter Wonderland event; robs you like a normal Pegomastax, then flees
+
+# Flovis | Cannot be tamed
+W: A small green bush was wearing a wreath of flowers, and it was chewing. I tiptoed. The Flovis is an Ovis of the spring, and it is just as calm, until it is startled. Then it goes off like a hare the size of a sofa, leaping as it runs, and it is a long time before it can be brought to believe that you are sorry. A bola will not hold it. I left it a cake and sat down some way off.
+w Behavior: Eggcellent Adventure event; like an Ovis until hit, then runs and jumps very fast
+w Strategy: Cannot be bolaed; box it in
+w Appearance: Green Ovis with bushes for wool and a flower wreath
+
+# Skeletal Giganotosaurus | Cannot be tamed
+W: I had thought that at least they died. This one had, and it had not helped. It walks in the season of pumpkins, a Giganotosaurus all of bone, and it is stronger than it was with the meat on.
+w Variants: Fear Evolved event; stronger than the normal one; not tameable
+
+# Skeletal Jerboa | Cannot be tamed
+W: A tiny heap of bones hopped out from beneath a stone, sniffed at the air with no nose, and hopped back. I suppose that it still knows when it will rain.
+w @Our data: Fear Evolved event creature
+
+# Skeletal Quetzal | Cannot be tamed
+W: I looked up through its ribs at the moon. It keeps the air by habit, I imagine, since there is nothing left to catch the wind. It comes in the season of ghosts, stronger than the living kind, and nobody will ever hang a hammock in that one.
+w Variants: Fear Evolved event; stronger than the normal one; not tameable
+
+# Bone Fire Wyvern | Cannot be tamed
+W: Fire was coming out of a skull, and there was no throat for it to have come up. It is a Fire Wyvern with only the bones left, and it flies in the season of ghosts. I had been told that they could not be harmed by their own flame. I see now that there was a limit.
+w @Our data: Skeletal Fire Wyvern of the Fear Evolved event; aggressive

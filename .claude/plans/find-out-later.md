@@ -9,6 +9,19 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 3. The full move list for both **Moro Gen 2s**. The author says they have "some different abilities" from Gen 1 but doesn't list them.
 4. What S-Titanoscorpius's **new stinger attack** is. A player asked in Nekatus's Discord on 2026-12-23; check for a reply.
 5. **How do you tame a regular Araneo now?** The wiki says it is a knockout tame in ASA; ARK Smart Breeding says passive. The site says passive. S-Araneo is knockout in the mod's own numbers.
+6. **How do you get an S-Deinonychus?** The site says knockout; the mod's own file says it can't be tamed directly, which points to an egg.
+7. **How do you get a Scrap Golem?** No source at all.
+
+## The site and the sources disagree (found while writing the dossiers, nothing changed yet)
+
+1. **Anglerfish**: site says Opportunistic, wiki says it attacks on sight.
+2. **Archelon**: site says omnivore, wiki says it eats jellyfish.
+3. **Lamprey**: site says passive tame, wiki says Fish Basket.
+4. **S-Megaraptor**: site says "Altar Challenge", the mod's numbers say knockout.
+5. **S-Carcharodontosaurus**: site says passive, the mod's numbers say knockout.
+6. **Skeletal Bronto, Carno, Raptor, Rex, Stego and Trike** are in the vault, but the wiki says they can't be tamed.
+7. **Fenrir** is on Wild & Bosses, but you can own one: it's the prize for beating Fenrisulfr.
+8. **The four Titans** are on Wild & Bosses; the wiki calls Desert, Forest and Ice temporary tames.
 
 # Creatures you can own
 
