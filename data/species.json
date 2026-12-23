@@ -1036,10 +1036,10 @@
   "habitat": "Caves, swamps, dark forested areas",
   "realWorldBasis": "Various large spider species",
   "sizeClass": "Small-Medium",
-  "tamingMethod": "Passive",
-  "tamingType": "Violent taming with tranquilizers",
-  "preferredKibble": null,
-  "favoriteFood": "Spoiled Meat",
+  "tamingMethod": "Knockout",
+  "tamingType": "Knock it out, then feed it.",
+  "preferredKibble": "Superior Kibble",
+  "favoriteFood": "Superior Kibble",
   "tamingSpeed": "Moderate",
   "torpor": {
    "baseValue": 80,
@@ -1221,6 +1221,11 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "taming": {
+    "checkedAt": "2026-12-23",
+    "source": "ARK Smart Breeding ASA file + wiki + May 2026 rework coverage",
+    "casper": "OK"
    }
   },
   "saddle": {
@@ -1253,7 +1258,8 @@
   "roles": [
    "combat",
    "scout"
-  ]
+  ],
+  "tamingNotes": "Spoiled Meat also works."
  },
  "Archaeopteryx": {
   "id": "ARCH_006",
@@ -29603,8 +29609,8 @@
   "habitat": "Wasteland areas, scrapyards, technological ruins, post-apocalyptic environments",
   "realWorldBasis": "Rock Elemental with steampunk/wasteland modifications",
   "sizeClass": "Massive",
-  "tamingMethod": "Special",
-  "tamingType": "Cannot be tamed normally - only obtainable as rare Alpha completion reward from Mad Mark mission",
+  "tamingMethod": "Mission Reward",
+  "tamingType": "Rare reward for beating the Club ARK mission Mad Mark on Alpha.",
   "preferredKibble": null,
   "favoriteFood": "Metal",
   "tamingSpeed": null,
@@ -29731,8 +29737,8 @@
    "boss"
   ],
   "tameable": true,
-  "obtain": "tame",
-  "obtainNote": "ASB: knockout tame (Rock Elemental variant) — Casper asked to double-check, confirmed 2026-12-22",
+  "obtain": "other",
+  "obtainNote": "Mad Mark mission reward (patch notes v59.4)",
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -29767,6 +29773,11 @@
      "torpor": 1800
     },
     "source": "ark.wiki.gg + wikily.gg"
+   },
+   "taming": {
+    "checkedAt": "2026-12-23",
+    "source": "ARK patch notes v59.4 + Steam store page",
+    "casper": "OK"
    }
   },
   "saddle": {
@@ -29796,7 +29807,8 @@
    "torpor": 0,
    "melee": 0.1,
    "speed": 0.01
-  }
+  },
+  "tamingNotes": "Rare reward for beating the Club ARK mission Mad Mark on Alpha. Needs Bob's Tall Tales."
  },
  "Tek Parasaur": {
   "id": "TEK_PARASAUR_142",
@@ -32287,10 +32299,10 @@
   "habitat": "Underground caves, web-covered areas, dark crevices, aberrant zone caves",
   "realWorldBasis": "Large orb weaver spider with aberrant mutations",
   "sizeClass": "Small",
-  "tamingMethod": "Passive",
-  "tamingType": "Standard knockout, difficult due to web placement",
-  "preferredKibble": null,
-  "favoriteFood": "Spoiled Meat",
+  "tamingMethod": "Knockout",
+  "tamingType": "Knock it out, then feed it.",
+  "preferredKibble": "Superior Kibble",
+  "favoriteFood": "Superior Kibble",
   "tamingSpeed": "Fast",
   "torpor": {
    "baseValue": 80,
@@ -32460,6 +32472,11 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Araneo"
+   },
+   "taming": {
+    "checkedAt": "2026-12-23",
+    "source": "ARK Smart Breeding ASA file + wiki + May 2026 rework coverage",
+    "casper": "OK"
    }
   },
   "saddle": {
@@ -32492,7 +32509,8 @@
   "roles": [
    "combat",
    "scout"
-  ]
+  ],
+  "tamingNotes": "Spoiled Meat also works."
  },
  "Aberrant Archaeopteryx": {
   "id": "ABERRANT_ARCHAEOPTERYX_154",
@@ -57145,22 +57163,22 @@
    "Standard",
    "S-Variant"
   ],
-  "dossierText": "The common Deinonychus is a creature of specific locales, its nests found only in certain cliff-side environments. This S-Variant, however, is far more widespread. I have seen it hunting in any region where Raptors are found, suggesting it has somehow usurped their ecological niche. It is faster and deadlier than a standard Deinonychus, but the most significant change is its nature. Unlike the wild originals, which can only be propagated by stealing their eggs, this variant can be rendered unconscious and tamed through conventional means. The accessibility of the S-Deinonychus is its greatest asset. Being a knockout tame makes it far easier to acquire for tribes on any map, and its ability to be bred allows for the development of powerful, mutated bloodlines. It retains its signature pounce and bleed-inducing attacks, which are amplified by its enhanced stats. While it does not receive the bonus levels from taming effectiveness—a curious balancing act of this world's strange mechanics—its widespread availability and breedability make it a premier pack hunter for any tribe, no longer a regional specialty but a global threat. Like all S-variants from Nekatus's S-Dino mod, this creature carries full radiation immunity — a meaningful passive advantage in environments like Aberration and the Genesis simulations where unprotected tames quickly become liabilities. In the wild, it has a 10% chance of spawning as an S-variant in place of the standard creature, identifiable by its distinctive bioluminescent shimmer. Holding E while mounted toggles special particle effects. Crossbreeding with the non-S variant is fully supported, allowing survivors to introduce the radiation immunity and S-variant glow into an established breeding line without sacrificing existing stat gains.",
+  "dossierText": "The common Deinonychus is a creature of specific locales, its nests found only in certain cliff-side environments. This S-Variant, however, is far more widespread. I have seen it hunting in any region where Raptors are found, suggesting it has somehow usurped their ecological niche. It is faster and deadlier than a standard Deinonychus. Like the wild originals, it can only be had by stealing an egg and raising the young. Its ability to be bred allows for the development of powerful, mutated bloodlines. It retains its signature pounce and bleed-inducing attacks, which are amplified by its enhanced stats. Its widespread availability and breedability make it a premier pack hunter for any tribe, no longer a regional specialty but a global threat. Like all S-variants from Nekatus's S-Dino mod, this creature carries full radiation immunity — a meaningful passive advantage in environments like Aberration and the Genesis simulations where unprotected tames quickly become liabilities. In the wild, it has a 10% chance of spawning as an S-variant in place of the standard creature, identifiable by its distinctive bioluminescent shimmer. Holding E while mounted toggles special particle effects. Crossbreeding with the non-S variant is fully supported, allowing survivors to introduce the radiation immunity and S-variant glow into an established breeding line without sacrificing existing stat gains.",
   "temperament": "Aggressive",
   "diet": "carnivore",
   "habitat": "Anywhere Raptors spawn, irradiated zones",
   "realWorldBasis": "Deinonychus antirrhopus",
   "sizeClass": "Medium",
-  "tamingMethod": "Knockout",
-  "tamingType": "Violent taming with tranquilizers",
-  "preferredKibble": "Exceptional & Extraordinary Kibble",
-  "favoriteFood": "Exceptional Kibble",
+  "tamingMethod": "Special",
+  "tamingType": "Steal a fertilized egg from a nest, then hatch and raise it.",
+  "preferredKibble": null,
+  "favoriteFood": "Raw Meat",
   "tamingSpeed": "Moderate",
   "torpor": {
    "baseValue": 180,
    "depleteRate": "Fast"
   },
-  "specialRequirements": "Does not get tame effectiveness bonus levels for balance reasons.",
+  "specialRequirements": "Must steal eggs from nests",
   "baseStats": {
    "health": 200,
    "stamina": 150,
@@ -57322,6 +57340,11 @@
     "fields": [
      "saddle"
     ]
+   },
+   "taming": {
+    "checkedAt": "2026-12-23",
+    "source": "the mod's own file (same as the normal one) + mod change log",
+    "casper": "OK"
    }
   },
   "saddle": {
@@ -57363,7 +57386,8 @@
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
    "The mod also has its own saddle for it"
-  ]
+  ],
+  "tamingNotes": "Can't be knocked out and tamed. Hatch it from an egg, like the normal Deinonychus."
  },
  "S-Deinosuchus": {
   "id": "S_DEINOSUCHUS_2272",

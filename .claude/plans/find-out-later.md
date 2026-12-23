@@ -22,12 +22,9 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 
 Casper said on 2026-12-22 that Skeletal Bronto, Carno, Raptor, Rex, Stego and Trike can be tamed during Fear Evolved. The wiki, ARK Smart Breeding and wikily.gg all say they can't. Left in the vault until he decides.
 
-## The site needs fixing (researched 2026-12-23, waiting for Casper's OK)
+## Still open for Casper
 
-1. **Araneo and Aberrant Araneo**: knockout with Superior Kibble since the May 2026 rework. The site says passive.
-2. **S-Deinonychus**: hatched from an egg, like the normal one. The site says knockout.
-3. **Scrap Golem**: rare reward for beating the Mad Mark mission on Alpha (Club ARK, needs Bob's Tall Tales). The site only says "Special".
-4. **Fenrir**: ownable as the Fenrisulfr reward, but listed on Wild & Bosses. The Desert, Forest and Ice Titans are temporary tames.
+1. **Fenrir**: ownable as the Fenrisulfr reward, but listed on Wild & Bosses. The Desert, Forest and Ice Titans are temporary tames.
 
 Checked and fine as they are: Lamprey (passive, caught with a Fish Basket), S-Megaraptor (the torch fight is how you knock it out), S-Carcharodontosaurus (same as the normal one), Anglerfish and Archelon (the wiki's own page says both things).
 
