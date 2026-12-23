@@ -4,14 +4,10 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 
 ## Check in-game
 
-1. Can **X-Concavenator** be tamed?
-2. Which **Thrall types** can you own?
-3. Do **Alpha Ice, Lightning and Poison Wyverns** spawn on Dragontopia?
-4. Do **Aberrant Deinosuchus** and **Scorched Acrocanthosaurus** exist?
-5. **Carcharodontosaurus** and **Veilwyn**: the game files say knockout, Dododex says passive. TekOS says passive for now.
-6. Saddle levels nobody has published: Gigadesmodus, Drathorak, S-Direwolf, S-Griffin, S-Titanoscorpius, S-Mammoth, S-Andrewsarchus, S-Deinonychus, S-Desmodus, S-Fenrir, S-Maewing.
-7. Does the normal saddle also fit S-Mammoth, S-Andrewsarchus, S-Deinonychus, S-Desmodus and S-Maewing? The mod gives each its own.
-8. **S-Reaper Queen**: still in Wild & Bosses, no notes on the mod page.
+1. **Alpha Ice, Lightning and Poison Wyverns**: they are in Dragontopia's files but not on its spawn map. Does anything in game bring them out?
+2. Saddle levels nobody has published: S-Direwolf, S-Griffin, S-Titanoscorpius.
+3. **Minotaurus**, **Cyclops** and both **Moro Gen 2s**: do they need a saddle?
+4. **Compy** and both **Moro Gen 1s**: can you ride them?
 
 # Creatures you can own
 
@@ -19,17 +15,17 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 
 - S-Khoron, S-Lumina, S-Umbra, S-Qilin, S-Xeranox, S-Zuffin
 
-## Only base melee missing (5)
+## Only base melee missing (3)
 
-- S-Magmasaur (his page only says it is higher), S-Queen Bee, S-Titanoscorpius, Moro Rex Gen 2, Moro Raptor Gen 2
+- S-Magmasaur (more than 120), S-Titanoscorpius (more than 62), Moro Raptor Gen 2
 
 ## Abilities (28)
 
 - Voidwyrm, Aberrant Trilobite, Moro Rex Gen 1, Moro Raptor Gen 1, Minotaurus, Seahorse, Cyclops, S-Queen Bee, S-Unicorn, Exo-mek, Tek Stryder, Trilobite, Unicorn, Xeranox, Khoron, Zuffin, Vitryon, Silvanor, Nanuqo, Pyraxus, Qilin, Drathorak, S-Khoron, S-Qilin, S-Xeranox, S-Zuffin, Moro Rex Gen 2, Moro Raptor Gen 2
 
-## Can you ride it, and what saddle (11)
+## Can you ride it, and what saddle (7)
 
-- Compy, Giant Bee, Titanoboa, Onyc, Aberrant Titanoboa, Moro Rex Gen 1, Moro Raptor Gen 1, Minotaurus, Cyclops, S-Queen Bee, R-Reaper King
+- Compy, Moro Rex Gen 1, Moro Raptor Gen 1, Minotaurus, Cyclops, Moro Rex Gen 2, Moro Raptor Gen 2
 
 ## What can pick it up (28)
 

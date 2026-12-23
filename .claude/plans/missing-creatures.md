@@ -113,7 +113,7 @@ Diseased Leech, Light Bug, Polar Bear, Yeti). Next (Casper decides): build the a
    Ossidon, Pulmonoscorpius, Raptor, Rex, Sabertooth, Spino, Therizinosaur, Thylacoleo, Woolly Rhino, Yutyrannus) · Corrupted Dimorphodon, Enraged Corrupted Rex,
    Enraged Corrupted Triceratops, Subterranean Reaper King, Elemental Reaper King, S-Reaper Queen.
 - Leave out: Genesis mission copies (Brute, Malfunctioned Tek, VR, Golden Striped), boss Alpha/Beta/Gamma tiers, tentacles, pirates/ships, skins (Love Bird, Pirate Dodo...).
-- Later with Genesis 2: R-Acrocanthosaurus, R-Cryolophosaurus, R-Deinotherium, R-Helicoprion. Unsure: Aberrant Deinosuchus, Scorched Acrocanthosaurus (April 2026).
+- Later with Genesis 2: R-Acrocanthosaurus, R-Cryolophosaurus, R-Deinotherium, R-Helicoprion. Aberrant Deinosuchus and Scorched Acrocanthosaurus are from other mods (Casper 2026-12-23): not added.
 
 ## BUILD TOTALS: add 129 (13 tames incl. 2 Moro Gen 2 · 16 Thralls · 100 wild) · move 3 to vault · remove 6 · hide 20 · fix maps · Thrall type picker
 

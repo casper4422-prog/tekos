@@ -3576,7 +3576,7 @@
   "realWorldBasis": "Carcharodontosaurus saharicus",
   "sizeClass": "Massive",
   "tamingMethod": "Passive",
-  "tamingType": "Violent taming with tranquilizers",
+  "tamingType": "Non-violent trust-based taming. Drag corpses to a trapped wild Carcharodontosaurus to fill its trust meter, then mount it and go on a killing spree to complete the tame.",
   "preferredKibble": null,
   "favoriteFood": "Extraordinary Kibble",
   "tamingSpeed": "Very Slow",
@@ -3747,6 +3747,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "tamingMethod"
+    ]
    }
   },
   "equipment": [
@@ -9326,6 +9332,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "rideable"
+    ]
    }
   },
   "colorRegionNames": [
@@ -9346,7 +9358,8 @@
    "Kaprosuchus"
   ],
   "movement": "flyer",
-  "roles": []
+  "roles": [],
+  "rideable": false
  },
  "Giganotosaurus": {
   "id": "GIGA_036",
@@ -13759,6 +13772,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "rideable"
+    ]
    }
   },
   "eggs": [
@@ -13797,7 +13816,8 @@
    "support",
    "harvesting",
    "pet"
-  ]
+  ],
+  "rideable": false
  },
  "Titanosaur": {
   "id": "TITANOSAUR_090",
@@ -17998,6 +18018,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "rideable"
+    ]
    }
   },
   "saddle": null,
@@ -18014,7 +18040,8 @@
   "roles": [
    "combat",
    "scout"
-  ]
+  ],
+  "rideable": false
  },
  "Jerboa": {
   "id": "JERBOA_096",
@@ -28821,6 +28848,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "tamingMethod"
+    ]
    }
   },
   "rideable": false,
@@ -49343,7 +49376,7 @@
    "speed": 0
   },
   "saddleLevel": 74,
-  "saddleType": "Desmodus_Saddle",
+  "saddleType": "Desmodus Saddle",
   "saddleArmor": 25,
   "platformLimit": 0,
   "specialAbilities": [
@@ -49545,11 +49578,9 @@
   ],
   "saddle": {
    "items": [
-    "Desmodus_Saddle",
     "Desmodus Saddle"
    ],
    "levels": {
-    "Desmodus_Saddle": 74,
     "Desmodus Saddle": 74
    },
    "level": 74
@@ -52170,6 +52201,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Titanoboa"
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "rideable"
+    ]
    }
   },
   "saddle": null,
@@ -52193,7 +52230,8 @@
    "support",
    "harvesting",
    "pet"
-  ]
+  ],
+  "rideable": false
  },
  "Aberrant Meganeura": {
   "id": "AB_MEGANEURA_480",
@@ -55072,13 +55110,21 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "rideable"
+    ]
    }
   },
   "saddle": null,
   "dododexTags": null,
   "carriedBy": null,
   "movement": null,
-  "roles": []
+  "roles": [],
+  "rideable": true,
+  "saddleUnknown": true
  },
  "Seahorse": {
   "id": "SEAHORSE_226",
@@ -55471,13 +55517,21 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "rideable"
+    ]
    }
   },
   "saddle": null,
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "rideable": true,
+  "saddleUnknown": true
  },
  "S-Allosaurus": {
   "id": "S_ALLO_002",
@@ -56865,8 +56919,8 @@
    "melee": 1.5,
    "speed": 0
   },
-  "saddleLevel": null,
-  "saddleType": "S-Deinonychus Saddle",
+  "saddleLevel": 32,
+  "saddleType": "Deinonychus Saddle",
   "saddleArmor": 25,
   "platformLimit": 0,
   "specialAbilities": [
@@ -57001,16 +57055,22 @@
    "saddleSheet": {
     "checkedAt": "2026-12-23",
     "source": "Nekatus S-Dino code sheet"
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "saddle"
+    ]
    }
   },
   "saddle": {
    "items": [
-    "S-Deinonychus Saddle"
+    "Deinonychus Saddle"
    ],
    "levels": {
-    "S-Deinonychus Saddle": null
+    "Deinonychus Saddle": 32
    },
-   "level": null
+   "level": 32
   },
   "rideable": true,
   "dododexTags": [
@@ -57041,7 +57101,7 @@
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
-   "Has its own saddle"
+   "The mod also has its own saddle for it"
   ]
  },
  "S-Deinosuchus": {
@@ -58006,7 +58066,7 @@
    "melee": 2.5,
    "speed": 0
   },
-  "saddleLevel": null,
+  "saddleLevel": 70,
   "saddleType": "S-Fenrir Saddle",
   "saddleArmor": 0,
   "platformLimit": 0,
@@ -58150,6 +58210,12 @@
    "saddleSheet": {
     "checkedAt": "2026-12-23",
     "source": "Nekatus S-Dino code sheet"
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "saddle"
+    ]
    }
   },
   "saddle": {
@@ -58157,9 +58223,9 @@
     "S-Fenrir Saddle"
    ],
    "levels": {
-    "S-Fenrir Saddle": null
+    "S-Fenrir Saddle": 70
    },
-   "level": null
+   "level": 70
   },
   "rideable": true,
   "dododexTags": [
@@ -59598,8 +59664,8 @@
    "melee": 1.0,
    "speed": 0
   },
-  "saddleLevel": null,
-  "saddleType": "S-Maewing Saddle",
+  "saddleLevel": 19,
+  "saddleType": "Maewing Saddle",
   "saddleArmor": 25,
   "platformLimit": 0,
   "specialAbilities": [
@@ -59744,16 +59810,22 @@
    "saddleSheet": {
     "checkedAt": "2026-12-23",
     "source": "Nekatus S-Dino code sheet"
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "saddle"
+    ]
    }
   },
   "saddle": {
    "items": [
-    "S-Maewing Saddle"
+    "Maewing Saddle"
    ],
    "levels": {
-    "S-Maewing Saddle": null
+    "Maewing Saddle": 19
    },
-   "level": null
+   "level": 19
   },
   "rideable": true,
   "dododexTags": [
@@ -59776,7 +59848,7 @@
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
    "Weapons can be used while riding",
-   "Has its own saddle, from yellow and purple supply drops"
+   "The mod also has its own saddle for it, from yellow and purple supply drops"
   ]
  },
  "S-Mantis": {
@@ -61551,7 +61623,7 @@
    "oxygen": 150,
    "food": 800,
    "weight": 150,
-   "melee": null,
+   "melee": 8.0,
    "speed": 100,
    "torpor": 400
   },
@@ -61561,7 +61633,7 @@
    "oxygen": 0,
    "food": 0,
    "weight": 0,
-   "melee": null,
+   "melee": 0.4,
    "speed": 0
   },
   "saddleLevel": null,
@@ -61698,6 +61770,13 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "melee",
+     "rideable"
+    ]
    }
   },
   "saddle": null,
@@ -61711,7 +61790,8 @@
    "Has no hive",
    "Makes honey while wandering",
    "Spawns where normal bees do"
-  ]
+  ],
+  "rideable": false
  },
  "S-Reaper": {
   "id": "S_REAPER_114",
@@ -61731,7 +61811,7 @@
   "realWorldBasis": "Xenomorph (science fiction)",
   "sizeClass": "Colossal",
   "tamingMethod": "Special (Xenomorphic)",
-  "tamingType": "Must be impregnated by a Reaper Queen, then survive gestation and the birth of the Reaper King.",
+  "tamingType": "An S-Reaper Queen impregnates you, and you give birth to an S-Reaper King.",
   "preferredKibble": null,
   "favoriteFood": null,
   "tamingSpeed": null,
@@ -61900,6 +61980,12 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "taming"
+    ]
    }
   },
   "saddle": null,
@@ -61925,7 +62011,8 @@
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation"
-  ]
+  ],
+  "tamingNotes": "An S-Reaper Queen impregnates you, and you give birth to an S-Reaper King."
  },
  "S-Rex": {
   "id": "S_REX_079",
@@ -92477,7 +92564,8 @@
    "transport",
    "harvesting",
    "utility"
-  ]
+  ],
+  "rideable": true
  },
  "R-Reaper Queen": {
   "id": "R_REAPER_QUEEN_444",
@@ -99883,6 +99971,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "saddle"
+    ]
    }
   },
   "equipment": [
@@ -99898,7 +99992,8 @@
     "Gigadesmodus Saddle": null,
     "Gigadesmodus Platform Saddle": null
    },
-   "level": null
+   "level": null,
+   "tekgram": true
   },
   "rideable": true,
   "eggs": [
@@ -100166,7 +100261,7 @@
   "realWorldBasis": "Humanoid (bio-engineered)",
   "sizeClass": "Medium",
   "tamingMethod": "Recruitment (Thrall Mastery System)",
-  "tamingType": "Subdue at Defense/Attack Outposts through combat and the Thrall Mastery mechanic. Does not use standard taming food.",
+  "tamingType": "Earned from outpost and stronghold missions and vaults, not tamed",
   "preferredKibble": null,
   "favoriteFood": null,
   "tamingSpeed": "Variable (depends on outpost difficulty)",
@@ -100308,6 +100403,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "taming"
+    ]
    }
   },
   "rideable": false,
@@ -100317,7 +100418,8 @@
   ],
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels."
  },
  "Neophyte": {
   "id": "NEOPHYTE_510",
@@ -101661,8 +101763,8 @@
    "melee": 2.05,
    "speed": 0
   },
-  "saddleLevel": null,
-  "saddleType": "S-Andrewsarchus Saddle",
+  "saddleLevel": 74,
+  "saddleType": "Andrewsarchus Saddle",
   "saddleArmor": 30,
   "platformLimit": 0,
   "specialAbilities": [
@@ -101808,16 +101910,22 @@
    "saddleSheet": {
     "checkedAt": "2026-12-23",
     "source": "Nekatus S-Dino code sheet"
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "saddle"
+    ]
    }
   },
   "saddle": {
    "items": [
-    "S-Andrewsarchus Saddle"
+    "Andrewsarchus Saddle"
    ],
    "levels": {
-    "S-Andrewsarchus Saddle": null
+    "Andrewsarchus Saddle": 74
    },
-   "level": null
+   "level": 74
   },
   "rideable": true,
   "dododexTags": [
@@ -101847,7 +101955,7 @@
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
    "Lives in grassland",
-   "Has its own saddle, from yellow and red supply drops"
+   "The mod also has its own saddle for it, from yellow and red supply drops"
   ],
   "tamingNotes": "The original honey ride also works."
  },
@@ -102889,8 +102997,8 @@
    "melee": 2.0,
    "speed": 0
   },
-  "saddleLevel": null,
-  "saddleType": "S-Desmodus Saddle",
+  "saddleLevel": 74,
+  "saddleType": "Desmodus Saddle",
   "saddleArmor": 20,
   "platformLimit": 0,
   "specialAbilities": [
@@ -103083,16 +103191,22 @@
    "saddleSheet": {
     "checkedAt": "2026-12-23",
     "source": "Nekatus S-Dino code sheet"
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "saddle"
+    ]
    }
   },
   "saddle": {
    "items": [
-    "S-Desmodus Saddle"
+    "Desmodus Saddle"
    ],
    "levels": {
-    "S-Desmodus Saddle": null
+    "Desmodus Saddle": 74
    },
-   "level": null
+   "level": 74
   },
   "rideable": true,
   "dododexTags": [
@@ -103109,7 +103223,7 @@
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
-   "Has its own saddle"
+   "The mod also has its own saddle for it"
   ]
  },
  "S-Managarmr": {
@@ -110683,7 +110797,7 @@
    "Dragontopia"
   ],
   "spawnZones": [
-   "Dragontopia"
+   "In Dragontopia's game files, but not on its spawn map"
   ],
   "rarityRating": "Legendary",
   "levelRange": null,
@@ -110826,7 +110940,7 @@
    "Dragontopia"
   ],
   "spawnZones": [
-   "Dragontopia"
+   "In Dragontopia's game files, but not on its spawn map"
   ],
   "rarityRating": "Legendary",
   "levelRange": null,
@@ -110969,7 +111083,7 @@
    "Dragontopia"
   ],
   "spawnZones": [
-   "Dragontopia"
+   "In Dragontopia's game files, but not on its spawn map"
   ],
   "rarityRating": "Legendary",
   "levelRange": null,
@@ -115516,7 +115630,7 @@
    "melee": null,
    "speed": null
   },
-  "saddleLevel": null,
+  "saddleLevel": 97,
   "saddleType": "Drathorak Platform Saddle",
   "saddleArmor": null,
   "platformLimit": 0,
@@ -115607,6 +115721,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "saddle"
+    ]
    }
   },
   "equipment": [
@@ -115617,9 +115737,9 @@
     "Drathorak Platform Saddle"
    ],
    "levels": {
-    "Drathorak Platform Saddle": null
+    "Drathorak Platform Saddle": 97
    },
-   "level": null
+   "level": 97
   },
   "rideable": true,
   "dododexTags": [],
@@ -118274,8 +118394,8 @@
    "combat"
   ],
   "tameable": true,
-  "obtain": "ask",
-  "obtainNote": "Added on Casper's OK, taming UNCONFIRMED: ASB has both tame flags off on this blueprint (base + Aberrant have it on). Check in-game.",
+  "obtain": "tame",
+  "obtainNote": "Casper: tamable, confirmed 2026-12-23",
   "colorRegionNames": [
    "Body Highlights",
    null,
@@ -118342,6 +118462,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Concavenator"
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "tameable"
+    ]
    }
   },
   "dododexTags": [
@@ -131710,11 +131836,18 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "taming"
+    ]
    }
   },
   "saddle": null,
   "movement": "land",
-  "carriedBy": null
+  "carriedBy": null,
+  "tamingNotes": "She can impregnate a survivor, who then gives birth to an S-Reaper King."
  },
  "Skeleton Piercer": {
   "id": "SKELETON_PIERCER_2488",
@@ -135599,7 +135732,7 @@
    "oxygen": 150,
    "food": 4000,
    "weight": 800,
-   "melee": null,
+   "melee": 108,
    "speed": 100,
    "torpor": 40000
   },
@@ -135609,7 +135742,7 @@
    "oxygen": 15.0,
    "food": 400.0,
    "weight": 16.0,
-   "melee": null,
+   "melee": 5.4,
    "speed": 0
   },
   "saddleLevel": null,
@@ -135702,6 +135835,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "melee"
+    ]
    }
   },
   "statScalingTamed": {
@@ -135718,7 +135857,8 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "saddleUnknown": true
  },
  "Moro Raptor Gen 2": {
   "id": "MORO_RAPTOR_GEN_2_2513",
@@ -135889,7 +136029,8 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "saddleUnknown": true
  },
  "Thrall Archer": {
   "id": "THRALL_ARCHER_2514",
@@ -135926,7 +136067,7 @@
   "habitat": "Lost Colony (outposts, City)",
   "sizeClass": "Medium",
   "tamingMethod": "Special",
-  "tamingType": "Reward from an outpost vault; the type you get is random",
+  "tamingType": "Earned from outpost and stronghold missions and vaults, not tamed",
   "preferredKibble": null,
   "favoriteFood": null,
   "torpor": {
@@ -136015,6 +136156,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "taming"
+    ]
    }
   },
   "speedsCmPerSec": {
@@ -136025,7 +136172,8 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels."
  },
  "Thrall Marksman": {
   "id": "THRALL_MARKSMAN_2515",
@@ -136062,7 +136210,7 @@
   "habitat": "Lost Colony (outposts, City)",
   "sizeClass": "Medium",
   "tamingMethod": "Special",
-  "tamingType": "Reward from an outpost vault; the type you get is random",
+  "tamingType": "Earned from outpost and stronghold missions and vaults, not tamed",
   "preferredKibble": null,
   "favoriteFood": null,
   "torpor": {
@@ -136151,6 +136299,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "taming"
+    ]
    }
   },
   "speedsCmPerSec": {
@@ -136161,7 +136315,8 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels."
  },
  "Thrall Deadeye": {
   "id": "THRALL_DEADEYE_2516",
@@ -136198,7 +136353,7 @@
   "habitat": "Lost Colony (outposts, City)",
   "sizeClass": "Medium",
   "tamingMethod": "Special",
-  "tamingType": "Reward from an outpost vault; the type you get is random",
+  "tamingType": "Earned from outpost and stronghold missions and vaults, not tamed",
   "preferredKibble": null,
   "favoriteFood": null,
   "torpor": {
@@ -136287,6 +136442,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "taming"
+    ]
    }
   },
   "speedsCmPerSec": {
@@ -136297,7 +136458,8 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels."
  },
  "Thrall Demolisher": {
   "id": "THRALL_DEMOLISHER_2517",
@@ -136334,7 +136496,7 @@
   "habitat": "Lost Colony (outposts, City)",
   "sizeClass": "Medium",
   "tamingMethod": "Special",
-  "tamingType": "Reward from an outpost vault; the type you get is random",
+  "tamingType": "Earned from outpost and stronghold missions and vaults, not tamed",
   "preferredKibble": null,
   "favoriteFood": null,
   "torpor": {
@@ -136423,6 +136585,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "taming"
+    ]
    }
   },
   "speedsCmPerSec": {
@@ -136433,7 +136601,8 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels."
  },
  "Thrall Enforcer": {
   "id": "THRALL_ENFORCER_2518",
@@ -136470,7 +136639,7 @@
   "habitat": "Lost Colony (outposts, City)",
   "sizeClass": "Medium",
   "tamingMethod": "Special",
-  "tamingType": "Reward from an outpost vault; the type you get is random",
+  "tamingType": "Earned from outpost and stronghold missions and vaults, not tamed",
   "preferredKibble": null,
   "favoriteFood": null,
   "torpor": {
@@ -136559,6 +136728,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "taming"
+    ]
    }
   },
   "speedsCmPerSec": {
@@ -136569,7 +136744,8 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels."
  },
  "Thrall Gunslinger": {
   "id": "THRALL_GUNSLINGER_2519",
@@ -136606,7 +136782,7 @@
   "habitat": "Lost Colony (outposts, City)",
   "sizeClass": "Medium",
   "tamingMethod": "Special",
-  "tamingType": "Reward from an outpost vault; the type you get is random",
+  "tamingType": "Earned from outpost and stronghold missions and vaults, not tamed",
   "preferredKibble": null,
   "favoriteFood": null,
   "torpor": {
@@ -136695,6 +136871,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "taming"
+    ]
    }
   },
   "speedsCmPerSec": {
@@ -136705,7 +136887,8 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels."
  },
  "Thrall Herald": {
   "id": "THRALL_HERALD_2520",
@@ -136742,7 +136925,7 @@
   "habitat": "Lost Colony (outposts, City)",
   "sizeClass": "Medium",
   "tamingMethod": "Special",
-  "tamingType": "Reward from an outpost vault; the type you get is random",
+  "tamingType": "Earned from outpost and stronghold missions and vaults, not tamed",
   "preferredKibble": null,
   "favoriteFood": null,
   "torpor": {
@@ -136831,6 +137014,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "taming"
+    ]
    }
   },
   "speedsCmPerSec": {
@@ -136841,7 +137030,8 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels."
  },
  "Thrall Marauder": {
   "id": "THRALL_MARAUDER_2521",
@@ -136878,7 +137068,7 @@
   "habitat": "Lost Colony (outposts, City)",
   "sizeClass": "Medium",
   "tamingMethod": "Special",
-  "tamingType": "Reward from an outpost vault; the type you get is random",
+  "tamingType": "Earned from outpost and stronghold missions and vaults, not tamed",
   "preferredKibble": null,
   "favoriteFood": null,
   "torpor": {
@@ -136967,6 +137157,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "taming"
+    ]
    }
   },
   "speedsCmPerSec": {
@@ -136977,7 +137173,8 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels."
  },
  "Thrall Piercer": {
   "id": "THRALL_PIERCER_2522",
@@ -137014,7 +137211,7 @@
   "habitat": "Lost Colony (outposts, City)",
   "sizeClass": "Medium",
   "tamingMethod": "Special",
-  "tamingType": "Reward from an outpost vault; the type you get is random",
+  "tamingType": "Earned from outpost and stronghold missions and vaults, not tamed",
   "preferredKibble": null,
   "favoriteFood": null,
   "torpor": {
@@ -137103,6 +137300,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "taming"
+    ]
    }
   },
   "speedsCmPerSec": {
@@ -137113,7 +137316,8 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels."
  },
  "Thrall Scattershot": {
   "id": "THRALL_SCATTERSHOT_2523",
@@ -137150,7 +137354,7 @@
   "habitat": "Lost Colony (outposts, City)",
   "sizeClass": "Medium",
   "tamingMethod": "Special",
-  "tamingType": "Reward from an outpost vault; the type you get is random",
+  "tamingType": "Earned from outpost and stronghold missions and vaults, not tamed",
   "preferredKibble": null,
   "favoriteFood": null,
   "torpor": {
@@ -137239,6 +137443,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "taming"
+    ]
    }
   },
   "speedsCmPerSec": {
@@ -137249,7 +137459,8 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels."
  },
  "Thrall Snarer": {
   "id": "THRALL_SNARER_2524",
@@ -137286,7 +137497,7 @@
   "habitat": "Lost Colony (outposts, City)",
   "sizeClass": "Medium",
   "tamingMethod": "Special",
-  "tamingType": "Reward from an outpost vault; the type you get is random",
+  "tamingType": "Earned from outpost and stronghold missions and vaults, not tamed",
   "preferredKibble": null,
   "favoriteFood": null,
   "torpor": {
@@ -137375,6 +137586,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "taming"
+    ]
    }
   },
   "speedsCmPerSec": {
@@ -137385,7 +137602,8 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels."
  },
  "Thrall Subjugator": {
   "id": "THRALL_SUBJUGATOR_2525",
@@ -137422,7 +137640,7 @@
   "habitat": "Lost Colony (outposts, City)",
   "sizeClass": "Medium",
   "tamingMethod": "Special",
-  "tamingType": "Reward from an outpost vault; the type you get is random",
+  "tamingType": "Earned from outpost and stronghold missions and vaults, not tamed",
   "preferredKibble": null,
   "favoriteFood": null,
   "torpor": {
@@ -137511,6 +137729,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "taming"
+    ]
    }
   },
   "speedsCmPerSec": {
@@ -137521,7 +137745,8 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels."
  },
  "Thrall Warden": {
   "id": "THRALL_WARDEN_2526",
@@ -137558,7 +137783,7 @@
   "habitat": "Lost Colony (outposts, City)",
   "sizeClass": "Medium",
   "tamingMethod": "Special",
-  "tamingType": "Reward from an outpost vault; the type you get is random",
+  "tamingType": "Earned from outpost and stronghold missions and vaults, not tamed",
   "preferredKibble": null,
   "favoriteFood": null,
   "torpor": {
@@ -137647,6 +137872,12 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "taming"
+    ]
    }
   },
   "speedsCmPerSec": {
@@ -137657,7 +137888,8 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels."
  },
  "Thrall Bounty Hunter": {
   "id": "THRALL_BOUNTY_HUNTER_2527",
@@ -138098,8 +138330,8 @@
    "melee": 2.4,
    "speed": 0
   },
-  "saddleLevel": null,
-  "saddleType": "S-Mammoth Saddle (platform)",
+  "saddleLevel": 31,
+  "saddleType": "Mammoth Saddle",
   "saddleArmor": 25,
   "platformLimit": 0,
   "specialAbilities": [
@@ -138249,17 +138481,23 @@
    "saddleSheet": {
     "checkedAt": "2026-12-23",
     "source": "Nekatus S-Dino code sheet"
+   },
+   "casper": {
+    "checkedAt": "2026-12-23",
+    "fields": [
+     "saddle"
+    ]
    }
   },
   "rideable": true,
   "saddle": {
    "items": [
-    "S-Mammoth Saddle (platform)"
+    "Mammoth Saddle"
    ],
    "levels": {
-    "S-Mammoth Saddle (platform)": null
+    "Mammoth Saddle": 31
    },
-   "level": null
+   "level": 31
   },
   "dododexTags": [
    "Pack Mules",
@@ -138293,7 +138531,7 @@
    "Trumpet weakens enemy damage by 40% instead of 25%",
    "Gives insulation to those near it, wild or tamed",
    "Its body gives far more resources when harvested",
-   "Has its own saddle, from yellow supply drops"
+   "The mod also has its own saddle for it, from yellow supply drops"
   ]
  },
  "S-Dunkleosteus": {

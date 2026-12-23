@@ -157,7 +157,7 @@
 		{@const sizeClass = nameLengthClass(name)}
 		{@const stats = (s.baseStats && typeof s.baseStats === 'object') ? Object.entries(s.baseStats as Record<string, number | null>) : []}
 		{@const roles = Array.isArray(s.roles) ? (s.roles as unknown[]) : []}
-		{@const saddle = (s.saddle && typeof s.saddle === 'object') ? s.saddle as { items?: string[]; levels?: Record<string, number | null> } : null}
+		{@const saddle = (s.saddle && typeof s.saddle === 'object') ? s.saddle as { items?: string[]; levels?: Record<string, number | null>; tekgram?: boolean } : null}
 		{@const saddleItems = saddle?.items ?? []}
 		{@const saddleLevels = saddle?.levels ?? {}}
 		{@const attacks = Array.isArray(s.attackTypes) ? (s.attackTypes as string[]) : []}
@@ -304,11 +304,11 @@
 								{#if saddleItems.length}
 									<div class="cmp-species">{saddleItems.join(' · ')}</div>
 									<div class="cmp-nick">
-										{saddleItems.map((i) => saddleLevels[i] ? `Level ${saddleLevels[i]}` : (i.includes('Tek') ? 'Tekgram' : 'Level unknown')).join(' · ')}
+										{saddleItems.map((i) => saddleLevels[i] ? `Level ${saddleLevels[i]}` : (saddle?.tekgram || i.includes('Tek') ? 'Tekgram' : 'Level unknown')).join(' · ')}
 									</div>
 								{:else}
-									<div class="cmp-species">{s.rideable ? 'None needed' : 'Not rideable'}</div>
-									{#if s.rideable}<div class="cmp-nick">Ridden without a saddle</div>{/if}
+									<div class="cmp-species">{!s.rideable ? 'Not rideable' : s.saddleUnknown ? 'Unknown' : 'None needed'}</div>
+									{#if s.rideable}<div class="cmp-nick">{s.saddleUnknown ? 'You can ride it, but the saddle isn\'t known yet' : 'Ridden without a saddle'}</div>{/if}
 								{/if}
 							</div>
 						</div>
