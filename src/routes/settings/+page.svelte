@@ -359,8 +359,8 @@
         { key: 'tradeRequests',   name: 'Trade requests',   hint: 'New offers on your Marketplace listings' },
         { key: 'directMessages',  name: 'Direct messages',  hint: 'New DMs from friends or trade contacts' },
         { key: 'friendRequests',  name: 'Friend requests',  hint: 'Incoming Network requests' },
-        { key: 'bossTimers',      name: 'Boss timers',      hint: 'Tribe-scheduled fights coming up — 24h, 1h, 15min' },
-        { key: 'serverEvents',    name: 'Server events',    hint: 'Boss spawns, admin announcements (requires RCON)' },
+        { key: 'bossTimers',      name: 'Boss timers',      hint: 'Scheduled fights you are part of: 24 hours, 1 hour and 15 minutes before' },
+        { key: 'serverEvents',    name: 'Server events',    hint: 'Boss fights and announcements on servers you added' },
         { key: 'serverStatus',    name: 'Server status',    hint: 'A subscribed server goes down or comes back up' },
         { key: 'badgeMilestones', name: 'Badge milestones', hint: 'A new badge unlocks on your Badge Wall' },
         { key: 'globalDigest',    name: 'Global feed digest', hint: 'Weekly summary of news from sources you follow' }
@@ -399,7 +399,7 @@
 
     async function saveNotif() {
         notifSaving = true; notifMsg = ''; notifErr = false;
-        const payload: any = { ...notif, quietHoursOn, quietStart, quietEnd };
+        const payload: any = { ...notif, quietHoursOn, quietStart, quietEnd, tz: Intl.DateTimeFormat().resolvedOptions().timeZone };
         const res = await fetch('/api/settings', {
             method: 'PUT',
             headers: { 'Content-Type': 'application/json' },
@@ -454,6 +454,20 @@
     let rconPasswordSaved = $state(initialRcon.password === '<saved>');
     let rconStatusMsg = $state('');
     let rconStatusOk  = $state(false);
+    let rconServer    = $state(String((initialRcon as { server?: string }).server ?? ''));
+    let rconBusy      = $state(false);
+    type RconStatus = { ok: boolean; message: string; at: string; shared: boolean };
+    function showRcon(st: RconStatus) {
+        rconStatusOk = st.ok;
+        rconStatusMsg = st.ok
+            ? `✓ ${st.message} ${st.shared ? 'Boss fights and announcements are shared with everyone who added this server.' : 'Only you can see its events.'}`
+            : st.message;
+    }
+    onMount(async () => {
+        if (!rconPasswordSaved) return;
+        const st = (await fetch('/api/cluster/rcon').then(r => r.json()).catch(() => null))?.status as RconStatus | null;
+        if (st) showRcon(st);
+    });
 
     // Polling preferences
     const initialPoll = (SERVER_SETTINGS.cluster?.poll ?? {}) as { interval?: string; pauseWhenIdle?: boolean };
@@ -512,11 +526,6 @@
         servers = servers.filter(s => s.id !== id);
         persistServers(`✓ Removed ${gone?.name ?? 'server'}.`);
     }
-    // RCON credential validation + save. There's no live socket connector yet
-    // (Render's Node runtime can't reliably reach typical home-server RCON
-    // ports without a tunnel), so this checks each field is the right shape
-    // and persists the credentials to user.settings.cluster.rcon for when
-    // the live connector lands. The toast is explicit about that.
     function validateRconHost(host: string): string | null {
         if (!host) return 'Host required (hostname or IPv4).';
         // Hostname (one or more labels separated by dots) OR plain IPv4
@@ -548,32 +557,34 @@
             return;
         }
 
-        rconStatusMsg = 'Saving credentials…'; rconStatusOk = false;
+        rconBusy = true; rconStatusMsg = 'Connecting…'; rconStatusOk = false;
         try {
             const res = await fetch('/api/settings', {
                 method: 'PUT',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
-                    cluster: {
-                        rcon: {
-                            host,
-                            port: String(port),
-                            ...(rconPass ? { password: rconPass } : {})
-                        }
-                    }
+                    cluster: { rcon: { host, port: String(port), server: rconServer, ...(rconPass ? { password: rconPass } : {}) } }
                 })
             });
-            if (res.ok) {
-                rconStatusMsg = '✓ Credentials saved. Live polling activates once the RCON connector ships.';
-                rconStatusOk = true;
-                rconPasswordSaved = true;
-                rconPass = '';
-            } else {
-                rconStatusMsg = 'Failed to save credentials.';
-            }
+            if (!res.ok) { rconStatusMsg = 'Could not save the connection.'; return; }
+            rconPasswordSaved = true; rconPass = '';
+            const test = await fetch('/api/cluster/rcon', { method: 'POST' });
+            const body = await test.json().catch(() => ({}));
+            if (body.status) showRcon(body.status);
+            else rconStatusMsg = body.error ?? 'Saved, but the test did not finish. Try again in a minute.';
         } catch {
-            rconStatusMsg = 'Network error while saving.';
+            rconStatusMsg = 'Network error. Try again.';
+        } finally { rconBusy = false; }
+    }
+    async function disconnectRcon() {
+        if (rconPasswordSaved) {
+            rconBusy = true;
+            const ok = await fetch('/api/cluster/rcon', { method: 'DELETE' }).then(r => r.ok).catch(() => false);
+            rconBusy = false;
+            if (!ok) { rconStatusOk = false; rconStatusMsg = 'Could not disconnect. Try again.'; return; }
         }
+        rconHost = ''; rconPort = '27020'; rconPass = ''; rconServer = '';
+        rconPasswordSaved = false; rconStatusOk = false; rconStatusMsg = '';
     }
     async function saveCluster() {
         clusterSaving = true; clusterMsg = ''; clusterErr = false;
@@ -583,7 +594,7 @@
             body: JSON.stringify({
                 cluster: {
                     servers,
-                    rcon: { host: rconHost, port: rconPort, ...(rconPass ? { password: rconPass } : {}) },
+                    rcon: { host: rconHost, port: rconPort, server: rconServer, ...(rconPass ? { password: rconPass } : {}) },
                     poll: { interval: pollInterval, pauseWhenIdle: pollPauseIdle }
                 },
                 servers
@@ -1548,20 +1559,27 @@
                         <div class="rcon-head">
                             <div class="rcon-title">▸ RCON Connection <span style="color:var(--tek-text-faint); font-weight:400;">— Admin only · Optional</span></div>
                             <div class="rcon-status" class:connected={rconStatusOk} class:unconfigured={!rconStatusOk}>
-                                <span class="dot"></span>{rconStatusOk ? 'CREDENTIALS SAVED' : 'NOT CONFIGURED'}
+                                <span class="dot"></span>{rconStatusOk ? 'CONNECTED' : rconPasswordSaved ? 'NOT CONNECTED' : 'NOT SET UP'}
                             </div>
                         </div>
                         <div class="rcon-desc">
-                            Used for the rich Server feed (chat, admin announcements, boss spawns, taming events). Enter your host, port, and admin password — they're stored on your account so the live RCON connector can use them once it ships. Without RCON, TekOS still shows server status and player count for official and Nitrado servers; you just won't get the event stream.
+                            For server admins. Connect your server and its Server Feed fills in by itself: boss fights, announcements, joins, tames, deaths and chat. TekOS only reads the game log and never sends any other command. Everyone who added your server sees boss fights and announcements; the rest is for you alone. Your server must start with <code>-servergamelog</code>.
                         </div>
                         <div class="rcon-inputs">
                             <input class="input" bind:value={rconHost} oninput={markDirty} placeholder="Host or IP (e.g. server.example.com)" />
                             <input class="input" bind:value={rconPort} oninput={markDirty} placeholder="Port (default 27020)" />
                             <input class="input" bind:value={rconPass} oninput={() => { rconPasswordSaved = false; markDirty(); }} type="password" placeholder={rconPasswordSaved ? 'Password saved (re-enter to change)' : 'Admin password'} />
                         </div>
+                        <label class="rcon-server">
+                            <span>Which of your servers is this?</span>
+                            <select class="input" bind:value={rconServer} onchange={markDirty}>
+                                <option value="">Not listed (only I see its events)</option>
+                                {#each servers as sv (sv.id)}<option value={sv.name}>{sv.name}</option>{/each}
+                            </select>
+                        </label>
                         <div class="rcon-actions">
-                            <button class="btn" onclick={testRcon}>SAVE CREDENTIALS</button>
-                            <button class="btn ghost" onclick={() => { rconHost=''; rconPort='27020'; rconPass=''; rconPasswordSaved=false; rconStatusOk=false; rconStatusMsg=''; markDirty(); }}>CLEAR</button>
+                            <button class="btn" onclick={testRcon} disabled={rconBusy}>{rconBusy ? 'CONNECTING…' : 'SAVE & CONNECT'}</button>
+                            <button class="btn ghost" onclick={disconnectRcon} disabled={rconBusy}>DISCONNECT</button>
                         </div>
                         {#if rconStatusMsg}
                             <div class="result-msg" class:error={!rconStatusOk} style="margin-top:10px;">{rconStatusMsg}</div>
@@ -2749,7 +2767,9 @@
     .rcon-inputs { grid-template-columns: 1fr; }
 }
 .rcon-inputs .input { min-width: 0; }
-.rcon-actions { display: flex; gap: 8px; }
+.rcon-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.rcon-server { display: grid; gap: 6px; margin-bottom: 12px; font-size: 0.8rem; color: var(--tek-text-dim); }
+.rcon-server select { min-width: 0; width: 100%; }
 
 /* ═════════════════════════════════════════════════════════════════════════
    STICKY SAVE BAR
@@ -3049,7 +3069,11 @@
     .side-nav .nav-item { flex: none; width: auto; white-space: nowrap; padding: 9px 12px; }
 }
 @media (max-width: 600px) {
-    .panel { padding: 20px 16px 22px; min-height: 0; }
+    .stage { padding-inline: 4px; }
+    .panel { padding: 20px 14px 22px; min-height: 0; }
+    .cluster-card { padding-inline: 12px; }
+    .rcon-block { padding-inline: 12px; margin-inline: 0; }
+    .rcon-head { flex-direction: column; align-items: flex-start; gap: 6px; }
     /* Label on top, control underneath */
     .row { grid-template-columns: minmax(0, 1fr); gap: 10px; }
     .row > :last-child { justify-self: start; max-width: 100%; }
@@ -3060,7 +3084,7 @@
     .identity-strip .id-name { overflow-wrap: anywhere; }
     .identity-strip .id-actions { flex-wrap: wrap; max-width: 100%; }
     .row .input, .row .select { max-width: 100%; }
-    .save-bar { margin: 20px -16px -22px; padding: 12px 16px; flex-wrap: wrap; }
+    .save-bar { margin: 20px -14px -22px; padding: 12px 16px; flex-wrap: wrap; }
 }
 
 /* Phone: linked-account rows wrap — name on top, status + buttons on the next line */

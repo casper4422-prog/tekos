@@ -20,6 +20,10 @@ const TYPE_TO_CATEGORY: Record<string, string> = {
 	alliance_request:             'tribeActivity',
 	alliance_accepted:            'tribeActivity',
 	war_room_invite:              'bossTimers',
+	boss_reminder:                'bossTimers',
+	// Servers (RCON)
+	server_boss:                  'serverEvents',
+	server_announcement:          'serverEvents',
 	// Marketplace
 	trade_offer:      'tradeRequests',
 	offer_message:    'tradeRequests',
@@ -29,7 +33,19 @@ const TYPE_TO_CATEGORY: Record<string, string> = {
 	// Other event types fall through and notify unconditionally
 };
 
-function withinQuietHours(now: Date, startHM: string, endHM: string): boolean {
+/** Minutes past midnight in the survivor's own time zone (server time when none is saved). */
+function minutesNow(now: Date, tz: unknown): number {
+	if (typeof tz === 'string' && tz) {
+		try {
+			const p = new Intl.DateTimeFormat('en-US', { timeZone: tz, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(now);
+			const v = (t: string) => Number(p.find(x => x.type === t)?.value);
+			return v('hour') * 60 + v('minute');
+		} catch { /* unknown zone */ }
+	}
+	return now.getHours() * 60 + now.getMinutes();
+}
+
+export function withinQuietHours(now: Date, startHM: string, endHM: string, tz?: unknown): boolean {
 	const parse = (s: string) => {
 		const [h, m] = s.split(':').map(n => parseInt(n, 10));
 		if (!Number.isFinite(h) || !Number.isFinite(m)) return null;
@@ -38,7 +54,7 @@ function withinQuietHours(now: Date, startHM: string, endHM: string): boolean {
 	const start = parse(startHM);
 	const end = parse(endHM);
 	if (start == null || end == null) return false;
-	const nowMin = now.getHours() * 60 + now.getMinutes();
+	const nowMin = minutesNow(now, tz);
 	// Window can wrap past midnight (e.g. 23:00 → 07:00).
 	return start <= end ? (nowMin >= start && nowMin < end)
 	                    : (nowMin >= start || nowMin < end);
@@ -48,9 +64,10 @@ function withinQuietHours(now: Date, startHM: string, endHM: string): boolean {
  * Create a notification for a user. Respects their notification preferences:
  *   - skipped if the matching category's in-app channel is off
  *   - skipped if the recipient is within their configured quiet hours
+ * actorUserId is null for things TekOS itself sends (reminders, server events).
  * Falls open (always creates) on any pref-read failure or unmapped event type.
  */
-export async function notify(userId: number, actorUserId: number, type: string, payload: Record<string, unknown> = {}) {
+export async function notify(userId: number, actorUserId: number | null, type: string, payload: Record<string, unknown> = {}) {
 	if (userId === actorUserId) return; // never notify yourself
 
 	try {
@@ -68,7 +85,7 @@ export async function notify(userId: number, actorUserId: number, type: string, 
 		}
 
 		if (notifs.quietHoursOn === true && typeof notifs.quietStart === 'string' && typeof notifs.quietEnd === 'string') {
-			if (withinQuietHours(new Date(), notifs.quietStart, notifs.quietEnd)) return;
+			if (withinQuietHours(new Date(), notifs.quietStart, notifs.quietEnd, notifs.tz)) return;
 		}
 	} catch { /* fall open on any pref read failure */ }
 

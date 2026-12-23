@@ -100,8 +100,12 @@ export function parseAsbLibrary(text: string, lookup: SpeciesLookup): ParseResul
 		return { rows: [], notes: [], error: 'That library is for ARK: Survival Evolved. TekOS is for ARK: Survival Ascended — open or create an ASA library in ASB.' };
 	}
 	const resolve = makeSpeciesResolver(lookup);
-	const creatures = lib.creatures as Array<Record<string, unknown>>;
+	// ASB keeps an empty placeholder for every unknown parent (flags bit 256) and hides them in
+	// its own library, so they aren't tames anyone owns.
+	const everything = (lib.creatures as unknown[]).filter((c): c is Record<string, unknown> => !!c && typeof c === 'object');
+	const creatures = everything.filter(c => !(Number(c.flags) & 256));
 	const notes: string[] = [];
+	if (creatures.length < everything.length) notes.push(`Skipped ${everything.length - creatures.length} empty ${everything.length - creatures.length === 1 ? 'entry' : 'entries'} ASB keeps for unknown parents.`);
 	if (creatures.length > MAX_ROWS) notes.push(`Only the first ${MAX_ROWS} of ${creatures.length} tames are shown.`);
 	if (!game) notes.push('The file doesn\'t say which game it\'s for — assuming ASA.');
 

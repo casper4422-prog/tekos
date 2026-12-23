@@ -45,6 +45,21 @@ export const load: PageServerLoad = async ({ locals, fetch }) => {
 	// derive a primary serverCode (first server) for scope=server filtering
 	const myServerCode = (joinedServers[0]?.code ?? joinedServers[0]?.name ?? null) as string | null;
 
+	// Lines from game logs: everything from my own connected server, plus the public
+	// ones (bosses, announcements) from servers I follow.
+	const followed = joinedServers.map(s => String(s.name ?? '').trim().toLowerCase()).filter(Boolean);
+	const serverRows = await db.serverEvent.findMany({
+		where: { OR: [{ ownerUserId: uid }, { shared: true, serverKey: { in: followed } }] },
+		orderBy: { occurredAt: 'desc' },
+		take: 150,
+		select: { id: true, serverKey: true, serverName: true, kind: true, text: true, shared: true, occurredAt: true }
+	}).catch(() => []);
+	const seenRows = new Set<string>();
+	const serverEvents = serverRows.filter(r => {
+		const k = `${r.serverKey}|${r.occurredAt.getTime()}|${r.text}`;
+		return seenRows.has(k) ? false : !!seenRows.add(k);
+	}).slice(0, 100);
+
 	// since timestamp for "today"
 	const startOfToday = new Date();
 	startOfToday.setHours(0, 0, 0, 0);
@@ -161,6 +176,7 @@ export const load: PageServerLoad = async ({ locals, fetch }) => {
 		friendIds,
 		tribeMateIds,
 		joinedServers,
+		serverEvents,
 		myServerCode,
 		myUserId: uid,
 		feedSources,

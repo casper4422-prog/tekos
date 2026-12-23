@@ -28,14 +28,12 @@ input, full screenshots must also work.
 `scripts/ocr-fixtures/paddle-lines.json` (Node engine) and `browser-lines.json` (the real
 in-browser engine, captured from Chrome). 2026-12-22: **108/108 stats correct**
 (giga, mororex, lightning-wyvern, 4wolf, alap, burrowbuck, unicorn, 2 eggs).
-To add a sample: put it in static/ocr-samples/, add its truth to the test + ocr-ground-truth.md,
+To add a sample: put it in scripts/ocr-fixtures/samples/, add its truth to the test + ocr-ground-truth.md,
 capture lines from the browser (see how browser-lines.json was made: console-log the
 lines in PhotoStatReader on the mock site, drive it with Playwright).
 
 ## Still to do
 - Never run on a real phone yet — Casper to test eggs + binoculars live.
 - More samples (different species, glare, angles, other resolutions, console screenshots).
-- Delete the old Tesseract pipeline + its CSS from specimens/add/+page.svelte (dead code
-  now; warnings in `npm run check` come from its unused CSS) and static/tesseract once
-  the new reader is confirmed live.
+- DONE 2026-12-23: old Tesseract reader deleted; cells are placed by position (tilt/missed lines no longer shift stats).
 - Side-by-side screenshots of two creatures (iris-andromeda) are flagged, not split.

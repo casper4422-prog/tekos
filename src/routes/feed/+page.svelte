@@ -1,5 +1,6 @@
 <script lang="ts">
     import { onMount } from 'svelte';
+    import { page } from '$app/state';
     import type { PageData } from './$types';
     import PageHeader from '$lib/components/PageHeader.svelte';
 
@@ -8,6 +9,9 @@
 
     // Single-dimension filter
     let scope = $state<'all' | 'following' | 'tribe' | 'server' | 'global' | 'news'>('all');
+
+    // Links from notifications land on the right tab: /feed?tab=server
+    onMount(() => { if (page.url.searchParams.get('tab') === 'server') scope = 'server'; });
 
     // News tab platform toggles (Twitter / YouTube / Reddit / Steam / etc.)
     let activeSources = $state<Record<string, boolean>>({
@@ -169,6 +173,9 @@
         }
         return rows;
     });
+
+    const SERVER_KIND: Record<string, string> = { boss: 'Boss', announcement: 'Announcement', join: 'Joined', leave: 'Left', tame: 'Tame', kill: 'Death', chat: 'Chat' };
+    const SERVER_GLYPH: Record<string, string> = { boss: '⚔', announcement: '◆', join: '→', leave: '←', tame: '♥', kill: '✕', chat: '…' };
 
     function eventText(it: FeedItem): string {
         const d = it.data;
@@ -498,6 +505,24 @@
             </div>
         {/if}
 
+        {#if scope === 'server'}
+            <div class="feed">
+                {#each data.serverEvents as ev (ev.id)}
+                    <div class="feed-event server srv-{ev.kind}">
+                        <div class="srv-glyph" aria-hidden="true">{SERVER_GLYPH[ev.kind] ?? '⬡'}</div>
+                        <div class="feed-body">
+                            <div class="feed-text">{ev.text}</div>
+                            <div class="feed-meta"><span class="source">⬡ {ev.serverName} · {SERVER_KIND[ev.kind] ?? ev.kind}{ev.shared ? '' : ' · only you see this'}</span></div>
+                        </div>
+                        <div class="feed-time">{relTime(ev.occurredAt)}</div>
+                    </div>
+                {:else}
+                    <div class="srv-empty">
+                        Nothing yet. Boss fights and announcements show up here when a server's admin connects it in <a href="/settings?tab=cluster">Settings → Cluster</a>.
+                    </div>
+                {/each}
+            </div>
+        {:else}
         <div class="tab-content active">
             <div class="feed">
                 {#if groupedRows.length === 0}
@@ -529,6 +554,7 @@
                 {/if}
             </div>
         </div>
+        {/if}
     {:else}
         <!-- News tab: platform toggles + news cards -->
         <div class="section-head">
@@ -885,6 +911,16 @@
 }
 
 /* Server tab */
+.srv-glyph {
+    flex: 0 0 34px; height: 34px; display: grid; place-items: center;
+    border: 1px solid rgba(6,182,212,0.35); background: rgba(6,182,212,0.08); color: #67e8f9;
+}
+.srv-boss .srv-glyph { border-color: rgba(239,68,68,0.45); background: rgba(239,68,68,0.10); color: #fca5a5; }
+.srv-announcement .srv-glyph { border-color: rgba(251,191,36,0.45); background: rgba(251,191,36,0.10); color: #fcd34d; }
+.feed-event.server .feed-body { min-width: 0; }
+.feed-event.server .feed-text { overflow-wrap: anywhere; }
+.srv-empty { font-family: var(--tek-serif); font-style: italic; color: var(--tek-text-dim); padding: 28px 8px; text-align: center; }
+.srv-empty a { color: #67e8f9; }
 .section-head {
     display: flex; align-items: center; gap: 12px;
     margin: 0 0 14px;

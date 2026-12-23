@@ -8,7 +8,7 @@ verify against THIS file. Do not ask the user for values that are already here.
 
 ## How to use
 
-1. Each test screenshot goes in `static/ocr-samples/` (committed to the repo).
+1. Each test screenshot goes in `scripts/ocr-fixtures/samples/` (committed to the repo).
 2. Each gets a row in the table below with its real in-game values.
 3. A fix is "verified" only when the pipeline reproduces every value here.
 
@@ -88,7 +88,7 @@ level (giga 304, mororex 528, lightning-wyvern 334, 4wolf 345, alap 287).
 
 ## Phone photo of an EGG tooltip (saved 2026-12-22, for the future phone picture reader)
 
-`static/ocr-samples/egg-gargantar-310-phone.png`: a phone camera photo of a monitor (angled, glare, moiré), not a screenshot. This is a **different panel** from the Tek/u+ binocular panel: the egg inventory tooltip, which shows the egg's two parents side by side. The egg's own stats are **not** listed.
+`scripts/ocr-fixtures/samples/egg-gargantar-310-phone.png`: a phone camera photo of a monitor (angled, glare, moiré), not a screenshot. This is a **different panel** from the Tek/u+ binocular panel: the egg inventory tooltip, which shows the egg's two parents side by side. The egg's own stats are **not** listed.
 
 - Title: `CS Male Gargantar (310)`. Egg is male (♂), Incubation 100%, Health 100%, Spoils in 4:13:59:06.
 - Colour tiles: 0, 60, 60, 0, 78, 28.
@@ -105,7 +105,7 @@ level (giga 304, mororex 528, lightning-wyvern 334, 4wolf 345, alap 287).
 
 ## Second egg photo (saved 2026-12-22)
 
-`static/ocr-samples/egg-sgargantar-407-phone.png`: the same tooltip type, female egg (♀), Spoils in 7:18:50:5x, right edge cropped.
+`scripts/ocr-fixtures/samples/egg-sgargantar-407-phone.png`: the same tooltip type, female egg (♀), Spoils in 7:18:50:5x, right edge cropped.
 
 - Colour tiles visible: 72 (cut off), 245, 18, 30, 128 (cut off).
 - Left parent: `S-Gargantar - Lvl 407 (S-Gargantar)` (name cut off on the left), `838340352 mutations`. Right parent: `S-Gargantar - Lvl 407`, `1228313472…` (cut off). **These are real, not junk** (Casper, 2026-12-22): it's the lineage **mutation counter**, which every generation adds up from BOTH parents, so long-bred lines reach huge numbers. It is NOT the number of mutation levels the tame carries; those are the bracket numbers per stat. Read and store it as a separate field; never derive stat mutations from it.

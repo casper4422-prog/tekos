@@ -657,7 +657,7 @@
 
 		<!-- Join code row -->
 		<div class="ov-join-row">
-			<input class="ov-join-input" placeholder="JOIN CODE" bind:value={joinCode} maxlength={6} onkeydown={(e) => e.key==='Enter' && joinByCode()} />
+			<input class="ov-join-input" placeholder="JOIN CODE" bind:value={joinCode} maxlength={8} onkeydown={(e) => e.key==='Enter' && joinByCode()} />
 			<button class="ov-join-btn" onclick={joinByCode}>⬡ Join Room</button>
 		</div>
 

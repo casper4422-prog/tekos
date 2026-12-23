@@ -72,5 +72,15 @@ export const load: PageServerLoad = async ({ locals }) => {
 		}
 	}
 
+	// Overseer rooms I'm in count too — take whichever starts first.
+	const mine = await db.arenaSession.findFirst({
+		where: { status: 'open', scheduledAt: { gte: new Date() }, members: { some: { userId: uid } } },
+		orderBy: { scheduledAt: 'asc' },
+		select: { id: true, bossName: true, scheduledAt: true }
+	});
+	if (mine?.scheduledAt && (!nextWarRoom || mine.scheduledAt.toISOString() < nextWarRoom.scheduledAt)) {
+		nextWarRoom = { id: mine.id, bossName: mine.bossName, scheduledAt: mine.scheduledAt.toISOString(), tribeId: 0, tribeName: null };
+	}
+
 	return { notifs: notifsWithState, nextWarRoom };
 };

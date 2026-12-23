@@ -2,10 +2,12 @@ import type { Handle, ServerInit } from '@sveltejs/kit';
 import { registerCommands } from '$lib/discordBot/commands';
 import { verifyToken, COOKIE_NAME } from '$lib/auth';
 import { isSessionValid } from '$lib/sessions';
+import { startBackgroundJobs } from '$lib/background';
 
-// Register the Discord bot's slash commands once per server start (no-op without the env vars).
+// Once per server start: the bot's slash commands (no-op without the env vars) and the minute-by-minute jobs.
 export const init: ServerInit = async () => {
 	registerCommands().catch(e => console.warn('[discord-bot] register failed:', (e as Error).message));
+	startBackgroundJobs();
 };
 
 export const handle: Handle = async ({ event, resolve }) => {
@@ -33,8 +35,7 @@ export const handle: Handle = async ({ event, resolve }) => {
 		"img-src 'self' data: blob: https:; " +
 		"font-src 'self' https://fonts.gstatic.com; " +
 		"style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; " +
-		// 'wasm-unsafe-eval' lets the Tek-Binoculars OCR (Tesseract.js) run its WASM core.
-		// All Tesseract assets are served from /static/tesseract — no third-party CDN allowed.
+		// 'wasm-unsafe-eval' lets the photo stat reader (src/lib/ocr/engine.ts) run its WASM core.
 		"script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; " +
 		"worker-src 'self' blob:; " +
 		// cdn.jsdelivr.net: the stat reader's model files (data only — see src/lib/ocr/engine.ts)

@@ -122,3 +122,8 @@ export async function withLiveStatus<T extends Record<string, unknown>>(servers:
 		return { ...s, online: hit.online, players: hit.players, maxPlayers: hit.maxPlayers, map: hit.map ?? s.map, live: true };
 	});
 }
+
+/** One listed server by its exact name (any case), or null. */
+export async function serverByName(name: string): Promise<ArkServer | null> {
+	return (await getIndex()).byKey.get(name.trim().toLowerCase()) ?? null;
+}

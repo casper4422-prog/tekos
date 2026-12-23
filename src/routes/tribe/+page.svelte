@@ -33,7 +33,7 @@
 	type AllTribe  = { id:number; name:string; description:string|null; mainMap:string|null; memberCount:number };
 	type BlackEntry = { id:number; name:string; reason:string|null; type:string; addedAt:string };
 	type Activity   = { id:number; eventType:string; metadata:Record<string,unknown>; createdAt:string; user:{ id:number; nickname:string|null; email:string }|null };
-	type WarRoom    = { id:number; bossName:string; difficulty:string|null; scheduledAt:string; notes:string|null; status:string; createdBy:{ id:number; nickname:string|null; email:string } };
+	type WarRoom    = { id:number; roomId?:number; bossName:string; difficulty:string|null; scheduledAt:string; notes:string|null; status:string; createdBy:{ id:number; nickname:string|null; email:string } };
 
 	const membership = $derived(data.membership as { role:string; tribe:Tribe } | null);
 	const myId       = data.myId as number;
@@ -425,7 +425,7 @@
 					<span class="meta">{nextWarRoom.notes ?? 'Scheduled fight'}</span>
 				</div>
 				<div class="pending-timer" class:urgent={pcd.urgent}>{pcd.text}</div>
-				<button class="pending-btn boss">Open War Room ▸</button>
+				<a class="pending-btn boss" href={nextWarRoom.roomId ? `/overseer/${nextWarRoom.roomId}` : '/overseer'}>Open War Room ▸</a>
 			</div>
 			{/if}
 
@@ -1269,6 +1269,7 @@
 .pending-timer-empty { min-width: 96px; }
 
 .pending-btn {
+	text-decoration: none;
 	background: rgba(245,158,11,0.18);
 	border: 1px solid rgba(245,158,11,0.42);
 	color: #fcd34d;
@@ -1886,11 +1887,17 @@
 }
 
 @media (max-width: 720px) {
-	.tribe-identity-card { grid-template-columns: 1fr; gap: 16px; padding: 18px 22px; text-align: center; }
+	.tribe-identity-card { grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 18px 22px; margin-inline: 0; text-align: center; }
 	.tribe-sigil { width: 88px; height: 100px; margin: -16px auto 0; }
-	.tribe-actions { flex-direction: row; align-self: stretch; justify-content: center; }
+	.tribe-actions { flex-direction: row; flex-wrap: wrap; align-self: stretch; justify-content: center; min-width: 0; }
 	.tribe-motto { padding-left: 0; border-left: none; max-width: none; }
 	.stage { padding: 60px 14px 80px; }
+	.pending-panel { padding-inline: 16px; }
+	.pending-header, .pending-item { display: flex; flex-wrap: wrap; }
+	.pending-header .visibility { margin-left: 0; text-align: left; }
+	.pending-info { flex: 1 1 calc(100% - 60px); min-width: 0; }
+	.pending-info .label, .pending-info .meta { display: block; }
+	.pending-btn { margin-left: auto; }
 }
 
 /* Toggle row (edit modal) */

@@ -29,7 +29,8 @@ export const POST: RequestHandler = async ({ params, request, locals }) => {
 		fromName: me?.nickname ?? me?.discordName ?? 'Unknown survivor',
 		bossName: session.bossName,
 		difficulty: session.difficulty,
-		joinCode: session.joinCode
+		joinCode: session.joinCode,
+		sessionId
 	});
 	return json({ ok: true });
 };

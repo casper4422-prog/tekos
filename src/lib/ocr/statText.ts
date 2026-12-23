@@ -34,7 +34,7 @@ export type ReadResult = {
 	notes: string[];
 };
 
-export type Line = { text: string };
+export type Line = { text: string; box?: number[][] };
 
 const LAYOUT_ROWS: Record<Layout, StatName[]> = {
 	egg: ['Health', 'Stamina', 'Weight', 'Melee', 'Oxygen', 'Food', 'Speed'],
@@ -169,6 +169,80 @@ function gridRows(lines: string[], layout: Layout): string[][] {
 	return rows;
 }
 
+// ── cells by position ───────────────────────────────────────────────────────
+type Cell = { tok: string; x: number; y: number; h: number; odd: boolean };
+
+/** Every token that looks like a stat cell, with its position after straightening the picture. */
+function placedCells(lines: Line[], layout: Layout): Cell[] {
+	const quads = lines.filter(l => l.box?.length === 4).map(l => {
+		const [a, b, c, d] = l.box!;
+		const left = [(a[0] + d[0]) / 2, (a[1] + d[1]) / 2], right = [(b[0] + c[0]) / 2, (b[1] + c[1]) / 2];
+		const w = Math.hypot(right[0] - left[0], right[1] - left[1]);
+		return { text: norm(l.text), left, right, w, h: Math.hypot(d[0] - a[0], d[1] - a[1]), angle: Math.atan2(right[1] - left[1], right[0] - left[0]) };
+	});
+	const angles = quads.filter(q => q.w > q.h * 3).map(q => q.angle).sort((a, b) => a - b);
+	const tilt = angles.length ? angles[angles.length >> 1] : 0;
+	const cos = Math.cos(-tilt), sin = Math.sin(-tilt);
+	const heights = quads.map(q => q.h).sort((a, b) => a - b);
+	const h = heights[heights.length >> 1] ?? 1;
+	const out: Cell[] = [];
+	for (const q of quads) {
+		if (/[%:]|\d\.\d|\dk\b/i.test(q.text)) continue;
+		for (const m of q.text.matchAll(/\S+/g)) {
+			const tok = layout === 'vertical' ? m[0] : digitize(m[0]);
+			const fits = layout === 'egg' ? /^\d{1,3}(\(\d{0,3}\)?)?$/.test(tok) : /^\d[\d/|]*\/[\d/|]*\d$/.test(tok);
+			if (!fits) continue;
+			const f = (m.index + m[0].length / 2) / q.text.length;
+			const x = q.left[0] + (q.right[0] - q.left[0]) * f, y = q.left[1] + (q.right[1] - q.left[1]) * f;
+			// a box at its own angle has swallowed something beside the text, so its height can't be trusted
+			out.push({ tok, x: x * cos - y * sin, y: x * sin + y * cos, h, odd: Math.abs(q.angle - tilt) > 0.06 && q.w > q.h * 3 });
+		}
+	}
+	return out;
+}
+
+/**
+ * Put the cells of a two-column grid (egg / binoculars) in their real slots, so a line the
+ * engine missed leaves a hole instead of pushing every stat below it up one place.
+ * Returns null when there isn't enough position data to tell.
+ */
+function gridByPosition(lines: Line[], layout: 'egg' | 'twoCol'): Array<string | null> | null {
+	const cells = placedCells(lines, layout);
+	const strong = (c: Cell) => (layout === 'egg' ? c.tok.includes('(') : c.tok.split('/').length >= 3);
+	type Row = { y: number; cells: Cell[] };
+	const rows: Row[] = [];
+	for (const c of cells.filter(c => !c.odd).sort((a, b) => a.y - b.y)) {
+		const last = rows[rows.length - 1];
+		if (last && c.y - last.y < c.h * 0.6) { last.cells.push(c); last.y = last.cells.reduce((a, k) => a + k.y, 0) / last.cells.length; }
+		else rows.push({ y: c.y, cells: [c] });
+	}
+	const first = rows.findIndex(r => r.cells.some(strong));
+	if (first < 0) return null;
+	const xs = cells.filter(c => strong(c)).map(c => c.x);
+	const lo = Math.min(...xs), hi = Math.max(...xs), mid = (lo + hi) / 2;
+	if (hi - lo < cells[0].h * 3) return null; // only one column seen: can't tell left from right
+	const grid = rows.slice(first).filter(r => {
+		r.cells = r.cells.filter(c => Math.min(Math.abs(c.x - lo), Math.abs(c.x - hi)) < (hi - lo) * 0.3);
+		return r.cells.some(strong) || r.cells.length === 2;
+	});
+	if (grid.length < 2) return null;
+	const gaps = grid.slice(1).map((r, i) => r.y - grid[i].y);
+	const step = Math.min(...gaps);
+	const out: Array<string | null> = Array(8).fill(null);
+	const place = (row: number, c: Cell) => { const i = row * 2 + (c.x < mid ? 0 : 1); if (i < 8 && out[i] === null) out[i] = c.tok; };
+	let at = 0;
+	const used = new Set<number>();
+	grid.forEach((r, i) => {
+		if (i) at += Math.max(1, Math.round(gaps[i - 1] / step));
+		used.add(at);
+		r.cells.forEach(c => place(at, c));
+	});
+	const odd = cells.filter(c => c.odd && strong(c));
+	const free = [0, 1, 2, 3].filter(r => !used.has(r));
+	if (odd.length && odd.length <= 2 && free.length === 1) odd.forEach(c => place(free[0], c));
+	return out;
+}
+
 // ── checksum solver ─────────────────────────────────────────────────────────
 /** Pick one candidate per cell: cheapest total that adds up to level − 1 (prefer even mutation levels). */
 function solve(cells: Cand[][], target: number | null): { picks: Cand[]; ok: boolean } {
@@ -215,9 +289,9 @@ export function readStatText(input: Line[] | string[]): ReadResult {
 	}
 
 	const names = LAYOUT_ROWS[layout];
-	const rows = gridRows(lines, layout);
-	const tokens = rows.flat().slice(0, names.length);
-	const cells = tokens.map(t => layout === 'egg' ? eggCell(t) : splits(t, 3));
+	const placed = layout === 'vertical' ? null : gridByPosition(input.map(l => (typeof l === 'string' ? { text: l } : l)), layout);
+	const tokens = (placed ?? gridRows(lines, layout).flat()).slice(0, names.length);
+	const cells = tokens.map(t => (t === null ? [] : layout === 'egg' ? eggCell(t) : splits(t, 3)));
 	const known = cells.map((c, i) => (c.length ? i : -1)).filter(i => i >= 0);
 	if (!known.length) { res.notes.push('Found the panel but could not read any stats.'); return res; }
 
@@ -230,11 +304,23 @@ export function readStatText(input: Line[] | string[]): ReadResult {
 		res.check = 'mismatch';
 		// the cells most likely wrong: any that needed a repair, else everything with an odd mutation level
 		known.forEach((i, k) => { if (picks[k].cost > 0 || picks[k].t[1] % 2) res.flagged.push(names[i]); });
+		if (!res.flagged.length) known.forEach(i => res.flagged.push(names[i]));
 		res.notes.push(`Stats add up to level ${1 + picks.reduce((a, p) => a + p.t[0] + p.t[1] + p.t[2], 0)}, but the picture says ${res.level}. Check the highlighted stats.`);
 	} else {
 		known.forEach((i, k) => { if (picks[k].cost > 0 || picks[k].t[1] % 2) res.flagged.push(names[i]); });
 		res.notes.push("Couldn't read the level, so the stats weren't double-checked.");
 	}
-	if (tokens.length < names.length - 2) res.notes.push(`Only found ${tokens.length} of ${names.length} stats.`);
+	if (!ok) {
+		// A missing line can shift the ones around it, so with one missing nothing is certain.
+		const missing = (['Health', 'Stamina', 'Oxygen', 'Food', 'Weight', 'Melee'] as StatName[]).some(n => !res.stats[n]);
+		// A dropped first digit ("53" read as "3") leaves a stat far below the rest.
+		const bases = known.map((_, k) => picks[k].t[0]).filter(Boolean).sort((x, y) => x - y);
+		const usual = bases[bases.length >> 1] ?? 0;
+		known.forEach((i, k) => {
+			const b = picks[k].t[0];
+			if (!res.flagged.includes(names[i]) && ((missing && target !== null) || (b > 0 && b < usual / 4))) res.flagged.push(names[i]);
+		});
+	}
+	if (known.length < names.length - 2) res.notes.push(`Only found ${known.length} of ${names.length} stats.`);
 	return res;
 }

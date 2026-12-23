@@ -52,6 +52,7 @@ model User {
   warRoomsCreated      WarRoom[]            @relation("WarRoomCreator")
   breedingProjects     BreedingProject[]
   feedSources          FeedSource[]
+  serverEvents         ServerEvent[]
 
   @@map("users")
 }
@@ -460,6 +461,38 @@ model Announcement {
   createdBy User @relation(fields: [createdById], references: [id], onDelete: Cascade)
 
   @@map("announcements")
+}
+
+// Boss-fight reminders already sent (one row per fight + reminder), so a restart never repeats one.
+model SentReminder {
+  key       String   @id
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@index([createdAt])
+  @@map("sent_reminders")
+}
+
+// Lines read from a server's own game log over RCON. Pruned after 7 days.
+// shared = the server's identity was confirmed AND the line is public news (boss / announcement);
+// everything else is only ever shown to the admin who connected the server.
+model ServerEvent {
+  id          Int      @id @default(autoincrement())
+  ownerUserId Int      @map("owner_user_id")
+  serverKey   String   @map("server_key")
+  serverName  String   @map("server_name")
+  kind        String
+  text        String
+  shared      Boolean  @default(false)
+  hash        String
+  occurredAt  DateTime @map("occurred_at")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  owner User @relation(fields: [ownerUserId], references: [id], onDelete: Cascade)
+
+  @@unique([ownerUserId, hash])
+  @@index([serverKey, occurredAt])
+  @@index([createdAt])
+  @@map("server_events")
 }
 
 // Sessions ended by logout. Rows are useless after the token's own expiry and get pruned.

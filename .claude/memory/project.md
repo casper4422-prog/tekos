@@ -21,10 +21,10 @@
 ## Technical snapshot (verified 2026-06-11)
 
 - **Repo:** `E:\agents\ark-expert\workspace\tekos`, GitHub `casper4422-prog/tekos`, push to master directly
-- **Stack:** SvelteKit 2 + Svelte 5, Prisma 6 + PostgreSQL, adapter-node, deployed to Render (`tekos.onrender.com`), JWT cookie auth (email/password + Discord OAuth), Tesseract.js client-side OCR
+- **Stack:** SvelteKit 2 + Svelte 5, Prisma 6 + PostgreSQL, adapter-node, deployed to Render (`tekos.onrender.com`), JWT cookie auth (email/password + Discord OAuth), PaddleOCR client-side
 - **All 25 routes** ported from HTML previews to real Svelte routes (`MIGRATION_STATUS.md` in repo) — no placeholders
 - **Species DB:** `static/species-database.js`, ~481 entries, uniform 60-field schema, loaded as `window.SPECIES_DATABASE` global
-- **Specimen screenshot-OCR:** Active iteration. See [`../plans/ocr-feature.md`](../plans/ocr-feature.md) for current state. Tek/u+ Binoculars only, Super Spyglass dropped.
+- **Photo stat reader:** see [`../plans/ocr-rebuild.md`](../plans/ocr-rebuild.md)
 - **Render tier:** Paid Starter as of 2026-06-11 (free tier ran out)
 
 ## Important context

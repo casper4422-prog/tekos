@@ -31,9 +31,10 @@ export function decrypt(ciphertext: string): string {
 }
 
 export function isEncrypted(value: string): boolean {
+	// Only text we can actually open counts — a long plain password must never pass for encrypted.
 	try {
-		const buf = Buffer.from(value, 'base64');
-		return buf.length > 28;
+		decrypt(value);
+		return true;
 	} catch {
 		return false;
 	}

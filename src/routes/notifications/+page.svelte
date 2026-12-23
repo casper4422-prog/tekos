@@ -30,7 +30,7 @@
         if (t === 'all') return true;
         if (t === 'requests') return n.type.includes('friend_request') || n.type === 'tribe_invite' || n.type === 'tribe_join_request';
         if (t === 'mentions') return n.type.includes('mention') || n.type === 'dm';
-        if (t === 'boss') return n.type.includes('boss') || n.type.includes('warroom');
+        if (t === 'boss') return n.type.includes('boss') || n.type.includes('warroom') || n.type === 'war_room_invite';
         if (t === 'trades') return n.type.includes('trade') || n.type.includes('offer');
         if (t === 'badges') return n.type.includes('badge');
         return true;
@@ -120,6 +120,12 @@
     function linkFor(n: Notif): { label: string; href: string } | null {
         const p = n.payload ?? {};
         switch (n.type) {
+            case 'server_boss':
+            case 'server_announcement':
+                return { label: 'Open Feed', href: '/feed?tab=server' };
+            case 'boss_reminder':
+                return p.sessionId != null ? { label: 'Open Room', href: `/overseer/${p.sessionId as number}` } : { label: 'Open Tribe', href: '/tribe' };
+            case 'war_room_invite':
             case 'boss_invite':
             case 'boss_warroom':
             case 'warroom_scheduled':
@@ -165,7 +171,7 @@
     // Map notification type to a CSS class category (matches preview rail colors)
     function categoryFor(t: string): string {
         if (t.includes('friend')) return 'request';
-        if (t.includes('boss') || t.includes('warroom')) return 'boss';
+        if (t.includes('boss') || t.includes('warroom') || t === 'war_room_invite') return 'boss';
         if (t.includes('trade') || t.includes('offer')) return 'trade';
         if (t === 'tribe_invite' || t === 'tribe_join_request') return 'request';
         if (t.includes('tribe')) return 'tribe';
@@ -179,7 +185,7 @@
     // Map notification type to a lucide icon component (type-colored icons)
     function iconFor(t: string) {
         if (t.includes('friend')) return UserPlus;
-        if (t.includes('boss') || t.includes('warroom')) return Sword;
+        if (t.includes('boss') || t.includes('warroom') || t === 'war_room_invite') return Sword;
         if (t.includes('trade') || t.includes('offer')) return Repeat2;
         if (t.includes('tribe')) return Shield;
         if (t.includes('mention') || t === 'dm') return AtSign;
@@ -193,6 +199,9 @@
         const p = n.payload ?? {};
         if (n.type === 'friend_request')   return `Friend request from ${p.fromName ?? 'a Survivor'}`;
         if (n.type === 'friend_accepted')  return `${p.acceptedBy ?? p.fromName ?? 'A Survivor'} accepted your friend request`;
+        if (n.type === 'boss_reminder')    return `${p.difficulty ? String(p.difficulty).charAt(0).toUpperCase() + String(p.difficulty).slice(1) + ' ' : ''}${p.bossName ?? 'Boss fight'} starts in ${p.startsIn ?? 'a while'}`;
+        if (n.type === 'war_room_invite')  return `${p.fromName ?? p.invitedBy ?? 'A Survivor'} invited you to fight ${p.bossName ?? 'a boss'}`;
+        if (n.type === 'server_boss' || n.type === 'server_announcement') return String(p.text ?? 'News from your server');
         if (n.type === 'boss_invite')      return `Invited to fight ${p.bossName ?? 'a boss'}`;
         if (n.type === 'boss_warroom')     return `${p.bossName ?? 'Boss'} war room starts`;
         if (n.type === 'warroom_scheduled')return `${p.bossName ?? 'War room'} scheduled`;
@@ -230,6 +239,8 @@
         } else if (p.allyTribeName) {
             meta.source = `🤝 ${p.allyTribeName as string}`;
             meta.sourceClass = 'ally';
+        } else if (p.serverName) {
+            meta.source = `⬡ ${p.serverName as string}`;
         } else if (p.source) {
             meta.source = String(p.source);
         }

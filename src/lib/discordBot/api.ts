@@ -4,6 +4,11 @@ import { discordFetch } from '$lib/discordFetch';
 
 const API = 'https://discord.com/api/v10';
 
+// The TekOS app's public key (Developer Portal → General Information). It only checks that a
+// request really came from Discord, so it is safe to keep here; the env var overrides it.
+const PUBLIC_KEY = 'f590cfc79aa9c38700c516897bfeabd621d82c7041006fd2a974da35613ca8df';
+export const discordPublicKey = (): string => env.DISCORD_PUBLIC_KEY?.trim() || PUBLIC_KEY;
+
 export function botConfigured(): boolean {
 	return !!(env.DISCORD_BOT_TOKEN && env.DISCORD_CLIENT_ID);
 }

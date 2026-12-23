@@ -29,9 +29,11 @@ export const COMMANDS = [
 let registered = false;
 /** Bulk-overwrite the guild's commands (idempotent). Called once per server start. */
 export async function registerCommands(): Promise<void> {
-	if (registered || !botConfigured() || !env.DISCORD_GUILD_ID || !env.DISCORD_PUBLIC_KEY) return;
+	if (registered || !botConfigured() || !env.DISCORD_GUILD_ID) return;
 	registered = true;
-	const res = await botApi('PUT', `/applications/${env.DISCORD_CLIENT_ID}/guilds/${env.DISCORD_GUILD_ID}/commands`, COMMANDS);
+	// Until launch only server admins see the commands. Set DISCORD_COMMANDS_PUBLIC=1 to open them to everyone.
+	const access = { default_member_permissions: env.DISCORD_COMMANDS_PUBLIC === '1' ? null : '0' };
+	const res = await botApi('PUT', `/applications/${env.DISCORD_CLIENT_ID}/guilds/${env.DISCORD_GUILD_ID}/commands`, COMMANDS.map(c => ({ ...c, ...access })));
 	if (res.ok) console.log('[discord-bot] slash commands registered');
 	else { registered = false; console.warn('[discord-bot] command registration failed', res.status, '— does the bot have the applications.commands scope in this server?'); }
 }
