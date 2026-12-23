@@ -9181,8 +9181,7 @@
    "Minion Bees Consequences"
   ],
   "attackTypes": [
-   "Sting",
-   "Summon Bees"
+   "Sting"
   ],
   "canCarry": [],
   "primaryRole": "Honey and resource production",
@@ -19985,9 +19984,6 @@
    "Grab",
    "Taunt",
    "Breathe Fire",
-   "Breathe Lightning",
-   "Shoot Poison",
-   "Breathe Ice",
    "Flight"
   ],
   "canCarry": [
@@ -20332,10 +20328,7 @@
    "Bite",
    "Grab",
    "Taunt",
-   "Breathe Fire",
    "Breathe Lightning",
-   "Shoot Poison",
-   "Breathe Ice",
    "Flight"
   ],
   "canCarry": [
@@ -20678,10 +20671,7 @@
    "Bite",
    "Grab",
    "Taunt",
-   "Breathe Fire",
-   "Breathe Lightning",
    "Shoot Poison",
-   "Breathe Ice",
    "Flight"
   ],
   "canCarry": [
@@ -24954,7 +24944,7 @@
   "platformLimit": 0,
   "specialAbilities": [
    "Gacha Crystal Production",
-   "Gender Rivarly",
+   "Gender Rivalry",
    "Weight Reduction"
   ],
   "attackTypes": [
@@ -27726,9 +27716,6 @@
    "Bite",
    "Grab",
    "Taunt",
-   "Breathe Fire",
-   "Breathe Lightning",
-   "Shoot Poison",
    "Breathe Ice",
    "Flight"
   ],
@@ -43852,9 +43839,6 @@
    "Bite",
    "Grab",
    "Taunt",
-   "Lifesteal Breath",
-   "Fire Breath",
-   "Scalding Breath",
    "Flight"
   ],
   "canCarry": [
@@ -58245,9 +58229,6 @@
    "Grab",
    "Taunt",
    "Breathe Fire",
-   "Breathe Lightning",
-   "Shoot Poison",
-   "Breathe Ice",
    "Flight"
   ],
   "canCarry": [
@@ -58797,9 +58778,6 @@
    "Bite",
    "Grab",
    "Taunt",
-   "Breathe Fire",
-   "Breathe Lightning",
-   "Shoot Poison",
    "Breathe Ice",
    "Flight"
   ],
@@ -59098,10 +59076,7 @@
    "Bite",
    "Grab",
    "Taunt",
-   "Breathe Fire",
    "Breathe Lightning",
-   "Shoot Poison",
-   "Breathe Ice",
    "Flight"
   ],
   "canCarry": [
@@ -61270,10 +61245,7 @@
    "Bite",
    "Grab",
    "Taunt",
-   "Breathe Fire",
-   "Breathe Lightning",
    "Shoot Poison",
-   "Breathe Ice",
    "Flight"
   ],
   "canCarry": [
@@ -65175,9 +65147,7 @@
    "Bite",
    "Grab",
    "Taunt",
-   "Lifesteal Breath",
    "Fire Breath",
-   "Scalding Breath",
    "Flight"
   ],
   "canCarry": [
@@ -65430,8 +65400,6 @@
    "Bite",
    "Grab",
    "Taunt",
-   "Lifesteal Breath",
-   "Fire Breath",
    "Scalding Breath",
    "Flight"
   ],
@@ -65686,8 +65654,6 @@
    "Grab",
    "Taunt",
    "Lifesteal Breath",
-   "Fire Breath",
-   "Scalding Breath",
    "Flight"
   ],
   "canCarry": [
@@ -87685,9 +87651,6 @@
    "Grab",
    "Taunt",
    "Breathe Fire",
-   "Breathe Lightning",
-   "Shoot Poison",
-   "Breathe Ice",
    "Flight"
   ],
   "canCarry": [
@@ -88007,10 +87970,7 @@
    "Bite",
    "Grab",
    "Taunt",
-   "Breathe Fire",
    "Breathe Lightning",
-   "Shoot Poison",
-   "Breathe Ice",
    "Flight"
   ],
   "canCarry": [
@@ -88330,10 +88290,7 @@
    "Bite",
    "Grab",
    "Taunt",
-   "Breathe Fire",
-   "Breathe Lightning",
    "Shoot Poison",
-   "Breathe Ice",
    "Flight"
   ],
   "canCarry": [
@@ -105870,9 +105827,6 @@
    "Grab",
    "Taunt",
    "Breathe Fire",
-   "Breathe Lightning",
-   "Shoot Poison",
-   "Breathe Ice",
    "Flight"
   ],
   "canCarry": null,
@@ -121525,10 +121479,6 @@
    "Bite",
    "Grab",
    "Taunt",
-   "Breathe Fire",
-   "Breathe Lightning",
-   "Shoot Poison",
-   "Breathe Ice",
    "Flight"
   ],
   "canCarry": null,

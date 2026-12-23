@@ -184,3 +184,11 @@ Script `scripts/audit/fill_facts_2026_12_22.py` (inputs: wiki pages + saddle ite
 - Versions with no page (Aberrant, S-, X-, R-, Tek...) copy the normal creature: `audit.fill.sameAsNormal`.
 - Stats: all ASB + mod files unchanged since the last pass; 17 base melee values filled from the wiki's per-variant tables (HP had to match).
 - Gaps: `.claude/plans/find-out-later.md` (made by `scripts/audit/write_find_later.py`).
+
+## Dossier rewrite — rules agreed with Casper 2026-12-23 (NOT started; wait for his go)
+- All in Helena's voice (first-person field naturalist), laid out like the vanilla dossiers: facts on top (species name, time period, diet, temperament, taming), then **Wild** and **Domesticated**. Our own words, never the game's text.
+- Must cover diet, how it's tamed, and every special ability (example: Snow Owl heals, thermal vision, dive bomb). Every fact checked against data/species.json + wiki; unknown = left out and added to find-out-later.md.
+- ~220 regular creatures get a full dossier; 13 Thrall types share one plus a line each; 174 variants (S-, Aberrant, X-, R-, Tek, Skeletal, Zombie) get a short one about what's different; untameable ones get Wild only; one short entry shared per Corrupted / Lightning group.
+- Start with The Island in batches. Show him the first batch before anything goes live.
+- Also agreed: replace Size Class on the card with the drag weight number (off when unknown); remove the rarity tag; habitat from the spawn tables, checked by hand.
+- His ability checklist (Sheet, 3 tabs, his marks in "Your check" / "Your notes"): https://claude.ai/artifact/641w5gzmpaEiANyheCpby9 . Read his marks before writing each batch. Built by scripts/audit/abilities_sheet.py.
