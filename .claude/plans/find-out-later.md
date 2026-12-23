@@ -5,8 +5,8 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 ## Check in-game
 
 1. **Alpha Ice, Lightning and Poison Wyverns**: they are in Dragontopia's files but not on its spawn map. Does anything in game bring them out?
-2. Saddle levels nobody has published: S-Direwolf, S-Griffin, S-Titanoscorpius.
-3. **Minotaurus**, **Cyclops** and all four **Moros** (Gen 1 and 2): do they need a saddle?
+2. Saddle levels nobody has published: S-Direwolf, S-Griffin, S-Titanoscorpius, Minotaurus, Cyclops.
+3. Do the **Moro Gen 2s** have the same abilities as the Gen 1s? The author's docs don't say.
 
 # Creatures you can own
 
@@ -18,13 +18,9 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 
 - S-Magmasaur (more than 120), S-Titanoscorpius (more than 62), Moro Raptor Gen 2
 
-## Abilities (28)
+## Abilities (26)
 
-- Voidwyrm, Aberrant Trilobite, Moro Rex Gen 1, Moro Raptor Gen 1, Minotaurus, Seahorse, Cyclops, S-Queen Bee, S-Unicorn, Exo-mek, Tek Stryder, Trilobite, Unicorn, Xeranox, Khoron, Zuffin, Vitryon, Silvanor, Nanuqo, Pyraxus, Qilin, Drathorak, S-Khoron, S-Qilin, S-Xeranox, S-Zuffin, Moro Rex Gen 2, Moro Raptor Gen 2
-
-## Rideable, but do they need a saddle (6)
-
-- Moro Rex Gen 1, Moro Raptor Gen 1, Minotaurus, Cyclops, Moro Rex Gen 2, Moro Raptor Gen 2
+- Voidwyrm, Aberrant Trilobite, Minotaurus, Seahorse, Cyclops, S-Queen Bee, S-Unicorn, Exo-mek, Tek Stryder, Trilobite, Unicorn, Xeranox, Khoron, Zuffin, Vitryon, Silvanor, Nanuqo, Pyraxus, Qilin, Drathorak, S-Khoron, S-Qilin, S-Xeranox, S-Zuffin, Moro Rex Gen 2, Moro Raptor Gen 2
 
 ## What can pick it up (28)
 

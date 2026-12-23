@@ -54148,7 +54148,7 @@
   "realWorldBasis": "Hybrid genetic creation (inspired by Indominus Rex)",
   "sizeClass": "Colossal",
   "tamingMethod": "Knockout",
-  "tamingType": "Extremely dangerous apex predator with camouflage and rage",
+  "tamingType": "Knockout, or made in the lab",
   "preferredKibble": "Extraordinary Kibble",
   "favoriteFood": "Extraordinary Kibble",
   "tamingSpeed": "Extremely Slow",
@@ -54163,7 +54163,7 @@
    "oxygen": 150,
    "food": 4000,
    "weight": 800,
-   "melee": 120,
+   "melee": 108,
    "speed": 100,
    "torpor": 40000
   },
@@ -54173,15 +54173,31 @@
    "oxygen": 15.0,
    "food": 400.0,
    "weight": 16.0,
-   "melee": 6.0,
+   "melee": 5.4,
    "speed": 0
   },
   "saddleLevel": null,
   "saddleType": null,
   "saddleArmor": 25,
   "platformLimit": 0,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Camouflage (ends when it attacks)",
+   "Fear on wild creatures",
+   "Bleed from claw swipes",
+   "Courage buff for tames",
+   "Wins the trust of wild Raptors",
+   "Melee boost for each kill while grabbing",
+   "Heals while resting"
+  ],
+  "attackTypes": [
+   "Bite",
+   "Fear Roar",
+   "Tail Swipe",
+   "Claw Swipe",
+   "Foot Stomp",
+   "Grab",
+   "Communication Roar"
+  ],
   "canCarry": null,
   "primaryRole": "Ultimate apex predator and alpha elimination",
   "secondaryRoles": [
@@ -54319,6 +54335,10 @@
     "fields": [
      "rideable"
     ]
+   },
+   "modDocs": {
+    "checkedAt": "2026-12-23",
+    "source": "MoroNada Drive docs"
    }
   },
   "saddle": null,
@@ -54327,7 +54347,7 @@
   "movement": "land",
   "roles": [],
   "rideable": true,
-  "saddleUnknown": true
+  "tamingNotes": "Can be knocked out, but it is extremely hard. Or make one in the lab: extract DNA, build an egg in the DNA Sequencer and hatch it in the GMH Incubator."
  },
  "Moro Raptor Gen 1": {
   "id": "MORO_RAPTOR_221",
@@ -54346,7 +54366,7 @@
   "realWorldBasis": "Hybrid genetic creation (inspired by Indoraptor)",
   "sizeClass": "Medium",
   "tamingMethod": "Knockout",
-  "tamingType": "Intelligent predator with deceptive tactics and stance switching",
+  "tamingType": "Knockout, or made in the lab",
   "preferredKibble": "Superior Kibble",
   "favoriteFood": "Superior Kibble",
   "tamingSpeed": "Medium",
@@ -54378,8 +54398,21 @@
   "saddleType": null,
   "saddleArmor": 25,
   "platformLimit": 0,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Switches between two and four legs",
+   "Defense stance on two legs (takes less damage, but cannot move or attack)",
+   "Echolocation on four legs (finds and weakens enemies)",
+   "Thermal vision on four legs",
+   "Double bite damage when standing still",
+   "Heals while resting"
+  ],
+  "attackTypes": [
+   "Bite",
+   "Roar",
+   "Pounce",
+   "Claw Swipe",
+   "Bite and Rip"
+  ],
   "canCarry": null,
   "primaryRole": "Intelligent scout and tactical predator",
   "secondaryRoles": [
@@ -54520,6 +54553,10 @@
     "fields": [
      "rideable"
     ]
+   },
+   "modDocs": {
+    "checkedAt": "2026-12-23",
+    "source": "MoroNada Drive docs"
    }
   },
   "saddle": null,
@@ -54528,7 +54565,7 @@
   "movement": "land",
   "roles": [],
   "rideable": true,
-  "saddleUnknown": true
+  "tamingNotes": "It fakes being asleep. If an eye opens, it smirks or its tail lifts, back away fast or it stuns you and wakes up. Keep other creatures away from it too. Or make one in the lab: extract DNA, build an egg in the DNA Sequencer and hatch it in the GMH Incubator."
  },
  "Maeguana": {
   "id": "MAEGUANA_222",
@@ -55006,7 +55043,7 @@
    "speed": 0
   },
   "saddleLevel": null,
-  "saddleType": null,
+  "saddleType": "Minotaurus Saddle",
   "saddleArmor": 25,
   "platformLimit": 0,
   "specialAbilities": null,
@@ -55140,15 +55177,26 @@
     "fields": [
      "rideable"
     ]
+   },
+   "modDocs": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus code sheet + mod 1122696 page"
    }
   },
-  "saddle": null,
+  "saddle": {
+   "items": [
+    "Minotaurus Saddle"
+   ],
+   "levels": {
+    "Minotaurus Saddle": null
+   },
+   "level": null
+  },
   "dododexTags": null,
   "carriedBy": null,
   "movement": null,
   "roles": [],
-  "rideable": true,
-  "saddleUnknown": true
+  "rideable": true
  },
  "Seahorse": {
   "id": "SEAHORSE_226",
@@ -55411,7 +55459,7 @@
    "speed": 0
   },
   "saddleLevel": null,
-  "saddleType": null,
+  "saddleType": "Cyclops Saddle",
   "saddleArmor": 0,
   "platformLimit": 1,
   "specialAbilities": null,
@@ -55547,15 +55595,26 @@
     "fields": [
      "rideable"
     ]
+   },
+   "modDocs": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus code sheet + mod 1122696 page"
    }
   },
-  "saddle": null,
+  "saddle": {
+   "items": [
+    "Cyclops Saddle"
+   ],
+   "levels": {
+    "Cyclops Saddle": null
+   },
+   "level": null
+  },
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
   "roles": [],
-  "rideable": true,
-  "saddleUnknown": true
+  "rideable": true
  },
  "S-Allosaurus": {
   "id": "S_ALLO_002",
@@ -135865,6 +135924,10 @@
     "fields": [
      "melee"
     ]
+   },
+   "modDocs": {
+    "checkedAt": "2026-12-23",
+    "source": "MoroNada Drive docs"
    }
   },
   "statScalingTamed": {
@@ -135881,8 +135944,7 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": [],
-  "saddleUnknown": true
+  "roles": []
  },
  "Moro Raptor Gen 2": {
   "id": "MORO_RAPTOR_GEN_2_2513",
@@ -136037,6 +136099,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "modDocs": {
+    "checkedAt": "2026-12-23",
+    "source": "MoroNada Drive docs"
    }
   },
   "statScalingTamed": {
@@ -136053,8 +136119,7 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": [],
-  "saddleUnknown": true
+  "roles": []
  },
  "Thrall Archer": {
   "id": "THRALL_ARCHER_2514",
