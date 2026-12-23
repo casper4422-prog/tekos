@@ -1,0 +1,470 @@
+{
+"Microraptor": [
+35.0,
+"Microraptor"
+],
+"Shastasaurus": [
+15000.0,
+"Shastasaurus"
+],
+"Cat": [
+34.0,
+"Cat"
+],
+"Yi Ling": [
+125.0,
+"Yi Ling"
+],
+"Dreadnoughtus": [
+1250.0,
+"Dreadnoughtus"
+],
+"Snow Owl": [
+250.0,
+"Snow Owl"
+],
+"Bison": [
+255.0,
+"Bison"
+],
+"Megaraptor": [
+260.0,
+"Megaraptor"
+],
+"Elderclaw": [
+550.0,
+"Elderclaw"
+],
+"Spring Drakeling": [
+70.0,
+"Drakeling"
+],
+"Winter Drakeling": [
+70.0,
+"Drakeling"
+],
+"Autumn Drakeling": [
+70.0,
+"Drakeling"
+],
+"Veilwyn": [
+40.0,
+"Veilwyn"
+],
+"Oasisaur": [
+3000.0,
+"Oasisaur"
+],
+"Cosmo": [
+35.0,
+"Cosmo"
+],
+"Armadoggo": [
+40.0,
+"Armadoggo"
+],
+"Forest Titan": [
+6000.0,
+"Forest Titan"
+],
+"Amargasaurus": [
+375.0,
+"Amargasaurus"
+],
+"Sinomacrops": [
+60.0,
+"Sinomacrops"
+],
+"Andrewsarchus": [
+250.0,
+"Andrewsarchus"
+],
+"Fjordhawk": [
+70.0,
+"Fjordhawk"
+],
+"Desmodus": [
+149.0,
+"Desmodus"
+],
+"Fenrir": [
+180.0,
+"Fenrir"
+],
+"Pyromane": [
+149.0,
+"Pyromane"
+],
+"Fasolasuchus": [
+425.0,
+"Fasolasuchus"
+],
+"Aberrant Gigantoraptor": [
+350.0,
+"Gigantoraptor"
+],
+"Aberrant Fasolasuchus": [
+425.0,
+"Fasolasuchus"
+],
+"Archelon": [
+550.0,
+"Archelon"
+],
+"Ceratosaurus": [
+501.0,
+"Ceratosaurus"
+],
+"Deinosuchus": [
+300.0,
+"Deinosuchus"
+],
+"Xiphactinus": [
+250.0,
+"Xiphactinus"
+],
+"Acrocanthosaurus": [
+550.0,
+"Acrocanthosaurus"
+],
+"Maeguana": [
+300.0,
+"Maeguana"
+],
+"Dreadmare": [
+250.0,
+"Dreadmare"
+],
+"Seahorse": [
+320.0,
+"Seahorse"
+],
+"Deinotherium": [
+550.0,
+"Deinotherium"
+],
+"Drakeling": [
+70.0,
+"Drakeling"
+],
+"Gigantoraptor": [
+350.0,
+"Gigantoraptor"
+],
+"Helicoprion": [
+250.0,
+"Helicoprion"
+],
+"Snow Owl Ghost": [
+250.0,
+"Snow Owl"
+],
+"R-Snow Owl": [
+250.0,
+"Snow Owl"
+],
+"Alpha Surface Reaper King": [
+525.0,
+"Alpha Surface Reaper King"
+],
+"Solwyn": [
+180.0,
+"Solwyn"
+],
+"Malwyn": [
+180.0,
+"Malwyn"
+],
+"Ossidon": [
+550.0,
+"Ossidon"
+],
+"Gloon": [
+30.0,
+"Gloon"
+],
+"Aureliax": [
+500.0,
+"Aureliax"
+],
+"Gigadesmodus": [
+500.0,
+"Gigadesmodus"
+],
+"Cryolophosaurus": [
+210.0,
+"Cryolophosaurus"
+],
+"Thrall": [
+35.0,
+"Thrall"
+],
+"Grand Tortugar": [
+750.0,
+"Grand Tortugar"
+],
+"Umbra": [
+300.0,
+"Umbra"
+],
+"Lumina": [
+300.0,
+"Lumina"
+],
+"Gargantar": [
+500.0,
+"Gargantar"
+],
+"Xeranox": [
+300.0,
+"Xeranox"
+],
+"Khoron": [
+300.0,
+"Khoron"
+],
+"Zuffin": [
+70.0,
+"Zuffin"
+],
+"Vitryon": [
+300.0,
+"Vitryon"
+],
+"Silvanor": [
+300.0,
+"Silvanor"
+],
+"Nanuqo": [
+300.0,
+"Nanuqo"
+],
+"Pyraxus": [
+300.0,
+"Pyraxus"
+],
+"Qilin": [
+300.0,
+"Qilin"
+],
+"Parrot": [
+70.0,
+"Parrot"
+],
+"Burrowbuck": [
+120.0,
+"Burrowbuck"
+],
+"Cerberax": [
+550.0,
+"Cerberax"
+],
+"Enigmasaur": [
+220.0,
+"Enigmasaur"
+],
+"Boaratos": [
+250.0,
+"Boaratos"
+],
+"Astral Boaratos": [
+250.0,
+"Boaratos"
+],
+"Astral Deinosuchus": [
+300.0,
+"Deinosuchus"
+],
+"Drathorak": [
+6000.0,
+"Drathorak"
+],
+"Concavenator": [
+420.0,
+"Concavenator"
+],
+"Aberrant Concavenator": [
+420.0,
+"Concavenator"
+],
+"X-Concavenator": [
+420.0,
+"Concavenator"
+],
+"Palaeoctopus": [
+450.0,
+"Palaeoctopus"
+],
+"X-Archelon": [
+550.0,
+"Archelon"
+],
+"X-Helicoprion": [
+250.0,
+"Helicoprion"
+],
+"X-Xiphactinus": [
+250.0,
+"Xiphactinus"
+],
+"Revenant Malwyn": [
+180.0,
+"Malwyn"
+],
+"Revenant Ossidon": [
+550.0,
+"Ossidon"
+],
+"Revenant Veilwyn": [
+40.0,
+"Veilwyn"
+],
+"Lost Ceratosaurus": [
+501.0,
+"Ceratosaurus"
+],
+"Lost Cryolophosaurus": [
+210.0,
+"Cryolophosaurus"
+],
+"Lost Desmodus": [
+149.0,
+"Desmodus"
+],
+"Lost Malwyn": [
+180.0,
+"Malwyn"
+],
+"Lost Ossidon": [
+550.0,
+"Ossidon"
+],
+"Burrowbuck Ghost": [
+120.0,
+"Burrowbuck"
+],
+"Cat Ghost": [
+34.0,
+"Cat"
+],
+"Ceratosaurus Ghost": [
+501.0,
+"Ceratosaurus"
+],
+"Gargantar Ghost": [
+500.0,
+"Gargantar"
+],
+"Gigantoraptor Ghost": [
+350.0,
+"Gigantoraptor"
+],
+"Megaraptor Ghost": [
+260.0,
+"Megaraptor"
+],
+"Veilwyn Ghost": [
+40.0,
+"Veilwyn"
+],
+"Yi Ling Ghost": [
+125.0,
+"Yi Ling"
+],
+"Autumn Drakeling Ghost": [
+70.0,
+"Drakeling"
+],
+"Spring Drakeling Ghost": [
+70.0,
+"Drakeling"
+],
+"Summer Drakeling Ghost": [
+70.0,
+"Drakeling"
+],
+"Winter Drakeling Ghost": [
+70.0,
+"Drakeling"
+],
+"Alpha Palaeoctopus": [
+0.0,
+"Alpha Palaeoctopus"
+],
+"X-Acrocanthosaurus": [
+550.0,
+"Acrocanthosaurus"
+],
+"X-Cryolophosaurus": [
+210.0,
+"Cryolophosaurus"
+],
+"X-Deinosuchus": [
+300.0,
+"Deinosuchus"
+],
+"Thrall Archer": [
+35.0,
+"Thrall"
+],
+"Thrall Marksman": [
+35.0,
+"Thrall"
+],
+"Thrall Deadeye": [
+35.0,
+"Thrall"
+],
+"Thrall Demolisher": [
+35.0,
+"Thrall"
+],
+"Thrall Enforcer": [
+35.0,
+"Thrall"
+],
+"Thrall Gunslinger": [
+35.0,
+"Thrall"
+],
+"Thrall Herald": [
+35.0,
+"Thrall"
+],
+"Thrall Marauder": [
+35.0,
+"Thrall"
+],
+"Thrall Piercer": [
+35.0,
+"Thrall"
+],
+"Thrall Scattershot": [
+35.0,
+"Thrall"
+],
+"Thrall Snarer": [
+35.0,
+"Thrall"
+],
+"Thrall Subjugator": [
+35.0,
+"Thrall"
+],
+"Thrall Warden": [
+35.0,
+"Thrall"
+],
+"Thrall Bounty Hunter": [
+35.0,
+"Thrall"
+],
+"Thrall Cavalry Commander": [
+35.0,
+"Thrall"
+],
+"Thrall Forgemaster": [
+35.0,
+"Thrall"
+]
+}

@@ -60,6 +60,12 @@ Checked and fine as they are: Lamprey (passive, caught with a Fish Basket), S-Me
 
 - Scrap Golem, Minotaurus, Pachycephalosaurus
 
+## Drag weight (61)
+
+- Carcharodontosaurus, Dilophosaur, Diplocaulus, Rhyniognatha, Troodon, Microraptor, Onyc, Phoenix, Enforcer, Cosmo, Scrap Golem, Aberrant Diplocaulus, Aberrant Megalania, Aberrant Otter, Aberrant Salmon, Dinopithecus, Moro Rex Gen 1, Moro Raptor Gen 1, Minotaurus, Cyclops, S-Carcharodontosaurus, S-Dire Bear, S-Otter, S-Rhyniognatha, S-Unicorn, Chalk Golem, Crystal Wyvern Ember, Crystal Wyvern Tropical, Crystal Wyvern Blood, Ice Golem, Kairuku, Megalania, Otter, Unicorn, X-Otter, R-Dilophosaur, R-Reaper King, Thrall, S-Direwolf, S-Ossidon, Tidepup, S-Araneo, S-Gargantar, Dire Polar Bear, S-Titanoscorpius, Moro Rex Gen 2, Moro Raptor Gen 2, Thrall Archer, Thrall Marksman, Thrall Deadeye, Thrall Demolisher, Thrall Enforcer, Thrall Gunslinger, Thrall Herald, Thrall Marauder, Thrall Piercer, Thrall Scattershot, Thrall Snarer, Thrall Subjugator, Thrall Warden, S-Mammoth
+
+The wiki shows 35 for several small creatures (Dilophosaur, Onyc, Otter, Troodon...). That is also the game's default number, so it was left out.
+
 ## Not on Dododex, so no early / mid / endgame tag (27)
 
 - Scrap Golem, Moro Rex Gen 1, Moro Raptor Gen 1, Minotaurus, Seahorse, Cyclops, S-Queen Bee, Chalk Golem, Exo-mek, Ice Golem, Dire Polar Bear, S-Titanoscorpius, Moro Rex Gen 2, Moro Raptor Gen 2

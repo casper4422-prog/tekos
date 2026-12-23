@@ -194,13 +194,6 @@
 							<!-- Content -->
 							<div class="artifact-content">
 
-								<!-- TOP: tier -->
-								<div class="artifact-top">
-									<div class="tier-badge">
-										<span class="glyph">⬢</span>{s.rarity ? String(s.rarity).toUpperCase() : 'SPECIES'}
-									</div>
-								</div>
-
 								<!-- IDENTITY -->
 								<div class="artifact-identity">
 									<div class="identity-species {sizeClass}">{name}</div>
@@ -227,17 +220,19 @@
 									{/each}
 								</div>
 
-								<!-- MUTATIONS HERO → repurposed as size/sourcing -->
-								<div class="artifact-mutations">
-									<span class="mut-spark left"></span>
-									<span class="mut-spark right"></span>
-									<div class="mut-number">{s.sizeClass ? String(s.sizeClass) : '—'}</div>
-									<div class="mut-label">Size Class</div>
-								</div>
+								<!-- DRAG WEIGHT (hidden when unknown) -->
+								{#if s.dragWeight}
+									<div class="artifact-mutations">
+										<span class="mut-spark left"></span>
+										<span class="mut-spark right"></span>
+										<div class="mut-number">{Number(s.dragWeight).toLocaleString('en-US')}</div>
+										<div class="mut-label">Drag Weight</div>
+									</div>
+								{/if}
 
 								<!-- FOOTER -->
 								<div class="artifact-footer">
-									<span>{s.habitat ? String(s.habitat).toUpperCase() : '—'}</span>
+									<span>{maps.length ? `${maps.length} ${maps.length === 1 ? 'MAP' : 'MAPS'}` : ''}</span>
 									<span class="footer-tribe">⌬ {catLabel}</span>
 									<span>{s.source ? String(s.source).toUpperCase() : 'ARK'}</span>
 								</div>
@@ -316,8 +311,7 @@
 						<div class="compact {catClass}">
 							<span class="cmp-tier">Habitat</span>
 							<div class="cmp-identity">
-								<div class="cmp-species">{String(s.habitat)}</div>
-								<div class="cmp-nick">Native biome</div>
+								<div class="cmp-species wrap">{String(s.habitat)}</div>
 							</div>
 						</div>
 					{/if}
@@ -634,39 +628,6 @@
 	display: flex;
 	flex-direction: column;
 	transform-style: preserve-3d;
-}
-
-.artifact-top {
-	display: flex;
-	justify-content: space-between;
-	align-items: flex-start;
-	transform: translateZ(35px);
-}
-.tier-badge {
-	display: inline-flex;
-	align-items: center;
-	gap: 6px;
-	background: linear-gradient(135deg, rgba(0,180,255,0.18) 0%, rgba(139,92,246,0.22) 100%);
-	border: 1px solid rgba(0,180,255,0.50);
-	padding: 5px 12px;
-	clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
-	font-family: var(--tek-display);
-	font-size: 0.7rem;
-	font-weight: 700;
-	letter-spacing: 0.18em;
-	text-transform: uppercase;
-	color: #7dd3fc;
-	text-shadow: 0 0 10px rgba(0,180,255,0.6);
-	filter: drop-shadow(0 0 8px rgba(0,180,255,0.30));
-	animation: tier-pulse 2.6s ease-in-out infinite;
-}
-@keyframes tier-pulse {
-	0%, 100% { filter: drop-shadow(0 0 8px rgba(0,180,255,0.30)); }
-	50%      { filter: drop-shadow(0 0 16px rgba(0,180,255,0.65)); }
-}
-.tier-badge .glyph {
-	color: var(--tek-blue);
-	filter: drop-shadow(0 0 4px var(--tek-blue-glow));
 }
 
 .artifact-identity {
