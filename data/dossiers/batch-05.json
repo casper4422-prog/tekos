@@ -71,7 +71,7 @@
   "temperament": null,
   "taming": "Knockout; the best food is not known",
   "wild": "I had thought there was only one kind. The second generation of the Moro Rex shares the gift of vanishing, but it is built to go where the first could not, slipping through gaps that I would have guessed barely wide enough for an Allosaurus. I had been counting on one such gap. It turns up in every sort of country, on every land I have visited. Its fearsome presence troubles all that come near, and I found I had stopped writing some time before I knew why.",
-  "domesticated": "It is known to fall to tranquilizers, but nobody has been able to tell me what it prefers to eat afterward. No saddle is made for it, and it carries a rider without one. With somebody upon its back it spreads fear among enemies and courage among friends. It can bid others of its kind lie down or rise, and they do. It will breed with the older generation. There are more talents to it than these, I am told. I have not been told which.",
+  "domesticated": "It is known to fall to tranquilizers, but nobody has been able to tell me what it prefers to eat afterward. No saddle is made for it, and it carries a rider without one. With somebody upon its back it spreads fear among enemies and courage among friends. It can bid others of its kind lie down or rise, and they do. It will breed with the older generation, or may be grown from DNA in the laboratory. It butts with its head, rakes with its claws so that the wound goes on hurting, stamps hard enough to throw everything back, and sees the warmth of living things. It will also pick one up and hold on. I am told that it is only curious.",
   "claims": [
    {
     "claim": "Camouflage",
@@ -114,7 +114,17 @@
     "source": "Your answer, 2026-12-23"
    },
    {
-    "claim": "Taming food and full move list not known, and the text says so",
+    "claim": "Headbutt, claw swipe with damage over time, stomp and double stomp that knock back, thermal vision, grab and hold",
+    "part": "Domesticated",
+    "source": "Gymnastic Goldfish's Moro Rex Gen 2 guide (YouTube)"
+   },
+   {
+    "claim": "Made from DNA and hatched in a lab incubator",
+    "part": "Domesticated",
+    "source": "Gymnastic Goldfish's Moro Rex Gen 2 guide (YouTube)"
+   },
+   {
+    "claim": "Taming food not known, and the text says so",
     "part": "Domesticated",
     "source": "Find-out-later list"
    }

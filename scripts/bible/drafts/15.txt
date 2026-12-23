@@ -524,16 +524,16 @@ d @S-Dino mod page: Immune to radiation
 d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
 d @Our data: Tamed like the normal one unless noted, and has its abilities
 
-# S-Titanoscorpius | Knockout; the best food is not known
+# S-Titanoscorpius | Knockout, kibble (which kind is best is not confirmed)
 W: The mountain put down a leg. It is a scorpion six times the size of any that I had seen, and stronger to begin with than a Rex. They are found near the mountains of every land. Nothing will make one bleed. I watched its tail go up, and up, and I saw it do something with the sting that I have not seen a scorpion do, and I did not wait to find out what it was called.
-D: It can be knocked out. I should like to shake the hand of whoever discovered it. Its saddle is not to be found in any crate, but is taken from the wild ones. It will not breed outside its own strain. There is a new trick in its tail, and the day that I understand it I will write it here. I have been watching from the next mountain.
+D: It can be knocked out, and it will take kibble. I should like to shake the hand of whoever discovered it. Aim low on the head, at the base of the blue. Claw and sting alike put their victims to sleep, and whatever is stung moves slowly afterward. It cannot jump, which I have found a great comfort. Its saddle is not to be found in any crate, but is taken from the wild ones. It will not breed outside its own strain. I have been watching from the next mountain.
 w @S-Dino mod page: S-Dino version
 d @S-Dino mod page: Immune to radiation
 d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
 w @S-Dino mod page: Near mountains on every map; better starting stats than a Rex; 6 times the size of a normal scorpion; immune to bleed
 w @S-Dino mod page: New stinger attack
 d @S-Dino mod page: Saddles drop from wild S-Titanoscorpius, not supply drops; cannot be crossbred
-d @Find-out-later list: Its taming food and what the stinger attack does are not known, and the text says so
+d @WaterBuffa1oman's S-Titanoscorpius video (YouTube, Nov 2026): Knockout, takes kibble / Weak spot low on the head at the base of the blue / Claw and stinger both add torpor, stinger also slows / Cannot jump
 
 # S-Triceratops | Knockout, Exceptional Kibble
 W: A Carnotaurus ran into it head first. I have never seen anything so sorry.

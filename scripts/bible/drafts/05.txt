@@ -8,13 +8,14 @@ d @Your answer, 2026-12-23: Rideable; no saddle exists
 
 # Moro Rex Gen 2 | Knockout; the best food is not known
 W: I had thought there was only one kind. The second generation of the Moro Rex shares the gift of vanishing, but it is built to go where the first could not, slipping through gaps that I would have guessed barely wide enough for an Allosaurus. I had been counting on one such gap. It turns up in every sort of country, on every land I have visited. Its fearsome presence troubles all that come near, and I found I had stopped writing some time before I knew why.
-D: It is known to fall to tranquilizers, but nobody has been able to tell me what it prefers to eat afterward. No saddle is made for it, and it carries a rider without one. With somebody upon its back it spreads fear among enemies and courage among friends. It can bid others of its kind lie down or rise, and they do. It will breed with the older generation. There are more talents to it than these, I am told. I have not been told which.
+D: It is known to fall to tranquilizers, but nobody has been able to tell me what it prefers to eat afterward. No saddle is made for it, and it carries a rider without one. With somebody upon its back it spreads fear among enemies and courage among friends. It can bid others of its kind lie down or rise, and they do. It will breed with the older generation, or may be grown from DNA in the laboratory. It butts with its head, rakes with its claws so that the wound goes on hurting, stamps hard enough to throw everything back, and sees the warmth of living things. It will also pick one up and hold on. I am told that it is only curious.
 w @Moro author's Discord notes: Camouflage / Fits through gaps an Allosaurus can / Fear and courage effects while wild or ridden
 w @Moro's mod page: Spawns everywhere on all maps
 d @Moro mod file: Knockout
 d @Moro author's Discord notes: Makes nearby Gen 2 Rexes lie down or stand up / Can breed with Gen 1
 d @Your answer, 2026-12-23: Rideable; no saddle exists
-d @Find-out-later list: Taming food and full move list not known, and the text says so
+d @Gymnastic Goldfish's Moro Rex Gen 2 guide (YouTube): Headbutt, claw swipe with damage over time, stomp and double stomp that knock back, thermal vision, grab and hold / Made from DNA and hatched in a lab incubator
+d @Find-out-later list: Taming food not known, and the text says so
 
 # Moro Raptor Gen 1 | Knockout, Superior Kibble
 W: I found it asleep. I was delighted, and I crept closer, and it smirked. The Moro Raptor goes about on two legs or on four, as it prefers, and on four it can search the dark by sound and see the warmth of living things. It pounces, it claws, and it tears at whatever it is holding. All of this is alarming enough. What troubles me is how well it lies. I have never known another animal so aware of what I was hoping to see.

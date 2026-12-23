@@ -3880,6 +3880,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "wiki: shares the Giganotosaurus spawns"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "equipment": [
@@ -3919,7 +3923,7 @@
    "support",
    "harvesting"
   ],
-  "dragWeight": null
+  "dragWeight": 950
  },
  "Carnotaurus": {
   "id": "CARNO_015",
@@ -5009,6 +5013,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -5037,7 +5045,9 @@
    "Kaprosuchus"
   ],
   "movement": "water",
-  "roles": [],
+  "roles": [
+   "pet"
+  ],
   "dragWeight": 25
  },
  "Compy": {
@@ -5762,6 +5772,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "rideable": false,
@@ -5795,7 +5809,7 @@
    "harvesting",
    "pet"
   ],
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Dimetrodon": {
   "id": "DIMMET_022",
@@ -6533,6 +6547,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "rideable": true,
@@ -6604,7 +6622,7 @@
    "transport",
    "pet"
   ],
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Diplodocus": {
   "id": "DIPLO_025",
@@ -9654,6 +9672,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "colorRegionNames": [
@@ -9674,7 +9696,9 @@
    "Kaprosuchus"
   ],
   "movement": "flyer",
-  "roles": [],
+  "roles": [
+   "utility"
+  ],
   "rideable": false,
   "dragWeight": 30
  },
@@ -10741,6 +10765,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -10803,7 +10831,10 @@
    "Procoptodon"
   ],
   "movement": "water",
-  "roles": [],
+  "roles": [
+   "scout",
+   "harvesting"
+  ],
   "dragWeight": 75
  },
  "Hyaenodon": {
@@ -11689,6 +11720,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "equipment": [
@@ -11725,7 +11760,7 @@
    "transport",
    "harvesting"
   ],
-  "dragWeight": null
+  "dragWeight": 500
  },
  "Sabertooth": {
   "id": "SABERTOOTH_081",
@@ -14475,6 +14510,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "tamingNotes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -14538,7 +14577,8 @@
   "roles": [
    "combat"
   ],
-  "dragWeight": 3000
+  "dragWeight": 3000,
+  "tamingNotes": "It isn't tamed with food. Knock it out with cannons or catapults to the head, then put a saddle on it."
  },
  "Triceratops": {
   "id": "TRICERATOPS_091",
@@ -15044,6 +15084,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "rideable": false,
@@ -15116,7 +15160,7 @@
    "scout",
    "pet"
   ],
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Tusoteuthis": {
   "id": "TUSOTEUTHIS_093",
@@ -17459,6 +17503,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "rideable": false,
@@ -17518,7 +17566,7 @@
    "utility",
    "pet"
   ],
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Morellatops": {
   "id": "MORELLATOPS_057",
@@ -18603,6 +18651,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "saddle": null,
@@ -18621,7 +18673,7 @@
    "scout"
   ],
   "rideable": false,
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Jerboa": {
   "id": "JERBOA_096",
@@ -19656,6 +19708,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "wiki"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "rideable": true,
@@ -19718,7 +19774,7 @@
   "roles": [
    "combat"
   ],
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Rock Elemental": {
   "id": "ROCK_ELEMENTAL_101",
@@ -25643,6 +25699,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "rideable": true,
@@ -25714,7 +25774,7 @@
    "scout",
    "transport"
   ],
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Gacha": {
   "id": "GACHA_121",
@@ -26998,6 +27058,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -27014,7 +27078,10 @@
   "dododexTags": [],
   "carriedBy": [],
   "movement": "flyer",
-  "roles": [],
+  "roles": [
+   "support",
+   "scout"
+  ],
   "dragWeight": 149
  },
  "Snow Owl": {
@@ -30046,6 +30113,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": true,
@@ -30055,7 +30126,11 @@
   ],
   "carriedBy": [],
   "movement": "flyer",
-  "roles": [],
+  "roles": [
+   "support",
+   "transport",
+   "utility"
+  ],
   "dragWeight": 3000
  },
  "Cosmo": {
@@ -30254,6 +30329,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "equipment": [
@@ -30290,7 +30369,7 @@
    "transport",
    "pet"
   ],
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Armadoggo": {
   "id": "ARMADOGGO_140",
@@ -30732,6 +30811,14 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "patch notes v59.4"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Rock Elemental (drag weight 1,000; nothing lifts it)"
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": {
@@ -30745,8 +30832,8 @@
   },
   "rideable": true,
   "dododexTags": null,
-  "carriedBy": null,
-  "movement": null,
+  "carriedBy": [],
+  "movement": "land",
   "roles": [
    "combat",
    "tank",
@@ -35592,6 +35679,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "saddle": null,
@@ -35606,7 +35697,9 @@
    "Kaprosuchus"
   ],
   "movement": "water",
-  "roles": [],
+  "roles": [
+   "pet"
+  ],
   "dragWeight": 25
  },
  "Aberrant Daeodon": {
@@ -35968,9 +36061,13 @@
    "maps": {
     "checkedAt": "2026-12-22",
     "source": null
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Aberrant Dimetrodon": {
   "id": "ABERRANT_DIMETRODON_166",
@@ -36560,6 +36657,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "saddle": null,
@@ -36594,7 +36695,7 @@
    "transport",
    "pet"
   ],
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Aberrant Diplodocus": {
   "id": "ABERRANT_DIPLODOCUS_169",
@@ -39575,6 +39676,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "saddle": {
@@ -39614,7 +39719,7 @@
    "combat",
    "transport"
   ],
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Aberrant Megalodon": {
   "id": "ABERRANT_MEGALODON_183",
@@ -40629,9 +40734,13 @@
    "maps": {
     "checkedAt": "2026-12-22",
     "source": null
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Aberrant Moschops": {
   "id": "ABERRANT_MOSCHOPS_188",
@@ -41031,6 +41140,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "saddle": null,
@@ -41068,7 +41181,7 @@
    "utility",
    "pet"
   ],
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Aberrant Oviraptor": {
   "id": "ABERRANT_OVIRAPTOR_190",
@@ -41676,9 +41789,18 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
-  "dragWeight": 200
+  "dragWeight": 200,
+  "roles": [
+   "tank",
+   "support",
+   "transport"
+  ]
  },
  "Aberrant Paraceratherium": {
   "id": "ABERRANT_PARACERATHERIUM_194",
@@ -42660,6 +42782,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "saddle": null,
@@ -42674,7 +42800,10 @@
    "Kaprosuchus"
   ],
   "movement": "water",
-  "roles": [],
+  "roles": [
+   "combat",
+   "pet"
+  ],
   "dragWeight": 21
  },
  "Aberrant Plesiosaur": {
@@ -43449,6 +43578,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "saddle": null,
@@ -43465,7 +43598,9 @@
    "Tusoteuthis"
   ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "dragWeight": 300
  },
  "Aberrant Raptor": {
@@ -43866,6 +44001,14 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "saddle": null,
@@ -43880,8 +44023,11 @@
    "Kaprosuchus"
   ],
   "movement": "water",
-  "roles": [],
-  "dragWeight": null
+  "roles": [
+   "combat",
+   "pet"
+  ],
+  "dragWeight": 32.5
  },
  "Aberrant Sarcosuchus": {
   "id": "ABERRANT_SARCOSUCHUS_205",
@@ -45264,7 +45410,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Eye lasers that dismount",
+   "Summons minions",
+   "Can only be hurt in the last phase"
+  ],
   "canCarry": null,
   "primaryRole": "Ultimate final boss challenge",
   "secondaryRoles": [
@@ -45379,6 +45529,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -48747,7 +48901,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Meteors that leave fire",
+   "Wipeout punch",
+   "Heals if pulled from the center"
+  ],
   "canCarry": null,
   "primaryRole": "Ultimate final boss challenge",
   "secondaryRoles": [
@@ -48863,6 +49021,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -49619,7 +49781,12 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Summoning projectile",
+   "Teleport",
+   "Spotlight",
+   "Shield"
+  ],
   "canCarry": null,
   "primaryRole": "Area denial and enemy spawner",
   "secondaryRoles": [
@@ -49736,6 +49903,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -50407,6 +50578,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "wiki"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "rideable": true,
@@ -50438,7 +50613,7 @@
    "combat",
    "boss"
   ],
-  "dragWeight": null
+  "dragWeight": 300
  },
  "Sinomacrops": {
   "id": "SINOMACROPS_239",
@@ -50925,7 +51100,7 @@
   "tamingMethod": "Passive",
   "tamingType": "Must kill creatures and allow the Fjordhawk to feed on the corpse",
   "preferredKibble": null,
-  "favoriteFood": null,
+  "favoriteFood": "Fresh carcasses",
   "tamingSpeed": "Variable (depends on the size of the corpse)",
   "torpor": {
    "baseValue": 120.0,
@@ -51099,6 +51274,14 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "favoriteFood": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "tamingNotes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -51128,7 +51311,8 @@
   "roles": [
    "pet"
   ],
-  "dragWeight": 70
+  "dragWeight": 70,
+  "tamingNotes": "Kill wild creatures nearby and let it eat the bodies. If it gets hurt, the taming starts over."
  },
  "Desmodus": {
   "id": "DESMODUS_242",
@@ -51883,7 +52067,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Stunning beams that dismount",
+   "Spawns Attack Drones and Defense Units",
+   "Shield"
+  ],
   "canCarry": null,
   "primaryRole": "The Island's final boss challenge",
   "secondaryRoles": [
@@ -52000,6 +52188,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -52059,7 +52251,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Homing element orbs",
+   "Tentacle slams",
+   "Tentacle shock that dismounts"
+  ],
   "canCarry": null,
   "primaryRole": "Aberration's final boss challenge",
   "secondaryRoles": [
@@ -52176,6 +52372,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -52235,7 +52435,13 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Breath balls",
+   "Wing push",
+   "Switches between ground and air",
+   "Minions"
+  ],
   "canCarry": null,
   "primaryRole": "Crystal Isles' final boss challenge",
   "secondaryRoles": [
@@ -52350,6 +52556,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -52410,7 +52620,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Leaping slam that dismounts",
+   "Calls its troop"
+  ],
   "canCarry": null,
   "primaryRole": "Lost Island's final boss challenge",
   "secondaryRoles": [
@@ -52517,6 +52730,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -52576,7 +52793,13 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Ice Storm",
+   "Ice Spikes",
+   "Freezing burst",
+   "Spirit dash",
+   "Frozen armor"
+  ],
   "canCarry": null,
   "primaryRole": "Fjordur's final boss challenge",
   "secondaryRoles": [
@@ -52697,10 +52920,18 @@
      "torpor": 3000000
     },
     "source": "ark.wiki.gg"
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
-  "movement": null,
+  "movement": "land",
   "carriedBy": null,
   "dragWeight": null
  },
@@ -53535,9 +53766,13 @@
    "maps": {
     "checkedAt": "2026-12-22",
     "source": null
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Aberrant Woolly Rhino": {
   "id": "ABERRANT_WOOLLY_RHINO_213",
@@ -53773,7 +54008,10 @@
   "saddleType": null,
   "saddleArmor": 0,
   "platformLimit": 0,
-  "specialAbilities": null,
+  "specialAbilities": [
+   "Doesn't fight back",
+   "Climbs any slope"
+  ],
   "attackTypes": null,
   "canCarry": [],
   "primaryRole": "Resource source",
@@ -53893,6 +54131,10 @@
     "source": "game spawn tables"
    },
    "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
+   },
+   "specialAbilities": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
    }
@@ -56081,6 +56323,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -56106,7 +56352,10 @@
    "Tusoteuthis"
   ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat",
+   "tank"
+  ],
   "dragWeight": 550
  },
  "Moro Rex Gen 1": {
@@ -56321,13 +56570,19 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "mod page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg Moro's Indomitable Duo"
    }
   },
   "saddle": null,
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "rideable": true,
   "tamingNotes": "Can be knocked out, but it is extremely hard. Or make one in the lab: extract DNA, build an egg in the DNA Sequencer and hatch it in the GMH Incubator.",
   "dragWeight": null
@@ -56544,13 +56799,19 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "mod page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg Moro's Indomitable Duo"
    }
   },
   "saddle": null,
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "rideable": true,
   "tamingNotes": "It fakes being asleep. If an eye opens, it smirks or its tail lifts, back away fast or it stuns you and wakes up. Keep other creatures away from it too. Or make one in the lab: extract DNA, build an egg in the DNA Sequencer and hatch it in the GMH Incubator.",
   "dragWeight": null
@@ -56754,6 +57015,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -56784,7 +57049,10 @@
    "Aureliax"
   ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "support",
+   "utility"
+  ],
   "dragWeight": 300
  },
  "Dreadmare": {
@@ -57205,6 +57473,14 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "mod page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ClickTockClock guides (YouTube)"
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": {
@@ -57218,8 +57494,10 @@
   },
   "dododexTags": null,
   "carriedBy": null,
-  "movement": null,
-  "roles": [],
+  "movement": "land",
+  "roles": [
+   "combat"
+  ],
   "rideable": true,
   "dragWeight": null
  },
@@ -57428,6 +57706,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -57446,7 +57728,9 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "water",
-  "roles": [],
+  "roles": [
+   "harvesting"
+  ],
   "dragWeight": 320
  },
  "Cyclops": {
@@ -57650,6 +57934,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "mod page: uses the Giganotosaurus spawns"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ClickTockClock guides (YouTube)"
    }
   },
   "saddle": {
@@ -57664,7 +57952,9 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "rideable": true,
   "dragWeight": null
  },
@@ -58560,6 +58850,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "follows the normal one: wiki: shares the Giganotosaurus spawns"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "saddle": {
@@ -58590,7 +58884,7 @@
    "Immune to radiation",
    "Replaces half of all Carcharodontosaurus spawns"
   ],
-  "dragWeight": null
+  "dragWeight": 950
  },
  "S-Ceratosaurus": {
   "id": "S_CERATO_216",
@@ -61887,6 +62181,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "saddle": {
@@ -61911,7 +62209,10 @@
    "Aureliax"
   ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "support",
+   "utility"
+  ],
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
@@ -63370,6 +63671,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "follows the normal one: game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "saddle": null,
@@ -63411,7 +63716,7 @@
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation"
   ],
-  "dragWeight": null
+  "dragWeight": 35
  },
  "S-Plesiosaur": {
   "id": "S_PLESIOSAUR_072",
@@ -64014,7 +64319,9 @@
   "saddleType": null,
   "saddleArmor": 0,
   "platformLimit": 0,
-  "specialAbilities": null,
+  "specialAbilities": [
+   "Makes honey while wandering, no hive"
+  ],
   "attackTypes": null,
   "canCarry": null,
   "primaryRole": "Mobile honey production",
@@ -64159,13 +64466,31 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "S-Dino mod page: makes honey"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
+   },
+   "specialAbilities": {
+    "checkedAt": "2026-12-23",
+    "source": "S-Dino mod page"
    }
   },
   "saddle": null,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [
+   "Karkinos",
+   "Megalosaurus",
+   "Kaprosuchus"
+  ],
   "movement": "flyer",
-  "roles": [],
+  "roles": [
+   "utility"
+  ],
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
@@ -64968,6 +65293,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "follows the normal one: game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "saddle": {
@@ -64999,7 +65328,7 @@
    "No slowdown while carrying a creature",
    "Can be bred (servers can turn this off)"
   ],
-  "dragWeight": null
+  "dragWeight": 500
  },
  "S-Rock Drake": {
   "id": "S_ROCK_DRAKE_115",
@@ -66733,7 +67062,12 @@
   "saddleArmor": 25,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Melee",
+   "Rear Kick",
+   "Whinny",
+   "Lasso"
+  ],
   "canCarry": [],
   "primaryRole": "High-speed transport and mobile crafting",
   "secondaryRoles": [
@@ -66868,6 +67202,14 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "follows the normal one: wiki: runs with Equus"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "saddle": null,
@@ -66898,7 +67240,7 @@
    "Immune to radiation",
    "Replaces half of all Unicorn spawns"
   ],
-  "dragWeight": null
+  "dragWeight": 125
  },
  "S-Velonasaur": {
   "id": "S_VELONASAUR_127",
@@ -67708,6 +68050,14 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Rock Elemental (drag weight 1,000; nothing lifts it)"
    }
   },
   "saddle": {
@@ -67721,7 +68071,7 @@
   },
   "rideable": true,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [],
   "movement": "land",
   "roles": [
    "combat",
@@ -67738,7 +68088,7 @@
    "melee": 0.1,
    "speed": 0.01
   },
-  "dragWeight": null
+  "dragWeight": 1000
  },
  "Crystal Wyvern Ember": {
   "id": "CRYSTAL_WYVERN_EMBER_312",
@@ -67978,6 +68328,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Crystal Wyvern"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "saddle": null,
@@ -67992,7 +68346,7 @@
   "roles": [
    "combat"
   ],
-  "dragWeight": null
+  "dragWeight": 416
  },
  "Crystal Wyvern Tropical": {
   "id": "CRYSTAL_WYVERN_TROPICAL_313",
@@ -68232,6 +68586,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Crystal Wyvern"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "saddle": null,
@@ -68246,7 +68604,7 @@
   "roles": [
    "combat"
   ],
-  "dragWeight": null
+  "dragWeight": 416
  },
  "Crystal Wyvern Blood": {
   "id": "CRYSTAL_WYVERN_BLOOD_314",
@@ -68487,6 +68845,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Crystal Wyvern"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "saddle": null,
@@ -68501,7 +68863,7 @@
   "roles": [
    "combat"
   ],
-  "dragWeight": null
+  "dragWeight": 416
  },
  "Deathworm": {
   "id": "DEATHWORM_316",
@@ -69274,12 +69636,20 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
-  "movement": null,
+  "movement": "land",
   "carriedBy": null,
-  "dragWeight": null
+  "dragWeight": 120
  },
  "DodoRex": {
   "id": "DODOREX_324",
@@ -69791,7 +70161,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Electric shocks"
+  ],
   "canCarry": null,
   "primaryRole": "Boss Minion",
   "secondaryRoles": [
@@ -69908,6 +70281,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -70291,13 +70668,17 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "drag weight 750; the strongest carrier stops at 600 (wiki)"
    }
   },
   "rideable": true,
   "shoulderPet": false,
   "saddle": null,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [],
   "movement": "land",
   "roles": [],
   "dragWeight": 750
@@ -70352,7 +70733,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Makes gacha crystals from Mistletoe or Coal"
+  ],
   "canCarry": null,
   "primaryRole": "Event loot generation",
   "secondaryRoles": [
@@ -70480,6 +70863,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -70785,7 +71172,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Hati: calls Fenrir minions and Moonfreeze",
+   "Sköll: Fire Howl and Sunburn",
+   "Spirit charge"
+  ],
   "canCarry": null,
   "primaryRole": "World Boss",
   "secondaryRoles": [
@@ -70884,6 +71275,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -71297,6 +71692,14 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Rock Elemental (drag weight 1,000; nothing lifts it)"
    }
   },
   "saddle": {
@@ -71310,7 +71713,7 @@
   },
   "rideable": true,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [],
   "movement": "land",
   "roles": [
    "combat",
@@ -71327,7 +71730,7 @@
    "melee": 0.1,
    "speed": 0.01
   },
-  "dragWeight": null
+  "dragWeight": 1000
  },
  "Iceworm Male": {
   "id": "ICEWORM_MALE_342",
@@ -71379,7 +71782,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Comes out of the ground to attack"
+  ],
   "canCarry": null,
   "primaryRole": "Boss Minion",
   "secondaryRoles": [
@@ -71495,6 +71900,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "Ragnarok and Valguero ice zones"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "canDamage": [
@@ -71855,7 +72264,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Swarms its target"
+  ],
   "canCarry": null,
   "primaryRole": "Environmental Hazard",
   "secondaryRoles": [
@@ -71971,6 +72382,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -72176,6 +72591,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "equipment": [
@@ -72252,7 +72671,7 @@
    "utility",
    "pet"
   ],
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Kaprosuchus": {
   "id": "KAPROSUCHUS_348",
@@ -73049,6 +73468,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "tamingNotes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -73061,7 +73484,8 @@
   "roles": [
    "pet"
   ],
-  "dragWeight": 370
+  "dragWeight": 370,
+  "tamingNotes": "Caught with a Fish Basket, no food needed. It never comes back once it latches onto something."
  },
  "Lava Elemental": {
   "id": "LAVA_ELEMENTAL_351",
@@ -73843,6 +74267,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": true,
@@ -73890,7 +74318,10 @@
   ],
   "carriedBy": [],
   "movement": "water",
-  "roles": [],
+  "roles": [
+   "support",
+   "utility"
+  ],
   "dragWeight": 12000
  },
  "Love Bug": {
@@ -73943,7 +74374,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Resin spit"
+  ],
   "canCarry": null,
   "primaryRole": "Event item generation",
   "secondaryRoles": [
@@ -74059,6 +74493,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -74394,7 +74832,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Drains stamina",
+   "Stops sprinting"
+  ],
   "canCarry": null,
   "primaryRole": "Boss Minion",
   "secondaryRoles": [
@@ -74507,6 +74948,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -75233,6 +75678,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "wiki + spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "equipment": [
@@ -75316,7 +75765,7 @@
    "combat",
    "transport"
   ],
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Meganeura": {
   "id": "MEGANEURA_354",
@@ -75928,6 +76377,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "equipment": [
@@ -75986,7 +76439,7 @@
    "utility",
    "pet"
   ],
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Oviraptor": {
   "id": "OVIRAPTOR_360",
@@ -76731,6 +77184,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -76806,7 +77263,7 @@
    "Kaprosuchus",
    "Procoptodon"
   ],
-  "movement": null,
+  "movement": "land",
   "roles": [
    "combat",
    "tank",
@@ -77019,6 +77476,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -77092,7 +77553,11 @@
    "Procoptodon"
   ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "tank",
+   "support",
+   "transport"
+  ],
   "dragWeight": 200
  },
  "Paraceratherium": {
@@ -78824,6 +79289,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -78838,7 +79307,10 @@
    "Kaprosuchus"
   ],
   "movement": "water",
-  "roles": [],
+  "roles": [
+   "combat",
+   "pet"
+  ],
   "dragWeight": 21
  },
  "Plesiosaur": {
@@ -80256,6 +80728,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -80309,7 +80785,9 @@
    "Tusoteuthis"
   ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "dragWeight": 300
  },
  "Quetzal": {
@@ -81194,7 +81672,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bleed"
+  ],
   "canCarry": null,
   "primaryRole": "Event item source",
   "secondaryRoles": [
@@ -81314,6 +81794,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -81785,13 +82269,17 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Rex"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "rideable": false,
   "saddle": null,
   "movement": "land",
   "carriedBy": null,
-  "dragWeight": null
+  "dragWeight": 550
  },
  "Rubble Golem": {
   "id": "RUBBLE_GOLEM_373",
@@ -82402,6 +82890,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -82430,7 +82922,10 @@
    "Kaprosuchus"
   ],
   "movement": "water",
-  "roles": [],
+  "roles": [
+   "combat",
+   "pet"
+  ],
   "dragWeight": 32.5
  },
  "Seeker": {
@@ -82611,6 +83106,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "canDamage": [
@@ -82629,7 +83128,7 @@
   "saddle": null,
   "movement": "flyer",
   "carriedBy": null,
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Skeletal Carnotaurus": {
   "id": "SKELETAL_CARNOTAURUS_381",
@@ -84437,13 +84936,17 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Snow Owl"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "rideable": false,
   "saddle": null,
   "movement": "flyer",
   "carriedBy": null,
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Spirit Dire Bear": {
   "id": "SPIRIT_DIRE_BEAR_391",
@@ -84599,12 +85102,20 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
-  "movement": null,
+  "movement": "land",
   "carriedBy": null,
-  "dragWeight": null
+  "dragWeight": 295
  },
  "Steinbjörn": {
   "id": "STEINBJORN_392",
@@ -84656,7 +85167,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Heavy strikes",
+   "Frost storm of rocks and icicles",
+   "Calls Rubble Bears"
+  ],
   "canCarry": null,
   "primaryRole": "World Boss",
   "secondaryRoles": [
@@ -84755,6 +85270,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -84812,7 +85331,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Peck",
+   "Takes only 10% of creature melee damage"
+  ],
   "canCarry": null,
   "primaryRole": "Event environmental hazard",
   "secondaryRoles": [
@@ -84932,6 +85454,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "colorRegionNames": [
@@ -85595,7 +86121,10 @@
   "saddleType": null,
   "saddleArmor": 0,
   "platformLimit": 0,
-  "specialAbilities": null,
+  "specialAbilities": [
+   "Doesn't fight back",
+   "Climbs any slope"
+  ],
   "attackTypes": null,
   "canCarry": [],
   "primaryRole": "Resource source",
@@ -85733,6 +86262,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "specialAbilities": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -86229,6 +86762,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "wiki: runs with Equus"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "rideable": true,
@@ -86254,7 +86791,7 @@
   "roles": [
    "transport"
   ],
-  "dragWeight": null
+  "dragWeight": 125
  },
  "X-Allosaurus": {
   "id": "X_ALLOSAURUS_401",
@@ -87603,6 +88140,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "colorRegionNames": [
@@ -87635,7 +88176,10 @@
    "Procoptodon"
   ],
   "movement": "water",
-  "roles": [],
+  "roles": [
+   "scout",
+   "harvesting"
+  ],
   "dragWeight": 75
  },
  "X-Megalodon": {
@@ -88250,6 +88794,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "colorRegionNames": [
@@ -88295,7 +88843,7 @@
    "utility",
    "pet"
   ],
-  "dragWeight": null
+  "dragWeight": 35
  },
  "X-Paraceratherium": {
   "id": "X_PARACERATHERIUM_410",
@@ -89814,6 +90362,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "colorRegionNames": [
@@ -89836,7 +90388,10 @@
    "Kaprosuchus"
   ],
   "movement": "water",
-  "roles": [],
+  "roles": [
+   "combat",
+   "pet"
+  ],
   "dragWeight": 32.5
  },
  "X-Spinosaurus": {
@@ -93527,6 +94082,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Dilophosaur"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "colorRegionNames": [
@@ -93568,7 +94127,7 @@
    "harvesting",
    "pet"
   ],
-  "dragWeight": null
+  "dragWeight": 35
  },
  "R-Dire Bear": {
   "id": "R_DIRE_BEAR_434",
@@ -95909,6 +96468,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "colorRegionNames": [
@@ -95939,7 +96502,7 @@
    "utility"
   ],
   "rideable": true,
-  "dragWeight": null
+  "dragWeight": 525
  },
  "R-Reaper Queen": {
   "id": "R_REAPER_QUEEN_444",
@@ -96837,7 +97400,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Poison projectile"
+  ],
   "canCarry": null,
   "primaryRole": "World Boss",
   "secondaryRoles": [
@@ -96939,6 +97504,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -97170,7 +97739,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Strikes as it comes out of the ground"
+  ],
   "canCarry": null,
   "primaryRole": "Cave Boss",
   "secondaryRoles": [
@@ -97284,6 +97855,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "canDamage": [
@@ -97348,7 +97923,12 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Summoning projectile",
+   "Teleport",
+   "Spotlight",
+   "Shield"
+  ],
   "canCarry": null,
   "primaryRole": "Boss Minion (Spawner)",
   "secondaryRoles": [
@@ -97454,6 +98034,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -97523,7 +98107,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Tentacles",
+   "Acid gas"
+  ],
   "canCarry": null,
   "primaryRole": "Genesis Part 2 final boss",
   "secondaryRoles": [
@@ -97630,6 +98217,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -97882,7 +98473,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Blood-draining attack that heals it"
+  ],
   "canCarry": null,
   "primaryRole": "Alpha Predator",
   "secondaryRoles": [
@@ -97990,6 +98583,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -98274,7 +98871,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Bury",
+   "Dig Out"
+  ],
   "canCarry": null,
   "primaryRole": "Alpha Predator / Mini-Boss",
   "secondaryRoles": [
@@ -98395,6 +98996,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Deathworm"
    }
   },
   "canDamage": [
@@ -100077,7 +100682,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Lash",
+   "Grab",
+   "Ink Propulsion"
+  ],
   "canCarry": null,
   "primaryRole": "Alpha Predator",
   "secondaryRoles": [
@@ -100207,6 +100816,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Tusoteuthis"
    }
   },
   "canDamage": [
@@ -100279,7 +100892,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Fights with X-Triceratops minions"
+  ],
   "canCarry": null,
   "primaryRole": "Alpha Predator",
   "secondaryRoles": [
@@ -100385,6 +101000,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -100443,7 +101062,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Melee"
+  ],
   "canCarry": null,
   "primaryRole": "Alpha Predator (Lost Colony wild encounter)",
   "secondaryRoles": [
@@ -100573,11 +101194,19 @@
      "torpor": 20000
     },
     "source": "wikily.gg"
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
   "saddle": null,
-  "movement": null,
+  "movement": "land",
   "carriedBy": null,
   "dragWeight": null
  },
@@ -100955,13 +101584,17 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Basilisk"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "rideable": false,
   "saddle": null,
   "movement": "land",
   "carriedBy": null,
-  "dragWeight": null
+  "dragWeight": 425
  },
  "Bone Fire Wyvern": {
   "id": "BONE_FIRE_WYVERN_470",
@@ -101341,13 +101974,17 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Bulbdog"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "rideable": false,
   "saddle": null,
   "movement": "land",
   "carriedBy": null,
-  "dragWeight": null
+  "dragWeight": 30
  },
  "Bunny Dodo": {
   "id": "BUNNY_DODO_472",
@@ -101597,7 +102234,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite"
+  ],
   "canCarry": null,
   "primaryRole": "Event resource source",
   "secondaryRoles": [
@@ -101729,6 +102368,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Oviraptor"
    }
   },
   "rideable": false,
@@ -101949,13 +102592,17 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Direwolf"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "rideable": false,
   "saddle": null,
   "movement": "land",
   "carriedBy": null,
-  "dragWeight": null
+  "dragWeight": 120
  },
  "Mantis Ghost": {
   "id": "MANTIS_GHOST_475",
@@ -102132,13 +102779,17 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Mantis"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "rideable": false,
   "saddle": null,
   "movement": "land",
   "carriedBy": null,
-  "dragWeight": null
+  "dragWeight": 200
  },
  "Solwyn": {
   "id": "SOLWYN_502",
@@ -102334,6 +102985,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -102365,7 +103020,11 @@
    "Karkinos"
   ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat",
+   "support",
+   "transport"
+  ],
   "dragWeight": 180
  },
  "Malwyn": {
@@ -102557,6 +103216,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -102587,7 +103250,11 @@
    "Karkinos"
   ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat",
+   "boss",
+   "support"
+  ],
   "dragWeight": 180
  },
  "Ossidon": {
@@ -102999,6 +103666,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -103033,7 +103704,11 @@
    "Gigantopithecus"
   ],
   "movement": "flyer",
-  "roles": [],
+  "roles": [
+   "support",
+   "scout",
+   "utility"
+  ],
   "dragWeight": 30
  },
  "Aureliax": {
@@ -103343,6 +104018,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -103369,7 +104048,11 @@
    "Tusoteuthis"
   ],
   "movement": "flyer",
-  "roles": [],
+  "roles": [
+   "combat",
+   "support",
+   "transport"
+  ],
   "dragWeight": 500
  },
  "Gigadesmodus": {
@@ -104118,6 +104801,18 @@
     "fields": [
      "taming"
     ]
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg (Thrall: carryable by)"
    }
   },
   "rideable": false,
@@ -104125,11 +104820,15 @@
   "dododexTags": [
    "Midgame"
   ],
-  "carriedBy": null,
+  "carriedBy": [
+   "Rhyniognatha"
+  ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels.",
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Neophyte": {
   "id": "NEOPHYTE_510",
@@ -104361,7 +105060,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Melee",
+   "Attacks in groups"
+  ],
   "canCarry": null,
   "primaryRole": "Pack enemy guarding crash sites",
   "secondaryRoles": [
@@ -104468,11 +105170,19 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
   "saddle": null,
-  "movement": null,
+  "movement": "land",
   "carriedBy": null,
   "dragWeight": null
  },
@@ -104527,7 +105237,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Mounted on a Gigadesmodus that spews on the group",
+   "Calls Thralls"
+  ],
   "canCarry": null,
   "primaryRole": "Final boss of Lost Colony",
   "secondaryRoles": [
@@ -104641,6 +105354,10 @@
      "torpor": 99999
     },
     "source": "ark.wiki.gg + wikily.gg"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -104698,7 +105415,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Lost Tek Spear throw that ignores armor",
+   "Rebuilds herself"
+  ],
   "canCarry": null,
   "primaryRole": "Second boss of the Citadel encounter",
   "secondaryRoles": [
@@ -104812,6 +105532,10 @@
      "torpor": 99999
     },
     "source": "ark.wiki.gg + wikily.gg"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -105470,6 +106194,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "saddle": {
@@ -105489,7 +106217,10 @@
    "Tusoteuthis"
   ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat",
+   "tank"
+  ],
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation"
@@ -108026,7 +108757,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Stun",
+   "Thrown snakes that drain health",
+   "Araneo and Titanoboa and Onyc minions"
+  ],
   "canCarry": null,
   "primaryRole": "Guardian Boss — first Astraeos boss encounter",
   "secondaryRoles": [
@@ -108128,6 +108863,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -108187,7 +108926,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Wide sweeps",
+   "Hit that dismounts",
+   "Weak only while its eye pulses"
+  ],
   "canCarry": null,
   "primaryRole": "Guardian Boss — second Astraeos boss encounter",
   "secondaryRoles": [
@@ -108288,6 +109031,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -108345,7 +109092,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Meteors",
+   "Most of the King Titan's powers",
+   "Leaves after 15 minutes"
+  ],
   "canCarry": null,
   "primaryRole": "World Boss — open-world apex threat on Therokis",
   "secondaryRoles": [
@@ -108453,6 +109204,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -108511,7 +109266,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Headbutt with big knockback"
+  ],
   "canCarry": null,
   "primaryRole": "Miniboss — mid-tier open-world challenge on Astraeos",
   "secondaryRoles": [
@@ -108618,6 +109375,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -108678,7 +109439,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Claw swipe",
+   "Bite",
+   "Fire and ice and dark and lightning and poison breath"
+  ],
   "canCarry": null,
   "primaryRole": "Guardian Boss — third Astraeos Guardian, Dragon Tekgram source",
   "secondaryRoles": [
@@ -108781,6 +109546,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -108839,7 +109608,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Sting that bleeds and poisons"
+  ],
   "canCarry": null,
   "primaryRole": "Astraeos mini-boss encounter",
   "secondaryRoles": [
@@ -108953,11 +109724,19 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
   "saddle": null,
-  "movement": null,
+  "movement": "land",
   "carriedBy": null,
   "dragWeight": null
  },
@@ -109011,7 +109790,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Fast heavy strikes",
+   "Barrier stops you leaving"
+  ],
   "canCarry": null,
   "primaryRole": "Dungeon Miniboss — Pyranthos temple guardian",
   "secondaryRoles": [
@@ -109118,6 +109900,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -109270,10 +110056,14 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
-  "movement": null,
+  "movement": "land",
   "carriedBy": null,
   "dragWeight": null
  },
@@ -109451,10 +110241,14 @@
    "wikily": {
     "checkedAt": "2026-12-23",
     "source": "wikily.gg"
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
-  "movement": null,
+  "movement": "land",
   "carriedBy": null,
   "dragWeight": null
  },
@@ -109510,7 +110304,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Ice breath that slows",
+   "Calls Iceworm minions",
+   "Flies out of reach"
+  ],
   "canCarry": null,
   "primaryRole": "Guardian Boss — Ragnarok Ascended primary boss (replaced Dragon + Manticore)",
   "secondaryRoles": [
@@ -109625,6 +110423,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -109685,7 +110487,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Electric orbs",
+   "Hides and heals while Eel Minions fight"
+  ],
   "canCarry": null,
   "primaryRole": "Master AI Boss — Ocean Biome Guardian of Genesis Part 1",
   "secondaryRoles": [
@@ -109807,6 +110613,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -111218,6 +112028,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -111234,7 +112048,12 @@
    "Procoptodon"
   ],
   "movement": "flyer",
-  "roles": [],
+  "roles": [
+   "support",
+   "transport",
+   "harvesting",
+   "pet"
+  ],
   "tamingNotes": "Drop meat for it, pick it up, finish the three mini-games, feed it meat, and repeat.",
   "dragWeight": 70
  },
@@ -111416,6 +112235,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -111437,7 +112260,9 @@
   "dododexTags": [],
   "carriedBy": [],
   "movement": "flyer",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "tamingNotes": "Unlock the electric island watchtowers, craft a Vitryon Offering, tranq it, use the offering, then finish the timed tasks.",
   "dragWeight": 300
  },
@@ -111621,6 +112446,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -111642,7 +112471,10 @@
   "dododexTags": [],
   "carriedBy": [],
   "movement": "flyer",
-  "roles": [],
+  "roles": [
+   "combat",
+   "support"
+  ],
   "tamingNotes": "Unlock 5 forest watchtowers, craft a Silvanor Offering, tranq it, use the offering, then root and burst creatures before time runs out.",
   "dragWeight": 300
  },
@@ -111822,6 +112654,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -111843,7 +112679,9 @@
   "dododexTags": [],
   "carriedBy": [],
   "movement": "flyer",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "tamingNotes": "Unlock 5 ice watchtowers, craft a Nanuqo Offering and finish its tasks, then tranq the Nanuqo and use it.",
   "dragWeight": 300
  },
@@ -112025,6 +112863,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -112046,7 +112888,10 @@
   "dododexTags": [],
   "carriedBy": [],
   "movement": "flyer",
-  "roles": [],
+  "roles": [
+   "combat",
+   "transport"
+  ],
   "tamingNotes": "Unlock 5 volcano watchtowers, craft a Pyraxus Offering, use it on one, then burn creatures to finish the mini-game.",
   "dragWeight": 300
  },
@@ -112229,6 +113074,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -112253,7 +113102,10 @@
   ],
   "carriedBy": [],
   "movement": "flyer",
-  "roles": [],
+  "roles": [
+   "support",
+   "transport"
+  ],
   "tamingNotes": "Ride it with its food on your hotbar, fly through the wind rings, win the balance mini-game, feed it, and repeat.",
   "dragWeight": 300
  },
@@ -112428,6 +113280,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -112470,7 +113326,10 @@
    "Gigantopithecus"
   ],
   "movement": "amphibious",
-  "roles": [],
+  "roles": [
+   "support",
+   "pet"
+  ],
   "dragWeight": null
  },
  "Parrot": {
@@ -112636,6 +113495,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -112654,7 +113517,11 @@
    "Gigantopithecus"
   ],
   "movement": "flyer",
-  "roles": [],
+  "roles": [
+   "scout",
+   "utility",
+   "pet"
+  ],
   "tamingNotes": "Use an emote so it lands on your shoulder, then earn its trust within an hour: alpha kills, treasure caches, supply drops.",
   "dragWeight": 70
  },
@@ -112839,6 +113706,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "equipment": [
@@ -112871,7 +113742,10 @@
    "Megalosaurus"
   ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "scout",
+   "utility"
+  ],
   "dragWeight": 120
  },
  "Cerberax": {
@@ -113549,7 +114423,19 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Acid Spit",
+   "Inhale",
+   "Vomit",
+   "Fortress Mode",
+   "Swallow / Spit Out Creature",
+   "Inhalation Mode",
+   "Barrel Roll (Left)",
+   "Quick Turn",
+   "Draco Backflip",
+   "Barrel Roll (Right)"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -113633,6 +114519,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "Dragontopia spawn table + taming guides"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Gargantar"
    }
   },
   "saddle": null,
@@ -113690,7 +114580,13 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Quartz Heavy Bite",
+   "Toxic Heavy Bite",
+   "Quartz Beam",
+   "Toxic Cone Breath",
+   "Toxic Ball"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -113774,6 +114670,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "Dragontopia spawn table + taming guides"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Khoron"
    }
   },
   "saddle": null,
@@ -113831,7 +114731,16 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Dash Claw",
+   "Celestial Trap",
+   "Light Flash",
+   "Barrel Roll (Left)",
+   "Quick Turn",
+   "Draco Backflip",
+   "Barrel Roll (Right)"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -113915,6 +114824,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "Dragontopia spawn table + taming guides"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Lumina"
    }
   },
   "saddle": null,
@@ -113972,7 +114885,12 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Frost Spike Spit",
+   "Frost Rain",
+   "Shatter Bite",
+   "Frost Recount"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -114056,6 +114974,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "Dragontopia spawn table + taming guides"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Nanuqo"
    }
   },
   "saddle": null,
@@ -114113,7 +115035,12 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Fireball",
+   "Fire Breath",
+   "Heavy Fire",
+   "Volcanic Eruption"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -114197,6 +115124,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "Dragontopia spawn table + taming guides"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Pyraxus"
    }
   },
   "saddle": null,
@@ -114254,7 +115185,13 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Kick",
+   "Charged Ram",
+   "Dive Bomb",
+   "Wing Slash",
+   "Wing Tempest"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -114338,6 +115275,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "Dragontopia spawn table + taming guides"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Qilin"
    }
   },
   "saddle": null,
@@ -114395,7 +115336,10 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Root projectiles",
+   "Root Aura"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -114479,6 +115423,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "Dragontopia spawn table + taming guides"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Silvanor"
    }
   },
   "saddle": null,
@@ -114536,7 +115484,17 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Dash Claw",
+   "Plasma Projectile",
+   "Projectile Burst",
+   "Plasma Teleport",
+   "Barrel Roll (Left)",
+   "Quick Turn",
+   "Draco Backflip",
+   "Barrel Roll (Right)"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -114620,6 +115578,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "Dragontopia spawn table + taming guides"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Umbra"
    }
   },
   "saddle": null,
@@ -114677,7 +115639,12 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Electric Ball",
+   "Electric Crystal",
+   "Storm Crystal",
+   "Static Aura"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -114761,6 +115728,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "Dragontopia spawn table + taming guides"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Vitryon"
    }
   },
   "saddle": null,
@@ -114818,7 +115789,9 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Explosive launch, then flies back"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -114902,6 +115875,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Zuffin"
    }
   },
   "saddle": null,
@@ -114959,7 +115936,13 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Grab",
+   "Taunt",
+   "Breathe Ice",
+   "Flight"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -115045,6 +116028,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Ice Wyvern"
    }
   },
   "rideable": false,
@@ -115103,7 +116090,13 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Grab",
+   "Taunt",
+   "Breathe Lightning",
+   "Flight"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -115189,6 +116182,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Lightning Wyvern"
    }
   },
   "rideable": false,
@@ -115247,7 +116244,13 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Grab",
+   "Taunt",
+   "Shoot Poison",
+   "Flight"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -115333,6 +116336,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Poison Wyvern"
    }
   },
   "rideable": false,
@@ -115391,7 +116398,11 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Melee",
+   "Claws Grab",
+   "Beak Grab"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -115487,6 +116498,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Argentavis"
    }
   },
   "saddle": null,
@@ -115709,7 +116724,10 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Headbutt"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -115805,6 +116823,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Carnotaurus"
    }
   },
   "saddle": null,
@@ -115862,7 +116884,13 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Giga Bite Charge",
+   "Giga Bite",
+   "Tail Swipe",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -115958,6 +116986,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Deinosuchus"
    }
   },
   "saddle": null,
@@ -116015,7 +117047,11 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Howl",
+   "Sniff"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -116111,6 +117147,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Direwolf"
    }
   },
   "saddle": null,
@@ -116168,7 +117208,12 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Swing",
+   "Grab",
+   "Intimidate",
+   "Stomp"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -116264,6 +117309,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Mammoth"
    }
   },
   "saddle": null,
@@ -116321,7 +117370,9 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -116417,6 +117468,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Megalodon"
    }
   },
   "saddle": null,
@@ -116474,7 +117529,9 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -116570,6 +117627,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Mosasaurus"
    }
   },
   "saddle": null,
@@ -116627,7 +117688,11 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Pounce",
+   "Pack Roar"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -116723,6 +117788,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Raptor"
    }
   },
   "saddle": null,
@@ -116780,7 +117849,13 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Dash",
+   "Climb",
+   "Camouflage",
+   "Glide"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -116876,6 +117951,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Rock Drake"
    }
   },
   "saddle": null,
@@ -116933,7 +118012,9 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Sting that bleeds and poisons"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -117013,10 +118094,18 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
-  "movement": null,
+  "movement": "land",
   "carriedBy": null,
   "dragWeight": null
  },
@@ -117070,7 +118159,10 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -117166,6 +118258,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Rex"
    }
   },
   "saddle": null,
@@ -117223,7 +118319,11 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Lash",
+   "Grab",
+   "Ink Propulsion"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -117319,6 +118419,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Tusoteuthis"
    }
   },
   "saddle": null,
@@ -117376,7 +118480,10 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -117464,6 +118571,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Rex"
    }
   },
   "saddle": null,
@@ -117521,7 +118632,10 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -117609,6 +118723,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Rex"
    }
   },
   "saddle": null,
@@ -117666,7 +118784,11 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Head Strike",
+   "Charge",
+   "Ram"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -117754,6 +118876,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Triceratops"
    }
   },
   "saddle": null,
@@ -117811,7 +118937,10 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Spit Acid"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -117903,6 +119032,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Arthropluera"
    }
   },
   "saddle": null,
@@ -117960,7 +119093,10 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Headbutt"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -118052,6 +119188,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Carnotaurus"
    }
   },
   "saddle": null,
@@ -118109,7 +119249,12 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Melee",
+   "Rock Throw",
+   "Mud Throw",
+   "Bite"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -118201,6 +119346,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Chalicotherium"
    }
   },
   "saddle": null,
@@ -118258,7 +119407,11 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Bury",
+   "Dig Out"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -118342,6 +119495,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Deathworm"
    }
   },
   "saddle": null,
@@ -118399,7 +119556,10 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Spit"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -118487,6 +119647,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Dilophosaur"
    }
   },
   "saddle": null,
@@ -118544,7 +119708,9 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -118636,6 +119802,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Dimorphodon"
    }
   },
   "saddle": null,
@@ -118693,7 +119863,13 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Grab",
+   "Taunt",
+   "Breathe Fire",
+   "Flight"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -118777,6 +119953,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Fire Wyvern"
    }
   },
   "saddle": null,
@@ -118834,7 +120014,11 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Stomp/Tail Slam",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -118926,6 +120110,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Giganotosaurus"
    }
   },
   "saddle": null,
@@ -118983,7 +120171,9 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Stomp"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -119075,6 +120265,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Paraceratherium"
    }
   },
   "saddle": null,
@@ -119132,7 +120326,11 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Peck",
+   "Grab",
+   "Barrel Roll"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -119224,6 +120422,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Pteranodon"
    }
   },
   "saddle": null,
@@ -119281,7 +120483,11 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Pounce",
+   "Pack Roar"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -119373,6 +120579,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Raptor"
    }
   },
   "saddle": null,
@@ -119583,7 +120793,13 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Dash",
+   "Climb",
+   "Camouflage",
+   "Glide"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -119675,6 +120891,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Rock Drake"
    }
   },
   "saddle": null,
@@ -119732,7 +120952,12 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Swing Claws",
+   "Change Position Stand",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -119824,6 +121049,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Spinosaurus"
    }
   },
   "saddle": null,
@@ -119881,7 +121110,11 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Tail Swing",
+   "Impale",
+   "Cycle Plates"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -119973,6 +121206,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Stegosaurus"
    }
   },
   "saddle": null,
@@ -120210,7 +121447,12 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Tentacle slams",
+   "Electrified tentacles",
+   "Shark and squid minions",
+   "Barrier"
+  ],
   "canCarry": null,
   "primaryRole": "Arena boss",
   "secondaryRoles": [],
@@ -120293,6 +121535,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -120352,7 +121598,12 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Tentacle slaps",
+   "Homing orbs",
+   "Calls enemy ships",
+   "Barrier"
+  ],
   "canCarry": null,
   "primaryRole": "Arena boss",
   "secondaryRoles": [],
@@ -120436,6 +121687,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -120494,7 +121749,9 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Heavy long-reach strikes"
+  ],
   "canCarry": null,
   "primaryRole": "Miniboss",
   "secondaryRoles": [],
@@ -120582,6 +121839,10 @@
    "wikily": {
     "checkedAt": "2026-12-23",
     "source": "wikily.gg + ark.wiki.gg/wiki/Colossus"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -120640,7 +121901,11 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Explosion",
+   "Burn",
+   "Goes for the heaviest creature"
+  ],
   "canCarry": null,
   "primaryRole": "Miniboss",
   "secondaryRoles": [],
@@ -120732,6 +121997,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -121868,7 +123137,8 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
-   }
+   },
+   "meleeNote": "mod page: higher starting damage than normal, no number given"
   },
   "saddle": {
    "items": [
@@ -123185,6 +124455,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "dododexTags": [
@@ -123195,7 +124469,11 @@
    "Aureliax"
   ],
   "movement": "amphibious",
-  "roles": [],
+  "roles": [
+   "combat",
+   "harvesting",
+   "utility"
+  ],
   "dragWeight": 450
  },
  "X-Archelon": {
@@ -123954,12 +125232,16 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "wiki: only in the Element Region"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
    }
   },
   "saddle": null,
   "movement": "land",
   "carriedBy": null,
-  "dragWeight": null
+  "dragWeight": 525
  },
  "Surface Reaper King": {
   "id": "SURFACE_REAPER_KING_2308",
@@ -126551,7 +127833,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -126611,6 +127896,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Corrupted Rex"
    }
   },
   "saddle": null,
@@ -126684,7 +127973,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Horn Attack",
+   "Ram"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -126744,6 +128036,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Corrupted Triceratops"
    }
   },
   "saddle": null,
@@ -129895,7 +131191,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Melee",
+   "Explodes when killed"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -129957,10 +131256,18 @@
    "wikily": {
     "checkedAt": "2026-12-23",
     "source": "wikily.gg"
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
-  "movement": null,
+  "movement": "land",
   "carriedBy": null,
   "dragWeight": null
  },
@@ -130030,7 +131337,9 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Melee"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -130090,10 +131399,18 @@
    "wikily": {
     "checkedAt": "2026-12-23",
     "source": "wikily.gg"
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
-  "movement": null,
+  "movement": "land",
   "carriedBy": null,
   "dragWeight": null
  },
@@ -136090,7 +137407,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Snowball throw",
+   "Melee"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -136147,10 +137467,18 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
-  "movement": null,
+  "movement": "land",
   "carriedBy": null,
   "dragWeight": null
  },
@@ -136220,7 +137548,9 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Melee"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -136277,10 +137607,18 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
-  "movement": null,
+  "movement": "land",
   "carriedBy": null,
   "dragWeight": null
  },
@@ -136350,7 +137688,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Melee",
+   "Candy cane spears from its sleigh"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -136404,6 +137745,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -136477,7 +137822,9 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Steals items and runs"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -136536,10 +137883,18 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
-  "movement": null,
+  "movement": "land",
   "carriedBy": null,
   "dragWeight": null
  },
@@ -136609,7 +137964,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Doesn't fight back",
+   "Long jumps",
+   "Fast"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -136667,10 +138026,18 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "movement": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
-  "movement": null,
+  "movement": "land",
   "carriedBy": null,
   "dragWeight": null
  },
@@ -137046,7 +138413,12 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Acid Shrapnel",
+   "Spin",
+   "Taunt"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -137132,13 +138504,21 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "follows the normal one: wiki: only in the Element Region"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Reaper Queen"
    }
   },
   "saddle": null,
   "movement": "land",
   "carriedBy": null,
   "tamingNotes": "She can impregnate a survivor, who then gives birth to an S-Reaper King.",
-  "dragWeight": null
+  "dragWeight": 525
  },
  "Skeleton Piercer": {
   "id": "SKELETON_PIERCER_2488",
@@ -137605,7 +138985,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Fast melee",
+   "Fights in groups of two or three"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -137679,6 +139062,10 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "wiki"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -137752,7 +139139,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Head Strike",
+   "Charge",
+   "Ram"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -137812,6 +139203,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Triceratops"
    }
   },
   "saddle": null,
@@ -138951,7 +140346,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Doesn't fight back",
+   "Holds charge light"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -139022,6 +140420,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki game data"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
    }
   },
   "speedsCmPerSec": {
@@ -139191,6 +140593,10 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "wiki page: Acrocanthosaurus"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "statScalingTamed": {
@@ -139230,7 +140636,10 @@
    "Tusoteuthis"
   ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat",
+   "tank"
+  ],
   "dragWeight": 550
  },
  "X-Cryolophosaurus": {
@@ -139791,6 +141200,14 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the Dire Bear (both drag weight 295)"
    }
   },
   "statScalingTamed": {
@@ -139867,7 +141284,14 @@
   "riderWeapons": true,
   "shoulderPet": false,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [
+   "Wyvern",
+   "Gigadesmodus",
+   "Quetzal",
+   "Rhyniognatha",
+   "Aureliax",
+   "Tusoteuthis"
+  ],
   "movement": "land",
   "roles": [
    "combat",
@@ -139875,7 +141299,7 @@
    "transport",
    "harvesting"
   ],
-  "dragWeight": null
+  "dragWeight": 295
  },
  "S-Khoron": {
   "id": "S_KHORON_2505",
@@ -139921,14 +141345,14 @@
   },
   "specialRequirements": null,
   "baseStats": {
-   "health": null,
-   "stamina": null,
-   "oxygen": null,
-   "food": null,
-   "weight": null,
-   "melee": null,
-   "speed": null,
-   "torpor": null
+   "health": 1295.0,
+   "stamina": 800.0,
+   "oxygen": 150.0,
+   "food": 1800.0,
+   "weight": 400.0,
+   "melee": 60.0,
+   "speed": 100,
+   "torpor": 750.0
   },
   "statScaling": {
    "health": null,
@@ -139942,8 +141366,20 @@
   "saddleLevel": 68,
   "saddleType": "Khoron Saddle",
   "platformLimit": null,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Quartz Shield",
+   "Quartz walls, domes and traps",
+   "Guided toxic projectile",
+   "Mark Vulnerability",
+   "Two riders"
+  ],
+  "attackTypes": [
+   "Quartz Heavy Bite",
+   "Toxic Heavy Bite",
+   "Quartz Beam",
+   "Toxic Cone Breath",
+   "Toxic Ball"
+  ],
   "canCarry": [],
   "primaryRole": null,
   "secondaryRoles": [],
@@ -139986,11 +141422,10 @@
   "rideable": true,
   "audit": {
    "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "none",
-    "disputes": [],
-    "resolved": [],
-    "stillOpen": "no numbers in the mod data yet"
+    "checkedAt": "2026-12-23",
+    "sources": [
+     "same as the normal one (true for 27 of 29 S- creatures in the mod data)"
+    ]
    },
    "facts": {
     "checkedAt": "2026-12-22",
@@ -140020,6 +141455,14 @@
     "source": "follows the normal one: Dragontopia spawn table + taming guides"
    },
    "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
+   },
+   "specialAbilities": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
    }
@@ -140099,14 +141542,14 @@
   },
   "specialRequirements": null,
   "baseStats": {
-   "health": null,
-   "stamina": null,
-   "oxygen": null,
-   "food": null,
-   "weight": null,
-   "melee": null,
-   "speed": null,
-   "torpor": null
+   "health": 800,
+   "stamina": 650,
+   "oxygen": 150,
+   "food": 1650,
+   "weight": 350,
+   "melee": 35.0,
+   "speed": 100,
+   "torpor": 750
   },
   "statScaling": {
    "health": null,
@@ -140176,11 +141619,10 @@
   "rideable": true,
   "audit": {
    "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "none",
-    "disputes": [],
-    "resolved": [],
-    "stillOpen": "no numbers in the mod data yet"
+    "checkedAt": "2026-12-23",
+    "sources": [
+     "same as the normal one (true for 27 of 29 S- creatures in the mod data)"
+    ]
    },
    "facts": {
     "checkedAt": "2026-12-22",
@@ -140291,14 +141733,14 @@
   },
   "specialRequirements": null,
   "baseStats": {
-   "health": null,
-   "stamina": null,
-   "oxygen": null,
-   "food": null,
-   "weight": null,
-   "melee": null,
-   "speed": null,
-   "torpor": null
+   "health": 800,
+   "stamina": 650,
+   "oxygen": 150,
+   "food": 1650,
+   "weight": 350,
+   "melee": 35.0,
+   "speed": 100,
+   "torpor": 750
   },
   "statScaling": {
    "health": null,
@@ -140370,11 +141812,10 @@
   "rideable": true,
   "audit": {
    "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "none",
-    "disputes": [],
-    "resolved": [],
-    "stillOpen": "no numbers in the mod data yet"
+    "checkedAt": "2026-12-23",
+    "sources": [
+     "same as the normal one (true for 27 of 29 S- creatures in the mod data)"
+    ]
    },
    "facts": {
     "checkedAt": "2026-12-22",
@@ -140485,14 +141926,14 @@
   },
   "specialRequirements": null,
   "baseStats": {
-   "health": null,
-   "stamina": null,
-   "oxygen": null,
-   "food": null,
-   "weight": null,
-   "melee": null,
-   "speed": null,
-   "torpor": null
+   "health": 700.0,
+   "stamina": 560.0,
+   "oxygen": 150.0,
+   "food": 1800.0,
+   "weight": 400.0,
+   "melee": 35.0,
+   "speed": 100,
+   "torpor": 750.0
   },
   "statScaling": {
    "health": null,
@@ -140506,8 +141947,21 @@
   "saddleLevel": 52,
   "saddleType": "Qilin Saddle",
   "platformLimit": null,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Gale Gallop",
+   "Wind Bridge",
+   "Dash Parry",
+   "Air Jump",
+   "Wind Booster Ring",
+   "Craft from the saddle"
+  ],
+  "attackTypes": [
+   "Kick",
+   "Charged Ram",
+   "Dive Bomb",
+   "Wing Slash",
+   "Wing Tempest"
+  ],
   "canCarry": [],
   "primaryRole": null,
   "secondaryRoles": [],
@@ -140550,11 +142004,10 @@
   "rideable": true,
   "audit": {
    "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "none",
-    "disputes": [],
-    "resolved": [],
-    "stillOpen": "no numbers in the mod data yet"
+    "checkedAt": "2026-12-23",
+    "sources": [
+     "same as the normal one (true for 27 of 29 S- creatures in the mod data)"
+    ]
    },
    "facts": {
     "checkedAt": "2026-12-22",
@@ -140586,6 +142039,18 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
+   },
+   "specialAbilities": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "equipment": [
@@ -140609,7 +142074,10 @@
   ],
   "carriedBy": [],
   "movement": "flyer",
-  "roles": [],
+  "roles": [
+   "support",
+   "transport"
+  ],
   "tamingNotes": "Tamed the same way as the normal one.",
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
@@ -140662,14 +142130,14 @@
   },
   "specialRequirements": null,
   "baseStats": {
-   "health": null,
-   "stamina": null,
-   "oxygen": null,
-   "food": null,
-   "weight": null,
-   "melee": null,
-   "speed": null,
-   "torpor": null
+   "health": 1295.0,
+   "stamina": 795.0,
+   "oxygen": 175.0,
+   "food": 2100.0,
+   "weight": 550.0,
+   "melee": 60.0,
+   "speed": 100,
+   "torpor": 750.0
   },
   "statScaling": {
    "health": null,
@@ -140683,8 +142151,15 @@
   "saddleLevel": 58,
   "saddleType": "Xeranox Saddle",
   "platformLimit": null,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Wounds build its fury",
+   "Calms down to heal"
+  ],
+  "attackTypes": [
+   "Taunt",
+   "Dive",
+   "Shockwave"
+  ],
   "canCarry": [],
   "primaryRole": null,
   "secondaryRoles": [],
@@ -140729,11 +142204,10 @@
   "rideable": true,
   "audit": {
    "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "none",
-    "disputes": [],
-    "resolved": [],
-    "stillOpen": "no numbers in the mod data yet"
+    "checkedAt": "2026-12-23",
+    "sources": [
+     "same as the normal one (true for 27 of 29 S- creatures in the mod data)"
+    ]
    },
    "facts": {
     "checkedAt": "2026-12-22",
@@ -140763,6 +142237,14 @@
     "source": "follows the normal one: Dragontopia spawn table + taming guides"
    },
    "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
+   },
+   "specialAbilities": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
    }
@@ -140842,14 +142324,14 @@
   },
   "specialRequirements": null,
   "baseStats": {
-   "health": null,
-   "stamina": null,
-   "oxygen": null,
-   "food": null,
-   "weight": null,
-   "melee": null,
-   "speed": null,
-   "torpor": null
+   "health": 200.0,
+   "stamina": 260.0,
+   "oxygen": 150.0,
+   "food": 1200.0,
+   "weight": 200.0,
+   "melee": 10.0,
+   "speed": 100,
+   "torpor": 450.0
   },
   "statScaling": {
    "health": null,
@@ -140863,8 +142345,13 @@
   "saddleLevel": null,
   "saddleType": null,
   "platformLimit": null,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Steals wild eggs unseen",
+   "Shields its rider"
+  ],
+  "attackTypes": [
+   "Explosive launch, then flies back"
+  ],
   "canCarry": [],
   "primaryRole": null,
   "secondaryRoles": [],
@@ -140907,11 +142394,10 @@
   "rideable": false,
   "audit": {
    "numbers": {
-    "checkedAt": "2026-12-22",
-    "sources": "none",
-    "disputes": [],
-    "resolved": [],
-    "stillOpen": "no numbers in the mod data yet"
+    "checkedAt": "2026-12-23",
+    "sources": [
+     "same as the normal one (true for 27 of 29 S- creatures in the mod data)"
+    ]
    },
    "facts": {
     "checkedAt": "2026-12-22",
@@ -140943,6 +142429,18 @@
    "dragWeight": {
     "checkedAt": "2026-12-23",
     "source": "same as the normal one"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
+   },
+   "specialAbilities": {
+    "checkedAt": "2026-12-23",
+    "source": "same as the normal one"
    }
   },
   "equipment": [
@@ -140958,7 +142456,12 @@
    "Procoptodon"
   ],
   "movement": "flyer",
-  "roles": [],
+  "roles": [
+   "support",
+   "transport",
+   "harvesting",
+   "pet"
+  ],
   "tamingNotes": "Tamed the same way as the normal one.",
   "variantNotes": [
    "Once tamed: 10% less damage, 10% faster, 10% more health",
@@ -141004,7 +142507,7 @@
   "tamingMethod": "Knockout",
   "tamingType": null,
   "preferredKibble": null,
-  "favoriteFood": null,
+  "favoriteFood": "Kibble",
   "torpor": {
    "baseValue": 2000,
    "depleteRate": null
@@ -141033,10 +142536,12 @@
   "saddleType": "S-Titanoscorpius Saddle",
   "platformLimit": null,
   "specialAbilities": [
-   "Bleed Immunity"
+   "Bleed Immunity",
+   "Can't jump"
   ],
   "attackTypes": [
-   "Stinger Attack"
+   "Claw Swipe (knocks out)",
+   "Stinger (knocks out and slows)"
   ],
   "canCarry": null,
   "primaryRole": null,
@@ -141134,6 +142639,22 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "mod page"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "WaterBuffa1oman, \"I Just Became The SCORPION KING\" (YouTube, Nov 2026)"
+   },
+   "favoriteFood": {
+    "checkedAt": "2026-12-23",
+    "source": "WaterBuffa1oman, \"I Just Became The SCORPION KING\" (YouTube, Nov 2026)"
+   },
+   "tamingNotes": {
+    "checkedAt": "2026-12-23",
+    "source": "WaterBuffa1oman, \"I Just Became The SCORPION KING\" (YouTube, Nov 2026)"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "WaterBuffa1oman, \"I Just Became The SCORPION KING\" (YouTube, Nov 2026)"
    }
   },
   "statScalingTamed": {
@@ -141160,7 +142681,10 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat",
+   "utility"
+  ],
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
@@ -141172,7 +142696,8 @@
    "Can't be crossbred",
    "Its saddles drop from wild S-Titanoscorpius, not supply drops"
   ],
-  "dragWeight": null
+  "dragWeight": null,
+  "tamingNotes": "Takes kibble (which kind is best is not confirmed). Its weak spot is low on the head, at the base of the blue."
  },
  "Moro Rex Gen 2": {
   "id": "MORO_REX_GEN_2_2512",
@@ -141241,13 +142766,21 @@
   "platformLimit": null,
   "specialAbilities": [
    "Camouflage",
+   "Thermal Vision",
+   "Rest",
    "Fear and courage effects (only while ridden or wild)",
    "Can make nearby Gen 2 Rexes lie down or stand up",
    "Fits through gaps an Allosaurus can",
    "Can breed with Gen 1"
   ],
   "attackTypes": [
-   "Foot Stomp"
+   "Bite",
+   "Bite and Lift",
+   "Headbutt",
+   "Claw Swipe (damage over time)",
+   "Foot Stomp / Double Stomp (knockback)",
+   "Grab",
+   "Roar"
   ],
   "canCarry": null,
   "primaryRole": null,
@@ -141348,6 +142881,14 @@
    "discord": {
     "checkedAt": "2026-12-23",
     "source": "MoroNada posts"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "Gymnastic Goldfish, Moro Rex Gen 2 full guide (YouTube)"
+   },
+   "attackTypes": {
+    "checkedAt": "2026-12-23",
+    "source": "Gymnastic Goldfish, Moro Rex Gen 2 full guide (YouTube)"
    }
   },
   "statScalingTamed": {
@@ -141364,7 +142905,9 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "dragWeight": null
  },
  "Moro Raptor Gen 2": {
@@ -141530,6 +143073,10 @@
    "discord": {
     "checkedAt": "2026-12-23",
     "source": "MoroNada posts"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg Moro's Indomitable Duo"
    }
   },
   "statScalingTamed": {
@@ -141546,7 +143093,9 @@
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "dragWeight": null
  },
  "Thrall Archer": {
@@ -141679,6 +143228,18 @@
     "fields": [
      "taming"
     ]
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table (Thrall)"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg (Thrall: carryable by)"
    }
   },
   "speedsCmPerSec": {
@@ -141687,11 +143248,15 @@
   },
   "saddle": null,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [
+   "Rhyniognatha"
+  ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels.",
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Thrall Marksman": {
   "id": "THRALL_MARKSMAN_2515",
@@ -141823,6 +143388,18 @@
     "fields": [
      "taming"
     ]
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table (Thrall)"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg (Thrall: carryable by)"
    }
   },
   "speedsCmPerSec": {
@@ -141831,11 +143408,15 @@
   },
   "saddle": null,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [
+   "Rhyniognatha"
+  ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels.",
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Thrall Deadeye": {
   "id": "THRALL_DEADEYE_2516",
@@ -141967,6 +143548,18 @@
     "fields": [
      "taming"
     ]
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table (Thrall)"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg (Thrall: carryable by)"
    }
   },
   "speedsCmPerSec": {
@@ -141975,11 +143568,15 @@
   },
   "saddle": null,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [
+   "Rhyniognatha"
+  ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels.",
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Thrall Demolisher": {
   "id": "THRALL_DEMOLISHER_2517",
@@ -142111,6 +143708,18 @@
     "fields": [
      "taming"
     ]
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table (Thrall)"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg (Thrall: carryable by)"
    }
   },
   "speedsCmPerSec": {
@@ -142119,11 +143728,15 @@
   },
   "saddle": null,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [
+   "Rhyniognatha"
+  ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels.",
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Thrall Enforcer": {
   "id": "THRALL_ENFORCER_2518",
@@ -142255,6 +143868,18 @@
     "fields": [
      "taming"
     ]
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table (Thrall)"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg (Thrall: carryable by)"
    }
   },
   "speedsCmPerSec": {
@@ -142263,11 +143888,15 @@
   },
   "saddle": null,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [
+   "Rhyniognatha"
+  ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels.",
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Thrall Gunslinger": {
   "id": "THRALL_GUNSLINGER_2519",
@@ -142403,6 +144032,18 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table (Thrall)"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg (Thrall: carryable by)"
    }
   },
   "speedsCmPerSec": {
@@ -142411,11 +144052,15 @@
   },
   "saddle": null,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [
+   "Rhyniognatha"
+  ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels.",
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Thrall Herald": {
   "id": "THRALL_HERALD_2520",
@@ -142547,6 +144192,18 @@
     "fields": [
      "taming"
     ]
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table (Thrall)"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg (Thrall: carryable by)"
    }
   },
   "speedsCmPerSec": {
@@ -142555,11 +144212,15 @@
   },
   "saddle": null,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [
+   "Rhyniognatha"
+  ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels.",
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Thrall Marauder": {
   "id": "THRALL_MARAUDER_2521",
@@ -142695,6 +144356,18 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table (Thrall)"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg (Thrall: carryable by)"
    }
   },
   "speedsCmPerSec": {
@@ -142703,11 +144376,15 @@
   },
   "saddle": null,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [
+   "Rhyniognatha"
+  ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels.",
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Thrall Piercer": {
   "id": "THRALL_PIERCER_2522",
@@ -142839,6 +144516,18 @@
     "fields": [
      "taming"
     ]
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table (Thrall)"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg (Thrall: carryable by)"
    }
   },
   "speedsCmPerSec": {
@@ -142847,11 +144536,15 @@
   },
   "saddle": null,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [
+   "Rhyniognatha"
+  ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels.",
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Thrall Scattershot": {
   "id": "THRALL_SCATTERSHOT_2523",
@@ -142983,6 +144676,18 @@
     "fields": [
      "taming"
     ]
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table (Thrall)"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg (Thrall: carryable by)"
    }
   },
   "speedsCmPerSec": {
@@ -142991,11 +144696,15 @@
   },
   "saddle": null,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [
+   "Rhyniognatha"
+  ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels.",
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Thrall Snarer": {
   "id": "THRALL_SNARER_2524",
@@ -143127,6 +144836,18 @@
     "fields": [
      "taming"
     ]
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table (Thrall)"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg (Thrall: carryable by)"
    }
   },
   "speedsCmPerSec": {
@@ -143135,11 +144856,15 @@
   },
   "saddle": null,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [
+   "Rhyniognatha"
+  ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels.",
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Thrall Subjugator": {
   "id": "THRALL_SUBJUGATOR_2525",
@@ -143271,6 +144996,18 @@
     "fields": [
      "taming"
     ]
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table (Thrall)"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg (Thrall: carryable by)"
    }
   },
   "speedsCmPerSec": {
@@ -143279,11 +145016,15 @@
   },
   "saddle": null,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [
+   "Rhyniognatha"
+  ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels.",
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Thrall Warden": {
   "id": "THRALL_WARDEN_2526",
@@ -143419,6 +145160,18 @@
    "habitat": {
     "checkedAt": "2026-12-23",
     "source": "game spawn tables"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table (Thrall)"
+   },
+   "roles": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg"
+   },
+   "carriedBy": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg (Thrall: carryable by)"
    }
   },
   "speedsCmPerSec": {
@@ -143427,11 +145180,15 @@
   },
   "saddle": null,
   "dododexTags": null,
-  "carriedBy": null,
+  "carriedBy": [
+   "Rhyniognatha"
+  ],
   "movement": "land",
-  "roles": [],
+  "roles": [
+   "combat"
+  ],
   "tamingNotes": "Earned from outpost and stronghold missions and vaults, up to level 350, with room to gain more levels.",
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Thrall Bounty Hunter": {
   "id": "THRALL_BOUNTY_HUNTER_2527",
@@ -143562,12 +145319,16 @@
    "wikily": {
     "checkedAt": "2026-12-23",
     "source": "wikily.gg"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table (Thrall)"
    }
   },
   "saddle": null,
   "movement": "land",
   "carriedBy": null,
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Thrall Cavalry Commander": {
   "id": "THRALL_CAVALRY_COMMANDER_2528",
@@ -143698,12 +145459,16 @@
    "wikily": {
     "checkedAt": "2026-12-23",
     "source": "wikily.gg"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table (Thrall)"
    }
   },
   "saddle": null,
   "movement": "land",
   "carriedBy": null,
-  "dragWeight": null
+  "dragWeight": 35
  },
  "Thrall Forgemaster": {
   "id": "THRALL_FORGEMASTER_2529",
@@ -143834,12 +145599,16 @@
    "wikily": {
     "checkedAt": "2026-12-23",
     "source": "wikily.gg"
+   },
+   "dragWeight": {
+    "checkedAt": "2026-12-23",
+    "source": "ark.wiki.gg/wiki/Drag_Weight table (Thrall)"
    }
   },
   "saddle": null,
   "movement": "land",
   "carriedBy": null,
-  "dragWeight": null
+  "dragWeight": 35
  },
  "S-Mammoth": {
   "id": "S_MAMMOTH_2530",

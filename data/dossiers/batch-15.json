@@ -2230,9 +2230,9 @@
   "time": null,
   "diet": "",
   "temperament": null,
-  "taming": "Knockout; the best food is not known",
+  "taming": "Knockout, kibble (which kind is best is not confirmed)",
   "wild": "The mountain put down a leg. It is a scorpion six times the size of any that I had seen, and stronger to begin with than a Rex. They are found near the mountains of every land. Nothing will make one bleed. I watched its tail go up, and up, and I saw it do something with the sting that I have not seen a scorpion do, and I did not wait to find out what it was called.",
-  "domesticated": "It can be knocked out. I should like to shake the hand of whoever discovered it. Its saddle is not to be found in any crate, but is taken from the wild ones. It will not breed outside its own strain. There is a new trick in its tail, and the day that I understand it I will write it here. I have been watching from the next mountain.",
+  "domesticated": "It can be knocked out, and it will take kibble. I should like to shake the hand of whoever discovered it. Aim low on the head, at the base of the blue. Claw and sting alike put their victims to sleep, and whatever is stung moves slowly afterward. It cannot jump, which I have found a great comfort. Its saddle is not to be found in any crate, but is taken from the wild ones. It will not breed outside its own strain. I have been watching from the next mountain.",
   "claims": [
    {
     "claim": "S-Dino version",
@@ -2265,9 +2265,24 @@
     "source": "S-Dino mod page"
    },
    {
-    "claim": "Its taming food and what the stinger attack does are not known, and the text says so",
+    "claim": "Knockout, takes kibble",
     "part": "Domesticated",
-    "source": "Find-out-later list"
+    "source": "WaterBuffa1oman's S-Titanoscorpius video (YouTube, Nov 2026)"
+   },
+   {
+    "claim": "Weak spot low on the head at the base of the blue",
+    "part": "Domesticated",
+    "source": "WaterBuffa1oman's S-Titanoscorpius video (YouTube, Nov 2026)"
+   },
+   {
+    "claim": "Claw and stinger both add torpor, stinger also slows",
+    "part": "Domesticated",
+    "source": "WaterBuffa1oman's S-Titanoscorpius video (YouTube, Nov 2026)"
+   },
+   {
+    "claim": "Cannot jump",
+    "part": "Domesticated",
+    "source": "WaterBuffa1oman's S-Titanoscorpius video (YouTube, Nov 2026)"
    }
   ]
  },
