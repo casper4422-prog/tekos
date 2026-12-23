@@ -58619,6 +58619,10 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "discord": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus #patchnotes"
    }
   },
   "saddle": null,
@@ -58635,7 +58639,8 @@
   ],
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
-   "Immune to radiation"
+   "Immune to radiation",
+   "Has a passenger seat"
   ]
  },
  "S-Griffin": {
@@ -59170,6 +59175,10 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "discord": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus #patchnotes"
    }
   },
   "saddle": null,
@@ -59186,7 +59195,8 @@
   ],
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
-   "Immune to radiation"
+   "Immune to radiation",
+   "Has a passenger seat"
   ]
  },
  "S-Lightning Wyvern": {
@@ -59469,6 +59479,10 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "discord": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus #patchnotes"
    }
   },
   "saddle": null,
@@ -59485,7 +59499,8 @@
   ],
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
-   "Immune to radiation"
+   "Immune to radiation",
+   "Has a passenger seat"
   ]
  },
  "S-Maeguana": {
@@ -61653,6 +61668,10 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "discord": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus #patchnotes"
    }
   },
   "saddle": null,
@@ -61669,7 +61688,8 @@
   ],
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
-   "Immune to radiation"
+   "Immune to radiation",
+   "Has a passenger seat"
   ]
  },
  "S-Queen Bee": {
@@ -63090,6 +63110,10 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "discord": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus #patchnotes"
    }
   },
   "saddle": null,
@@ -63121,7 +63145,8 @@
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
-   "Makes knocked-out wild creatures eat faster, so they tame faster (servers can turn this off)"
+   "Makes knocked-out wild creatures eat faster, so they tame faster (servers can turn this off)",
+   "You can turn its taming help on while it sits on your shoulder"
   ]
  },
  "S-Snow Owl": {
@@ -117275,6 +117300,10 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "discord": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus #patchnotes"
    }
   },
   "saddle": null,
@@ -117293,7 +117322,8 @@
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
-   "Makes knocked-out wild creatures eat faster, so they tame faster (servers can turn this off)"
+   "Makes knocked-out wild creatures eat faster, so they tame faster (servers can turn this off)",
+   "You can turn its taming help on while it sits on your shoulder"
   ]
  },
  "S-Magmasaur": {
@@ -134695,6 +134725,10 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "discord": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus #patchnotes"
    }
   },
   "equipment": [
@@ -134719,7 +134753,7 @@
    "combat",
    "tank"
   ],
-  "tamingNotes": "Down one head at a time (tranqs for the poison head, explosives or a shield for the stone head), mount it, and finish that head's mini-game.",
+  "tamingNotes": "Tamed the same way as the normal one.",
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
@@ -134872,6 +134906,10 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "discord": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus #patchnotes"
    }
   },
   "equipment": [
@@ -134901,8 +134939,10 @@
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
-   "Weapons can be used while riding (PvE)"
-  ]
+   "Weapons can be used while riding (PvE)",
+   "Can't be crossbred with normal ones"
+  ],
+  "tamingNotes": "Tamed the same way as the normal one."
  },
  "S-Umbra": {
   "id": "S_UMBRA_2507",
@@ -135051,6 +135091,10 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "discord": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus #patchnotes"
    }
   },
   "equipment": [
@@ -135080,8 +135124,10 @@
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
-   "Weapons can be used while riding (PvE)"
-  ]
+   "Weapons can be used while riding (PvE)",
+   "Can't be crossbred with normal ones"
+  ],
+  "tamingNotes": "Tamed the same way as the normal one."
  },
  "S-Qilin": {
   "id": "S_QILIN_2508",
@@ -135216,6 +135262,10 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "discord": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus #patchnotes"
    }
   },
   "equipment": [
@@ -135240,7 +135290,7 @@
   "carriedBy": [],
   "movement": "flyer",
   "roles": [],
-  "tamingNotes": "Ride it with its food on your hotbar, fly through the wind rings, win the balance mini-game, feed it, and repeat.",
+  "tamingNotes": "Tamed the same way as the normal one.",
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
@@ -135382,6 +135432,10 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "discord": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus #patchnotes"
    }
   },
   "equipment": [
@@ -135407,7 +135461,7 @@
   "roles": [
    "combat"
   ],
-  "tamingNotes": "Let it eat strong tames of yours until its bar fills, mount it with a Drake Claw, then kill the marked targets in order before time runs out.",
+  "tamingNotes": "Tamed the same way as the normal one.",
   "variantNotes": [
    "Once tamed: 10% more damage, 10% faster, 10% less health",
    "Immune to radiation",
@@ -135547,6 +135601,10 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "discord": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus #patchnotes"
    }
   },
   "equipment": [
@@ -135563,10 +135621,11 @@
   ],
   "movement": "flyer",
   "roles": [],
-  "tamingNotes": "Drop meat for it, pick it up, finish the three mini-games, feed it meat, and repeat.",
+  "tamingNotes": "Tamed the same way as the normal one.",
   "variantNotes": [
-   "Once tamed: 10% more damage, 10% faster, 10% less health",
-   "Immune to radiation"
+   "Once tamed: 10% less damage, 10% faster, 10% more health",
+   "Immune to radiation",
+   "Blue shield instead of yellow"
   ]
  },
  "S-Titanoscorpius": {
@@ -135728,6 +135787,10 @@
    "modPage": {
     "checkedAt": "2026-12-22",
     "source": "curseforge.com s-dino-variants"
+   },
+   "discord": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus #patchnotes"
    }
   },
   "statScalingTamed": {
@@ -135763,7 +135826,8 @@
    "6 times the size of a normal scorpion",
    "New stinger attack",
    "Immune to bleed",
-   "Can't be crossbred"
+   "Can't be crossbred",
+   "Its saddles drop from wild S-Titanoscorpius, not supply drops"
   ]
  },
  "Moro Rex Gen 2": {
@@ -135831,8 +135895,16 @@
   "saddleLevel": null,
   "saddleType": null,
   "platformLimit": null,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Camouflage",
+   "Fear and courage effects (only while ridden or wild)",
+   "Can make nearby Gen 2 Rexes lie down or stand up",
+   "Fits through gaps an Allosaurus can",
+   "Can breed with Gen 1"
+  ],
+  "attackTypes": [
+   "Foot Stomp"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -135928,6 +136000,10 @@
    "modDocs": {
     "checkedAt": "2026-12-23",
     "source": "MoroNada Drive docs"
+   },
+   "discord": {
+    "checkedAt": "2026-12-23",
+    "source": "MoroNada posts"
    }
   },
   "statScalingTamed": {
@@ -136011,7 +136087,9 @@
   "saddleLevel": null,
   "saddleType": null,
   "platformLimit": null,
-  "specialAbilities": null,
+  "specialAbilities": [
+   "Can change color"
+  ],
   "attackTypes": null,
   "canCarry": null,
   "primaryRole": null,
@@ -136103,6 +136181,10 @@
    "modDocs": {
     "checkedAt": "2026-12-23",
     "source": "MoroNada Drive docs"
+   },
+   "discord": {
+    "checkedAt": "2026-12-23",
+    "source": "MoroNada posts"
    }
   },
   "statScalingTamed": {
@@ -138576,6 +138658,10 @@
     "fields": [
      "saddle"
     ]
+   },
+   "discord": {
+    "checkedAt": "2026-12-23",
+    "source": "Nekatus #patchnotes"
    }
   },
   "rideable": true,
@@ -138619,8 +138705,8 @@
    "30% bigger, with larger tusks",
    "Trumpet weakens enemy damage by 40% instead of 25%",
    "Gives insulation to those near it, wild or tamed",
-   "Its body gives far more resources when harvested",
-   "The mod also has its own saddle for it, from yellow supply drops"
+   "The mod also has its own saddle for it, from yellow supply drops",
+   "Its platform saddle can't be used in PvP"
   ]
  },
  "S-Dunkleosteus": {
