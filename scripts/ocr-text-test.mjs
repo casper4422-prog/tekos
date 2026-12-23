@@ -37,4 +37,22 @@ for (const [name, want] of Object.entries(truth)) {
 }
 }
 console.log(`\n${ok}/${all} stats correct`);
-process.exit(ok === all ? 0 : 1);
+
+// Rough phone-style copies of every sample (blur, dark, glare, 4° tilt, low quality, 12 MP noise...).
+// Not every stat can be read from those, but a wrong one must never be called checked.
+const rough = JSON.parse(fs.readFileSync(new URL('./ocr-fixtures/rough-lines.json', import.meta.url)));
+const by = {}; let lied = 0;
+for (const [key, lines] of Object.entries(rough)) {
+	const [name, kind] = key.split('__');
+	const r = readStatText(lines); by[kind] ??= [0, 0]; const bad = [];
+	for (const [k, v] of Object.entries(truth[name])) {
+		if (k === 'level') continue;
+		by[kind][1]++;
+		const got = r.stats[k]?.join('|');
+		if (got === v) by[kind][0]++;
+		else { bad.push(`${k} ${got ?? '-'}≠${v}`); if (got && (r.check === 'verified' || (r.check !== 'unchecked' && !r.flagged.includes(k)))) lied++; }
+	}
+	if (bad.length) console.log(`  ${key} ${r.check} ${bad.join(', ')}`);
+}
+console.log(Object.entries(by).map(([k, [a, b]]) => `${k} ${a}/${b}`).join(' · '), `· wrong but not flagged: ${lied}`);
+process.exit(ok === all && !lied ? 0 : 1);

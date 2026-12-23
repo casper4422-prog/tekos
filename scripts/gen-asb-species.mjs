@@ -15,6 +15,9 @@ const tekos = new Set(Object.entries(JSON.parse(fs.readFileSync('data/species.js
 
 // ASB short names → TekOS names. Only add pairs that are certainly the same creature.
 const ALIASES = {
+	'Reaper King': 'Reaper', 'Giant Queen Bee': 'Giant Bee', 'Tidepup (Large)': 'Tidepup', 'Tidepup (Small)': 'Tidepup',
+	'Chalk Elemental': 'Chalk Golem', 'Ice Elemental': 'Ice Golem', 'Scrap Elemental': 'Scrap Golem',
+	'Blood Crystal Wyvern': 'Crystal Wyvern Blood', 'Ember Crystal Wyvern': 'Crystal Wyvern Ember', 'Tropical Crystal Wyvern': 'Crystal Wyvern Tropical',
 	'Sarco': 'Sarcosuchus', 'Aberrant Sarco': 'Aberrant Sarcosuchus',
 	'Spino': 'Spinosaurus', 'Aberrant Spino': 'Aberrant Spinosaurus', 'X-Spino': 'X-Spinosaurus',
 	'Pachy': 'Pachycephalosaurus',

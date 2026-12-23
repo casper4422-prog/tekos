@@ -1,7 +1,7 @@
 # OCR test fixtures
 
-Real panel screenshots used to (a) cut the digit templates the fixed-font
-reader matches against, and (b) regression-test the reader without redeploying.
+Real panel screenshots and phone photos used by `scripts/ocr-text-test.mjs`.
+
 
 ## Protocol
 
