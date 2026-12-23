@@ -1,0 +1,2540 @@
+[
+ {
+  "name": "S-Acrocanthosaurus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout by feeding it narcotics, Exceptional Kibble",
+  "wild": "One in every ten or so is not like the others. I learned this from the tenth. It braced, it roared, and it did the whole of it faster.",
+  "domesticated": "Feed it narcotics when it roars. It then hits harder and runs faster than the plain sort, and gives up a little of its health for it.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Allosaurus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressively Social",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "The pack had a stranger in it. It was a shade quicker to the kill than the leader was, and the leader had noticed.",
+  "domesticated": "Superior kibble. It is swifter and more savage than its brothers, and falls a little sooner.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Andrewsarchus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Omnivore",
+  "temperament": "Aggressive (moderate aggro range)",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "The tall grass parted for something in rather a hurry. I threw it all of the honey, and it went straight past the honey.",
+  "domesticated": "This one takes darts and superior kibble. It wears the usual saddle, and I hear there is a finer one to be found in the yellow and red crates.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Lives in grassland",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Also has its own saddle from yellow and red supply drops",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Ankylo",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Herbivore",
+  "temperament": "Docile, but will defend itself",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "It had been at that hillside since before I woke, and I am not certain that there was a hillside still.",
+  "domesticated": "Regular kibble. The common Ankylosaurus stops work when it is half laden. This one has never heard of stopping.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Keeps farming past half its carry weight",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Araneo",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Spoiled Meat",
+  "wild": "I had made my peace with the spider. Then I met the one that is larger, and has hair.",
+  "domesticated": "This one must be knocked out. It runs twice as fast as its kin once it is tame, and hardly tires at it. I hold on with my eyes shut.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Bigger and hairier",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Runs twice as fast once tamed; uses less stamina to run and attack",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Knockout tame",
+    "part": "Domesticated",
+    "source": "Mod's own numbers"
+   }
+  ]
+ },
+ {
+  "name": "S-Argentavis",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "It came in to land beside the others, and the others moved along the branch.",
+  "domesticated": "Superior kibble. It carries, forges, and feeds as an Argentavis should, and arrives a little before you expected it.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Basilosaurus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Passive (but will retaliate)",
+  "taming": "Passive, Exceptional Kibble",
+  "wild": "Even among the gentle there is one who is gentler, and swims a bit faster.",
+  "domesticated": "Hand it exceptional kibble. It shelters its rider like any Basilosaurus. It gives up some health for its speed, so keep it near the sun.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Carcharodontosaurus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Passive, by bringing it fresh kills",
+  "wild": "I am told that half of them are now this kind. I have only met the one. I would say that half is too many.",
+  "domesticated": "Bring it a fresh kill, a large one, and stand well back. It is a butcher among butchers, faster and stronger, if not quite so tough.",
+  "claims": [
+   {
+    "claim": "S-Dino version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Replaces half of all Carcharodontosaurus spawns",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Castoroides",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Herbivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "The dam had two floors and a sort of porch. I kept my hands in my pockets.",
+  "domesticated": "Superior kibble. It is a carpenter, a smithy, and a good swimmer, and it bites like a much larger beaver.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Cat",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Variable (each cat has a fixed random temperament toward each survivor: passive, aggressive, or scared)",
+  "taming": "Passive (random temperament), Basic Kibble",
+  "wild": "It looked at me. I looked at it. I believe that I was interviewed.",
+  "domesticated": "Whether it will have you is still up to the cat. If it will, it is a quicker, sharper little shadow than the common sort. Nine lives, just the same.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Ceratosaurus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Extraordinary Kibble",
+  "wild": "The trumpeting came from my left, and then almost at once from my right. There was only one of them.",
+  "domesticated": "Darts and Extraordinary kibble will serve for this one. Best of all, one may use a weapon from its back, as if it were not enough of a weapon.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Weapons can be used while riding",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Daeodon",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Omnivore",
+  "temperament": "Territorial",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "A pig as mighty as a Rex. I had to write the sentence twice to be sure that I meant it.",
+  "domesticated": "Superior kibble. It has lost the gift of healing. It has the strength of a Rex instead, and strikes everything in front of it at once. I call that a career change.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Starts with Rex-level stats",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Hits an area; does not heal",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Deinonychus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Exceptional & Extraordinary Kibble",
+  "wild": "It was on the wall, and then the roof, and then my hat.",
+  "domesticated": "There is no need to rob a nest for this one. Darts will do, and exceptional kibble or better. It wears the ordinary saddle, though it has one of its own as well.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Also has its own saddle",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Deinosuchus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Passive, Superior Kibble",
+  "wild": "The log on the bank had its mouth open, and flies going in and out. I had been fooled by an ordinary one. I was not going to be fooled by a good one.",
+  "domesticated": "Superior kibble, straight into the jaws, as ever. It closes them faster than the ordinary kind. Mind your sleeve.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Desmodus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Sanguinivore",
+  "temperament": "Aggressive",
+  "taming": "Passive, using Blood Packs",
+  "wild": "The night went by me, and then it came back.",
+  "domesticated": "Let it carry you off with a pack full of blood. It is quicker on the wing than the others and bites deeper, on a slightly thinner frame. It has a saddle of its own, if you can find it.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Also has its own saddle",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Dire Bear",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Omnivore",
+  "temperament": "Territorial",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "The bear stood up, and it went on standing up for longer than I was ready for.",
+  "domesticated": "Superior kibble. It is a fifth larger than its fellows, and a wonderful porter. Metal, crystal, obsidian, stone, polymer, and black pearls weigh half as much in its care.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "20% bigger",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Halves the weight of metal, ingots, obsidian, crystal, stone, polymer and black pearls, plus sand and sulfur",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Direwolf",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "I took it for a pony. That is the size of it. Then it turned its head.",
+  "domesticated": "Superior kibble. It is nearly a third larger than a common wolf, and it leads by right. It has a saddle of its own, to be found in purple and yellow crates.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "About 30% bigger",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Own saddle from purple and yellow supply drops",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Doedicurus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Herbivore",
+  "temperament": "Docile",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "There had been a quarry here, and in the quarry there had been stone.",
+  "domesticated": "Regular kibble. It goes on digging long after any other would have curled up under the load, and it carries sand as lightly as it does stone.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Keeps farming past half its carry weight; cuts sand weight by 75%",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Dreadmare",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Cursed Pegasus Food",
+  "wild": "It was darker than the night behind it, and the dead thing at its feet had been dead a very short time.",
+  "domesticated": "You need raise no altar for this one. It is put to sleep, and won with Cursed Pegasus Food, which takes some learning to prepare. I did not ask what was in it.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Tamed with Cursed Pegasus Food, unlocked at level 30",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Dunkleosteus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Territorial",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "In the black water where the Anglers hang their lamps, I saw a shape swim off backward, keeping an eye on me.",
+  "domesticated": "Superior kibble. Jellyfish cannot stun it or throw its rider. It carries metal, crystal, obsidian, stone, and oil lighter still than the common kind does.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Lives in dark, deep water with Anglers",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Swims backward",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Jellyfish cannot stun or dismount it; 25% more weight reduction on metal, crystal, obsidian, stone and oil",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Fasolasuchus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Extraordinary Kibble",
+  "wild": "The sand hissed. I moved to a rock, and the rock was moving too.",
+  "domesticated": "Extraordinary kibble. When it digs, it brings up metal where the common sort brings up flint, and I have not had to swing a pick in a month.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Digs up metal instead of flint",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Fenrir",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "There is an old story in which a wolf swallows the sun. I met it in the snow, and it had not made up its mind yet.",
+  "domesticated": "Darts, and superior kibble. I would never have believed it. It keeps all of its ancient powers, it can be bred, and it takes a saddle, from the yellow crates and the purple.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Lives in snow",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Can be bred; keeps its abilities from the original ARK; own saddle from yellow and purple supply drops",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Saddle at level 70",
+    "part": "Domesticated",
+    "source": "Your answer, 2026-12-23"
+   }
+  ]
+ },
+ {
+  "name": "S-Fire Wyvern",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Extremely Aggressive",
+  "taming": "Raised from a stolen egg, Wyvern Milk",
+  "wild": "It burned like the rest of them. It simply reached me first.",
+  "domesticated": "One still has to steal the egg. But there is room behind the rider for a friend, so there is somebody to share the blame.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Has a passenger seat",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Gargantar",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Omnivore",
+  "temperament": "Neutral",
+  "taming": "Passive, by being swallowed and feeding it armor",
+  "wild": "It inhaled a tree. It looked at me. It inhaled another tree.",
+  "domesticated": "Be swallowed, and feed it armor. This one is larger by a fifth, flies twice as fast when it is idling along, and can be told what to gather. Metal, crystal, obsidian, stone, and wood weigh very little in it.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "20% bigger",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "70% less weight on metal, crystal, obsidian, stone and wood; can harvest chosen resources; twice as fast in its slow sprint; holds dive speed longer",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Giganotosaurus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Enraged",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "I had hoped that they would have been an improvement in some other direction.",
+  "domesticated": "Exceptional kibble. It has twice the wind of the old kind, and its great stomp falls nearly a third harder. Half of those that you meet will be this sort. Meet as few as you can.",
+  "claims": [
+   {
+    "claim": "S-Dino version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Replaces half of all Giganotosaurus spawns",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Twice the starting stamina; Heavy Stomp hits 30% harder",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Griffin",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Territorial)",
+  "taming": "Knockout, Extraordinary Kibble",
+  "wild": "It backed away from me through the air, beating its wings, never taking its eyes from mine. I had thought that they could not do that.",
+  "domesticated": "Extraordinary kibble. It dives as they all do and flies in reverse better than any. There is a saddle for it in the red crates.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Flies backwards faster",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Own saddle from red supply drops",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Helicoprion",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Neutral",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "A saw went by, faster than the usual saw.",
+  "domesticated": "Darts and regular kibble, I am glad to say, with no treasure thrown away. One may use a weapon from its saddle too.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Weapons can be used while riding",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Hesperornis",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Flippant",
+  "taming": "Passive, freshly killed fish",
+  "wild": "The duck was in a tremendous hurry. I did not learn what about.",
+  "domesticated": "Bring it fish. Keep it upon your shoulder while you are taming something else, and that creature will wake up yours a good deal sooner, for it makes sleepers hungry. I have no idea how. It just stares at them.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Makes knocked-out wild creatures eat faster, also from your shoulder (servers can turn this off)",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Ice Wyvern",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Extremely Aggressive",
+  "taming": "Raised from a stolen egg, Wyvern Milk",
+  "wild": "The cold arrived a moment before it did. Usually it is the other way about.",
+  "domesticated": "Take the egg and run. It carries a passenger. We have agreed to take turns at the front, where it is worse.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Has a passenger seat",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Khoron",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Extremely Territorial",
+  "taming": "Passive, by knocking out one head at a time",
+  "wild": "Two heads, and both of them agreed about me for once.",
+  "domesticated": "Silence one head and then the other, as you must with any Khoron. It dives and sprints half as fast again as the common sort.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Dives and sprints 50% faster; double the breeding range",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Lightning Wyvern",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Extremely Aggressive",
+  "taming": "Raised from a stolen egg, Wyvern Milk",
+  "wild": "I counted for the thunder and got as far as none.",
+  "domesticated": "An egg, a chase, and a great deal of milk. There is a seat for a second person, who may scream on your behalf.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Has a passenger seat",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Lumina",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Neutral",
+  "taming": "Passive, by weakening it and winning three trials, Superior Kibble",
+  "wild": "It crossed the whole of the morning while I was finding my hat.",
+  "domesticated": "Superior kibble, after its trials. In gentler lands you may use a weapon from the saddle. It will only have young with its own strain.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Weapons can be used while riding (PvE); cannot be crossbred with normal ones",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Maeguana",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Herbivore",
+  "temperament": "Skittish",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "It went over my head with its arms out, and it was going so fast that it whistled.",
+  "domesticated": "Regular kibble. It is a parent, a glider, and now a warhorse of a kind, since you can fight from the saddle. It would much rather mind the children.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Weapons can be used while riding",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Maewing",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Omnivore",
+  "temperament": "Skittish",
+  "taming": "Knockout, Basic Kibble",
+  "wild": "Deep in the jungle, a long way from any pond, something was paddling in the air.",
+  "domesticated": "Basic kibble. It nurses the young as tenderly as any. One may draw a weapon from its back, and there is a special saddle in the yellow and purple crates.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Lives in jungle",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Weapons can be used while riding; also has its own saddle from yellow and purple supply drops",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Magmasaur",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Extremely Aggressive",
+  "taming": "Raised from a stolen egg, Ambergris",
+  "wild": "It burst up out of the lava in a sheet of fire, and I dropped my sandwich, and the sandwich was toast.",
+  "domesticated": "It is raised as the others are. It strikes harder and wider, and melts metal faster than a forge. You can tell it which ore to take. When it taunts, it feels only half of what follows.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Higher starting damage; wider attacks; taunt halves damage taken; choose metal, stone, flint, crystal or obsidian; smelts faster than a refining forge",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Mammoth",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Herbivore",
+  "temperament": "Docile",
+  "taming": "Passive, Superior Kibble",
+  "wild": "The tusks came out of the blizzard first, and it was some while before the Mammoth did. It was warm to stand near. I stood near.",
+  "domesticated": "It takes superior kibble from the hand. It is nearly a third larger, and strikes a fifth harder. Its trumpet takes the heart out of an enemy, and all who walk beside it are kept from the cold.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 20% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "30% bigger with larger tusks; gives insulation to those near it, wild or tamed",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Trumpet weakens enemy damage by 40% instead of 25%; also has its own saddle from yellow supply drops",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Managarmr",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "It dashed left, and right, and left, and right, and I got tired of watching long before it got tired of dashing.",
+  "domesticated": "Exceptional kibble. Its breath is colder, its leaps reach twice as far, and there is very nearly no end to its dashing about. I was sick over the side. There was no side.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Stronger ice breath; almost no limit on dashes; dashes cost half the stamina; forward dash reaches twice as far",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Mantis",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Passive, Deathworm Horn or Woolly Rhino Horn",
+  "wild": "It was holding my hatchet, and it had sharpened it.",
+  "domesticated": "Horns of the Deathworm, offered politely. Not only will it use tools, it will carry home what it mines at half the weight. I am going to be out of work.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Halves the weight of metal, ingots, obsidian, crystal, stone, polymer and black pearls",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Megalodon",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "It bit once. The others bite a good many times. Once was more than sufficient.",
+  "domesticated": "Superior kibble. Its blows come slowly and land half as hard again. Jellyfish mean nothing to it, and each kill works it up to a greater fury.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Attacks 50% slower but 50% harder",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Jellyfish cannot stun or dismount it; has the Carcharodontosaurus blood rage",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Megalosaurus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Nocturnally Aggressive",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "I drew one at noon, as I always do, since they are always asleep. I was halfway through its eye when I noticed that I was drawing its eye.",
+  "domesticated": "Superior kibble. It keeps awake through the day. The night is still its better half, and now it has two.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Stays awake in daytime, still stronger at night",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Megaraptor",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive (solitary, attacks everything)",
+  "taming": "Special, Exceptional Kibble",
+  "wild": "The fog came up, and there was no sound in it whatever, and I thought: the good one.",
+  "domesticated": "Exceptional kibble. Alone, it does threefold harm to a lone enemy. A carcass mends it at once. And you may shoot from the saddle, if it leaves you anything.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Triple damage when hunting alone instead of double; regenerates from corpses like an Argentavis; weapons can be used while riding",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Mosasaurus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "It rose out of the deep with its mouth open, like a cellar door, and it rose fast.",
+  "domesticated": "Exceptional kibble. There is still room for a house upon it. Tie down the crockery.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Ossidon",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, S-Ossidon Potion",
+  "wild": "It was the size of a hill, and it had not always been. They grow, this kind. No one has told me where they stop.",
+  "domesticated": "It is knocked out like any honest animal. Its third blow does triple harm. Its fondness for its rider goes deeper than in the others, and it may grow to more than twice its size.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Grows up to 2.5 times its size with levels",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Last claw hit does triple damage instead of double; rider bonus stacks to 50 instead of 20",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Otter",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Omnivore",
+  "temperament": "Friendly",
+  "taming": "Passive, Simple Kibble",
+  "wild": "I said that the Otter was perfect. I should like to apologize to this Otter.",
+  "domesticated": "Simple kibble, or a fresh fish. It is quicker, and it nips harder, and it still holds up each pearl for you to see.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Plesiosaur",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Defensive",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "The neck came up, looked about, and went down again, and all in the time it took me to say neck.",
+  "domesticated": "Exceptional kibble. You may build on its back and move your home about the sea floor at a very fair speed.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Poison Wyvern",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Extremely Aggressive",
+  "taming": "Raised from a stolen egg, Wyvern Milk",
+  "wild": "I put on my mask. It had been a good decision for some seconds before I knew it.",
+  "domesticated": "Steal the egg, wear the mask, and bring a friend, as there is a seat for one. Bring a second mask.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Has a passenger seat",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Pyromane",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Passive, by dousing and then riding it",
+  "wild": "A lion was coming along the ridge, trailing sparks, and the sparks could not keep up.",
+  "domesticated": "Put it out, wear it down, and ride it. It is as useful about the house as the others. It is a bit fiercer, a bit faster, and a bit more easily hurt.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Qilin",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Herbivore",
+  "temperament": "Docile",
+  "taming": "Passive, Rockarrot",
+  "wild": "I saw it once, for an instant, between two trees. I have been back to those trees a good deal.",
+  "domesticated": "A rockarrot, and good balance. In kindly lands a rider may use a weapon from its back. I never have. It would be like shouting in a library.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Weapons can be used while riding (PvE)",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Queen Bee",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Herbivore",
+  "temperament": "Passive",
+  "taming": "Passive, Rare Flowers",
+  "wild": "She had no hive, and I could not think what she had to be so angry about. The queen of this strain lives where the common bees live, but she keeps no house and no court. She goes where she pleases, with her sting.",
+  "domesticated": "She is won gently, as any queen is. There is no need to set her down as a hive. Let her wander, and she makes honey as she goes, and one has only to follow with a spoon. She cannot be ridden. I did not try. I only record that I was asked.",
+  "claims": [
+   {
+    "claim": "S-Dino version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Spawns where normal bees do; has no hive",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Makes honey while wandering",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Bees are not rideable",
+    "part": "Domesticated",
+    "source": "Your answer, 2026-12-23"
+   }
+  ]
+ },
+ {
+  "name": "S-Reaper",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Extremely Aggressive",
+  "taming": "Born after an S-Reaper Queen impregnates you",
+  "wild": "The ground broke open, and by the time that the dust had come down it had already left.",
+  "domesticated": "It takes a Queen of its own strain, and you will know what that means by now. What is born is a King of the same blood, faster and fiercer than the common sort.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Comes from the S-Reaper Queen impregnating you",
+    "part": "Domesticated",
+    "source": "Your answer, 2026-12-23"
+   }
+  ]
+ },
+ {
+  "name": "S-Rex",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Extremely Aggressive",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "I had finished being frightened of the ordinary one. It was a very short holiday.",
+  "domesticated": "Exceptional kibble. It runs faster than a Rex has any right to and bites like two. It does not last quite as long in a hard fight. Choose short fights.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Rhyniognatha",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Territorial",
+  "taming": "Special: born from one of your own tames",
+  "wild": "The noise is the same. It simply stops nearer to you.",
+  "domesticated": "It is got in the same dreadful way as the others. But it carries its burdens without slowing at all, and, unlike its kin, it may lay eggs of its own, if the rules of the land allow.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "No slowdown while carrying a creature; can be bred (servers can turn this off)",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Rock Drake",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Raised from a stolen egg, Nameless Venom",
+  "wild": "I saw the shimmer, and I ducked, and I ducked late.",
+  "domesticated": "The egg is where the eggs always are, at the bottom of everything. What comes out of it is a shade faster on the wall and in the air.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Shinehorn",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Herbivore",
+  "temperament": "Skittish",
+  "taming": "Passive, Simple Kibble",
+  "wild": "There was a light among the trees that did not flicker, and beside it I slept the whole night through.",
+  "domesticated": "Simple kibble, or the seed it loves. Take it with you when you are taming, as sleeping creatures eat faster in its company. It need not even get down from your shoulder.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Makes knocked-out wild creatures eat faster, also from your shoulder (servers can turn this off)",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Snow Owl",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "It hung in the air in front of me, drifting slowly backward, as though it had forgotten something.",
+  "domesticated": "Superior kibble, and more of it than usual. Its frost heals twice as well as that of the others. It flies in reverse, and one may use a weapon while riding.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Flies backwards",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Heals twice as much as a normal owl; weapons can be used while riding; takes 30% more food to tame",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Spinosaurus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Territorial",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "I was uphill. I had taken my own advice. It came uphill.",
+  "domesticated": "Exceptional kibble, and plenty of water. It is all that a Spinosaurus is and rather sooner.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Therizinosaurus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Herbivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "It was eating leaves, very quickly.",
+  "domesticated": "Exceptional kibble. It harvests just as finely as its kin, and a good deal more briskly. I hold out the basket and keep my fingers in.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Thylacoleo",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Extraordinary Kibble",
+  "wild": "I looked up at every tree in that wood. It was behind me.",
+  "domesticated": "Extraordinary kibble. It climbs, it drops, and it is on its way back up before one has finished falling over.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Titanoscorpius",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "",
+  "temperament": null,
+  "taming": "Knockout; the best food is not known",
+  "wild": "The mountain put down a leg. It is a scorpion six times the size of any that I had seen, and stronger to begin with than a Rex. They are found near the mountains of every land. Nothing will make one bleed. I watched its tail go up, and up, and I saw it do something with the sting that I have not seen a scorpion do, and I did not wait to find out what it was called.",
+  "domesticated": "It can be knocked out. I should like to shake the hand of whoever discovered it. Its saddle is not to be found in any crate, but is taken from the wild ones. It will not breed outside its own strain. There is a new trick in its tail, and the day that I understand it I will write it here. I have been watching from the next mountain.",
+  "claims": [
+   {
+    "claim": "S-Dino version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Near mountains on every map; better starting stats than a Rex; 6 times the size of a normal scorpion; immune to bleed",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "New stinger attack",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Saddles drop from wild S-Titanoscorpius, not supply drops; cannot be crossbred",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Its taming food and what the stinger attack does are not known, and the text says so",
+    "part": "Domesticated",
+    "source": "Find-out-later list"
+   }
+  ]
+ },
+ {
+  "name": "S-Triceratops",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Herbivore",
+  "temperament": "Docile, but charges when provoked",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "A Carnotaurus ran into it head first. I have never seen anything so sorry.",
+  "domesticated": "Exceptional kibble. It has the strength of a Rex, a charge that can fell almost anything, and a skull that turns blows back on whoever struck them. In a herd it is stronger again.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Takes far less damage to the head and reflects it",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Rex-level starting stats; ram does up to 1,000 damage; hits harder in a group",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Umbra",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Neutral",
+  "taming": "Passive, using a Drake Claw and four trials, Extraordinary Kibble",
+  "wild": "The stars went out in a line, one after the other, and came back on.",
+  "domesticated": "Extraordinary kibble, once you have danced to its tune. One may use a weapon from the saddle where the peace is kept. It will not breed with the plainer sort.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Weapons can be used while riding (PvE); cannot be crossbred with normal ones",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Unicorn",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Herbivore",
+  "temperament": "Passive",
+  "taming": "Passive (requires mounting and soothing), Simple Kibble",
+  "wild": "There is only one, I wrote. Half of the time, they tell me, it is this one. My arithmetic was never good, and I was looking at the horn.",
+  "domesticated": "Stealth, simple kibble, and a steady seat, and no darts at all. It is fleeter than the other. I have not raced them. I would not know which of them to be sorry for.",
+  "claims": [
+   {
+    "claim": "S-Dino version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Replaces half of all Unicorn spawns",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Velonasaur",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Territorial (Aggressive)",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "It opened its frill. I was already behind the rock. One learns.",
+  "domesticated": "Regular kibble. It is a gun that one can shoot a gun from. I do not know that we needed it, but we have it.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Weapons can be used while riding",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Xeranox",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Extremely Aggressive",
+  "taming": "Passive, by feeding it your tames",
+  "wild": "Four wings, and a temper, and somebody has made it faster. I would like to know who. I would like a word.",
+  "domesticated": "It must be fed on your own creatures, as they all must. Afterward it is a surprisingly good porter. Gold, metal, crystal, and alchemy crystals weigh half as much with it.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Halves the weight of gold ore, metal ore, crystal and alchemy crystals",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ },
+ {
+  "name": "S-Yutyrannus",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Pack Leader)",
+  "taming": "Knockout, Extraordinary Kibble",
+  "wild": "The Carnotaurus walking beside it were trotting to keep up, and trying to look as though they were not.",
+  "domesticated": "Extraordinary kibble. It has both the roars, for your enemies and for your friends, and it brings them to where they are wanted in better time.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% more damage, 10% faster, 10% less health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "S-Zuffin",
+  "batch": 15,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Evasive",
+  "taming": "Passive, any meat",
+  "wild": "Where the others carry a yellow glow about them, this one's was blue. It took my biscuit, just the same.",
+  "domesticated": "Any meat, and its three games. It is the odd one of its line. The rest gave up health to hit harder. This one hits a little softer, and it is hardier for it. I find that I approve.",
+  "claims": [
+   {
+    "claim": "About a 10% chance to appear in place of the normal version",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Tamed like the normal one unless noted, and has its abilities",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Blue shield instead of yellow",
+    "part": "Wild",
+    "source": "S-Dino mod page"
+   },
+   {
+    "claim": "Once tamed: 10% less damage, 10% faster, 10% more health",
+    "part": "Domesticated",
+    "source": "S-Dino mod page"
+   }
+  ]
+ }
+]

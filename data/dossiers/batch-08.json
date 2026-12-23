@@ -296,17 +296,17 @@
    {
     "claim": "Does not spawn; it is crafted and deployed",
     "part": "Wild",
-    "source": "ark.wiki.gg/wiki/Exo-mek (Info box)"
+    "source": "ark.wiki.gg/wiki/Exo-Mek (Info box)"
    },
    {
     "claim": "Built for repairs, heavy lifting and work outside the ship",
     "part": "Wild",
-    "source": "ark.wiki.gg/wiki/Exo-mek (Info text)"
+    "source": "ark.wiki.gg/wiki/Exo-Mek (Info text)"
    },
    {
     "claim": "Tekgram from the Rockwell Prime fight; crafted at a Tek Replicator or another Exo-Mek",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Exo-mek (Acquiring)"
+    "source": "ark.wiki.gg/wiki/Exo-Mek (Acquiring)"
    },
    {
     "claim": "Rideable",
@@ -473,17 +473,17 @@
    {
     "claim": "Extremely aggressive; nests in trenches; among the most dangerous creatures of Scorched Earth",
     "part": "Wild",
-    "source": "ark.wiki.gg/wiki/Fire_Wyvern (Behavior)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Behavior)"
    },
    {
     "claim": "Burns for 6 seconds and ignores armor",
     "part": "Wild",
-    "source": "ark.wiki.gg/wiki/Fire_Wyvern (Abilities, Breathe Fire)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Abilities, Breathe Fire)"
    },
    {
     "claim": "Adults cannot be tamed; steal and hatch a Fertilized Fire Wyvern Egg; the whole flock chases",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Fire_Wyvern (Taming)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Taming)"
    },
    {
     "claim": "Wyvern Milk; no saddle needed",
@@ -493,12 +493,12 @@
    {
     "claim": "Grabs creatures in the air; wing taunt",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Fire_Wyvern (Abilities)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Abilities)"
    },
    {
     "claim": "Rider is immune to its fire",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Fire_Wyvern (Abilities)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Abilities)"
    }
   ]
  },
@@ -516,17 +516,17 @@
    {
     "claim": "Extremely aggressive, found around mountains",
     "part": "Wild",
-    "source": "ark.wiki.gg/wiki/Ice_Wyvern (Behavior)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Behavior)"
    },
    {
     "claim": "Slows targets by 50% for 10 seconds",
     "part": "Wild",
-    "source": "ark.wiki.gg/wiki/Ice_Wyvern (Abilities, Ice breath)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Abilities, Ice breath)"
    },
    {
     "claim": "Adults cannot be tamed; steal and hatch a Fertilized Ice Wyvern Egg",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Ice_Wyvern (Taming)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Taming)"
    },
    {
     "claim": "Wyvern Milk; no saddle needed",
@@ -536,17 +536,17 @@
    {
     "claim": "Grabs creatures in the air",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Ice_Wyvern (Abilities)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Abilities)"
    },
    {
     "claim": "Its slow does not work on bosses",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Ice_Wyvern (Abilities)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Abilities)"
    },
    {
     "claim": "Rider is immune to its breath",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Ice_Wyvern (Abilities)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Abilities)"
    }
   ]
  },

@@ -13,7 +13,7 @@ for f in sorted(glob.glob(R+'/scripts/bible/drafts/*.txt')):
         L=[x for x in blk.strip().split('\n') if x.strip()]; h=[x.strip() for x in L[0][2:].split('|')]; n=h[0]; o=dict(x.split('=',1) for x in h[2:] if '=' in x)
         if n not in d: print('!! unknown name',n); bad+=1; continue
         if n in seen: print('!! twice',n); bad+=1
-        seen[n]=1; page=o.get('page',n.replace(' ','_')); t=(P.get(n) or {}).get('text') or ''
+        seen[n]=1; page=o.get('page',((P.get(n) or {}).get('title') or n).replace(' ','_')); t=(P.get(n) or {}).get('text') or ''
         m=re.search(r'\{\{\s*DossierText.*?(?:\n\}\}|\}\}\s*\n)',t,re.S); raw=m.group(0) if m else ''; g=cl(raw)
         F=lambda k:(re.search(r'\|\s*'+k+r'\s*=\s*([^|]*)',g) or [0,''])[1].strip()
         e=d[n]; b=dict(name=n,batch=num,species=F('species') or None,time=F('time') or None,diet=o.get('diet') or str(e['diet'] or '').capitalize(),temperament=o.get('temp') or e['temperament'],taming=h[1] or None,wild=None,domesticated=None,claims=[])

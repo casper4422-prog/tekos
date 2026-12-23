@@ -1,0 +1,386 @@
+# X-Acrocanthosaurus | Knockout by feeding it narcotics, Exceptional Kibble
+W: The bog has made one of its own, painted to match the mud and the reeds. It braces, it endures, and it loses its temper precisely like the other.
+D: Darts are of no more use on this one. Feed it narcotics as it roars, and exceptional kibble afterward.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Info box: From the Bog biome of Genesis Part 1
+
+# X-Allosaurus | Knockout, Superior Kibble
+W: A crust of cooled lava covers its back, and its companions are not far behind. The leader still opens a wound that will not close.
+D: It asks for superior kibble. It bites a little harder than the common kind, and is a little easier to hurt.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Volcano biome; lava crust; more damage and less health
+w Variants: Wild ones deal 250% more damage and take 60% less from players and tames
+
+# X-Ankylosaurus | Knockout, Regular Kibble
+W: I had set my kettle on a hot rock. The rock had a tail. Its back is all baked crust, with the fire showing in the cracks.
+D: It mines metal as well as any of its kind, for regular kibble. It strikes harder and stands less. The kettle did boil.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Volcano biome; lava-like back; more damage and less health
+w Variants: Wild ones deal 250% more damage and take 60% less from players and tames
+
+# X-Archelon | Passive, Superior Kibble
+W: A pattern of blue and gold slid by beneath me, as wide as a cart. It eats jellyfish and thinks well of everyone else.
+D: It is fed by hand with bio toxin or superior kibble. It carries four guests and refills the breath of all who swim beside it.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Info box: From the Ocean biome of Genesis Part 1
+
+# X-Argentavis | Knockout, Superior Kibble
+W: There was frost upon its feathers and it did not shiver once. It circled, as they do, and it looked me over, as they do.
+D: Superior kibble. It carries, it forges, and it heals at a carcass. It hits somewhat harder than its cousins, and is somewhat frailer.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Snow biome; icy look; more damage and less health
+w Variants: Wild ones deal 250% more damage and take 60% less from players and tames
+
+# X-Basilosaurus | Passive, Exceptional Kibble
+W: It wears a pattern that shines in the shallows, and it has the same large and gentle heart. The Mantas follow this one too.
+D: Feed it exceptional kibble by hand, and mind its friends. It keeps its rider safe from cold and heat, and from any shock.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Ocean biome; glowing pattern
+
+# X-Concavenator | Passive
+W: It came up out of the hot ash as if it were surf. It had soot on its nose, and it looked extremely pleased.
+D: You may win it as you would the other sort: a charge beside its burrow, and then a dance in the air. Bring thicker boots.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Info box: From the Volcano biome of Genesis Part 1
+d @Your answer, 2026-12-23: Can be tamed
+
+# X-Cryolophosaurus | Knockout, Exceptional Kibble
+W: It was drinking the snow as I came over the rise. I had the wind in my face, and then I had the Cryolophosaurus in it.
+D: Exceptional kibble, once it is slowed and sleeping. It spits, it freezes, and it darts out of reach, in the livery of a colder world.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Info box: From the Snow biome of Genesis Part 1
+
+# X-Deinosuchus | Passive, Superior Kibble
+W: The bog has a floor, I had been told. In places the floor has teeth, and stripes that suit the reeds extremely well.
+D: Run up while it basks and put superior kibble in its open mouth. The stripes do not make this any easier.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Info box: From the Bog biome of Genesis Part 1
+
+# X-Dunkleosteus | Knockout, Superior Kibble
+W: It is the same swimming strongbox, done over in the colors of a reef. It was eating the reef.
+D: Superior kibble. It cracks the stone of the sea floor and carries off the metal, and it can be told to take only what you need.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Info box: From the Ocean biome of Genesis Part 1
+
+# X-Helicoprion | Passive, looted gear
+W: The saw is the same. The fish around it has been painted, in stripes, by somebody with a sense of occasion.
+D: Drop it a piece of looted gear and hold on. It makes blueprints out of finery, or else it makes nothing, just as the other does.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Info box: From the Ocean biome of Genesis Part 1
+
+# X-Ichthyosaurus | Passive, Simple Kibble
+W: It swam up to look at me, dressed for a carnival, and swam around me twice so that I might admire the back.
+D: Meat or simple kibble, held out by hand. It is a dear friend with a slightly sharper bite and a slightly thinner skin.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Ocean biome; patterned; more damage and less health
+
+# X-Megalodon | Knockout, Superior Kibble
+W: I noticed the pattern first, and thought it lovely, which shows how badly my mind works under water.
+D: Superior kibble, in the shallows, one at a time. A school of them is terrible. They bite harder than the plain ones and do not last quite so long.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Ocean biome; patterned; more damage and less health
+w Variants: Wild ones deal 250% more damage and take 60% less from players and tames
+
+# X-Mosasaurus | Knockout, Exceptional Kibble
+W: One would not think that so large a thing could be decorated. It would have taken a week.
+D: It lives deep and takes exceptional kibble. A platform fits its back. It gives a bit more than the ordinary one, and can take a bit less.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Ocean biome; patterned; more damage and less health
+
+# X-Otter | Passive, Fish (size matters)
+W: It came sliding down a snowbank on its stomach, patterned like a mitten, and went straight past me into the river.
+D: A fresh fish wins it. It keeps out the cold that it seems to enjoy so much, and it brings you pearls.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Snow biome; patterned
+
+# X-Paraceratherium | Knockout, Superior Kibble
+W: The bog has painted its giant in the colors of standing water, and it wades through as though it were only damp grass.
+D: Superior kibble. You may still build a house on it, and in that country I should want my house to be well off the ground.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Bog biome; patterned
+
+# X-Parasaur | Knockout, Basic Kibble
+W: It was patterned all over and it was hiding, and then it honked.
+D: It costs only basic kibble, and still finds every enemy in earshot. It kicks a trifle harder than its cousins and is a trifle weaker.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Bog biome; 5% more damage and 3% less health
+w Variants: Wild ones deal 250% more damage and take 60% less from players and tames
+
+# X-Raptor | Knockout, Simple Kibble
+W: The reeds had stripes. The Raptor had the same stripes. I worked out which was which when one of them moved.
+D: Simple kibble will do. It pounces and leads a pack as others do. It is all edge, this one, and not much shield.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Bog biome; unique pattern; more damage and less health
+w Variants: Wild ones deal 250% more damage and take 60% less from players and tames
+
+# X-Rex | Knockout, Exceptional Kibble
+W: It stood knee-deep in embers, with the glow running all along its sides, and it breathed out. I had been cold until then.
+D: Exceptional kibble and a great many darts. It is a Rex in every way that counts, dressed in fire. I did not ask it to turn around.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Volcano biome; lava-like body
+
+# X-Rock Elemental | Knockout, using cannons, Extraordinary Kibble
+W: Of all the hot stones to warm one's hands on, I had picked the only one that minded.
+D: Cannonballs, to the head, and then extraordinary kibble. It throws rocks and shrugs off harm, and it can go back to being scenery whenever it likes.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Info box: From the Volcano biome of Genesis Part 1
+
+# X-Sabertooth | Knockout, Regular Kibble
+W: Ice hung from its whiskers. It was the color of the shadow under a drift, and it was in the shadow under a drift.
+D: Regular kibble. It is a good cold-weather cat, hitting harder than the usual kind and standing up to rather less.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Snow biome; icy coat; more damage and less health
+w Variants: Wild ones deal 250% more damage and take 60% less from players and tames
+
+# X-Sabertooth Salmon | Fish Basket
+W: There are fish on the moon. I have checked my notes twice. They still have the teeth.
+D: A fish basket is all that you will need. The rest of it, getting to the moon, I leave to you.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Lunar biome; patterned
+w Variants: Wild ones deal 250% more damage and take 60% less from players and tames
+
+# X-Spinosaurus | Knockout, Exceptional Kibble
+W: Its sail stood up out of the bright water like something that ought to have been selling ice cream. Nobody was laughing.
+D: It wants exceptional kibble, and keeping wet. The sea suits it very well. Two legs to fight, four to run.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w @Our data, from the wiki: From the Ocean biome of Genesis Part 1
+
+# X-Tapejara | Knockout, Superior Kibble
+W: It clung to a dead tree over the bog, all patterned, looking like the one flower for miles.
+D: Superior kibble. It hovers and turns as finely as the others and seats three. It pecks harder and bruises faster.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Bog biome; patterned; more damage and less health
+w Variants: Wild ones deal 250% more damage and take 60% less from players and tames
+
+# X-Triceratops | Knockout, Simple Kibble
+W: Three horns came out of the smoke, with sparks blowing off their tips. It was only looking for something to eat.
+D: Simple kibble. It charges and it stands its ground, and if it leaves small fires behind it I have not been able to prove it.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Volcano biome; lava-like body
+
+# X-Woolly Rhino | Knockout, Superior Kibble
+W: There was snow on snow, and part of it was getting nearer in a very straight line.
+D: Superior kibble, from high ground. Give it room to run and it hits as hard as any. Give it no room and it is a rug.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Info box: From the Snow biome of Genesis Part 1
+
+# X-Xiphactinus | Knockout, Superior Kibble
+W: A pack of them went by like thrown knives, if somebody had taken the time to paint the knives.
+D: Superior kibble. The blood drives this kind mad in just the way it does the others. The pattern does not show up well afterward.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Info box: From the Ocean biome of Genesis Part 1
+
+# X-Yutyrannus | Knockout, Extraordinary Kibble
+W: Every feather was cased in ice, and when it roared they rang.
+D: Extraordinary kibble. It frightens the enemy and heartens your friends, as they all do. It bites harder than the common kind, and it wounds more easily.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Snow biome; icy coat; more damage and less health
+w Variants: Wild ones deal 250% more damage and take 60% less from players and tames
+
+# R-Allosaurus | Knockout, Superior Kibble
+W: The garden beyond the stars grows flowers the size of houses, and among them, in very odd colors, there is a pack of these. Nobody has told them that it is a garden.
+D: Superior kibble. It leads and bleeds like any Allosaurus, with a stronger bite and a weaker constitution.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From Rockwell's Garden on Genesis Part 2; more damage and less health
+
+# R-Brontosaurus | Knockout, Exceptional Kibble
+W: I had to go a long way back to see all the colors at once. Someone had been generous with the brush.
+D: Exceptional kibble. It carries a platform as well as the gray ones do, and it is impossible to lose.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From Genesis Part 2; colorful
+
+# R-Carbonemys | Knockout, Regular Kibble
+W: A turtle, in a coat of many colors, had stopped to smell something that I would not have gone near.
+D: Regular kibble. It has gained a little bite and lost a little toughness, and has kept all of its patience.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From Rockwell's Garden on Genesis Part 2; more damage and less health
+
+# R-Carnotaurus | Knockout, Regular Kibble
+W: It was so brightly colored that I took it for something harmless. The brightest things here are never harmless. I ought to embroider that on something.
+D: Regular kibble. It will gore and it will bleed its prey exactly as the drab ones do.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From Genesis Part 2; colorful
+
+# R-Daeodon | Knockout, Superior Kibble
+W: In the prettiest valley of all, by the lake, something violet was being extremely rude to its breakfast.
+D: Superior kibble. It heals its friends and eats like ten of them. It bites harder than the plain ones, but falls sooner.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Eden region of Genesis Part 2; more damage and less health
+
+# R-Dilophosaur | Knockout, Basic Kibble
+W: The frill opened, and I will admit that it was the most beautiful thing I saw that week. I could not see much else that week.
+D: Basic kibble, and give it something to guard. It spits and blinds in the usual manner.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From Genesis Part 2; colorful
+
+# R-Dire Bear | Knockout, Superior Kibble
+W: I have not met this one on my travels, and I do not think that anybody has. They say it does not live wild anywhere. It exists all the same, brightly colored, a rumor with claws.
+D: If you should have one, it will want superior kibble. It hits harder than the brown bear and has less to fall back on.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: Not found naturally in the wild; admins can add it; more damage and less health
+
+# R-Direwolf | Knockout, Superior Kibble
+W: The pack that came over the ridge might have been dipped in paint. The howl was just the same.
+D: Superior kibble, and no saddle. They lead and follow as wolves do. They have more bite than the gray kind, and thinner hides.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From Genesis Part 2; more damage and less health
+
+# R-Equus | Passive, Regular Kibble
+W: A pink horse looked at me across a meadow under a sky with a planet in it. I sat down on the grass. I needed to.
+D: Rockarrots, a quiet step, and a steady seat. It kicks harder than an ordinary horse and is not so hardy.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From Genesis Part 2; more damage and less health
+
+# R-Gasbags | Knockout, Superior Kibble
+W: It looked like a balloon to begin with. Now it looks like a balloon that has escaped from a particularly good party.
+D: Superior kibble. It fills, it floats, and it blows your enemies away. It is no faster than the plain one, and we enjoy it more.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w @Our data, from the wiki: From Rockwell's Garden on Genesis Part 2
+
+# R-Giganotosaurus | Knockout, Exceptional Kibble
+W: I have now seen one in turquoise. I would like to report that it made no difference.
+D: Exceptional kibble, a trap, and a tribe. It grows more dreadful as it is wounded, and does so in very good color.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From Genesis Part 2; colorful
+
+# R-Megatherium | Knockout, Superior Kibble
+W: It was dozing under a glowing tree, orange as a sunset. A bee went by. I left at once, as I have learned some things.
+D: Superior kibble. Show it an insect and stand back. It strikes harder than the brown sort, though it has less endurance.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From Genesis Part 2; more damage and less health
+
+# R-Parasaur | Knockout, Basic Kibble
+W: It honked in the middle of an alien forest, and every strange thing in there stopped to listen, and so did I. It sounded like home.
+D: Basic kibble. It still finds what is hiding from you, and still would rather not fight about it.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From Genesis Part 2; colorful
+
+# R-Procoptodon | Knockout, Rare Mushroom
+W: A flash of green went over the canyon, and a flash of green came back again. I believe that it was showing off.
+D: Rare mushrooms. It leaps as far and carries as snugly as ever. My sister says that the pouch is the same inside.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From Genesis Part 2; colorful
+
+# R-Quetzal | Knockout, Exceptional Kibble
+W: All day the shadow in that garden was gray, like any shadow. Then I looked up at what was casting it.
+D: Exceptional kibble. It carries a platform, and it still will not come down. It is stronger than others of its kind and easier to bring to grief.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From Rockwell's Garden on Genesis Part 2; more damage and less health
+
+# R-Reaper King | Born after an R-Reaper Queen impregnates you
+W: What Rockwell has done to this place he has done to these as well. They come out of the growth, in colors that I do not have the names for, and they remain exactly what they were.
+D: You will know how it is done by now. The Queen of this strain will do for it. The child that you carry back is stronger than the common King, and more easily hurt.
+w Variants: From Rockwell's Proliferation on Genesis Part 2; more damage and less health
+d Variants: Comes from being impregnated by an R-Reaper Queen
+
+# R-Snow Owl | Knockout, Superior Kibble
+W: There was no snow, and I do not think it had noticed. It dropped out of a purple sky in feathers to match.
+D: Superior kibble. It freezes its friends to heal them and sees the heat of its enemies. Its strike is heavier, and its bones are lighter.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From Rockwell's Garden on Genesis Part 2; more damage and less health
+
+# R-Thylacoleo | Knockout, Extraordinary Kibble
+W: In Eden I lay on my back and looked up into a tree full of blossom, and one of the blossoms looked down.
+D: Extraordinary kibble. It climbs and it drops, as they do. It bites deeper than the redwood kind, and it can take rather less.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: From the Eden region of Genesis Part 2; more damage and less health
+
+# R-Velonasaur | Knockout, Regular Kibble
+W: Up went the frill, brighter than anything in that dreadful garden, and I had the sense this time to lie down.
+D: Regular kibble. It will stand and fire until there is nothing left to fire at. I find that I like it best from behind.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w @Our data, from the wiki: From Rockwell's Garden on Genesis Part 2
+
+# Tek Giganotosaurus | Knockout, Exceptional Kibble
+W: It is the same animal, made of metal. I had supposed that nothing could improve on it as a nightmare. It has little lights on.
+D: It is won like the living kind, with exceptional kibble. A machine that can lose its temper seems to me a mistake, but nobody asked.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w @Our data, from the wiki: Tek version of the Giganotosaurus
+
+# Tek Parasaur | Knockout, Basic Kibble
+W: It was drinking from a stream, and I could hear it whir. One in twenty is like this, steel from beak to tail, and the herd does not appear to mind.
+D: Basic kibble, which I cannot explain. It finds your enemies, honks, and hums to itself between times.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: Tek version; about 5% of spawns, 20% higher level than usual
+
+# Tek Quetzal | Knockout, Exceptional Kibble
+W: The sun flashed off its wings, and off the rivets in its wings. It flew no lower for being made of plates.
+D: Exceptional kibble. It will bear a platform. Somewhere up there my hammock has a small green light over it.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: Tek version; about 5% of spawns, 20% higher level than usual
+
+# Tek Raptor | Knockout, Simple Kibble
+W: I counted nine Raptors, and one of them clicked. It ran with the rest, it hunted with the rest, and it had no heartbeat.
+D: Simple kibble. It pounces and leads as well as flesh and blood. It rests its chin upon my boot, and it is very heavy.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: Tek version; about 5% of spawns, 20% higher level than usual
+
+# Tek Rex | Knockout, Exceptional Kibble
+W: The ground shook in the old way, and then there was a hiss, as of a kettle. Metal, all of it, and quite as hungry.
+D: Exceptional kibble. It is found at higher levels than its living kin, and it roars like all of them, with a slight echo.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: Tek version; about 5% of spawns, 20% higher level than usual
+
+# Tek Stegosaurus | Knockout, Regular Kibble
+W: Its plates were plates. I laughed out loud, alone, on a hillside. One must take these things where one finds them.
+D: Regular kibble. The plates still change for the work in hand, and I have seen the little motors that do it.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: Tek version; about 5% of spawns, 20% higher level than usual
+
+# Tek Triceratops | Knockout, Simple Kibble
+W: It lowered its head at me and something inside it went click, click, click, like someone thinking.
+D: Simple kibble. It stands up to great hunters as bravely as the others do. I should like to know who taught it that.
+d @Our data: Tamed the same way and has the same abilities as the normal one
+w Variants: Tek version; about 5% of spawns, 20% higher level than usual
+
+# Tek Stryder | Passive, by hacking it with Mutagel
+W: A tall machine was walking through the alien grass on four long legs, like a deer that had been designed by a committee. It was made to clean and to gather. Leave it alone and it will let you be. Strike it, and it will stamp upon you, or kick.
+D: You do not feed it. You break into its mind, once you have proved yourself in enough missions, with mutagel in hand, matching its codes while you keep close beside it. Its use depends on what you fit to it. One rig makes it a drill, and another makes it a gun. I scratch its neck. It cannot feel this. I do it anyway.
+w Behavior: Fights back with a stomp or kick if attacked
+d Taming: Hack it with Mutagel after clearing enough missions; match the codes while staying close; failing resets progress
+d Behavior: Attachments make it a harvester or a fighter
+
+# Skeletal Brontosaurus | Cannot be tamed
+W: On the darkest nights of the year the hills give back what is buried in them. I heard it first, a great slow clacking, and saw the stars between its ribs.
+w @Our data, from the wiki: Fear Evolved event; cannot be tamed
+
+# Skeletal Carnotaurus | Cannot be tamed
+W: The horns are the only part of it that has not changed. It comes with the autumn, it is stronger than the living Alpha, and it has nothing left to bleed.
+w Variants: Skeletal version of the Alpha Carnotaurus in Fear Evolved events; stronger; not tameable
+
+# Skeletal Raptor | Cannot be tamed
+W: It ran at me with its jaw hanging open. It did not have much choice as to the jaw. It is a dead Alpha, up for the holidays, and stronger than it ever was alive.
+w Variants: Skeletal version of the Alpha Raptor in Fear Evolved events; stronger; not tameable
+
+# Skeletal Rex | Cannot be tamed
+W: I had seen one before, in a museum, when I was six. There was a rope in front of that one.
+w Variants: Skeletal version of the Alpha T-Rex in Fear Evolved events; stronger; not tameable
+
+# Skeletal Stegosaurus | Cannot be tamed
+W: Bones, plates, and spikes, swaying through the pumpkins with no idea that it was dead. I did not feel that it was my place to say.
+w Variants: Skeletal version of the Stegosaurus in Fear Evolved events; stronger; not tameable
+
+# Skeletal Triceratops | Cannot be tamed
+W: Three horns and a frill, and the moon shining straight through. It charged quite as well as it did in life. I would say that it was lighter on its feet.
+w Variants: Skeletal version of the Triceratops in Fear Evolved events; stronger; not tameable
+
+# Zombie Fire Wyvern | Claimed after defeating the Dodo Wyvern
+W: The wings had holes in them, and it flew. The flesh was coming away, and it burned, and still it came on, with others behind it. They rise when the Dodo Wyvern does, and on no other nights.
+D: Bring down the Dodo Wyvern, and one of these may be claimed at last. It needs no saddle, and it breathes the same fire. It will never breed, though I hear that it may be copied. I keep it downwind.
+w Dossier and Behavior: Undead Wyvern of the Fear Evolved event; swarms players
+d Infobox: Claimed after killing a Dodo Wyvern; can be ridden
+d @Your ruling, 2026-12-22: Cannot be bred, but can be cloned
+
+# Zombie Lightning Wyvern | Claimed after defeating the Dodo Wyvern
+W: Lightning lit it up from the inside, and I wished very much that it had not. It swarms with the others in the wake of the Dodo Wyvern, once a year.
+D: One earns it by that monster's defeat. It wears no saddle, and its beam is as true as ever. It cannot breed. It can be cloned, for anybody who feels that one is not enough.
+w Dossier and Behavior: Undead Wyvern of the Fear Evolved event; swarms players
+d Infobox: Claimed after killing a Dodo Wyvern; can be ridden
+d @Your ruling, 2026-12-22: Cannot be bred, but can be cloned
+
+# Zombie Poison Wyvern | Claimed after defeating the Dodo Wyvern
+W: I could smell this one before I saw it, and I could not decide how much of that was the poison. They come in swarms, on the nights of the Dodo Wyvern.
+D: Defeat their dreadful master, and claim it. No saddle is needed. It cannot be bred, only cloned. Wear a mask. I would have said so in any case.
+w Dossier and Behavior: Undead Wyvern of the Fear Evolved event; swarms players
+d Infobox: Claimed after killing a Dodo Wyvern; can be ridden
+d @Your ruling, 2026-12-22: Cannot be bred, but can be cloned

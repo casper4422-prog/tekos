@@ -1,0 +1,598 @@
+# S-Acrocanthosaurus | Knockout by feeding it narcotics, Exceptional Kibble
+W: One in every ten or so is not like the others. I learned this from the tenth. It braced, it roared, and it did the whole of it faster.
+D: Feed it narcotics when it roars. It then hits harder and runs faster than the plain sort, and gives up a little of its health for it.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Allosaurus | Knockout, Superior Kibble
+W: The pack had a stranger in it. It was a shade quicker to the kill than the leader was, and the leader had noticed.
+D: Superior kibble. It is swifter and more savage than its brothers, and falls a little sooner.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Andrewsarchus | Knockout, Superior Kibble
+W: The tall grass parted for something in rather a hurry. I threw it all of the honey, and it went straight past the honey.
+D: This one takes darts and superior kibble. It wears the usual saddle, and I hear there is a finer one to be found in the yellow and red crates.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Lives in grassland
+d @S-Dino mod page: Also has its own saddle from yellow and red supply drops
+
+# S-Ankylo | Knockout, Regular Kibble
+W: It had been at that hillside since before I woke, and I am not certain that there was a hillside still.
+D: Regular kibble. The common Ankylosaurus stops work when it is half laden. This one has never heard of stopping.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Keeps farming past half its carry weight
+
+# S-Araneo | Knockout, Spoiled Meat
+W: I had made my peace with the spider. Then I met the one that is larger, and has hair.
+D: This one must be knocked out. It runs twice as fast as its kin once it is tame, and hardly tires at it. I hold on with my eyes shut.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Bigger and hairier
+d @S-Dino mod page: Runs twice as fast once tamed; uses less stamina to run and attack
+d @Mod's own numbers: Knockout tame
+
+# S-Argentavis | Knockout, Superior Kibble
+W: It came in to land beside the others, and the others moved along the branch.
+D: Superior kibble. It carries, forges, and feeds as an Argentavis should, and arrives a little before you expected it.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Basilosaurus | Passive, Exceptional Kibble
+W: Even among the gentle there is one who is gentler, and swims a bit faster.
+D: Hand it exceptional kibble. It shelters its rider like any Basilosaurus. It gives up some health for its speed, so keep it near the sun.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Carcharodontosaurus | Passive, by bringing it fresh kills
+W: I am told that half of them are now this kind. I have only met the one. I would say that half is too many.
+D: Bring it a fresh kill, a large one, and stand well back. It is a butcher among butchers, faster and stronger, if not quite so tough.
+w @S-Dino mod page: S-Dino version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Replaces half of all Carcharodontosaurus spawns
+
+# S-Castoroides | Knockout, Superior Kibble
+W: The dam had two floors and a sort of porch. I kept my hands in my pockets.
+D: Superior kibble. It is a carpenter, a smithy, and a good swimmer, and it bites like a much larger beaver.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Cat | Passive (random temperament), Basic Kibble
+W: It looked at me. I looked at it. I believe that I was interviewed.
+D: Whether it will have you is still up to the cat. If it will, it is a quicker, sharper little shadow than the common sort. Nine lives, just the same.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Ceratosaurus | Knockout, Extraordinary Kibble
+W: The trumpeting came from my left, and then almost at once from my right. There was only one of them.
+D: Darts and Extraordinary kibble will serve for this one. Best of all, one may use a weapon from its back, as if it were not enough of a weapon.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Weapons can be used while riding
+
+# S-Daeodon | Knockout, Superior Kibble
+W: A pig as mighty as a Rex. I had to write the sentence twice to be sure that I meant it.
+D: Superior kibble. It has lost the gift of healing. It has the strength of a Rex instead, and strikes everything in front of it at once. I call that a career change.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Starts with Rex-level stats
+d @S-Dino mod page: Hits an area; does not heal
+
+# S-Deinonychus | Knockout, Exceptional & Extraordinary Kibble
+W: It was on the wall, and then the roof, and then my hat.
+D: There is no need to rob a nest for this one. Darts will do, and exceptional kibble or better. It wears the ordinary saddle, though it has one of its own as well.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Also has its own saddle
+
+# S-Deinosuchus | Passive, Superior Kibble
+W: The log on the bank had its mouth open, and flies going in and out. I had been fooled by an ordinary one. I was not going to be fooled by a good one.
+D: Superior kibble, straight into the jaws, as ever. It closes them faster than the ordinary kind. Mind your sleeve.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Desmodus | Passive, using Blood Packs
+W: The night went by me, and then it came back.
+D: Let it carry you off with a pack full of blood. It is quicker on the wing than the others and bites deeper, on a slightly thinner frame. It has a saddle of its own, if you can find it.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Also has its own saddle
+
+# S-Dire Bear | Knockout, Superior Kibble
+W: The bear stood up, and it went on standing up for longer than I was ready for.
+D: Superior kibble. It is a fifth larger than its fellows, and a wonderful porter. Metal, crystal, obsidian, stone, polymer, and black pearls weigh half as much in its care.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: 20% bigger
+d @S-Dino mod page: Halves the weight of metal, ingots, obsidian, crystal, stone, polymer and black pearls, plus sand and sulfur
+
+# S-Direwolf | Knockout, Superior Kibble
+W: I took it for a pony. That is the size of it. Then it turned its head.
+D: Superior kibble. It is nearly a third larger than a common wolf, and it leads by right. It has a saddle of its own, to be found in purple and yellow crates.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: About 30% bigger
+d @S-Dino mod page: Own saddle from purple and yellow supply drops
+
+# S-Doedicurus | Knockout, Regular Kibble
+W: There had been a quarry here, and in the quarry there had been stone.
+D: Regular kibble. It goes on digging long after any other would have curled up under the load, and it carries sand as lightly as it does stone.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Keeps farming past half its carry weight; cuts sand weight by 75%
+
+# S-Dreadmare | Knockout, Cursed Pegasus Food
+W: It was darker than the night behind it, and the dead thing at its feet had been dead a very short time.
+D: You need raise no altar for this one. It is put to sleep, and won with Cursed Pegasus Food, which takes some learning to prepare. I did not ask what was in it.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Tamed with Cursed Pegasus Food, unlocked at level 30
+
+# S-Dunkleosteus | Knockout, Superior Kibble
+W: In the black water where the Anglers hang their lamps, I saw a shape swim off backward, keeping an eye on me.
+D: Superior kibble. Jellyfish cannot stun it or throw its rider. It carries metal, crystal, obsidian, stone, and oil lighter still than the common kind does.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Lives in dark, deep water with Anglers
+w @S-Dino mod page: Swims backward
+d @S-Dino mod page: Jellyfish cannot stun or dismount it; 25% more weight reduction on metal, crystal, obsidian, stone and oil
+
+# S-Fasolasuchus | Knockout, Extraordinary Kibble
+W: The sand hissed. I moved to a rock, and the rock was moving too.
+D: Extraordinary kibble. When it digs, it brings up metal where the common sort brings up flint, and I have not had to swing a pick in a month.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Digs up metal instead of flint
+
+# S-Fenrir | Knockout, Superior Kibble
+W: There is an old story in which a wolf swallows the sun. I met it in the snow, and it had not made up its mind yet.
+D: Darts, and superior kibble. I would never have believed it. It keeps all of its ancient powers, it can be bred, and it takes a saddle, from the yellow crates and the purple.
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Lives in snow
+d @S-Dino mod page: Can be bred; keeps its abilities from the original ARK; own saddle from yellow and purple supply drops
+d @Your answer, 2026-12-23: Saddle at level 70
+
+# S-Fire Wyvern | Raised from a stolen egg, Wyvern Milk
+W: It burned like the rest of them. It simply reached me first.
+D: One still has to steal the egg. But there is room behind the rider for a friend, so there is somebody to share the blame.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Has a passenger seat
+
+# S-Gargantar | Passive, by being swallowed and feeding it armor
+W: It inhaled a tree. It looked at me. It inhaled another tree.
+D: Be swallowed, and feed it armor. This one is larger by a fifth, flies twice as fast when it is idling along, and can be told what to gather. Metal, crystal, obsidian, stone, and wood weigh very little in it.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: 20% bigger
+d @S-Dino mod page: 70% less weight on metal, crystal, obsidian, stone and wood; can harvest chosen resources; twice as fast in its slow sprint; holds dive speed longer
+
+# S-Giganotosaurus | Knockout, Exceptional Kibble
+W: I had hoped that they would have been an improvement in some other direction.
+D: Exceptional kibble. It has twice the wind of the old kind, and its great stomp falls nearly a third harder. Half of those that you meet will be this sort. Meet as few as you can.
+w @S-Dino mod page: S-Dino version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Replaces half of all Giganotosaurus spawns
+d @S-Dino mod page: Twice the starting stamina; Heavy Stomp hits 30% harder
+
+# S-Griffin | Knockout, Extraordinary Kibble
+W: It backed away from me through the air, beating its wings, never taking its eyes from mine. I had thought that they could not do that.
+D: Extraordinary kibble. It dives as they all do and flies in reverse better than any. There is a saddle for it in the red crates.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Flies backwards faster
+d @S-Dino mod page: Own saddle from red supply drops
+
+# S-Helicoprion | Knockout, Regular Kibble
+W: A saw went by, faster than the usual saw.
+D: Darts and regular kibble, I am glad to say, with no treasure thrown away. One may use a weapon from its saddle too.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Weapons can be used while riding
+
+# S-Hesperornis | Passive, freshly killed fish
+W: The duck was in a tremendous hurry. I did not learn what about.
+D: Bring it fish. Keep it upon your shoulder while you are taming something else, and that creature will wake up yours a good deal sooner, for it makes sleepers hungry. I have no idea how. It just stares at them.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Makes knocked-out wild creatures eat faster, also from your shoulder (servers can turn this off)
+
+# S-Ice Wyvern | Raised from a stolen egg, Wyvern Milk
+W: The cold arrived a moment before it did. Usually it is the other way about.
+D: Take the egg and run. It carries a passenger. We have agreed to take turns at the front, where it is worse.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Has a passenger seat
+
+# S-Khoron | Passive, by knocking out one head at a time
+W: Two heads, and both of them agreed about me for once.
+D: Silence one head and then the other, as you must with any Khoron. It dives and sprints half as fast again as the common sort.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Dives and sprints 50% faster; double the breeding range
+
+# S-Lightning Wyvern | Raised from a stolen egg, Wyvern Milk
+W: I counted for the thunder and got as far as none.
+D: An egg, a chase, and a great deal of milk. There is a seat for a second person, who may scream on your behalf.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Has a passenger seat
+
+# S-Lumina | Passive, by weakening it and winning three trials, Superior Kibble
+W: It crossed the whole of the morning while I was finding my hat.
+D: Superior kibble, after its trials. In gentler lands you may use a weapon from the saddle. It will only have young with its own strain.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Weapons can be used while riding (PvE); cannot be crossbred with normal ones
+
+# S-Maeguana | Knockout, Regular Kibble
+W: It went over my head with its arms out, and it was going so fast that it whistled.
+D: Regular kibble. It is a parent, a glider, and now a warhorse of a kind, since you can fight from the saddle. It would much rather mind the children.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Weapons can be used while riding
+
+# S-Maewing | Knockout, Basic Kibble
+W: Deep in the jungle, a long way from any pond, something was paddling in the air.
+D: Basic kibble. It nurses the young as tenderly as any. One may draw a weapon from its back, and there is a special saddle in the yellow and purple crates.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Lives in jungle
+d @S-Dino mod page: Weapons can be used while riding; also has its own saddle from yellow and purple supply drops
+
+# S-Magmasaur | Raised from a stolen egg, Ambergris
+W: It burst up out of the lava in a sheet of fire, and I dropped my sandwich, and the sandwich was toast.
+D: It is raised as the others are. It strikes harder and wider, and melts metal faster than a forge. You can tell it which ore to take. When it taunts, it feels only half of what follows.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Higher starting damage; wider attacks; taunt halves damage taken; choose metal, stone, flint, crystal or obsidian; smelts faster than a refining forge
+
+# S-Mammoth | Passive, Superior Kibble
+W: The tusks came out of the blizzard first, and it was some while before the Mammoth did. It was warm to stand near. I stood near.
+D: It takes superior kibble from the hand. It is nearly a third larger, and strikes a fifth harder. Its trumpet takes the heart out of an enemy, and all who walk beside it are kept from the cold.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 20% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: 30% bigger with larger tusks; gives insulation to those near it, wild or tamed
+d @S-Dino mod page: Trumpet weakens enemy damage by 40% instead of 25%; also has its own saddle from yellow supply drops
+
+# S-Managarmr | Knockout, Exceptional Kibble
+W: It dashed left, and right, and left, and right, and I got tired of watching long before it got tired of dashing.
+D: Exceptional kibble. Its breath is colder, its leaps reach twice as far, and there is very nearly no end to its dashing about. I was sick over the side. There was no side.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Stronger ice breath; almost no limit on dashes; dashes cost half the stamina; forward dash reaches twice as far
+
+# S-Mantis | Passive, Deathworm Horn or Woolly Rhino Horn
+W: It was holding my hatchet, and it had sharpened it.
+D: Horns of the Deathworm, offered politely. Not only will it use tools, it will carry home what it mines at half the weight. I am going to be out of work.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Halves the weight of metal, ingots, obsidian, crystal, stone, polymer and black pearls
+
+# S-Megalodon | Knockout, Superior Kibble
+W: It bit once. The others bite a good many times. Once was more than sufficient.
+D: Superior kibble. Its blows come slowly and land half as hard again. Jellyfish mean nothing to it, and each kill works it up to a greater fury.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Attacks 50% slower but 50% harder
+d @S-Dino mod page: Jellyfish cannot stun or dismount it; has the Carcharodontosaurus blood rage
+
+# S-Megalosaurus | Knockout, Superior Kibble
+W: I drew one at noon, as I always do, since they are always asleep. I was halfway through its eye when I noticed that I was drawing its eye.
+D: Superior kibble. It keeps awake through the day. The night is still its better half, and now it has two.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Stays awake in daytime, still stronger at night
+
+# S-Megaraptor | Special, Exceptional Kibble
+W: The fog came up, and there was no sound in it whatever, and I thought: the good one.
+D: Exceptional kibble. Alone, it does threefold harm to a lone enemy. A carcass mends it at once. And you may shoot from the saddle, if it leaves you anything.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Triple damage when hunting alone instead of double; regenerates from corpses like an Argentavis; weapons can be used while riding
+
+# S-Mosasaurus | Knockout, Exceptional Kibble
+W: It rose out of the deep with its mouth open, like a cellar door, and it rose fast.
+D: Exceptional kibble. There is still room for a house upon it. Tie down the crockery.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Ossidon | Knockout, S-Ossidon Potion
+W: It was the size of a hill, and it had not always been. They grow, this kind. No one has told me where they stop.
+D: It is knocked out like any honest animal. Its third blow does triple harm. Its fondness for its rider goes deeper than in the others, and it may grow to more than twice its size.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Grows up to 2.5 times its size with levels
+d @S-Dino mod page: Last claw hit does triple damage instead of double; rider bonus stacks to 50 instead of 20
+
+# S-Otter | Passive, Simple Kibble
+W: I said that the Otter was perfect. I should like to apologize to this Otter.
+D: Simple kibble, or a fresh fish. It is quicker, and it nips harder, and it still holds up each pearl for you to see.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Plesiosaur | Knockout, Exceptional Kibble
+W: The neck came up, looked about, and went down again, and all in the time it took me to say neck.
+D: Exceptional kibble. You may build on its back and move your home about the sea floor at a very fair speed.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Poison Wyvern | Raised from a stolen egg, Wyvern Milk
+W: I put on my mask. It had been a good decision for some seconds before I knew it.
+D: Steal the egg, wear the mask, and bring a friend, as there is a seat for one. Bring a second mask.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Has a passenger seat
+
+# S-Pyromane | Passive, by dousing and then riding it
+W: A lion was coming along the ridge, trailing sparks, and the sparks could not keep up.
+D: Put it out, wear it down, and ride it. It is as useful about the house as the others. It is a bit fiercer, a bit faster, and a bit more easily hurt.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Qilin | Passive, Rockarrot
+W: I saw it once, for an instant, between two trees. I have been back to those trees a good deal.
+D: A rockarrot, and good balance. In kindly lands a rider may use a weapon from its back. I never have. It would be like shouting in a library.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Weapons can be used while riding (PvE)
+
+# S-Queen Bee | Passive, Rare Flowers
+W: She had no hive, and I could not think what she had to be so angry about. The queen of this strain lives where the common bees live, but she keeps no house and no court. She goes where she pleases, with her sting.
+D: She is won gently, as any queen is. There is no need to set her down as a hive. Let her wander, and she makes honey as she goes, and one has only to follow with a spoon. She cannot be ridden. I did not try. I only record that I was asked.
+w @S-Dino mod page: S-Dino version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Spawns where normal bees do; has no hive
+d @S-Dino mod page: Makes honey while wandering
+d @Your answer, 2026-12-23: Bees are not rideable
+
+# S-Reaper | Born after an S-Reaper Queen impregnates you
+W: The ground broke open, and by the time that the dust had come down it had already left.
+D: It takes a Queen of its own strain, and you will know what that means by now. What is born is a King of the same blood, faster and fiercer than the common sort.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @Your answer, 2026-12-23: Comes from the S-Reaper Queen impregnating you
+
+# S-Rex | Knockout, Exceptional Kibble
+W: I had finished being frightened of the ordinary one. It was a very short holiday.
+D: Exceptional kibble. It runs faster than a Rex has any right to and bites like two. It does not last quite as long in a hard fight. Choose short fights.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Rhyniognatha | Special: born from one of your own tames
+W: The noise is the same. It simply stops nearer to you.
+D: It is got in the same dreadful way as the others. But it carries its burdens without slowing at all, and, unlike its kin, it may lay eggs of its own, if the rules of the land allow.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: No slowdown while carrying a creature; can be bred (servers can turn this off)
+
+# S-Rock Drake | Raised from a stolen egg, Nameless Venom
+W: I saw the shimmer, and I ducked, and I ducked late.
+D: The egg is where the eggs always are, at the bottom of everything. What comes out of it is a shade faster on the wall and in the air.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Shinehorn | Passive, Simple Kibble
+W: There was a light among the trees that did not flicker, and beside it I slept the whole night through.
+D: Simple kibble, or the seed it loves. Take it with you when you are taming, as sleeping creatures eat faster in its company. It need not even get down from your shoulder.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Makes knocked-out wild creatures eat faster, also from your shoulder (servers can turn this off)
+
+# S-Snow Owl | Knockout, Superior Kibble
+W: It hung in the air in front of me, drifting slowly backward, as though it had forgotten something.
+D: Superior kibble, and more of it than usual. Its frost heals twice as well as that of the others. It flies in reverse, and one may use a weapon while riding.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Flies backwards
+d @S-Dino mod page: Heals twice as much as a normal owl; weapons can be used while riding; takes 30% more food to tame
+
+# S-Spinosaurus | Knockout, Exceptional Kibble
+W: I was uphill. I had taken my own advice. It came uphill.
+D: Exceptional kibble, and plenty of water. It is all that a Spinosaurus is and rather sooner.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Therizinosaurus | Knockout, Exceptional Kibble
+W: It was eating leaves, very quickly.
+D: Exceptional kibble. It harvests just as finely as its kin, and a good deal more briskly. I hold out the basket and keep my fingers in.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Thylacoleo | Knockout, Extraordinary Kibble
+W: I looked up at every tree in that wood. It was behind me.
+D: Extraordinary kibble. It climbs, it drops, and it is on its way back up before one has finished falling over.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Titanoscorpius | Knockout; the best food is not known
+W: The mountain put down a leg. It is a scorpion six times the size of any that I had seen, and stronger to begin with than a Rex. They are found near the mountains of every land. Nothing will make one bleed. I watched its tail go up, and up, and I saw it do something with the sting that I have not seen a scorpion do, and I did not wait to find out what it was called.
+D: It can be knocked out. I should like to shake the hand of whoever discovered it. Its saddle is not to be found in any crate, but is taken from the wild ones. It will not breed outside its own strain. There is a new trick in its tail, and the day that I understand it I will write it here. I have been watching from the next mountain.
+w @S-Dino mod page: S-Dino version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+w @S-Dino mod page: Near mountains on every map; better starting stats than a Rex; 6 times the size of a normal scorpion; immune to bleed
+w @S-Dino mod page: New stinger attack
+d @S-Dino mod page: Saddles drop from wild S-Titanoscorpius, not supply drops; cannot be crossbred
+d @Find-out-later list: Its taming food and what the stinger attack does are not known, and the text says so
+
+# S-Triceratops | Knockout, Exceptional Kibble
+W: A Carnotaurus ran into it head first. I have never seen anything so sorry.
+D: Exceptional kibble. It has the strength of a Rex, a charge that can fell almost anything, and a skull that turns blows back on whoever struck them. In a herd it is stronger again.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Takes far less damage to the head and reflects it
+d @S-Dino mod page: Rex-level starting stats; ram does up to 1,000 damage; hits harder in a group
+
+# S-Umbra | Passive, using a Drake Claw and four trials, Extraordinary Kibble
+W: The stars went out in a line, one after the other, and came back on.
+D: Extraordinary kibble, once you have danced to its tune. One may use a weapon from the saddle where the peace is kept. It will not breed with the plainer sort.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Weapons can be used while riding (PvE); cannot be crossbred with normal ones
+
+# S-Unicorn | Passive (requires mounting and soothing), Simple Kibble
+W: There is only one, I wrote. Half of the time, they tell me, it is this one. My arithmetic was never good, and I was looking at the horn.
+D: Stealth, simple kibble, and a steady seat, and no darts at all. It is fleeter than the other. I have not raced them. I would not know which of them to be sorry for.
+w @S-Dino mod page: S-Dino version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Replaces half of all Unicorn spawns
+
+# S-Velonasaur | Knockout, Regular Kibble
+W: It opened its frill. I was already behind the rock. One learns.
+D: Regular kibble. It is a gun that one can shoot a gun from. I do not know that we needed it, but we have it.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Weapons can be used while riding
+
+# S-Xeranox | Passive, by feeding it your tames
+W: Four wings, and a temper, and somebody has made it faster. I would like to know who. I would like a word.
+D: It must be fed on your own creatures, as they all must. Afterward it is a surprisingly good porter. Gold, metal, crystal, and alchemy crystals weigh half as much with it.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+d @S-Dino mod page: Halves the weight of gold ore, metal ore, crystal and alchemy crystals
+
+# S-Yutyrannus | Knockout, Extraordinary Kibble
+W: The Carnotaurus walking beside it were trotting to keep up, and trying to look as though they were not.
+D: Extraordinary kibble. It has both the roars, for your enemies and for your friends, and it brings them to where they are wanted in better time.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @S-Dino mod page: Once tamed: 10% more damage, 10% faster, 10% less health
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+
+# S-Zuffin | Passive, any meat
+W: Where the others carry a yellow glow about them, this one's was blue. It took my biscuit, just the same.
+D: Any meat, and its three games. It is the odd one of its line. The rest gave up health to hit harder. This one hits a little softer, and it is hardier for it. I find that I approve.
+w @S-Dino mod page: About a 10% chance to appear in place of the normal version
+d @S-Dino mod page: Immune to radiation
+d @Our data: Tamed like the normal one unless noted, and has its abilities
+w @S-Dino mod page: Blue shield instead of yellow
+d @S-Dino mod page: Once tamed: 10% less damage, 10% faster, 10% more health

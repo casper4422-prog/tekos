@@ -1,0 +1,1355 @@
+[
+ {
+  "name": "Aberrant Achatina",
+  "batch": 13,
+  "species": "Achatina limusegnis",
+  "time": "Holocene",
+  "diet": "Herbivore",
+  "temperament": "Passive (Docile)",
+  "taming": "Knockout, Sweet Vegetable Cake",
+  "wild": "Someone had left a night-light on in the mud. The Aberrant Achatina is the snail that I know, slime and all, with a glow about its shell. It is no faster.",
+  "domesticated": "It eats the same cake, makes the same paste, and may be carried about in the arms. In the dark it doubles as a lamp, if you do not mind a damp one.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Achatina; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Achatina (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Anglerfish",
+  "batch": 13,
+  "species": "Melanocetus anglerpescum",
+  "time": "Early Cretaceous - Holocene",
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Ambush Predator)",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "In a world without a sun, the fish that brought its own light has found that everybody else does too. It glows all over, and it is still in a temper.",
+  "domesticated": "It wants regular kibble and no saddle. The clams of the underground lakes give up their silica pearls to its bite just as readily.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Anglerfish; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Anglerfish (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Ankylosaurus",
+  "batch": 13,
+  "species": "Ankylosaurus crassacutis",
+  "time": "Late Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Docile (Defensive)",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "I steered by it. A mountain of armor, lit from within in stripes, plodding through the mushrooms and minding its own business.",
+  "domesticated": "It breaks metal from the rocks as its surface cousin does, and it needs no protection from the poisoned air. I needed a great deal.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Ankylosaurus; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Ankylosaurus (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Immune to radiation in ARK: Survival Ascended",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Ankylosaurus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Araneo",
+  "batch": 13,
+  "species": "Araneomorphus amalgotantibus",
+  "time": "Seemingly Recent",
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Web Ambush)",
+  "taming": "Not settled: our sources disagree",
+  "wild": "At last, a spider that one can see coming. I had thought that this would help. There were eleven of them.",
+  "domesticated": "It webs, swings, and climbs like the common sort, and radiation does it no harm. The taming of it is a matter that my sources still argue over.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Araneo; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Araneo (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Araneo (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Arthropluera",
+  "batch": 13,
+  "species": "Arthropluera felsanguis",
+  "time": "Early Permian",
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Acidic Predator)",
+  "taming": "Passive, Broth of Enlightenment",
+  "wild": "It poured itself along the tunnel like a string of lanterns at a festival, and then it spat. The acid glows as well. It does not help one to dodge.",
+  "domesticated": "Broth of Enlightenment, bug repellent, and a strong stomach. It can go where the air is deadly, and it will guard a corridor there all night. It is always night there.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Arthropluera; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Arthropluera (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Arthropluera (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Baryonyx",
+  "batch": 13,
+  "species": "Baryonyx aquafulgur",
+  "time": "Early Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Semi-Aquatic Predator)",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "The river was dark, and something in it was written over with light, and I read it too late. It hunts fish, and it is no kinder to people.",
+  "domesticated": "It is won with regular kibble, and serves as well below as above. It swims through poisoned water without the least concern.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Baryonyx; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Baryonyx (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Baryonyx (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Beelzebufo",
+  "batch": 13,
+  "species": "Beelzebufo palucocus",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Opportunistic)",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "A toad that glows ought to be warning somebody of something. This one simply glows. It looked at me precisely as the other kind does.",
+  "domesticated": "Its tongue still brings on sleep, and it still makes cementing paste out of insects, and there are insects down there of a quality that I had not imagined.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Beelzebufo; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Beelzebufo (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Carbonemys",
+  "batch": 13,
+  "species": "Carbonemys obibimus",
+  "time": "Danian",
+  "diet": "Herbivore",
+  "temperament": "Docile (Defensive)",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "It had moss upon its back, and the moss was shining, and it walked past me in the dark like a small, slow, kindly moon.",
+  "domesticated": "Regular kibble wins it. It is as sturdy as any turtle and no quicker. I followed mine home once when my lamp failed.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Carbonemys; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Carbonemys (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Carnotaurus",
+  "batch": 13,
+  "species": "Carnotaurus pressor",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Pursuit Predator)",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "First there were two lit horns, and then there was all the rest of it, at speed. The light does nothing for its manners.",
+  "domesticated": "It is the same bold hunter, at the same price in regular kibble, and it may be ridden through tainted country without any harm to it.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Carnotaurus; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Carnotaurus (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Carnotaurus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Coelacanth",
+  "batch": 13,
+  "species": "Coelacanth nutritia",
+  "time": "Cretaceous-Holocene",
+  "diet": "Carnivore",
+  "temperament": "Passive (Evasive)",
+  "taming": "Fish Basket",
+  "wild": "A plain fish, going about its plain affairs, faintly luminous. I was glad to see that even here there is somebody ordinary.",
+  "domesticated": "You will need a fish basket. It will give you very little trouble and quite a pleasant light.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Coelacanth; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Coelacanth (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Concavenator",
+  "batch": 13,
+  "species": "Concavenator terrananti",
+  "time": "Early Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Territorial",
+  "taming": "Passive",
+  "wild": "I had thought that sand at least was a thing of the surface. Then the floor of the cavern leapt up, all patterned with light, and turned a somersault.",
+  "domesticated": "It is won as its cousin is, with a charge set off beside its burrow and a dance in the air. There is less room overhead to dance in. I have a lump to show for it.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Concavenator; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Concavenator (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Dimetrodon",
+  "batch": 13,
+  "species": "Dimetrodon calorector",
+  "time": "Early Permian",
+  "diet": "Carnivore",
+  "temperament": "Docile (Defensive)",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "Its sail was lit up like a window in a church. I sat before it for a time, for the warmth, and for the window.",
+  "domesticated": "It cannot be ridden, but it keeps off the cold and the heat, and the deep places have plenty of both. Regular kibble pleases it.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Dimetrodon; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dimetrodon (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Dimorphodon",
+  "batch": 13,
+  "species": "Dimorphodon equesica",
+  "time": "Early Jurassic",
+  "diet": "Carnivore",
+  "temperament": "Skittish (Pack Oriented)",
+  "taming": "Knockout, Simple Kibble",
+  "wild": "A handful of sparks blew past me, turned about, and came back with teeth.",
+  "domesticated": "It sits on the shoulder and goes for the rider and not the mount, like the rest of its kind. Simple kibble will do. The bad air does not trouble it.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Dimorphodon; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dimorphodon (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dimorphodon (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Diplocaulus",
+  "batch": 13,
+  "species": "Diplocaulus natatorinutrix",
+  "time": "Permian",
+  "diet": "Carnivore",
+  "temperament": "Passive (Evasive)",
+  "taming": "Knockout, Simple Kibble",
+  "wild": "A glowing boomerang slid off a rock and into the water. It had seen me. Everything sees me first down here.",
+  "domesticated": "It will share its breath with you underwater, and light the way while it does so. I can think of few better manners.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Diplocaulus; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Diplocaulus (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Diplodocus",
+  "batch": 13,
+  "species": "Diplodocus insulaprincep",
+  "time": "Late Jurassic",
+  "diet": "Herbivore",
+  "temperament": "Docile (Gentle Giant)",
+  "taming": "Passive, Regular Kibble",
+  "wild": "It nuzzled me into a lake. It was delighted. Its whole long neck was shining with delight.",
+  "domesticated": "It carries ten and a rider, and it will light the road for all of them. Offer regular kibble, and stand with your back to something solid.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Diplodocus; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Diplodocus (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Dire Bear",
+  "batch": 13,
+  "species": "Arctodus dirus",
+  "time": "Mid Pleistocene - Early Holocene",
+  "diet": "Omnivore",
+  "temperament": "Territorial (Protective)",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "I saw the honey first, and the light on the honey, and then what was casting the light.",
+  "domesticated": "Superior kibble makes a friend of it. It charges, it warms, and it laughs at bees, in the dark as well as in the day.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Dire Bear; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dire_Bear (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Dodo",
+  "batch": 13,
+  "species": "Raphus replicare",
+  "time": "Late Holocene",
+  "diet": "Herbivore",
+  "temperament": "Passive (Completely Docile)",
+  "taming": "Knockout, Basic Kibble",
+  "wild": "It glowed, it walked into a wall, and it glowed a little more.",
+  "domesticated": "One may carry it about, and it lays as many eggs as ever. I have used one as a reading lamp. It read along, I like to think.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Dodo; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dodo (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Doedicurus",
+  "batch": 13,
+  "species": "Doedicurus custosaxum",
+  "time": "Plestiocene – Holocene",
+  "diet": "Herbivore",
+  "temperament": "Docile (Defensive)",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "A ball of light rolled down the slope and through my camp, and through my tent. It was a Doedicurus. It did not stop to apologize.",
+  "domesticated": "It breaks stone down there as it does up here, and carries it as lightly. Regular kibble wins it, once it has unrolled.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Doedicurus; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Doedicurus (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Dung Beetle",
+  "batch": 13,
+  "species": "Scarabidae gigas",
+  "time": "Holocene",
+  "diet": "Carnivore",
+  "temperament": "Passive (Industrious)",
+  "taming": "Passive, Spoiled Meat",
+  "wild": "It was rolling something along, and both of them were glowing. I made no inquiry.",
+  "domesticated": "It turns dung to fertilizer and to oil, and asks for no thanks. I thanked it.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Dung Beetle; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dung_Beetle (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Electrophorus",
+  "batch": 13,
+  "species": "Electrophorus beluadomito",
+  "time": "Holocene",
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Electrical Predator)",
+  "taming": "Passive, Raw Fish Meat",
+  "wild": "In black water a line of blue light drew itself toward me, quite beautifully, and then I was unable to feel my hands.",
+  "domesticated": "It takes bio toxin, from anybody quick enough to give it and live. In a group they will stun whatever you point at.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Electrophorus; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Electrophorus (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Equus",
+  "batch": 13,
+  "species": "Equus magnus",
+  "time": "Pleistocene",
+  "diet": "Herbivore",
+  "temperament": "Skittish (Alert)",
+  "taming": "Passive, Regular Kibble",
+  "wild": "A horse made of evening stood among the mushrooms, and I forgot that there was no sky.",
+  "domesticated": "Rockarrots, patience, and a steady seat. One may throw a lasso from its back, and never lose sight of the horse.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Equus; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Equus (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Fasolasuchus",
+  "batch": 13,
+  "species": "Fasolasuchus sabulonatator",
+  "time": "Late Triassic",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Special, Exceptional Kibble",
+  "wild": "A dune with veins of light running through it began to move against the wind. There is no wind there. That was the clue.",
+  "domesticated": "You must blast it from its burrow and ride it into the rocks, as with the other sort. It hides just as well beneath the ground, and there its glow gives nothing away.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Fasolasuchus; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Fasolasuchus (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Gigantopithecus",
+  "batch": 13,
+  "species": "Gigantopithecus fibrarator",
+  "time": "Pleistocene",
+  "diet": "Herbivore",
+  "temperament": "Territorial (Defensive)",
+  "taming": "Passive, Regular Kibble",
+  "wild": "He was sitting beside a lake of light, eating glowing berries, and he glowed too. I sat down. I did not touch him.",
+  "domesticated": "He is fed by hand and gathers fiber as well as ever. If you lose sight of him at night, you were not trying.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Gigantopithecus; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Gigantopithecus (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Gigantoraptor",
+  "batch": 13,
+  "species": "Gigantoraptor nutritor",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Protective",
+  "taming": "Special (Non-Violent), Raw Prime Meat",
+  "wild": "The nest was all aglow, and each egg in it was like a lamp turned low. I had taken three steps when the largest lamp stood up.",
+  "domesticated": "It is raised from a chick, as they all are. It makes a devoted nurse in a place where the young have need of one, and radiation does not touch it.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Gigantoraptor; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Gigantoraptor (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Gigantoraptor (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Iguanodon",
+  "batch": 13,
+  "species": "Iguanodon vicissitudinis",
+  "time": "Late Jurassic",
+  "diet": "Herbivore",
+  "temperament": "Docile (Adaptive)",
+  "taming": "Knockout, Simple Kibble",
+  "wild": "A herd went by, all their thumbs shining. I do not know why that should have made me so happy.",
+  "domesticated": "It runs on four legs without tiring and fights upon two, and it will turn your berries into seeds. Simple kibble is enough.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Iguanodon; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Iguanodon (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Lystrosaurus",
+  "batch": 13,
+  "species": "Lystrosaurus amicifidelis",
+  "time": "Late Permian - Early Triassic",
+  "diet": "Herbivore",
+  "temperament": "Passive (Loyal Companion)",
+  "taming": "Special, Basic Kibble",
+  "wild": "A small lit thing followed me for half a mile through the most dreadful place on earth, wagging.",
+  "domesticated": "Feed it a rare flower and pet it often. It helps those around it to learn. What I learned was that I could not leave it behind.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Lystrosaurus; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Lystrosaurus (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Manta",
+  "batch": 13,
+  "species": "Manta mobula",
+  "time": "Early Oligocene - Holocene",
+  "diet": "Carnivore",
+  "temperament": "Passive (Gentle Filter Feeder)",
+  "taming": "Passive, Angler Gel",
+  "wild": "It flew over me in the dark water, edged all round in light, like the ghost of a kite. Then I saw the barb.",
+  "domesticated": "It takes angler gel, and it takes it badly. Once won it is as graceful a mount as there is under the ground.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Manta; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Manta (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Megalania",
+  "batch": 13,
+  "species": "Megalania muruspede",
+  "time": "Late Holocene",
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Venomous Ambush Predator)",
+  "taming": "Knockout, Extraordinary Kibble",
+  "wild": "I looked up, for once, in time. It was lying along the roof of the cave, lit like a constellation, and it was looking down.",
+  "domesticated": "It walks on walls and ceilings and minds no fall. It minds no radiation either. The fever in its bite is quite as bad as you have heard.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Megalania; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Megalania (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Megalania (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Megalosaurus",
+  "batch": 13,
+  "species": "Megalosaurus noctedominus",
+  "time": "Mid Jurassic",
+  "diet": "Carnivore",
+  "temperament": "Nocturnal (Active at Night)",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "I waited for it to fall asleep. I had forgotten where I was. It sleeps by day, and there is no day down there.",
+  "domesticated": "Superior kibble, as before. In a world without the sun it is always at its full strength, and never drowsy, and it goes unharmed through poisoned halls. I sleep in shifts.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Megalosaurus; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Megalosaurus (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Megalosaurus (Variants)"
+   },
+   {
+    "claim": "On a sunless map such as Aberration it never sleeps",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Megalosaurus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Moschops",
+  "batch": 13,
+  "species": "Moschops cibumutante",
+  "time": "Mid Permian",
+  "diet": "Omnivore",
+  "temperament": "Cowardly (Passive)",
+  "taming": "Passive, Sap, Leech Blood, Organic Polymer",
+  "wild": "It wanted a mushroom, and we were standing among ten thousand of them, and not one was the right kind.",
+  "domesticated": "It must have exactly what it asks for. In return it gathers whatever you have taught it to love. Mine glows a bit brighter when it finds sap.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Moschops; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Moschops (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Otter",
+  "batch": 13,
+  "species": "Lutra peloso",
+  "time": "Early Miocene",
+  "diet": "Carnivore",
+  "temperament": "Friendly (Loyal Companion)",
+  "taming": "Passive, Raw Prime Fish Meat",
+  "wild": "Something floated by on its back, shining, with a pearl upon its chest. I had been having a difficult day. I was not anymore.",
+  "domesticated": "Bring it a fresh fish. It will keep you warm, fetch you pearls, and light your collar. I would trade my lantern for it. I would trade my boots.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Otter; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Otter (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Oviraptor",
+  "batch": 13,
+  "species": "Oviraptor philodator",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Skittish (Nurturing)",
+  "taming": "Knockout, Any Egg",
+  "wild": "I saw a little light go into the nest, and I saw it come out again looking larger. It was carrying an egg in front of it.",
+  "domesticated": "It eats eggs, collects them, and coaxes more from the others. It is the only thief that I know who carries its own lamp.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Oviraptor; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Oviraptor (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Ovis",
+  "batch": 13,
+  "species": "Ovis arcam",
+  "time": "Cenozoic",
+  "diet": "Herbivore",
+  "temperament": "Passive (Docile)",
+  "taming": "Passive, Sweet Vegetable Cake",
+  "wild": "There was a sheep upon the ceiling. That is an exaggeration. It was on the wall, very near the ceiling, and it was luminous.",
+  "domesticated": "One sweet vegetable cake will win it, and it can climb nearly anything. The wool glows on the animal. I am sorry to say that I have been wearing a dim jumper.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Ovis; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Ovis (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Paraceratherium",
+  "batch": 13,
+  "species": "Paraceratherium gigamicus",
+  "time": "Oligocene",
+  "diet": "Herbivore",
+  "temperament": "Docile (Defensive)",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "Four pillars of light walked by, and a long way above them was a mild, enormous, glowing face.",
+  "domesticated": "You may build on its back, and it can carry your house safely through the poisoned lands. Take care of the people in the house, for they are not so lucky.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Paraceratherium; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Paraceratherium (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Paraceratherium (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Parasaur",
+  "batch": 13,
+  "species": "Parasaurolophus amphibio",
+  "time": "Late Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Skittish (Alert)",
+  "taming": "Knockout, Basic Kibble",
+  "wild": "It honked, and lit up, and the whole cavern honked back at it for quite a while.",
+  "domesticated": "It finds hidden enemies with a call, which is worth ten times more down there. Basic kibble is all that it costs.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Parasaur; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Parasaur (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Piranha",
+  "batch": 13,
+  "species": "Megapiranha magnadmorsus",
+  "time": "Late Miocene",
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Swarm Predator)",
+  "taming": "Fish Basket",
+  "wild": "How pretty, I said, and drew my hand out of the water with four of them on it.",
+  "domesticated": "It can be kept in a fish basket. It gives a cheerful light. I would not hang it anywhere low.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Piranha; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Piranha (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Pulmonoscorpius",
+  "batch": 13,
+  "species": "Pulmonoscorpius gigantus",
+  "time": "Late Silurian",
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Venomous Predator)",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "The sting is the brightest part. I suppose that is honest of it.",
+  "domesticated": "It takes regular kibble or anything rotten, and its sting still puts creatures to sleep. It is much easier not to step on.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Pulmonoscorpius; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Pulmonoscorpius (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Purlovia",
+  "batch": 13,
+  "species": "Purlovia maxima",
+  "time": "Late Permian",
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Ambush Predator)",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "A patch of earth was glowing, very faintly, in the shape of something waiting. I went round. I felt extremely clever for the rest of the day.",
+  "domesticated": "It buries itself and leaps out as the others do, and it will do so in ground too poisoned for anyone else to dig. Regular kibble.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Purlovia; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Purlovia (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Immune to radiation",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Purlovia (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Raptor",
+  "batch": 13,
+  "species": "Utahraptor prime",
+  "time": "Early Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Pack Hunter)",
+  "taming": "Knockout, Simple Kibble",
+  "wild": "Now I could see all of them. I had thought it would be better to be able to see all of them.",
+  "domesticated": "A bit more bite and a bit less body than the Raptors above. It pounces, it leads its pack, and it takes simple kibble. It is as good a friend as the other sort.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Raptor; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Raptor (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "About 6% more damage and 4% less health than a normal one",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Raptor (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Salmon",
+  "batch": 13,
+  "species": "Oncorhynchus grexlamia",
+  "time": "Late Miocene - Mid Pleistocene",
+  "diet": "Carnivore",
+  "temperament": "Passive (Evasive)",
+  "taming": "Fish Basket",
+  "wild": "A shoal of lights was drifting in the pool, and I put in my hand, and all the lights went out at once.",
+  "domesticated": "A fish basket will do for this one. Other creatures of the deep are fond of a fresh fish, and it has never looked less like supper.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Sabertooth Salmon; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Sabertooth_Salmon (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Sarcosuchus",
+  "batch": 13,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Ambush Predator)",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "In that river even the logs glow. I had stopped being able to tell which of them were logs.",
+  "domesticated": "It is a superb mount for wet, dark country, with its leap and its roll and its turn of speed in water. Regular kibble brings it round.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Sarcosuchus; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Aberrant_Sarcosuchus (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Spinosaurus",
+  "batch": 13,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Apex Amphibious Predator)",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "The sail came first, lit up like the front of a theater, and I am sorry to say that I had a very good seat.",
+  "domesticated": "It fights upon two legs, runs on four, and is always the better for a wetting. There is a great deal of water underground. Exceptional kibble.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Spinosaurus; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Aberrant_Spinosaurus (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Stegosaurus",
+  "batch": 13,
+  "species": "Stegosaurus regium",
+  "time": "Late Jurassic",
+  "diet": "Herbivore",
+  "temperament": "Docile (Defensive)",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "Each plate shone a slightly different color. It was grazing. I thought that somebody ought to be playing music.",
+  "domesticated": "Its plates harden, or grow heavy, or sharpen, as you choose. Regular kibble. It is the only fortress I know that is also a chandelier.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Stegosaurus; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Stegosaurus (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Titanoboa",
+  "batch": 13,
+  "species": "Titanoboa exornantur",
+  "time": "Paleocene",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Passive, Fertile Egg",
+  "wild": "I stepped over it again. In my defense, it looked like a stream.",
+  "domesticated": "Drop a fertilized egg beside it when it is calm, and be somewhere else. It will not carry you. It will lie across a doorway and shine.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Titanoboa; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Titanoboa (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Triceratops",
+  "batch": 13,
+  "species": "Triceratops styrax",
+  "time": "Late Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Docile (Herd Protective)",
+  "taming": "Knockout, Simple Kibble",
+  "wild": "It lowered its three bright horns at me, thought better of it, and went back to its mushrooms.",
+  "domesticated": "It rams, it stands up to great hunters, and it wants no more than simple kibble. One always knows where the front of it is.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Triceratops; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Triceratops (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ },
+ {
+  "name": "Aberrant Trilobite",
+  "batch": 13,
+  "species": "Trilobite conchadurus",
+  "time": "Early Cambrian-Late Permian",
+  "diet": "Omnivore",
+  "temperament": "Passive",
+  "taming": "Fish Basket",
+  "wild": "One can find one's way along the shore by them, like lamps on a very low street.",
+  "domesticated": "A basket will hold it. It does nothing at all, and it does it with a pleasant light.",
+  "claims": [
+   {
+    "claim": "Aberrant variant of the Trilobite; the same creature with a glowing body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Trilobite (Variants)"
+   },
+   {
+    "claim": "Found on Aberration",
+    "part": "Wild",
+    "source": "Our data, from the wiki's spawn tables"
+   },
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   }
+  ]
+ }
+]

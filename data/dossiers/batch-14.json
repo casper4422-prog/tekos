@@ -1,0 +1,1519 @@
+[
+ {
+  "name": "X-Acrocanthosaurus",
+  "batch": 14,
+  "species": "Acrocanthosaurus aegis",
+  "time": "Early Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout by feeding it narcotics, Exceptional Kibble",
+  "wild": "The bog has made one of its own, painted to match the mud and the reeds. It braces, it endures, and it loses its temper precisely like the other.",
+  "domesticated": "Darts are of no more use on this one. Feed it narcotics as it roars, and exceptional kibble afterward.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Bog biome of Genesis Part 1",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Acrocanthosaurus (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "X-Allosaurus",
+  "batch": 14,
+  "species": "Allosaurus therotribus",
+  "time": "Late Jurassic",
+  "diet": "Carnivore",
+  "temperament": "Aggressively Social",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "A crust of cooled lava covers its back, and its companions are not far behind. The leader still opens a wound that will not close.",
+  "domesticated": "It asks for superior kibble. It bites a little harder than the common kind, and is a little easier to hurt.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Volcano biome; lava crust; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Allosaurus (Variants)"
+   },
+   {
+    "claim": "Wild ones deal 250% more damage and take 60% less from players and tames",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Allosaurus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "X-Ankylosaurus",
+  "batch": 14,
+  "species": "Ankylosaurus crassacutis",
+  "time": "Late Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Docile, but will defend itself",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "I had set my kettle on a hot rock. The rock had a tail. Its back is all baked crust, with the fire showing in the cracks.",
+  "domesticated": "It mines metal as well as any of its kind, for regular kibble. It strikes harder and stands less. The kettle did boil.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Volcano biome; lava-like back; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Ankylosaurus (Variants)"
+   },
+   {
+    "claim": "Wild ones deal 250% more damage and take 60% less from players and tames",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Ankylosaurus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "X-Archelon",
+  "batch": 14,
+  "species": "Archelon Physicorum",
+  "time": "Late Cretaceous",
+  "diet": "Omnivore",
+  "temperament": "Docile",
+  "taming": "Passive, Superior Kibble",
+  "wild": "A pattern of blue and gold slid by beneath me, as wide as a cart. It eats jellyfish and thinks well of everyone else.",
+  "domesticated": "It is fed by hand with bio toxin or superior kibble. It carries four guests and refills the breath of all who swim beside it.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Ocean biome of Genesis Part 1",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Archelon (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "X-Argentavis",
+  "batch": 14,
+  "species": "Argentavis atrocollum",
+  "time": "Late Miocene",
+  "diet": "Carrion",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "There was frost upon its feathers and it did not shiver once. It circled, as they do, and it looked me over, as they do.",
+  "domesticated": "Superior kibble. It carries, it forges, and it heals at a carcass. It hits somewhat harder than its cousins, and is somewhat frailer.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Snow biome; icy look; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Argentavis (Variants)"
+   },
+   {
+    "claim": "Wild ones deal 250% more damage and take 60% less from players and tames",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Argentavis (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "X-Basilosaurus",
+  "batch": 14,
+  "species": "Basilosaurus solatiumfecit",
+  "time": "Late Eocene",
+  "diet": "Carnivore",
+  "temperament": "Passive (but will retaliate)",
+  "taming": "Passive, Exceptional Kibble",
+  "wild": "It wears a pattern that shines in the shallows, and it has the same large and gentle heart. The Mantas follow this one too.",
+  "domesticated": "Feed it exceptional kibble by hand, and mind its friends. It keeps its rider safe from cold and heat, and from any shock.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Ocean biome; glowing pattern",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Basilosaurus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "X-Concavenator",
+  "batch": 14,
+  "species": "Concavenator terrananti",
+  "time": "Early Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Territorial",
+  "taming": "Passive",
+  "wild": "It came up out of the hot ash as if it were surf. It had soot on its nose, and it looked extremely pleased.",
+  "domesticated": "You may win it as you would the other sort: a charge beside its burrow, and then a dance in the air. Bring thicker boots.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Volcano biome of Genesis Part 1",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Concavenator (Info box)"
+   },
+   {
+    "claim": "Can be tamed",
+    "part": "Domesticated",
+    "source": "Your answer, 2026-12-23"
+   }
+  ]
+ },
+ {
+  "name": "X-Cryolophosaurus",
+  "batch": 14,
+  "species": "Cryolophosaurus glacialis",
+  "time": "Early Jurassic",
+  "diet": "Carnivore",
+  "temperament": "Extremely Aggressive",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "It was drinking the snow as I came over the rise. I had the wind in my face, and then I had the Cryolophosaurus in it.",
+  "domesticated": "Exceptional kibble, once it is slowed and sleeping. It spits, it freezes, and it darts out of reach, in the livery of a colder world.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Snow biome of Genesis Part 1",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Cryolophosaurus (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "X-Deinosuchus",
+  "batch": 14,
+  "species": "Deinosuchus sanguineus",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Passive, Superior Kibble",
+  "wild": "The bog has a floor, I had been told. In places the floor has teeth, and stripes that suit the reeds extremely well.",
+  "domesticated": "Run up while it basks and put superior kibble in its open mouth. The stripes do not make this any easier.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Bog biome of Genesis Part 1",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Deinosuchus (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "X-Dunkleosteus",
+  "batch": 14,
+  "species": "Dunkleosteus loricaruptor",
+  "time": "Late Devonian",
+  "diet": "Carnivore",
+  "temperament": "Docile (but territorial when threatened)",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "It is the same swimming strongbox, done over in the colors of a reef. It was eating the reef.",
+  "domesticated": "Superior kibble. It cracks the stone of the sea floor and carries off the metal, and it can be told to take only what you need.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Ocean biome of Genesis Part 1",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dunkleosteus (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "X-Helicoprion",
+  "batch": 14,
+  "species": "Helicoprion frendo",
+  "time": "Early Permian",
+  "diet": "Carnivore",
+  "temperament": "Docile",
+  "taming": "Passive, looted gear",
+  "wild": "The saw is the same. The fish around it has been painted, in stripes, by somebody with a sense of occasion.",
+  "domesticated": "Drop it a piece of looted gear and hold on. It makes blueprints out of finery, or else it makes nothing, just as the other does.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Ocean biome of Genesis Part 1",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Helicoprion (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "X-Ichthyosaurus",
+  "batch": 14,
+  "species": "Ichthyosaurus curiosa",
+  "time": "Late Triassic - Early Jurassic",
+  "diet": "Carnivore",
+  "temperament": "Curious",
+  "taming": "Passive, Simple Kibble",
+  "wild": "It swam up to look at me, dressed for a carnival, and swam around me twice so that I might admire the back.",
+  "domesticated": "Meat or simple kibble, held out by hand. It is a dear friend with a slightly sharper bite and a slightly thinner skin.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Ocean biome; patterned; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Ichthyosaurus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "X-Megalodon",
+  "batch": 14,
+  "species": "Carcharodon ultramegalodon",
+  "time": "Miocene-Pliocene",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "I noticed the pattern first, and thought it lovely, which shows how badly my mind works under water.",
+  "domesticated": "Superior kibble, in the shallows, one at a time. A school of them is terrible. They bite harder than the plain ones and do not last quite so long.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Ocean biome; patterned; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Megalodon (Variants)"
+   },
+   {
+    "claim": "Wild ones deal 250% more damage and take 60% less from players and tames",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Megalodon (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "X-Mosasaurus",
+  "batch": 14,
+  "species": "Mosasaurus suspirita",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "One would not think that so large a thing could be decorated. It would have taken a week.",
+  "domesticated": "It lives deep and takes exceptional kibble. A platform fits its back. It gives a bit more than the ordinary one, and can take a bit less.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Ocean biome; patterned; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Mosasaurus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "X-Otter",
+  "batch": 14,
+  "species": "Lutra peloso",
+  "time": "Early Miocene",
+  "diet": "Carnivore",
+  "temperament": "Friendly",
+  "taming": "Passive, Fish (size matters)",
+  "wild": "It came sliding down a snowbank on its stomach, patterned like a mitten, and went straight past me into the river.",
+  "domesticated": "A fresh fish wins it. It keeps out the cold that it seems to enjoy so much, and it brings you pearls.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Snow biome; patterned",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Otter (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "X-Paraceratherium",
+  "batch": 14,
+  "species": "Paraceratherium gigamicus",
+  "time": "Oligocene",
+  "diet": "Herbivore",
+  "temperament": "Neutral",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "The bog has painted its giant in the colors of standing water, and it wades through as though it were only damp grass.",
+  "domesticated": "Superior kibble. You may still build a house on it, and in that country I should want my house to be well off the ground.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Bog biome; patterned",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Paraceratherium (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "X-Parasaur",
+  "batch": 14,
+  "species": "Parasaurolophus amphibio",
+  "time": "Late Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Skittish",
+  "taming": "Knockout, Basic Kibble",
+  "wild": "It was patterned all over and it was hiding, and then it honked.",
+  "domesticated": "It costs only basic kibble, and still finds every enemy in earshot. It kicks a trifle harder than its cousins and is a trifle weaker.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Bog biome; 5% more damage and 3% less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Parasaur (Variants)"
+   },
+   {
+    "claim": "Wild ones deal 250% more damage and take 60% less from players and tames",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Parasaur (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "X-Raptor",
+  "batch": 14,
+  "species": "Utahraptor prime",
+  "time": "Early Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Simple Kibble",
+  "wild": "The reeds had stripes. The Raptor had the same stripes. I worked out which was which when one of them moved.",
+  "domesticated": "Simple kibble will do. It pounces and leads a pack as others do. It is all edge, this one, and not much shield.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Bog biome; unique pattern; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Raptor (Variants)"
+   },
+   {
+    "claim": "Wild ones deal 250% more damage and take 60% less from players and tames",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Raptor (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "X-Rex",
+  "batch": 14,
+  "species": "Tyrannosaurus dominum",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "It stood knee-deep in embers, with the glow running all along its sides, and it breathed out. I had been cold until then.",
+  "domesticated": "Exceptional kibble and a great many darts. It is a Rex in every way that counts, dressed in fire. I did not ask it to turn around.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Volcano biome; lava-like body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Rex (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "X-Rock Elemental",
+  "batch": 14,
+  "species": "Colossus petram",
+  "time": "Unknown",
+  "diet": "Carnivore",
+  "temperament": "Territorial",
+  "taming": "Knockout, using cannons, Extraordinary Kibble",
+  "wild": "Of all the hot stones to warm one's hands on, I had picked the only one that minded.",
+  "domesticated": "Cannonballs, to the head, and then extraordinary kibble. It throws rocks and shrugs off harm, and it can go back to being scenery whenever it likes.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Volcano biome of Genesis Part 1",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Rock_Elemental (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "X-Sabertooth",
+  "batch": 14,
+  "species": "Smilodon brutalis",
+  "time": "Early Pleistocene/Holocene",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "Ice hung from its whiskers. It was the color of the shadow under a drift, and it was in the shadow under a drift.",
+  "domesticated": "Regular kibble. It is a good cold-weather cat, hitting harder than the usual kind and standing up to rather less.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Snow biome; icy coat; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Sabertooth (Variants)"
+   },
+   {
+    "claim": "Wild ones deal 250% more damage and take 60% less from players and tames",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Sabertooth (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "X-Sabertooth Salmon",
+  "batch": 14,
+  "species": "Oncorhynchus grexlamia",
+  "time": "Late Miocene - Mid Pleistocene",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Fish Basket",
+  "wild": "There are fish on the moon. I have checked my notes twice. They still have the teeth.",
+  "domesticated": "A fish basket is all that you will need. The rest of it, getting to the moon, I leave to you.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Lunar biome; patterned",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Sabertooth_Salmon (Variants)"
+   },
+   {
+    "claim": "Wild ones deal 250% more damage and take 60% less from players and tames",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Sabertooth_Salmon (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "X-Spinosaurus",
+  "batch": 14,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Territorial",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "Its sail stood up out of the bright water like something that ought to have been selling ice cream. Nobody was laughing.",
+  "domesticated": "It wants exceptional kibble, and keeping wet. The sea suits it very well. Two legs to fight, four to run.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Ocean biome of Genesis Part 1",
+    "part": "Wild",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "X-Tapejara",
+  "batch": 14,
+  "species": "Tapejara imperator",
+  "time": "Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Skittish",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "It clung to a dead tree over the bog, all patterned, looking like the one flower for miles.",
+  "domesticated": "Superior kibble. It hovers and turns as finely as the others and seats three. It pecks harder and bruises faster.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Bog biome; patterned; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Tapejara (Variants)"
+   },
+   {
+    "claim": "Wild ones deal 250% more damage and take 60% less from players and tames",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Tapejara (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "X-Triceratops",
+  "batch": 14,
+  "species": "Triceratops styrax",
+  "time": "Late Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Docile, but charges when provoked",
+  "taming": "Knockout, Simple Kibble",
+  "wild": "Three horns came out of the smoke, with sparks blowing off their tips. It was only looking for something to eat.",
+  "domesticated": "Simple kibble. It charges and it stands its ground, and if it leaves small fires behind it I have not been able to prove it.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Volcano biome; lava-like body",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Triceratops (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "X-Woolly Rhino",
+  "batch": 14,
+  "species": "Coelodonta utiliserro",
+  "time": "Late Pliocene - Late Pleistocene",
+  "diet": "Herbivore",
+  "temperament": "Aggressive when threatened",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "There was snow on snow, and part of it was getting nearer in a very straight line.",
+  "domesticated": "Superior kibble, from high ground. Give it room to run and it hits as hard as any. Give it no room and it is a rug.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Snow biome of Genesis Part 1",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Woolly_Rhino (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "X-Xiphactinus",
+  "batch": 14,
+  "species": "Xiphactinus velox",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Frenzied",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "A pack of them went by like thrown knives, if somebody had taken the time to paint the knives.",
+  "domesticated": "Superior kibble. The blood drives this kind mad in just the way it does the others. The pattern does not show up well afterward.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Ocean biome of Genesis Part 1",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Xiphactinus (Info box)"
+   }
+  ]
+ },
+ {
+  "name": "X-Yutyrannus",
+  "batch": 14,
+  "species": "Yutyrannus saevus",
+  "time": "Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Pack Leader)",
+  "taming": "Knockout, Extraordinary Kibble",
+  "wild": "Every feather was cased in ice, and when it roared they rang.",
+  "domesticated": "Extraordinary kibble. It frightens the enemy and heartens your friends, as they all do. It bites harder than the common kind, and it wounds more easily.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Snow biome; icy coat; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Yutyrannus (Variants)"
+   },
+   {
+    "claim": "Wild ones deal 250% more damage and take 60% less from players and tames",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Yutyrannus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Allosaurus",
+  "batch": 14,
+  "species": "Allosaurus therotribus",
+  "time": "Late Jurassic",
+  "diet": "Carnivore",
+  "temperament": "Aggressively Social",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "The garden beyond the stars grows flowers the size of houses, and among them, in very odd colors, there is a pack of these. Nobody has told them that it is a garden.",
+  "domesticated": "Superior kibble. It leads and bleeds like any Allosaurus, with a stronger bite and a weaker constitution.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From Rockwell's Garden on Genesis Part 2; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Allosaurus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Brontosaurus",
+  "batch": 14,
+  "species": "Brontosaurus lazarus",
+  "time": "Late Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Docile",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "I had to go a long way back to see all the colors at once. Someone had been generous with the brush.",
+  "domesticated": "Exceptional kibble. It carries a platform as well as the gray ones do, and it is impossible to lose.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From Genesis Part 2; colorful",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Brontosaurus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Carbonemys",
+  "batch": 14,
+  "species": "Carbonemys obibimus",
+  "time": "Danian",
+  "diet": "Herbivore",
+  "temperament": "Docile",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "A turtle, in a coat of many colors, had stopped to smell something that I would not have gone near.",
+  "domesticated": "Regular kibble. It has gained a little bite and lost a little toughness, and has kept all of its patience.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From Rockwell's Garden on Genesis Part 2; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Carbonemys (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Carnotaurus",
+  "batch": 14,
+  "species": "Carnotaurus pressor",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "It was so brightly colored that I took it for something harmless. The brightest things here are never harmless. I ought to embroider that on something.",
+  "domesticated": "Regular kibble. It will gore and it will bleed its prey exactly as the drab ones do.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From Genesis Part 2; colorful",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Carnotaurus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Daeodon",
+  "batch": 14,
+  "species": "Daeodon comedentis",
+  "time": "Late Oligocene",
+  "diet": "Omnivore",
+  "temperament": "Territorial",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "In the prettiest valley of all, by the lake, something violet was being extremely rude to its breakfast.",
+  "domesticated": "Superior kibble. It heals its friends and eats like ten of them. It bites harder than the plain ones, but falls sooner.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Eden region of Genesis Part 2; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Daeodon (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Dilophosaur",
+  "batch": 14,
+  "species": "Dilophosaurus sputatrix",
+  "time": "Early Jurassic",
+  "diet": "Carnivore",
+  "temperament": "Skittish",
+  "taming": "Knockout, Basic Kibble",
+  "wild": "The frill opened, and I will admit that it was the most beautiful thing I saw that week. I could not see much else that week.",
+  "domesticated": "Basic kibble, and give it something to guard. It spits and blinds in the usual manner.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From Genesis Part 2; colorful",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dilophosaur (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Dire Bear",
+  "batch": 14,
+  "species": "Arctodus dirus",
+  "time": "Mid Pleistocene - Early Holocene",
+  "diet": "Omnivore",
+  "temperament": "Territorial",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "I have not met this one on my travels, and I do not think that anybody has. They say it does not live wild anywhere. It exists all the same, brightly colored, a rumor with claws.",
+  "domesticated": "If you should have one, it will want superior kibble. It hits harder than the brown bear and has less to fall back on.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Not found naturally in the wild; admins can add it; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dire_Bear (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Direwolf",
+  "batch": 14,
+  "species": "Canis maxdirus",
+  "time": "Pleistocene",
+  "diet": "Carnivore",
+  "temperament": "Aggressive Social",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "The pack that came over the ridge might have been dipped in paint. The howl was just the same.",
+  "domesticated": "Superior kibble, and no saddle. They lead and follow as wolves do. They have more bite than the gray kind, and thinner hides.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From Genesis Part 2; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Direwolf (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Equus",
+  "batch": 14,
+  "species": "Equus magnus",
+  "time": "Pleistocene",
+  "diet": "Herbivore",
+  "temperament": "Loyal",
+  "taming": "Passive, Regular Kibble",
+  "wild": "A pink horse looked at me across a meadow under a sky with a planet in it. I sat down on the grass. I needed to.",
+  "domesticated": "Rockarrots, a quiet step, and a steady seat. It kicks harder than an ordinary horse and is not so hardy.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From Genesis Part 2; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Equus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Gasbags",
+  "batch": 14,
+  "species": "Mopsechiniscus fluitobesus",
+  "time": "Post-Holocene",
+  "diet": "Herbivore",
+  "temperament": "Docile (Defensive)",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "It looked like a balloon to begin with. Now it looks like a balloon that has escaped from a particularly good party.",
+  "domesticated": "Superior kibble. It fills, it floats, and it blows your enemies away. It is no faster than the plain one, and we enjoy it more.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From Rockwell's Garden on Genesis Part 2",
+    "part": "Wild",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "R-Giganotosaurus",
+  "batch": 14,
+  "species": "Giganotosaurus furiosa",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Enraged",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "I have now seen one in turquoise. I would like to report that it made no difference.",
+  "domesticated": "Exceptional kibble, a trap, and a tribe. It grows more dreadful as it is wounded, and does so in very good color.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From Genesis Part 2; colorful",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Giganotosaurus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Megatherium",
+  "batch": 14,
+  "species": "Megatherium formipavor",
+  "time": "Late Pliocene - Early Holocene",
+  "diet": "Omnivore",
+  "temperament": "Passive, but Aggressive to insects",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "It was dozing under a glowing tree, orange as a sunset. A bee went by. I left at once, as I have learned some things.",
+  "domesticated": "Superior kibble. Show it an insect and stand back. It strikes harder than the brown sort, though it has less endurance.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From Genesis Part 2; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Megatherium (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Parasaur",
+  "batch": 14,
+  "species": "Parasaurolophus amphibio",
+  "time": "Late Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Skittish",
+  "taming": "Knockout, Basic Kibble",
+  "wild": "It honked in the middle of an alien forest, and every strange thing in there stopped to listen, and so did I. It sounded like home.",
+  "domesticated": "Basic kibble. It still finds what is hiding from you, and still would rather not fight about it.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From Genesis Part 2; colorful",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Parasaur (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Procoptodon",
+  "batch": 14,
+  "species": "Procoptodon vivencurrus",
+  "time": "Pleistocene",
+  "diet": "Herbivore",
+  "temperament": "Skittish",
+  "taming": "Knockout, Rare Mushroom",
+  "wild": "A flash of green went over the canyon, and a flash of green came back again. I believe that it was showing off.",
+  "domesticated": "Rare mushrooms. It leaps as far and carries as snugly as ever. My sister says that the pouch is the same inside.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From Genesis Part 2; colorful",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Procoptodon (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Quetzal",
+  "batch": 14,
+  "species": "Quetzalcoatlus conchapicem",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Skittish",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "All day the shadow in that garden was gray, like any shadow. Then I looked up at what was casting it.",
+  "domesticated": "Exceptional kibble. It carries a platform, and it still will not come down. It is stronger than others of its kind and easier to bring to grief.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From Rockwell's Garden on Genesis Part 2; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Quetzal (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Reaper King",
+  "batch": 14,
+  "species": "Unknown",
+  "time": "Unknown",
+  "diet": "Carnivore",
+  "temperament": "Extremely Aggressive",
+  "taming": "Born after an R-Reaper Queen impregnates you",
+  "wild": "What Rockwell has done to this place he has done to these as well. They come out of the growth, in colors that I do not have the names for, and they remain exactly what they were.",
+  "domesticated": "You will know how it is done by now. The Queen of this strain will do for it. The child that you carry back is stronger than the common King, and more easily hurt.",
+  "claims": [
+   {
+    "claim": "From Rockwell's Proliferation on Genesis Part 2; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Reaper (Variants)"
+   },
+   {
+    "claim": "Comes from being impregnated by an R-Reaper Queen",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Reaper (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Snow Owl",
+  "batch": 14,
+  "species": "Bubo chinookus",
+  "time": "Post-Holocene",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "There was no snow, and I do not think it had noticed. It dropped out of a purple sky in feathers to match.",
+  "domesticated": "Superior kibble. It freezes its friends to heal them and sees the heat of its enemies. Its strike is heavier, and its bones are lighter.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From Rockwell's Garden on Genesis Part 2; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Snow_Owl (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Thylacoleo",
+  "batch": 14,
+  "species": "Thylacoleo furtimorsus",
+  "time": "Late Pliocene - Late Pleistocene",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Extraordinary Kibble",
+  "wild": "In Eden I lay on my back and looked up into a tree full of blossom, and one of the blossoms looked down.",
+  "domesticated": "Extraordinary kibble. It climbs and it drops, as they do. It bites deeper than the redwood kind, and it can take rather less.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From the Eden region of Genesis Part 2; more damage and less health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Thylacoleo (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "R-Velonasaur",
+  "batch": 14,
+  "species": "Velonasaurus spinavultus",
+  "time": "Post-Holocene",
+  "diet": "Carnivore",
+  "temperament": "Territorial (Aggressive)",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "Up went the frill, brighter than anything in that dreadful garden, and I had the sense this time to lie down.",
+  "domesticated": "Regular kibble. It will stand and fire until there is nothing left to fire at. I find that I like it best from behind.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "From Rockwell's Garden on Genesis Part 2",
+    "part": "Wild",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "Tek Giganotosaurus",
+  "batch": 14,
+  "species": "Giganotosaurus furiosa",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Controlled Fury)",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "It is the same animal, made of metal. I had supposed that nothing could improve on it as a nightmare. It has little lights on.",
+  "domesticated": "It is won like the living kind, with exceptional kibble. A machine that can lose its temper seems to me a mistake, but nobody asked.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Tek version of the Giganotosaurus",
+    "part": "Wild",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "Tek Parasaur",
+  "batch": 14,
+  "species": "Parasaurolophus amphibio",
+  "time": "Late Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Skittish (Alert)",
+  "taming": "Knockout, Basic Kibble",
+  "wild": "It was drinking from a stream, and I could hear it whir. One in twenty is like this, steel from beak to tail, and the herd does not appear to mind.",
+  "domesticated": "Basic kibble, which I cannot explain. It finds your enemies, honks, and hums to itself between times.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Tek version; about 5% of spawns, 20% higher level than usual",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Parasaur (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Tek Quetzal",
+  "batch": 14,
+  "species": "Quetzalcoatlus conchapicem",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Skittish (Evasive)",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "The sun flashed off its wings, and off the rivets in its wings. It flew no lower for being made of plates.",
+  "domesticated": "Exceptional kibble. It will bear a platform. Somewhere up there my hammock has a small green light over it.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Tek version; about 5% of spawns, 20% higher level than usual",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Quetzal (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Tek Raptor",
+  "batch": 14,
+  "species": "Utahraptor prime",
+  "time": "Early Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Pack Hunter)",
+  "taming": "Knockout, Simple Kibble",
+  "wild": "I counted nine Raptors, and one of them clicked. It ran with the rest, it hunted with the rest, and it had no heartbeat.",
+  "domesticated": "Simple kibble. It pounces and leads as well as flesh and blood. It rests its chin upon my boot, and it is very heavy.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Tek version; about 5% of spawns, 20% higher level than usual",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Raptor (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Tek Rex",
+  "batch": 14,
+  "species": "Tyrannosaurus dominum",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Apex Predator)",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "The ground shook in the old way, and then there was a hiss, as of a kettle. Metal, all of it, and quite as hungry.",
+  "domesticated": "Exceptional kibble. It is found at higher levels than its living kin, and it roars like all of them, with a slight echo.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Tek version; about 5% of spawns, 20% higher level than usual",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Rex (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Tek Stegosaurus",
+  "batch": 14,
+  "species": "Stegosaurus regium",
+  "time": "Late Jurassic",
+  "diet": "Herbivore",
+  "temperament": "Docile (Defensive)",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "Its plates were plates. I laughed out loud, alone, on a hillside. One must take these things where one finds them.",
+  "domesticated": "Regular kibble. The plates still change for the work in hand, and I have seen the little motors that do it.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Tek version; about 5% of spawns, 20% higher level than usual",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Stegosaurus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Tek Triceratops",
+  "batch": 14,
+  "species": "Triceratops styrax",
+  "time": "Late Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Docile (Defensive)",
+  "taming": "Knockout, Simple Kibble",
+  "wild": "It lowered its head at me and something inside it went click, click, click, like someone thinking.",
+  "domesticated": "Simple kibble. It stands up to great hunters as bravely as the others do. I should like to know who taught it that.",
+  "claims": [
+   {
+    "claim": "Tamed the same way and has the same abilities as the normal one",
+    "part": "Domesticated",
+    "source": "Our data"
+   },
+   {
+    "claim": "Tek version; about 5% of spawns, 20% higher level than usual",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Triceratops (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Tek Stryder",
+  "batch": 14,
+  "species": null,
+  "time": null,
+  "diet": "",
+  "temperament": "Docile",
+  "taming": "Passive, by hacking it with Mutagel",
+  "wild": "A tall machine was walking through the alien grass on four long legs, like a deer that had been designed by a committee. It was made to clean and to gather. Leave it alone and it will let you be. Strike it, and it will stamp upon you, or kick.",
+  "domesticated": "You do not feed it. You break into its mind, once you have proved yourself in enough missions, with mutagel in hand, matching its codes while you keep close beside it. Its use depends on what you fit to it. One rig makes it a drill, and another makes it a gun. I scratch its neck. It cannot feel this. I do it anyway.",
+  "claims": [
+   {
+    "claim": "Fights back with a stomp or kick if attacked",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Tek_Stryder (Behavior)"
+   },
+   {
+    "claim": "Hack it with Mutagel after clearing enough missions; match the codes while staying close; failing resets progress",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Tek_Stryder (Taming)"
+   },
+   {
+    "claim": "Attachments make it a harvester or a fighter",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Tek_Stryder (Behavior)"
+   }
+  ]
+ },
+ {
+  "name": "Skeletal Brontosaurus",
+  "batch": 14,
+  "species": "Brontosaurus lazarus",
+  "time": "Late Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Docile",
+  "taming": "Cannot be tamed",
+  "wild": "On the darkest nights of the year the hills give back what is buried in them. I heard it first, a great slow clacking, and saw the stars between its ribs.",
+  "domesticated": null,
+  "claims": [
+   {
+    "claim": "Fear Evolved event; cannot be tamed",
+    "part": "Wild",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "Skeletal Carnotaurus",
+  "batch": 14,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Cannot be tamed",
+  "wild": "The horns are the only part of it that has not changed. It comes with the autumn, it is stronger than the living Alpha, and it has nothing left to bleed.",
+  "domesticated": null,
+  "claims": [
+   {
+    "claim": "Skeletal version of the Alpha Carnotaurus in Fear Evolved events; stronger; not tameable",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Alpha_Carnotaurus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Skeletal Raptor",
+  "batch": 14,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Cannot be tamed",
+  "wild": "It ran at me with its jaw hanging open. It did not have much choice as to the jaw. It is a dead Alpha, up for the holidays, and stronger than it ever was alive.",
+  "domesticated": null,
+  "claims": [
+   {
+    "claim": "Skeletal version of the Alpha Raptor in Fear Evolved events; stronger; not tameable",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Alpha_Raptor (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Skeletal Rex",
+  "batch": 14,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Cannot be tamed",
+  "wild": "I had seen one before, in a museum, when I was six. There was a rope in front of that one.",
+  "domesticated": null,
+  "claims": [
+   {
+    "claim": "Skeletal version of the Alpha T-Rex in Fear Evolved events; stronger; not tameable",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Alpha_T-Rex (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Skeletal Stegosaurus",
+  "batch": 14,
+  "species": "Stegosaurus regium",
+  "time": "Late Jurassic",
+  "diet": "Herbivore",
+  "temperament": "Docile",
+  "taming": "Cannot be tamed",
+  "wild": "Bones, plates, and spikes, swaying through the pumpkins with no idea that it was dead. I did not feel that it was my place to say.",
+  "domesticated": null,
+  "claims": [
+   {
+    "claim": "Skeletal version of the Stegosaurus in Fear Evolved events; stronger; not tameable",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Stegosaurus (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Skeletal Triceratops",
+  "batch": 14,
+  "species": "Triceratops styrax",
+  "time": "Late Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Short-Tempered",
+  "taming": "Cannot be tamed",
+  "wild": "Three horns and a frill, and the moon shining straight through. It charged quite as well as it did in life. I would say that it was lighter on its feet.",
+  "domesticated": null,
+  "claims": [
+   {
+    "claim": "Skeletal version of the Triceratops in Fear Evolved events; stronger; not tameable",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Triceratops (Variants)"
+   }
+  ]
+ },
+ {
+  "name": "Zombie Fire Wyvern",
+  "batch": 14,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Claimed after defeating the Dodo Wyvern",
+  "wild": "The wings had holes in them, and it flew. The flesh was coming away, and it burned, and still it came on, with others behind it. They rise when the Dodo Wyvern does, and on no other nights.",
+  "domesticated": "Bring down the Dodo Wyvern, and one of these may be claimed at last. It needs no saddle, and it breathes the same fire. It will never breed, though I hear that it may be copied. I keep it downwind.",
+  "claims": [
+   {
+    "claim": "Undead Wyvern of the Fear Evolved event; swarms players",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Zombie_Wyvern (Dossier and Behavior)"
+   },
+   {
+    "claim": "Claimed after killing a Dodo Wyvern; can be ridden",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Zombie_Wyvern (Infobox)"
+   },
+   {
+    "claim": "Cannot be bred, but can be cloned",
+    "part": "Domesticated",
+    "source": "Your ruling, 2026-12-22"
+   }
+  ]
+ },
+ {
+  "name": "Zombie Lightning Wyvern",
+  "batch": 14,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Claimed after defeating the Dodo Wyvern",
+  "wild": "Lightning lit it up from the inside, and I wished very much that it had not. It swarms with the others in the wake of the Dodo Wyvern, once a year.",
+  "domesticated": "One earns it by that monster's defeat. It wears no saddle, and its beam is as true as ever. It cannot breed. It can be cloned, for anybody who feels that one is not enough.",
+  "claims": [
+   {
+    "claim": "Undead Wyvern of the Fear Evolved event; swarms players",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Zombie_Wyvern (Dossier and Behavior)"
+   },
+   {
+    "claim": "Claimed after killing a Dodo Wyvern; can be ridden",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Zombie_Wyvern (Infobox)"
+   },
+   {
+    "claim": "Cannot be bred, but can be cloned",
+    "part": "Domesticated",
+    "source": "Your ruling, 2026-12-22"
+   }
+  ]
+ },
+ {
+  "name": "Zombie Poison Wyvern",
+  "batch": 14,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Claimed after defeating the Dodo Wyvern",
+  "wild": "I could smell this one before I saw it, and I could not decide how much of that was the poison. They come in swarms, on the nights of the Dodo Wyvern.",
+  "domesticated": "Defeat their dreadful master, and claim it. No saddle is needed. It cannot be bred, only cloned. Wear a mask. I would have said so in any case.",
+  "claims": [
+   {
+    "claim": "Undead Wyvern of the Fear Evolved event; swarms players",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Zombie_Wyvern (Dossier and Behavior)"
+   },
+   {
+    "claim": "Claimed after killing a Dodo Wyvern; can be ridden",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Zombie_Wyvern (Infobox)"
+   },
+   {
+    "claim": "Cannot be bred, but can be cloned",
+    "part": "Domesticated",
+    "source": "Your ruling, 2026-12-22"
+   }
+  ]
+ }
+]

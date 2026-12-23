@@ -13,17 +13,17 @@
    {
     "claim": "Extremely aggressive; trenches and mountains",
     "part": "Wild",
-    "source": "ark.wiki.gg/wiki/Lightning_Wyvern (Behavior)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Behavior)"
    },
    {
     "claim": "A 3.3 second beam that bypasses most armor and wears it down",
     "part": "Wild",
-    "source": "ark.wiki.gg/wiki/Lightning_Wyvern (Abilities, Breathe Lightning)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Abilities, Breathe Lightning)"
    },
    {
     "claim": "Adults cannot be tamed; steal and hatch a Fertilized Lightning Wyvern Egg",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Lightning_Wyvern (Taming)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Taming)"
    },
    {
     "claim": "Wyvern Milk; no saddle needed",
@@ -33,12 +33,12 @@
    {
     "claim": "Beam damage grows with its melee stat",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Lightning_Wyvern (Abilities)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Abilities)"
    },
    {
     "claim": "Rider is immune to its breath",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Lightning_Wyvern (Abilities)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Abilities)"
    }
   ]
  },
@@ -56,17 +56,17 @@
    {
     "claim": "Extremely aggressive",
     "part": "Wild",
-    "source": "ark.wiki.gg/wiki/Poison_Wyvern (Behavior)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Behavior)"
    },
    {
     "claim": "Projectile explodes into a gas cloud; ignores armor; a Gas Mask reduces it",
     "part": "Wild",
-    "source": "ark.wiki.gg/wiki/Poison_Wyvern (Abilities, Shoot Poison)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Abilities, Shoot Poison)"
    },
    {
     "claim": "Adults cannot be tamed; steal and hatch a Fertilized Poison Wyvern Egg",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Poison_Wyvern (Taming)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Taming)"
    },
    {
     "claim": "Wyvern Milk; no saddle needed",
@@ -76,7 +76,7 @@
    {
     "claim": "Riders are not immune to another Poison Wyvern's breath",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Poison_Wyvern (Abilities, Breath immunity)"
+    "source": "ark.wiki.gg/wiki/Wyvern (Abilities, Breath immunity)"
    }
   ]
  },
@@ -506,7 +506,7 @@
    {
     "claim": "Same as the Dire Bear: omnivore, territorial, charges",
     "part": "Wild",
-    "source": "ark.wiki.gg/wiki/Dire_Polar_Bear (Behavior)"
+    "source": "ark.wiki.gg/wiki/Dire_Bear (Behavior)"
    },
    {
     "claim": "Snow areas of Ragnarok and Valguero",
@@ -526,17 +526,17 @@
    {
     "claim": "Gains speed as it runs",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Dire_Polar_Bear (Abilities)"
+    "source": "ark.wiki.gg/wiki/Dire_Bear (Abilities)"
    },
    {
     "claim": "Claw strike collects honey; rider immune to bees",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Dire_Polar_Bear (Abilities)"
+    "source": "ark.wiki.gg/wiki/Dire_Bear (Abilities)"
    },
    {
     "claim": "Insulates people beside it",
     "part": "Domesticated",
-    "source": "ark.wiki.gg/wiki/Dire_Polar_Bear (Abilities)"
+    "source": "ark.wiki.gg/wiki/Dire_Bear (Abilities)"
    }
   ]
  },
