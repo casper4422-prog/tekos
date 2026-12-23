@@ -9,7 +9,9 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 3. Do **Alpha Ice, Lightning and Poison Wyverns** spawn on Dragontopia?
 4. Do **Aberrant Deinosuchus** and **Scorched Acrocanthosaurus** exist?
 5. **Carcharodontosaurus** and **Veilwyn**: the game files say knockout, Dododex says passive. TekOS says passive for now.
-6. Which Gigadesmodus and Drathorak saddles unlock at what level (no level published)?
+6. Saddle levels nobody has published: Gigadesmodus, Drathorak, S-Direwolf, S-Griffin, S-Titanoscorpius.
+7. What is the custom kibble for **S-Dreadmare** called?
+8. **S-Reaper Queen**: still in Wild & Bosses, no notes on the mod page.
 
 # Creatures you can own
 
@@ -17,17 +19,17 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 
 - S-Khoron, S-Lumina, S-Umbra, S-Qilin, S-Xeranox, S-Zuffin
 
-## Only base melee missing (3)
+## Only base melee missing (5)
 
-- S-Titanoscorpius, Moro Rex Gen 2, Moro Raptor Gen 2
+- S-Magmasaur (his page only says it is higher), S-Queen Bee, S-Titanoscorpius, Moro Rex Gen 2, Moro Raptor Gen 2
 
-## Abilities (29)
+## Abilities (28)
 
-- Voidwyrm, Aberrant Trilobite, Moro Rex Gen 1, Moro Raptor Gen 1, Minotaurus, Seahorse, Cyclops, S-Queen Bee, S-Unicorn, Exo-mek, Tek Stryder, Trilobite, Unicorn, Xeranox, Khoron, Zuffin, Vitryon, Silvanor, Nanuqo, Pyraxus, Qilin, Drathorak, S-Khoron, S-Qilin, S-Xeranox, S-Zuffin, S-Titanoscorpius, Moro Rex Gen 2, Moro Raptor Gen 2
+- Voidwyrm, Aberrant Trilobite, Moro Rex Gen 1, Moro Raptor Gen 1, Minotaurus, Seahorse, Cyclops, S-Queen Bee, S-Unicorn, Exo-mek, Tek Stryder, Trilobite, Unicorn, Xeranox, Khoron, Zuffin, Vitryon, Silvanor, Nanuqo, Pyraxus, Qilin, Drathorak, S-Khoron, S-Qilin, S-Xeranox, S-Zuffin, Moro Rex Gen 2, Moro Raptor Gen 2
 
-## Can you ride it, and what saddle (12)
+## Can you ride it, and what saddle (11)
 
-- Compy, Giant Bee, Titanoboa, Onyc, Aberrant Titanoboa, Moro Rex Gen 1, Moro Raptor Gen 1, Minotaurus, Cyclops, S-Queen Bee, R-Reaper King, S-Titanoscorpius
+- Compy, Giant Bee, Titanoboa, Onyc, Aberrant Titanoboa, Moro Rex Gen 1, Moro Raptor Gen 1, Minotaurus, Cyclops, S-Queen Bee, R-Reaper King
 
 ## What can pick it up (28)
 
@@ -39,9 +41,9 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 - Coelacanth, Giant Bee, Ichthyosaurus, Scout, Oasisaur, Aberrant Coelacanth, Aberrant Piranha, Aberrant Purlovia, Aberrant Salmon, Acrocanthosaurus, Moro Rex Gen 1, Moro Raptor Gen 1, Maeguana, Minotaurus, Seahorse, Cyclops, S-Maeguana, S-Queen Bee, Exo-mek, Liopleurodon, Pachyrhinosaurus, Piranha, Purlovia, Sabertooth Salmon, X-Ichthyosaurus, X-Sabertooth Salmon, Solwyn, Malwyn, Gloon, Aureliax, Thrall, S-Acrocanthosaurus, Zuffin, Vitryon, Silvanor, Nanuqo, Pyraxus, Qilin, Tidepup, Parrot, Burrowbuck, Drathorak, Palaeoctopus, X-Acrocanthosaurus, S-Qilin, S-Zuffin, S-Titanoscorpius, Moro Rex Gen 2, Moro Raptor Gen 2
 - **Thrall types** (13): Archer, Marksman, Deadeye, Demolisher, Enforcer, Gunslinger, Herald, Marauder, Piercer, Scattershot, Snarer, Subjugator, Warden
 
-## Taming food (6)
+## Taming food (7)
 
-- Titanosaur, Fjordhawk, Lamprey, S-Titanoscorpius, Moro Rex Gen 2, Moro Raptor Gen 2
+- Titanosaur, Fjordhawk, Lamprey, S-Dreadmare (custom kibble), S-Titanoscorpius, Moro Rex Gen 2, Moro Raptor Gen 2
 
 ## How it moves (3)
 
@@ -93,3 +95,5 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 # Assumed, worth a glance
 
 Aberrant, S-, X-, R-, Tek, Skeletal and Zombie versions, and the Crystal Wyvern types, use the normal creature's saddle, abilities, roles and carry info wherever they have no page of their own (172 creatures).
+
+S- creatures use the normal creature's base melee (the mod's +10% only applies once tamed), except where the mod page gives a number: S-Triceratops 60, S-Ossidon 135, S-Daeodon 62 (Rex stats), S-Megalodon 60 (50% more).

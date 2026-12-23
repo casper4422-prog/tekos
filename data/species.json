@@ -55531,7 +55531,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 380,
-   "melee": 38.5,
+   "melee": 35.0,
    "speed": 100,
    "torpor": 1000
   },
@@ -55541,7 +55541,7 @@
    "oxygen": 15.0,
    "food": 300.0,
    "weight": 7.6,
-   "melee": 1.925,
+   "melee": 1.75,
    "speed": 0
   },
   "saddleLevel": 67,
@@ -55678,6 +55678,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Allosaurus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -55708,6 +55712,10 @@
    "combat",
    "boss",
    "transport"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Ankylo": {
@@ -55744,7 +55752,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 250,
-   "melee": 55,
+   "melee": 50.0,
    "speed": 100,
    "torpor": 420
   },
@@ -55754,7 +55762,7 @@
    "oxygen": 15.0,
    "food": 300.0,
    "weight": 5.0,
-   "melee": 2.75,
+   "melee": 2.5,
    "speed": 0
   },
   "saddleLevel": 36,
@@ -55903,6 +55911,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Ankylosaurus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -55937,6 +55949,11 @@
    "combat",
    "transport",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Keeps farming past half its carry weight"
   ]
  },
  "S-Basilosaurus": {
@@ -55973,7 +55990,7 @@
    "oxygen": 150,
    "food": 8000,
    "weight": 700,
-   "melee": 66,
+   "melee": 47.0,
    "speed": 100,
    "torpor": 2000
   },
@@ -55983,7 +56000,7 @@
    "oxygen": 15.0,
    "food": 800.0,
    "weight": 14.0,
-   "melee": 3.3,
+   "melee": 2.35,
    "speed": 0
   },
   "saddleLevel": 60,
@@ -56126,6 +56143,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Basilosaurus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -56149,6 +56170,10 @@
    "transport",
    "harvesting",
    "utility"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Carcharodontosaurus": {
@@ -56184,7 +56209,7 @@
    "oxygen": 150,
    "food": 4000,
    "weight": 650,
-   "melee": 134.2,
+   "melee": 211.0,
    "speed": 100,
    "torpor": 6000
   },
@@ -56194,7 +56219,7 @@
    "oxygen": 0.375,
    "food": 10.0,
    "weight": 13.0,
-   "melee": 6.71,
+   "melee": 10.55,
    "speed": 0
   },
   "saddleLevel": 96,
@@ -56327,6 +56352,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Carcharodontosaurus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -56351,6 +56380,11 @@
    "boss",
    "support",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Replaces half of all Carcharodontosaurus spawns"
   ]
  },
  "S-Ceratosaurus": {
@@ -56386,7 +56420,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 350,
-   "melee": 38.5,
+   "melee": 25.0,
    "speed": 100,
    "torpor": 500
   },
@@ -56396,7 +56430,7 @@
    "oxygen": 15.0,
    "food": 300.0,
    "weight": 7.0,
-   "melee": 1.925,
+   "melee": 1.25,
    "speed": 0
   },
   "saddleLevel": 60,
@@ -56538,6 +56572,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Ceratosaurus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -56562,6 +56600,11 @@
    "combat",
    "boss",
    "support"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Weapons can be used while riding"
   ]
  },
  "S-Daeodon": {
@@ -56616,7 +56659,6 @@
   "saddleArmor": 25,
   "platformLimit": 0,
   "specialAbilities": [
-   "Passive Healing",
    "Quick Regeneration"
   ],
   "attackTypes": [
@@ -56747,6 +56789,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Daeodon"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -56780,6 +56826,13 @@
   "movement": "land",
   "roles": [
    "combat"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Hits an area",
+   "Does not heal",
+   "Starts with Rex-level stats"
   ]
  },
  "S-Deinonychus": {
@@ -56815,7 +56868,7 @@
    "oxygen": 150,
    "food": 1200,
    "weight": 140,
-   "melee": 33,
+   "melee": 30.0,
    "speed": 100,
    "torpor": 180
   },
@@ -56825,7 +56878,7 @@
    "oxygen": 15.0,
    "food": 120.0,
    "weight": 2.8,
-   "melee": 1.65,
+   "melee": 1.5,
    "speed": 0
   },
   "saddleLevel": 32,
@@ -56956,6 +57009,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Deinonychus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -56992,6 +57049,10 @@
    "harvesting",
    "utility",
    "pet"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Deinosuchus": {
@@ -57027,7 +57088,7 @@
    "oxygen": 0,
    "food": 3000,
    "weight": 600,
-   "melee": 66,
+   "melee": 55.0,
    "speed": 100,
    "torpor": 1350
   },
@@ -57037,7 +57098,7 @@
    "oxygen": 0,
    "food": 300.0,
    "weight": 12.0,
-   "melee": 3.3,
+   "melee": 2.75,
    "speed": 0
   },
   "saddleLevel": 74,
@@ -57176,6 +57237,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Deinosuchus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -57207,6 +57272,10 @@
    "tank",
    "scout",
    "transport"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Dire Bear": {
@@ -57243,7 +57312,7 @@
    "oxygen": 270,
    "food": 3000,
    "weight": 650,
-   "melee": 46.2,
+   "melee": 50.0,
    "speed": 100,
    "torpor": 1000
   },
@@ -57253,7 +57322,7 @@
    "oxygen": 27.0,
    "food": 300.0,
    "weight": 13.0,
-   "melee": 2.31,
+   "melee": 2.5,
    "speed": 0
   },
   "saddleLevel": 45,
@@ -57404,6 +57473,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Dire Bear"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -57434,6 +57507,12 @@
    "support",
    "transport",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Halves the weight of metal, metal ingots, obsidian, crystal, stone, polymer and black pearls, plus sand and sulfur",
+   "20% bigger"
   ]
  },
  "S-Doedicurus": {
@@ -57469,7 +57548,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 250,
-   "melee": 35.2,
+   "melee": 32.0,
    "speed": 100,
    "torpor": 800
   },
@@ -57479,7 +57558,7 @@
    "oxygen": 15.0,
    "food": 300.0,
    "weight": 5.0,
-   "melee": 1.76,
+   "melee": 1.6,
    "speed": 0
   },
   "saddleLevel": 34,
@@ -57626,6 +57705,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Doedicurus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -57659,6 +57742,12 @@
    "tank",
    "transport",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Keeps farming past half its carry weight",
+   "Cuts sand weight by 75%"
   ]
  },
  "S-Fasolasuchus": {
@@ -57694,7 +57783,7 @@
    "oxygen": 150,
    "food": 2750,
    "weight": 450,
-   "melee": 55,
+   "melee": 66.0,
    "speed": 100,
    "torpor": 1350
   },
@@ -57704,7 +57793,7 @@
    "oxygen": 15.0,
    "food": 275.0,
    "weight": 9.0,
-   "melee": 2.75,
+   "melee": 3.3,
    "speed": 0
   },
   "saddleLevel": 70,
@@ -57843,6 +57932,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Fasolasuchus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -57871,6 +57964,11 @@
    "support",
    "scout",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Digs up metal instead of flint"
   ]
  },
  "S-Fenrir": {
@@ -57906,7 +58004,7 @@
    "oxygen": 150,
    "food": 2000,
    "weight": 600,
-   "melee": 38.5,
+   "melee": 50.0,
    "speed": 100,
    "torpor": 1225
   },
@@ -57916,7 +58014,7 @@
    "oxygen": 15.0,
    "food": 200.0,
    "weight": 12.0,
-   "melee": 1.925,
+   "melee": 2.5,
    "speed": 0
   },
   "saddleLevel": null,
@@ -58055,6 +58153,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Fenrir"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": null,
@@ -58075,6 +58177,13 @@
   "movement": "land",
   "roles": [
    "combat"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Can be bred",
+   "Lives in snow",
+   "Keeps its abilities from the original ARK"
   ]
  },
  "S-Fire Wyvern": {
@@ -58110,7 +58219,7 @@
    "oxygen": 150,
    "food": 1800,
    "weight": 400,
-   "melee": 88,
+   "melee": 80,
    "speed": 100,
    "torpor": 725
   },
@@ -58120,7 +58229,7 @@
    "oxygen": 15.0,
    "food": 180.0,
    "weight": 8.0,
-   "melee": 4.4,
+   "melee": 4.0,
    "speed": 0
   },
   "saddleLevel": null,
@@ -58358,6 +58467,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Fire Wyvern"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": null,
@@ -58371,6 +58484,10 @@
   "movement": "flyer",
   "roles": [
    "combat"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Griffin": {
@@ -58406,7 +58523,7 @@
    "oxygen": 150,
    "food": 1600,
    "weight": 280,
-   "melee": 247.5,
+   "melee": 27.0,
    "speed": 100,
    "torpor": 1500
   },
@@ -58416,11 +58533,11 @@
    "oxygen": 15.0,
    "food": 160.0,
    "weight": 5.6,
-   "melee": 12.375,
+   "melee": 1.35,
    "speed": 0
   },
   "saddleLevel": null,
-  "saddleType": null,
+  "saddleType": "S-Griffin Saddle",
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": [
@@ -58586,9 +58703,21 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Griffin"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
-  "saddle": null,
+  "saddle": {
+   "items": [
+    "S-Griffin Saddle"
+   ],
+   "levels": {
+    "S-Griffin Saddle": null
+   },
+   "level": null
+  },
   "rideable": true,
   "dododexTags": [
    "Battle Creatures",
@@ -58602,6 +58731,12 @@
    "support",
    "transport",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Flies backwards faster",
+   "Has its own saddle"
   ]
  },
  "S-Ice Wyvern": {
@@ -58637,7 +58772,7 @@
    "oxygen": 150,
    "food": 1800,
    "weight": 400,
-   "melee": 88,
+   "melee": 80,
    "speed": 100,
    "torpor": 725
   },
@@ -58647,7 +58782,7 @@
    "oxygen": 15.0,
    "food": 180.0,
    "weight": 8.0,
-   "melee": 4.4,
+   "melee": 4.0,
    "speed": 0
   },
   "saddleLevel": null,
@@ -58882,6 +59017,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Ice Wyvern"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": null,
@@ -58895,6 +59034,10 @@
   "movement": "flyer",
   "roles": [
    "combat"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Lightning Wyvern": {
@@ -58930,7 +59073,7 @@
    "oxygen": 150,
    "food": 1800,
    "weight": 400,
-   "melee": 88,
+   "melee": 80,
    "speed": 100,
    "torpor": 725
   },
@@ -58940,7 +59083,7 @@
    "oxygen": 15.0,
    "food": 180.0,
    "weight": 8.0,
-   "melee": 4.4,
+   "melee": 4.0,
    "speed": 0
   },
   "saddleLevel": null,
@@ -59176,6 +59319,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Lightning Wyvern"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": null,
@@ -59189,6 +59336,10 @@
   "movement": "flyer",
   "roles": [
    "combat"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Maeguana": {
@@ -59224,7 +59375,7 @@
    "oxygen": 150,
    "food": 2000,
    "weight": 400,
-   "melee": 27.5,
+   "melee": 20.0,
    "speed": 100,
    "torpor": 100
   },
@@ -59234,7 +59385,7 @@
    "oxygen": 15.0,
    "food": 200.0,
    "weight": 8.0,
-   "melee": 1.375,
+   "melee": 1.0,
    "speed": 0
   },
   "saddleLevel": 19,
@@ -59369,6 +59520,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Maeguana"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -59393,7 +59548,12 @@
    "Aureliax"
   ],
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Weapons can be used while riding"
+  ]
  },
  "S-Maewing": {
   "id": "S_MAEWING_2241",
@@ -59428,7 +59588,7 @@
    "oxygen": 150,
    "food": 2000,
    "weight": 400,
-   "melee": 27.5,
+   "melee": 20.0,
    "speed": 100,
    "torpor": 100
   },
@@ -59438,7 +59598,7 @@
    "oxygen": 15.0,
    "food": 200.0,
    "weight": 8.0,
-   "melee": 1.375,
+   "melee": 1.0,
    "speed": 0
   },
   "saddleLevel": 19,
@@ -59579,6 +59739,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Maewing"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -59606,6 +59770,11 @@
   "roles": [
    "transport",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Weapons can be used while riding"
   ]
  },
  "S-Mantis": {
@@ -59641,7 +59810,7 @@
    "oxygen": 150,
    "food": 900,
    "weight": 220,
-   "melee": 35.2,
+   "melee": 34.0,
    "speed": 100,
    "torpor": 350
   },
@@ -59651,7 +59820,7 @@
    "oxygen": 15.0,
    "food": 90.0,
    "weight": 4.4,
-   "melee": 0.88,
+   "melee": 1.7,
    "speed": 0
   },
   "saddleLevel": 45,
@@ -59787,6 +59956,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Mantis"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -59819,6 +59992,11 @@
    "support",
    "harvesting",
    "utility"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Halves the weight of metal, metal ingots, obsidian, crystal, stone, polymer and black pearls"
   ]
  },
  "S-Megalodon": {
@@ -60000,6 +60178,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Megalodon"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -60027,6 +60209,13 @@
    "combat",
    "transport",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Attacks 50% slower but 50% harder",
+   "Jellyfish can't stun or dismount it",
+   "Has the Carcharodontosaurus blood rage"
   ]
  },
  "S-Megalosaurus": {
@@ -60063,7 +60252,7 @@
    "oxygen": 150,
    "food": 2000,
    "weight": 300,
-   "melee": 35.2,
+   "melee": 75.0,
    "speed": 100,
    "torpor": 775
   },
@@ -60073,7 +60262,7 @@
    "oxygen": 15.0,
    "food": 200.0,
    "weight": 6.0,
-   "melee": 1.76,
+   "melee": 3.75,
    "speed": 0
   },
   "saddleLevel": 57,
@@ -60295,6 +60484,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Megalosaurus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -60321,6 +60514,11 @@
    "combat",
    "support",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Stays awake in daytime, still stronger at night"
   ]
  },
  "S-Mosasaurus": {
@@ -60358,7 +60556,7 @@
    "oxygen": 150,
    "food": 8000,
    "weight": 1300,
-   "melee": 110,
+   "melee": 100.0,
    "speed": 100,
    "torpor": 3000
   },
@@ -60368,7 +60566,7 @@
    "oxygen": 15.0,
    "food": 800.0,
    "weight": 26.0,
-   "melee": 5.5,
+   "melee": 5.0,
    "speed": 0
   },
   "saddleLevel": 78,
@@ -60511,6 +60709,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Mosasaurus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -60543,6 +60745,10 @@
    "tank",
    "transport",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Otter": {
@@ -60579,7 +60785,7 @@
    "oxygen": 600,
    "food": 400,
    "weight": 30,
-   "melee": 8.8,
+   "melee": 10.0,
    "speed": 100,
    "torpor": 350
   },
@@ -60589,7 +60795,7 @@
    "oxygen": 60.0,
    "food": 40.0,
    "weight": 0.6,
-   "melee": 0.352,
+   "melee": 0.5,
    "speed": 0
   },
   "saddleLevel": null,
@@ -60736,6 +60942,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Otter"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": null,
@@ -60772,6 +60982,10 @@
    "harvesting",
    "utility",
    "pet"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Plesiosaur": {
@@ -60807,7 +61021,7 @@
    "oxygen": 150,
    "food": 5000,
    "weight": 800,
-   "melee": 82.5,
+   "melee": 75.0,
    "speed": 100,
    "torpor": 1600
   },
@@ -60817,7 +61031,7 @@
    "oxygen": 15.0,
    "food": 500.0,
    "weight": 16.0,
-   "melee": 4.125,
+   "melee": 3.75,
    "speed": 0
   },
   "saddleLevel": 64,
@@ -60959,6 +61173,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Plesiosaur"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -60988,6 +61206,10 @@
    "tank",
    "transport",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Poison Wyvern": {
@@ -61023,7 +61245,7 @@
    "oxygen": 150,
    "food": 1800,
    "weight": 400,
-   "melee": 88,
+   "melee": 80,
    "speed": 100,
    "torpor": 725
   },
@@ -61033,7 +61255,7 @@
    "oxygen": 15.0,
    "food": 180.0,
    "weight": 8.0,
-   "melee": 4.4,
+   "melee": 4.0,
    "speed": 0
   },
   "saddleLevel": null,
@@ -61273,6 +61495,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Poison Wyvern"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": null,
@@ -61286,6 +61512,10 @@
   "movement": "flyer",
   "roles": [
    "combat"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Queen Bee": {
@@ -61322,7 +61552,7 @@
    "oxygen": 150,
    "food": 800,
    "weight": 150,
-   "melee": 28.6,
+   "melee": null,
    "speed": 100,
    "torpor": 400
   },
@@ -61332,7 +61562,7 @@
    "oxygen": 0,
    "food": 0,
    "weight": 0,
-   "melee": 0.0,
+   "melee": null,
    "speed": 0
   },
   "saddleLevel": null,
@@ -61465,13 +61695,24 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": null,
   "dododexTags": null,
   "carriedBy": null,
   "movement": "flyer",
-  "roles": []
+  "roles": [],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Has no hive",
+   "Makes honey while wandering",
+   "Spawns where normal bees do"
+  ]
  },
  "S-Reaper": {
   "id": "S_REAPER_114",
@@ -61506,7 +61747,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 415,
-   "melee": 132,
+   "melee": 85.0,
    "speed": 100,
    "torpor": 925
   },
@@ -61516,7 +61757,7 @@
    "oxygen": 15.0,
    "food": 300.0,
    "weight": 8.3,
-   "melee": 6.6,
+   "melee": 4.25,
    "speed": 0
   },
   "saddleLevel": null,
@@ -61656,6 +61897,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Reaper"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": null,
@@ -61677,6 +61922,10 @@
    "transport",
    "harvesting",
    "utility"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Rex": {
@@ -61714,7 +61963,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 500,
-   "melee": 110,
+   "melee": 62.0,
    "speed": 100,
    "torpor": 1550
   },
@@ -61724,7 +61973,7 @@
    "oxygen": 15.0,
    "food": 300.0,
    "weight": 10.0,
-   "melee": 5.5,
+   "melee": 3.1,
    "speed": 0
   },
   "saddleLevel": 74,
@@ -61864,6 +62113,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Rex"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -61893,6 +62146,10 @@
    "boss",
    "tank",
    "transport"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Rhyniognatha": {
@@ -61928,7 +62185,7 @@
    "oxygen": 800,
    "food": 1600,
    "weight": 1100,
-   "melee": 93.5,
+   "melee": 55.0,
    "speed": 100,
    "torpor": 800
   },
@@ -61938,7 +62195,7 @@
    "oxygen": 80.0,
    "food": 160.0,
    "weight": 22.0,
-   "melee": 4.675,
+   "melee": 2.75,
    "speed": 0
   },
   "saddleLevel": 90,
@@ -62216,6 +62473,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Rhyniognatha"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -62240,6 +62501,12 @@
    "support",
    "transport",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "No slowdown while carrying a creature",
+   "Can be bred (servers can turn this off)"
   ]
  },
  "S-Rock Drake": {
@@ -62275,7 +62542,7 @@
    "oxygen": 150,
    "food": 2000,
    "weight": 400,
-   "melee": 82.5,
+   "melee": 60.0,
    "speed": 100,
    "torpor": 725
   },
@@ -62285,7 +62552,7 @@
    "oxygen": 15.0,
    "food": 200.0,
    "weight": 8.0,
-   "melee": 4.125,
+   "melee": 3.0,
    "speed": 0
   },
   "saddleLevel": 75,
@@ -62430,6 +62697,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Rock Drake"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -62460,6 +62731,10 @@
    "scout",
    "transport",
    "utility"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Shinehorn": {
@@ -62495,7 +62770,7 @@
    "oxygen": 180,
    "food": 450,
    "weight": 100,
-   "melee": 7.7,
+   "melee": 12.0,
    "speed": 100,
    "torpor": 60
   },
@@ -62505,7 +62780,7 @@
    "oxygen": 19.8,
    "food": 45.0,
    "weight": 2.0,
-   "melee": 0.4235,
+   "melee": 0.6,
    "speed": 0
   },
   "saddleLevel": null,
@@ -62642,6 +62917,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Shinehorn"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": null,
@@ -62669,6 +62948,11 @@
   "movement": "land",
   "roles": [
    "pet"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Makes knocked-out wild creatures eat faster, so they tame faster (servers can turn this off)"
   ]
  },
  "S-Snow Owl": {
@@ -62705,7 +62989,7 @@
    "oxygen": 150,
    "food": 2000,
    "weight": 375,
-   "melee": 198,
+   "melee": 25.0,
    "speed": 100,
    "torpor": 600
   },
@@ -62715,7 +62999,7 @@
    "oxygen": 15.0,
    "food": 200.0,
    "weight": 7.5,
-   "melee": 9.9,
+   "melee": 1.25,
    "speed": 0
   },
   "saddleLevel": 61,
@@ -62863,6 +63147,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Snow Owl"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -62888,6 +63176,14 @@
    "scout",
    "transport",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Weapons can be used while riding",
+   "Flies backwards",
+   "Heals twice as much as a normal owl",
+   "Takes 30% more food to tame"
   ]
  },
  "S-Spinosaurus": {
@@ -62924,7 +63220,7 @@
    "oxygen": 650,
    "food": 2600,
    "weight": 350,
-   "melee": 66,
+   "melee": 60,
    "speed": 100,
    "torpor": 850
   },
@@ -62934,7 +63230,7 @@
    "oxygen": 65.0,
    "food": 260.0,
    "weight": 7.0,
-   "melee": 3.3,
+   "melee": 3.0,
    "speed": 0
   },
   "saddleLevel": 71,
@@ -63082,6 +63378,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Spinosaurus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -63111,6 +63411,10 @@
    "tank",
    "transport",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Therizinosaurus": {
@@ -63147,7 +63451,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 365,
-   "melee": 66,
+   "melee": 52.0,
    "speed": 100,
    "torpor": 925
   },
@@ -63157,7 +63461,7 @@
    "oxygen": 15.0,
    "food": 300.0,
    "weight": 7.3,
-   "melee": 3.3,
+   "melee": 2.6,
    "speed": 0
   },
   "saddleLevel": 69,
@@ -63309,6 +63613,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Therizinosaur"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -63341,6 +63649,10 @@
    "combat",
    "transport",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Thylacoleo": {
@@ -63377,7 +63689,7 @@
    "oxygen": 200,
    "food": 1500,
    "weight": 400,
-   "melee": 38.5,
+   "melee": 40.0,
    "speed": 100,
    "torpor": 700
   },
@@ -63387,7 +63699,7 @@
    "oxygen": 20.0,
    "food": 150.0,
    "weight": 8.0,
-   "melee": 1.925,
+   "melee": 2.0,
    "speed": 0
   },
   "saddleLevel": 51,
@@ -63531,6 +63843,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Thylacoleo"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -63563,6 +63879,10 @@
   "roles": [
    "combat",
    "transport"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Triceratops": {
@@ -63586,8 +63906,8 @@
   "sizeClass": "Large",
   "tamingMethod": "Knockout",
   "tamingType": "Violent taming with tranquilizers",
-  "preferredKibble": "Simple Kibble",
-  "favoriteFood": "Simple Kibble",
+  "preferredKibble": "Exceptional Kibble",
+  "favoriteFood": "Exceptional Kibble",
   "tamingSpeed": "Moderate",
   "torpor": {
    "baseValue": 3000,
@@ -63600,7 +63920,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 500,
-   "melee": 35.2,
+   "melee": 60,
    "speed": 100,
    "torpor": 3000
   },
@@ -63610,7 +63930,7 @@
    "oxygen": 15.0,
    "food": 300.0,
    "weight": 10.0,
-   "melee": 1.76,
+   "melee": 3.0,
    "speed": 0
   },
   "saddleLevel": 16,
@@ -63757,6 +64077,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Triceratops"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -63788,6 +64112,14 @@
    "tank",
    "transport",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Starts with Rex-level stats",
+   "Ram does up to 1,000 damage",
+   "Takes far less damage to the head and reflects it",
+   "Hits harder in a group"
   ]
  },
  "S-Unicorn": {
@@ -63823,7 +64155,7 @@
    "oxygen": 150,
    "food": 1500,
    "weight": 350,
-   "melee": 13.2,
+   "melee": 12,
    "speed": 100,
    "torpor": 420
   },
@@ -63833,7 +64165,7 @@
    "oxygen": 15.0,
    "food": 150.0,
    "weight": 7.0,
-   "melee": 0.66,
+   "melee": 0.6,
    "speed": 0
   },
   "saddleLevel": null,
@@ -63968,6 +64300,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Unicorn"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": null,
@@ -63992,6 +64328,11 @@
   "movement": "land",
   "roles": [
    "transport"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Replaces half of all Unicorn spawns"
   ]
  },
  "S-Velonasaur": {
@@ -64028,7 +64369,7 @@
    "oxygen": 225,
    "food": 2250,
    "weight": 325,
-   "melee": 176,
+   "melee": 32.0,
    "speed": 100,
    "torpor": 400
   },
@@ -64038,7 +64379,7 @@
    "oxygen": 22.5,
    "food": 225.0,
    "weight": 6.5,
-   "melee": 8.8,
+   "melee": 1.6,
    "speed": 0
   },
   "saddleLevel": 27,
@@ -64177,6 +64518,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Velonasaur"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -64208,6 +64553,11 @@
    "tank",
    "scout",
    "transport"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Weapons can be used while riding"
   ]
  },
  "Ammonite": {
@@ -100664,7 +101014,7 @@
    "oxygen": 150,
    "food": 1000,
    "weight": 300,
-   "melee": 52,
+   "melee": 45,
    "speed": 100,
    "torpor": 500
   },
@@ -100674,7 +101024,7 @@
    "oxygen": 15.0,
    "food": 100.0,
    "weight": 6.0,
-   "melee": 2.08,
+   "melee": 2.25,
    "speed": 0
   },
   "saddleLevel": null,
@@ -100824,6 +101174,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Pyromane"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants-fantastic-tames"
    }
   },
   "saddle": null,
@@ -100843,6 +101197,10 @@
   "movement": "land",
   "roles": [
    "pet"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Dreadmare": {
@@ -100864,8 +101222,8 @@
   "sizeClass": "Large",
   "tamingMethod": "Knockout",
   "tamingType": "Knockout, with its own custom kibble (unlocked at level 30)",
-  "preferredKibble": "Exceptional Kibble",
-  "favoriteFood": "Exceptional Kibble",
+  "preferredKibble": null,
+  "favoriteFood": null,
   "tamingSpeed": "Moderate",
   "torpor": {
    "baseValue": 600,
@@ -100878,7 +101236,7 @@
    "oxygen": 150,
    "food": 1750,
    "weight": 450,
-   "melee": 48,
+   "melee": 23.0,
    "speed": 100,
    "torpor": 600
   },
@@ -100888,7 +101246,7 @@
    "oxygen": 15.0,
    "food": 175.0,
    "weight": 9.0,
-   "melee": 2.4,
+   "melee": 1.15,
    "speed": 0
   },
   "saddleLevel": null,
@@ -101031,6 +101389,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Dreadmare"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants-fantastic-tames"
    }
   },
   "saddle": null,
@@ -101042,6 +101404,11 @@
    "scout",
    "transport",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Tamed with its own custom kibble, unlocked at level 30"
   ]
  },
  "S-Acrocanthosaurus": {
@@ -101076,7 +101443,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 600,
-   "melee": 100,
+   "melee": 58.0,
    "speed": 100,
    "torpor": 800
   },
@@ -101086,7 +101453,7 @@
    "oxygen": 15.0,
    "food": 300.0,
    "weight": 12.0,
-   "melee": 5.0,
+   "melee": 2.9,
    "speed": 0
   },
   "saddleLevel": 77,
@@ -101236,6 +101603,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Acrocanthosaurus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -101255,7 +101626,11 @@
    "Tusoteuthis"
   ],
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
+  ]
  },
  "S-Andrewsarchus": {
   "id": "S_ANDREWSARCHUS_602",
@@ -101273,7 +101648,7 @@
   "habitat": "Cold regions, coastlines, tundra — Fjordur DLC",
   "realWorldBasis": "Andrewsarchus mongoliensis (real prehistoric hoofed predator, related to whales and hippos)",
   "sizeClass": "Large",
-  "tamingMethod": "Passive (Honey Ride)",
+  "tamingMethod": "Knockout",
   "tamingType": "Wear Ghillie suit. Drop Giant Bee Honey on the ground near it. While it eats, sprint up and mount it. Steer in the direction of the lit arrow indicators. Dismount before the red rage bar fills completely. Repeat until tamed.",
   "preferredKibble": "Superior Kibble",
   "favoriteFood": "Giant Bee Honey",
@@ -101289,7 +101664,7 @@
    "oxygen": 650,
    "food": 2174,
    "weight": 500,
-   "melee": 100,
+   "melee": 41.0,
    "speed": 100,
    "torpor": 800
   },
@@ -101299,7 +101674,7 @@
    "oxygen": 65.0,
    "food": 217.4,
    "weight": 10.0,
-   "melee": 5.0,
+   "melee": 2.05,
    "speed": 0
   },
   "saddleLevel": 74,
@@ -101441,6 +101816,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Andrewsarchus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -101475,7 +101854,14 @@
    "boss",
    "tank",
    "support"
-  ]
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Lives in grassland",
+   "Its saddle comes from yellow and red supply drops"
+  ],
+  "tamingNotes": "The original honey ride also works."
  },
  "S-Argentavis": {
   "id": "S_ARGENTAVIS_603",
@@ -101509,7 +101895,7 @@
    "oxygen": 150,
    "food": 2000,
    "weight": 400,
-   "melee": 100,
+   "melee": 25.0,
    "speed": 100,
    "torpor": 600
   },
@@ -101519,7 +101905,7 @@
    "oxygen": 15.0,
    "food": 200.0,
    "weight": 8.0,
-   "melee": 5.0,
+   "melee": 1.25,
    "speed": 0
   },
   "saddleLevel": 62,
@@ -101732,6 +102118,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Argentavis"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -101760,6 +102150,10 @@
    "transport",
    "harvesting",
    "utility"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Castoroides": {
@@ -101794,7 +102188,7 @@
    "oxygen": 750,
    "food": 2000,
    "weight": 300,
-   "melee": 100,
+   "melee": 28.0,
    "speed": 100,
    "torpor": 350
   },
@@ -101804,7 +102198,7 @@
    "oxygen": 75.0,
    "food": 200.0,
    "weight": 6.0,
-   "melee": 4.0,
+   "melee": 1.4,
    "speed": 0
   },
   "saddleLevel": 61,
@@ -101952,6 +102346,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Castoroides"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -101988,6 +102386,10 @@
    "transport",
    "harvesting",
    "pet"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Cat": {
@@ -102022,7 +102424,7 @@
    "oxygen": 150,
    "food": 450,
    "weight": 60,
-   "melee": 100,
+   "melee": 10.0,
    "speed": 100,
    "torpor": 75
   },
@@ -102032,7 +102434,7 @@
    "oxygen": 15.0,
    "food": 45.0,
    "weight": 1.2,
-   "melee": 5.0,
+   "melee": 0.5,
    "speed": 0
   },
   "saddleLevel": null,
@@ -102171,6 +102573,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Cat"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": null,
@@ -102203,6 +102609,10 @@
   "roles": [
    "combat",
    "pet"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Direwolf": {
@@ -102237,7 +102647,7 @@
    "oxygen": 150,
    "food": 1200,
    "weight": 170,
-   "melee": 100,
+   "melee": 33.0,
    "speed": 100,
    "torpor": 450
   },
@@ -102247,11 +102657,11 @@
    "oxygen": 15.0,
    "food": 120.0,
    "weight": 3.4,
-   "melee": 5.0,
+   "melee": 1.65,
    "speed": 0
   },
   "saddleLevel": null,
-  "saddleType": null,
+  "saddleType": "S-Direwolf Saddle",
   "saddleArmor": 20,
   "platformLimit": 0,
   "specialAbilities": [
@@ -102395,9 +102805,21 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Direwolf"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
-  "saddle": null,
+  "saddle": {
+   "items": [
+    "S-Direwolf Saddle"
+   ],
+   "levels": {
+    "S-Direwolf Saddle": null
+   },
+   "level": null
+  },
   "rideable": true,
   "dododexTags": [
    "Battle Creatures",
@@ -102426,6 +102848,12 @@
    "transport",
    "harvesting",
    "pet"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "About 30% bigger",
+   "Has its own saddle, from purple and yellow supply drops"
   ]
  },
  "S-Desmodus": {
@@ -102460,7 +102888,7 @@
    "oxygen": 150,
    "food": 1600,
    "weight": 350,
-   "melee": 100,
+   "melee": 40.0,
    "speed": 100,
    "torpor": 450
   },
@@ -102470,7 +102898,7 @@
    "oxygen": 15.0,
    "food": 160.0,
    "weight": 7.0,
-   "melee": 5.0,
+   "melee": 2.0,
    "speed": 0
   },
   "saddleLevel": 74,
@@ -102659,6 +103087,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Desmodus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -102683,6 +103115,10 @@
    "combat",
    "support",
    "scout"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Managarmr": {
@@ -102717,7 +103153,7 @@
    "oxygen": 150,
    "food": 2000,
    "weight": 300,
-   "melee": 100,
+   "melee": 35.0,
    "speed": 100,
    "torpor": 800
   },
@@ -102727,7 +103163,7 @@
    "oxygen": 15.0,
    "food": 200.0,
    "weight": 6.0,
-   "melee": 5.0,
+   "melee": 1.75,
    "speed": 0
   },
   "saddleLevel": 66,
@@ -102869,6 +103305,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Managarmr"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -102891,6 +103331,14 @@
    "combat",
    "support",
    "transport"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Ice breath does 20 instead of 15",
+   "No real limit on strafes and dashes once tamed",
+   "Strafes and dashes cost half the stamina",
+   "Forward dash reaches twice as far"
   ]
  },
  "S-Megaraptor": {
@@ -102925,7 +103373,7 @@
    "oxygen": 150,
    "food": 2250,
    "weight": 325,
-   "melee": 100,
+   "melee": 25.0,
    "speed": 100,
    "torpor": 400
   },
@@ -102935,7 +103383,7 @@
    "oxygen": 15.0,
    "food": 225.0,
    "weight": 6.5,
-   "melee": 5.0,
+   "melee": 1.25,
    "speed": 0
   },
   "saddleLevel": 60,
@@ -103080,6 +103528,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Megaraptor"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -103102,6 +103554,13 @@
   "movement": "land",
   "roles": [
    "combat"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Weapons can be used while riding",
+   "Triple damage when hunting alone, instead of double",
+   "Regenerates like an Argentavis when it eats a corpse"
   ]
  },
  "S-Ossidon": {
@@ -103120,10 +103579,10 @@
   "habitat": "Arctic tundra, frozen wastelands — Lost Colony (Arat Prime); cold biomes on Ragnarok, Valguero, The Center",
   "realWorldBasis": "Primate (bio-engineered apex predator)",
   "sizeClass": "Massive",
-  "tamingMethod": "Special (Ride and Roll)",
+  "tamingMethod": "Knockout",
   "tamingType": "Shoot with tranquilizers until at approximately half torpor. Mount the dazed Ossidon (interact with its back). A timer appears on screen — during this window, steer the Ossidon as it rolls its dung ball and guide small/medium creatures into it. Creature deaths during rolling give bonus progress. Dismount before time expires. Repeat with more tranquilizers until tamed. Feed Exceptional Kibble once unconscious.",
-  "preferredKibble": "Exceptional Kibble",
-  "favoriteFood": "Exceptional Kibble",
+  "preferredKibble": null,
+  "favoriteFood": "S-Ossidon Potion",
   "tamingSpeed": "Slow (requires multiple rounds)",
   "torpor": {
    "baseValue": 1550,
@@ -103136,7 +103595,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 500,
-   "melee": 100,
+   "melee": 135,
    "speed": 100,
    "torpor": 1550
   },
@@ -103146,7 +103605,7 @@
    "oxygen": 15.0,
    "food": 300.0,
    "weight": 10.0,
-   "melee": 5.0,
+   "melee": 6.75,
    "speed": 0
   },
   "saddleLevel": 74,
@@ -103287,6 +103746,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Ossidon"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -103312,6 +103775,13 @@
    "combat",
    "boss",
    "tank"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Last claw hit does triple damage instead of double",
+   "Rider bonus stacks to 50 instead of 20",
+   "Grows up to 2.5 times its size with levels"
   ]
  },
  "Grand Tortugar": {
@@ -115775,7 +116245,7 @@
    "oxygen": 150,
    "food": 1200,
    "weight": 150,
-   "melee": 20,
+   "melee": 15.0,
    "speed": 100,
    "torpor": 80
   },
@@ -115785,7 +116255,7 @@
    "oxygen": 15.0,
    "food": 120.0,
    "weight": 3.0,
-   "melee": 1.0,
+   "melee": 0.75,
    "speed": 0
   },
   "saddleLevel": 40,
@@ -115943,6 +116413,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Araneo"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -115975,6 +116449,13 @@
   "roles": [
    "combat",
    "scout"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Bigger and hairier",
+   "Runs twice as fast once tamed",
+   "Uses less stamina to run and attack"
   ]
  },
  "S-Giganotosaurus": {
@@ -116009,7 +116490,7 @@
    "oxygen": 150,
    "food": 4000,
    "weight": 700,
-   "melee": 1200,
+   "melee": 1000.0,
    "speed": 100,
    "torpor": 10000
   },
@@ -116019,7 +116500,7 @@
    "oxygen": 0.375,
    "food": 10.0,
    "weight": 7.0,
-   "melee": 60.0,
+   "melee": 50.0,
    "speed": 0
   },
   "saddleLevel": 96,
@@ -116161,6 +116642,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Giganotosaurus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -116187,6 +116672,13 @@
    "support",
    "transport",
    "harvesting"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Replaces half of all Giganotosaurus spawns",
+   "Twice the starting stamina",
+   "Heavy Stomp hits 30% harder"
   ]
  },
  "S-Helicoprion": {
@@ -116221,7 +116713,7 @@
    "oxygen": 150,
    "food": 2000,
    "weight": 500,
-   "melee": 30,
+   "melee": 50.0,
    "speed": 100,
    "torpor": 800
   },
@@ -116231,7 +116723,7 @@
    "oxygen": 15,
    "food": 200.0,
    "weight": 12.5,
-   "melee": 1.5,
+   "melee": 2.5,
    "speed": 0
   },
   "saddleLevel": 91,
@@ -116368,6 +116860,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Helicoprion"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -116388,7 +116884,13 @@
   "movement": "water",
   "roles": [
    "combat"
-  ]
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Weapons can be used while riding"
+  ],
+  "tamingNotes": "Can also be tamed passively, like the normal one."
  },
  "S-Hesperornis": {
   "id": "S_HESPERORNIS_2342",
@@ -116422,7 +116924,7 @@
    "oxygen": 150,
    "food": 900,
    "weight": 70,
-   "melee": 18,
+   "melee": 1.0,
    "speed": 100,
    "torpor": 300
   },
@@ -116432,7 +116934,7 @@
    "oxygen": 15.0,
    "food": 90.0,
    "weight": 1.4,
-   "melee": 0.9,
+   "melee": 0.05,
    "speed": 0
   },
   "saddleLevel": null,
@@ -116578,6 +117080,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Hesperornis"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": null,
@@ -116592,6 +117098,11 @@
   "roles": [
    "harvesting",
    "pet"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Makes knocked-out wild creatures eat faster, so they tame faster (servers can turn this off)"
   ]
  },
  "S-Magmasaur": {
@@ -116626,7 +117137,7 @@
    "oxygen": 200,
    "food": 2000,
    "weight": 550,
-   "melee": 50,
+   "melee": null,
    "speed": 100,
    "torpor": 725
   },
@@ -116636,7 +117147,7 @@
    "oxygen": 20.0,
    "food": 200.0,
    "weight": 11.0,
-   "melee": 1.5,
+   "melee": null,
    "speed": 0
   },
   "saddleLevel": 95,
@@ -116781,6 +117292,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Magmasaur"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -116809,6 +117324,15 @@
    "support",
    "harvesting",
    "utility"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Higher starting damage",
+   "Wider attacks",
+   "Taunt halves the damage it takes",
+   "Can be set to harvest metal, stone, flint, crystal or obsidian",
+   "Smelts faster than a refining forge"
   ]
  },
  "S-Yutyrannus": {
@@ -116843,7 +117367,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 500,
-   "melee": 62,
+   "melee": 55.0,
    "speed": 100,
    "torpor": 1550
   },
@@ -116853,7 +117377,7 @@
    "oxygen": 15.0,
    "food": 300.0,
    "weight": 10.0,
-   "melee": 3.1,
+   "melee": 2.75,
    "speed": 0
   },
   "saddleLevel": 80,
@@ -116997,6 +117521,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Yutyrannus"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -117026,6 +117554,10 @@
    "transport",
    "harvesting",
    "utility"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
   ]
  },
  "S-Gargantar": {
@@ -117187,6 +117719,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Gargantar"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "saddle": {
@@ -117207,7 +117743,16 @@
    "harvesting",
    "utility"
   ],
-  "tamingNotes": "Let it inhale you, feed it armor from inside, then mount it and gather the resources it asks for."
+  "tamingNotes": "Let it inhale you, feed it armor from inside, then mount it and gather the resources it asks for.",
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Cuts metal, crystal, obsidian, stone and wood weight by 70%",
+   "Can be set to harvest chosen resources",
+   "Flies twice as fast in its slow sprint",
+   "Holds its dive speed longer",
+   "20% bigger"
+  ]
  },
  "Concavenator": {
   "id": "CONCAVENATOR_2300",
@@ -133946,6 +134491,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Khoron"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "equipment": [
@@ -133970,7 +134519,13 @@
    "combat",
    "tank"
   ],
-  "tamingNotes": "Down one head at a time (tranqs for the poison head, explosives or a shield for the stone head), mount it, and finish that head's mini-game."
+  "tamingNotes": "Down one head at a time (tranqs for the poison head, explosives or a shield for the stone head), mount it, and finish that head's mini-game.",
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Double the breeding range",
+   "Dives and sprints 50% faster"
+  ]
  },
  "S-Lumina": {
   "id": "S_LUMINA_2506",
@@ -134113,6 +134668,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Lumina"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "equipment": [
@@ -134138,6 +134697,11 @@
   "movement": "flyer",
   "roles": [
    "combat"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Weapons can be used while riding (PvE)"
   ]
  },
  "S-Umbra": {
@@ -134283,6 +134847,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Umbra"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "equipment": [
@@ -134308,6 +134876,11 @@
   "movement": "flyer",
   "roles": [
    "combat"
+  ],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Weapons can be used while riding (PvE)"
   ]
  },
  "S-Qilin": {
@@ -134439,6 +135012,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Qilin"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "equipment": [
@@ -134463,7 +135040,12 @@
   "carriedBy": [],
   "movement": "flyer",
   "roles": [],
-  "tamingNotes": "Ride it with its food on your hotbar, fly through the wind rings, win the balance mini-game, feed it, and repeat."
+  "tamingNotes": "Ride it with its food on your hotbar, fly through the wind rings, win the balance mini-game, feed it, and repeat.",
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Weapons can be used while riding (PvE)"
+  ]
  },
  "S-Xeranox": {
   "id": "S_XERANOX_2509",
@@ -134596,6 +135178,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Xeranox"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "equipment": [
@@ -134621,7 +135207,12 @@
   "roles": [
    "combat"
   ],
-  "tamingNotes": "Let it eat strong tames of yours until its bar fills, mount it with a Drake Claw, then kill the marked targets in order before time runs out."
+  "tamingNotes": "Let it eat strong tames of yours until its bar fills, mount it with a Drake Claw, then kill the marked targets in order before time runs out.",
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Halves the weight of gold ore, metal ore, crystal and alchemy crystals"
+  ]
  },
  "S-Zuffin": {
   "id": "S_ZUFFIN_2510",
@@ -134752,6 +135343,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": "Zuffin"
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "equipment": [
@@ -134768,7 +135363,11 @@
   ],
   "movement": "flyer",
   "roles": [],
-  "tamingNotes": "Drop meat for it, pick it up, finish the three mini-games, feed it meat, and repeat."
+  "tamingNotes": "Drop meat for it, pick it up, finish the three mini-games, feed it meat, and repeat.",
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation"
+  ]
  },
  "S-Titanoscorpius": {
   "id": "S_TITANOSCORPIUS_2511",
@@ -134833,10 +135432,14 @@
    "speed": 0
   },
   "saddleLevel": null,
-  "saddleType": null,
+  "saddleType": "S-Titanoscorpius Saddle",
   "platformLimit": null,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Bleed Immunity"
+  ],
+  "attackTypes": [
+   "Stinger Attack"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -134898,7 +135501,7 @@
    null,
    null
   ],
-  "rideable": null,
+  "rideable": true,
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
@@ -134921,6 +135524,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "modPage": {
+    "checkedAt": "2026-12-22",
+    "source": "curseforge.com s-dino-variants"
    }
   },
   "statScalingTamed": {
@@ -134933,11 +135540,31 @@
    "melee": 0.1,
    "speed": 0.01
   },
-  "saddle": null,
+  "saddle": {
+   "items": [
+    "S-Titanoscorpius Saddle",
+    "S-Titanoscorpius Platform Saddle"
+   ],
+   "levels": {
+    "S-Titanoscorpius Saddle": null,
+    "S-Titanoscorpius Platform Saddle": null
+   },
+   "level": null
+  },
   "dododexTags": null,
   "carriedBy": null,
   "movement": "land",
-  "roles": []
+  "roles": [],
+  "variantNotes": [
+   "Once tamed: 10% more damage, 10% faster, 10% less health",
+   "Immune to radiation",
+   "Spawns near mountains on every map",
+   "Better starting stats than a Rex",
+   "6 times the size of a normal scorpion",
+   "New stinger attack",
+   "Immune to bleed",
+   "Can't be crossbred"
+  ]
  },
  "Moro Rex Gen 2": {
   "id": "MORO_REX_GEN_2_2512",

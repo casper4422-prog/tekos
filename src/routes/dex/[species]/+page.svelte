@@ -162,6 +162,7 @@
 		{@const saddleLevels = saddle?.levels ?? {}}
 		{@const attacks = Array.isArray(s.attackTypes) ? (s.attackTypes as string[]) : []}
 		{@const passives = Array.isArray(s.specialAbilities) ? (s.specialAbilities as string[]) : []}
+		{@const variantNotes = Array.isArray(s.variantNotes) ? (s.variantNotes as string[]) : []}
 		{@const carriedBy = Array.isArray(s.carriedBy) ? (s.carriedBy as string[]) : []}
 		{@const canCarry = Array.isArray(s.canCarry) ? (s.canCarry as string[]) : []}
 		{@const maps = Array.isArray(s.spawnMaps) ? (s.spawnMaps as unknown[]) : []}
@@ -328,6 +329,17 @@
 							<div class="cmp-identity">
 								<div class="cmp-species">{roles.map((r) => String(r)).join(' · ')}</div>
 								<div class="cmp-nick">{roles.length} {roles.length === 1 ? 'role' : 'roles'} assigned</div>
+							</div>
+						</div>
+					{/if}
+
+					{#if variantNotes.length}
+						<div class="compact {catClass} dossier">
+							<span class="cmp-tier">S- Extras</span>
+							<div class="cmp-identity wide">
+								<ul class="cmp-nick dossier-text extras">
+									{#each variantNotes as note}<li>{note}</li>{/each}
+								</ul>
 							</div>
 						</div>
 					{/if}
@@ -927,6 +939,7 @@
 	white-space: normal;
 }
 
+.extras { margin: 0; padding-left: 16px; }
 .carry-list { margin-top: 8px; }
 .carry-list summary {
 	font-family: var(--tek-mono);
