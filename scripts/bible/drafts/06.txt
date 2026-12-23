@@ -1,0 +1,152 @@
+# Sabertooth | Knockout, Regular Kibble
+W: I saw the paw prints, and I saw that they were on top of mine. The Sabertooth lives among the mountains and the snow, often in pairs, and it attacks the moment it catches sight of you. It is quick, it is sure on its feet, and it handles a fall far better than I do. A survivor new to the island should stay out of the high country until they have friends, armor, and somewhere to run to. I had one of the three. I found, rather quickly, a tree.
+D: Darts and regular kibble are all it asks, provided that you can deal with its companion first. It is a fine mount for the cold and the dark, agile enough for caves where larger beasts cannot follow. Tribes value it too for its harvest, as its claws take hide and chitin from a carcass with little waste. It purrs. I was not told that it purred. I might have come up here sooner.
+w Behavior: Mountains and cold areas; attacks on sight; mostly in pairs
+w Abilities: Takes less fall damage
+d @Our data, from the wiki: Regular Kibble, saddle at level 37; harvests hide and chitin
+
+# Sabertooth Salmon | Fish Basket
+W: They are salmon with fangs. I do not know how else to begin. A school of them drifts along as calmly as you please, and scatters when a person enters the water. That would be the end of it, had I not poked one. A wounded salmon does not flee, and neither do its friends. They came back together in a perfect fury, and every bite took something out of me, breath as well as strength. I have since apologized to several fish.
+D: It may be kept, if one brings a fish basket and has a reason. It will grow with experience, but it does not feed from a trough, and it carries no riders. I know of a better use. Two of the island's friendliest creatures, the Otter and the Hesperornis, can be won with a fresh fish, and this one impresses them more than most. I would rather be the person who brings the salmon than the person who owns it.
+w Behavior: Swims away from people; if one is hurt, the whole school attacks
+w Abilities, Bite: Drains stamina and oxygen
+d Taming: Caught with a Fish Basket; can level; does not eat from a trough
+d @ark.wiki.gg/wiki/Hesperornis (Taming): Works better than Piranha or Coelacanth for taming Hesperornis
+
+# Sarcosuchus | Knockout, Regular Kibble
+W: Somebody should put up a sign. The Sarcosuchus lies in the river without moving at all, and one's eye passes over it as over any other log. It has had a very long time to become good at this. When it does move there is no between. It leaps, it closes, and it takes hold of its victim and rolls. Even piranhas clear a path for it. It will come up the bank after you as well, a thing I had been told not to worry about.
+D: Lure it ashore and shoot from high ground, then offer regular kibble or prime fish. In the saddle it is a wonderful all-purpose beast for wet country. It turns on the spot to bite whatever is behind it, leaps at what is in front, and in the water strikes twice as fast. A small enough victim gets the roll. Let it float for a moment and it is as fresh as ever. I float beside mine on hot days. People stare.
+w Behavior: Lies still in rivers and ambushes; comes onto land to kill
+w Abilities: Leap; Death Roll on small to medium targets / Scares piranhas
+d @Our data, from the wiki: Regular Kibble, Raw Prime Fish Meat, saddle at level 35
+d Abilities: Surprise Bite hits to the side or behind / Attacks twice as fast while swimming / Recovers stamina almost at once when still in the water
+
+# Spinosaurus | Knockout, Exceptional Kibble
+W: A sail came around the bend of the river. I had time to think it was a boat. The Spinosaurus is master of the waterways, and while it hunts fish by preference, it considers the whole bank to be its own. It is less hasty than other great hunters and may not trouble with you at a distance. Close to, it will. The water itself seems to give it strength, and I have watched one come out of the shallows quicker and angrier than it went in. I now camp uphill.
+D: Attack it from a ledge or the air, never on foot, and have exceptional kibble ready. It is the best of both worlds: a river mount that can hold its own on land. On four legs it runs. On two it turns freely and uses its claws, which strike harder than its jaws. Keep it wet if you can. A dip in any water leaves it stronger, faster, and quicker to heal for a while. It is the only creature I know that is improved by rain.
+w Behavior: Rivers and swamps; hunts fish; territorial with a fairly small aggression range
+w Abilities, Hydration: Stronger and faster after touching water
+d Combat: Attack from a ledge or a flyer
+d @Our data, from the wiki: Exceptional Kibble, saddle at level 71
+d Abilities: Four legs is faster; two legs uses claws and turns on the spot / Water gives 15% damage, 20% speed and 25% health regeneration for 30 seconds
+
+# Stegosaurus | Knockout, Regular Kibble
+W: I have always thought that it looks like a small hill that has been decorated. The Stegosaurus grazes in peace and would not dream of beginning a quarrel. If one is attacked, though, the others come to its aid, and the spikes on those tails are as long as my arm. I watched a Raptor learn this. It had evidently expected something slower. The herd was eating again before the dust came down, and I made a note to respect vegetarians.
+D: It is easy to outpace and a pleasure to tame, with regular kibble. What a sensible mount it is. The plates change to suit the work: hardened, they halve every blow and help it to fell trees; heavy, they let its tail slow what it strikes; sharpened, they cut through armor. The rider sits between them and can scarcely be knocked off. Its tail can also pin a wounded enemy in place. I trust very few things here. I trust this.
+w Behavior: Not aggressive; swings its spiked tail when provoked; herds defend each other
+d @Our data, from the wiki: Regular Kibble, saddle at level 26
+d Abilities: Hardened plates halve damage and suit wood; heavy plates slow targets and suit thatch; sharpened plates pierce armor and suit berries / Plates protect the rider from being dismounted / Impale holds a hurt target and drains its stamina
+
+# Tapejara | Knockout, Superior Kibble
+W: It landed on the side of a tree and simply stayed there, as if that were a floor. The Tapejara lives where the land stands on end, among cliffs and redwoods, and it flits from one upright perch to another. The slightest alarm sends it off. It seldom climbs very high, which makes it easier to follow, though it turns so neatly that I have several times lost one behind a tree I was already looking at. It has a crest like a flag, and wears it well.
+D: Being so shy, it is best caught with a bola or taken by surprise, and superior kibble is worth the expense. It is a flyer for difficult places. It moves in the air as freely as a swimmer in water, sideways, backward, straight up and straight down, and it will cling to a wall while you rest. It carries two friends besides its rider, and small prey in its claws. I visited every ledge on the north cliff in a day. I had been trying for a month.
+w Behavior: Cliffs and redwoods; stays fairly low; flees at any danger
+d @Our data, from the wiki: Superior Kibble, saddle at level 55
+d Abilities: Flies in every direction / Lands on vertical surfaces / 1 rider and 2 passengers / Grabs targets up to 40 drag weight
+
+# Terror Bird | Knockout, Regular Kibble
+W: I laughed, which was unwise. It looks so much like an angry hen. The Terror Bird runs in threes, and it runs far better than we do. It attacks at once and does not give up. The redwoods are full of them, or feel it. Its wings are too small for flying, but I should warn you that they are not too small for gliding, and that a ravine is not the safety that one imagines. I did get away. I climbed something. It stood underneath and looked at me for an hour.
+D: Get up onto a rock where it cannot follow, and it is quite helpless, and rather sulky. Regular kibble mends its temper. It is a fast and nimble mount for open ground and a great pleasure to ride. From a height it will spread its wings and sail along. Do take care at the end, however. It can glide, but it has never really learned to land, and a fall hurts it as much as it would hurt you.
+w Behavior: Extremely aggressive, groups of 3, most common in the redwoods; easily outruns people
+d Combat: Cannot hurt you if it cannot reach you
+d @Our data, from the wiki: Regular Kibble, saddle at level 33
+d Abilities, Glide: Glides, but takes normal fall damage
+
+# Therizinosaur | Knockout, Exceptional Kibble
+W: It eats leaves. I repeated this to myself as I backed away. The Therizinosaur wanders about in apparent good humor, and an observer who did not look at its hands might suppose it harmless. Look at its hands. Come within what it feels to be its own space, and it will open you as it would a branch. I have seen armor that had been through this. The cuts were perfectly clean. It went back to its leaves, and I found that I was in no mood for salad.
+D: It takes a sturdy trap, a good many darts, and exceptional kibble. I can think of nothing more useful in return. Those claws go through armor in battle, and in peace they harvest almost everything: wood, hide, fiber, rare flowers, prime meat, even cementing paste from small insects. It can work roughly or with real delicacy, and be trained to favor certain goods. Left by itself, it carries on gathering. It once picked a flower for me. It may have been an accident.
+w Behavior: Looks peaceful; attacks when hurt or when approached
+w Abilities, Claw Strike: Ignores much of a target's armor
+d @Our data, from the wiki: Exceptional Kibble, saddle at level 69
+d Abilities: Claw strike for wood, hide and mushrooms; delicate attack for fiber, flowers, prime meat and cementing paste / Levels can be spent on harvesting / Harvests with no rider
+
+# Thylacoleo | Knockout, Extraordinary Kibble
+W: The bark was moving. The Thylacoleo waits in the redwoods, high up, head downward, claws sunk in the trunk, and it can remain so for as long as is needed. Then it falls on you. I say falls, though it is really a well-aimed leap, and it can take a rider out of the saddle or hold a fair-sized beast to the ground. Even flyers are not out of reach. I love those forests dearly. I walk through them looking straight up, and I have the bruised shins to show for it.
+D: Find a rock it cannot easily climb, if there is one, and use it. Extraordinary kibble is best, and it also has a taste for lamb. The mount that you gain goes up trees and cliffs with no more effort than walking. From there you may turn about, take aim, and drop. The bite leaves a bleeding wound, and a long fall scarcely troubles it. I sat up there with it one evening, upside down, waiting. I began to see the appeal.
+w Behavior: Hides high in redwoods facing down, leaps on prey, pins it and knocks riders off
+d @Our data, from the wiki: Extraordinary Kibble, Cooked Lamb Chop, saddle at level 51
+d Abilities: Climbs any vertical surface / Ambush jump from a wall traps small to medium targets / Bite causes bleeding / Less fall damage
+
+# Titanoboa | Passive, fertilized eggs
+W: I stepped over it. I should like that to be the end of the entry. The Titanoboa lies in caves and swamps and is as thick around as a barrel. It attacks nearly anything apart from its fellow hunters, and it does not lose interest. The frill opens, it strikes, and a numbness spreads that would be quite pleasant in other company. If bitten again and again you will sleep. I did step over it, I must add, and it did wake up.
+D: It cannot be rendered unconscious and tamed in the usual way. It wants eggs, and only fertilized ones, dropped beside it while it is calm and has not seen you. A flying mount above it is the proper place to stand. It will not be ridden. It makes a quiet and fearsome guardian for a cave, and its bite puts intruders to sleep. Every Titanoboa can lay, and they lay generously. I collect the eggs with a very long pole.
+w Behavior: Caves and swamps; aggressive and relentless; leaves other predators alone
+w Abilities, Bite: Causes torpor, and a wild one's keeps stacking
+d Taming: Drop a fertilized egg from your own inventory near it while it is calm; best from a flyer
+d @Our data, from the wiki: Largest eggs work best
+d @Your answer, 2026-12-23: Not rideable
+d Abilities: No gender, so any of them can lay eggs; higher egg limit
+
+# Titanosaur | Knockout; it will not normally eat once tamed
+W: I had been walking on the hill for some time when I saw it breathe. No, I exaggerate. But not by very much. The Titanosaur is the largest living creature that walks this island, and only a few exist at once. It roams in search of food and is peaceful enough if you are, though being near its feet is a danger of its own. When one passes, the ground tells you first, then the trees, and then the sky goes dark. I took off my hat. I am not certain why.
+D: Darts are of no use against it. It takes cannon or catapults aimed at the head, and a tribe to work them. Once it sleeps there is nothing to feed it. One sets a saddle on its back, and it is yours. You then have a fortress that walks, able to bear a platform, with a stomp that little survives. But here is the sorrow of it. Unless the rules of the land permit otherwise, it will not eat from our hands, and it slowly starves. I have heard it called the ultimate weapon. I thought it only looked tired.
+w Behavior: Mostly peaceful; its wandering is dangerous; limited number at once
+d Taming: Knocked out with cannons, catapult or rocket turrets to the head; putting a saddle on tames it at once / Cannot be fed once tamed unless the server allows it, so it starves
+d Abilities: Platform saddle / Stomps for 1000 damage
+d @Our data, from the wiki: Saddle at level 100
+
+# Triceratops | Knockout, Simple Kibble
+W: A child could draw it, and most have. I was pleased to find that they had got it right. The Triceratops grazes in the open, sociable and calm, and it objects strongly to being bitten. It lowers its head, comes straight on, and tosses the offender aside. On level ground this is merely painful. On a hillside it is often the last thing that happens. When a large hunter draws near, it does not shrink. It stands taller. I found that very moving, from behind a wall.
+D: It is a kind introduction to larger tames, for it goes to sleep without a great deal of trouble and likes simple kibble. It carries plenty, strips berries in quantity, and can gather itself up for a charge that shatters trees into thatch and leaves enemies limping. If a great predator comes close it grows stronger in every respect. There are finer mounts. I have never had one that I would rather have between me and the dark.
+w Behavior: Not aggressive until attacked; charges and knocks back, worse near cliffs
+w Abilities, Rivalry: 10% more health, damage and resistance when a big predator is near
+d @Our data, from the wiki: Simple Kibble, saddle at level 16; harvests berries
+d Abilities, Ram: Charged ram harvests trees, best for thatch, and cripples medium targets
+
+# Trilobite | Fish Basket
+W: Older than the dinosaurs, older than the fish that hunt it, and this one was trying to walk through my boot. The Trilobite pads about the shallows, and sometimes the beach, in small groups. It has a hard shell and no means whatever of using that to anyone's disadvantage. Strike one and it merely tries to get away. Survivors gather them for their chitin. I picked one up and turned it over and set it down again the right way. Half a billion years. I felt that I should.
+D: A fish basket is all that is required to keep one, and I cannot pretend that there is much to be done with it after that. It cannot be ridden and will not fight. One curious thing I did discover. I had supposed it ate meat, and mine refused every scrap that I offered. It wanted berries. I have written a short paper about it. I expect that no one will ever read it. Mine took the news calmly.
+w Behavior: Shallow water and beaches in small groups; does not fight back; a source of chitin
+d Taming: Caught with a Fish Basket; tamed ones eat berries, not meat
+d @Our data, from the wiki: Not rideable
+
+# Troodon | Passive, by letting it hunt your tames at night
+W: Its eyes shone, and I counted pairs of them, and I ran out of fingers. By day a Troodon is a nuisance. By night it is among the cleverest things alive on this island, and the pack moves as if it had discussed the matter beforehand. Rouse one and you have roused them all. The bite is small. The venom behind it is not. It robs a mount of its strength, and it can put a person to sleep with a single nip. I now go to bed very early.
+D: I must set down how this is done, and I do not enjoy it. A Troodon is not won with food. It is won with the hunt. You must let it kill creatures that belong to you, and it learns fastest after dark. In exchange you have a pack of small, brilliant hunters, stronger at night, whose venom drains whatever they bite. They can scout as well, showing you corpses, traps, and hidden enemies. They look at me kindly. I try not to think about how we met.
+w Behavior: Small aggression range, but one alerts the whole pack; nocturnal
+w Abilities, Poisonous Jaws: Drains stamina; can knock out a person
+d Taming: Gains affinity by killing your tames; needs 60% less at night; creatures must not be on passive or ridden
+d Abilities: Night boost and night pack boost / Scout shows corpses, caches, traps and enemies
+d @Our data, from the wiki: Not rideable
+
+# Tusoteuthis | Passive, Black Pearl
+W: Something closed around my mount and began, quite gently, to squeeze. The Tusoteuthis lives only in the deepest water. It drifts at an easy pace until it notices you, and then turns about, for its arms are behind it, and reaches. What it holds it does not release, and its victims slip toward sleep in that embrace. If pressed it empties a cloud of ink and is gone. I was under for perhaps a minute. I have never again been able to enjoy a handshake.
+D: It is fed by hand, and it takes a great many black pearls at a swallow. Since it would much prefer to eat you, offer it something sturdy to hold on to first. After that there is little in the ocean to fear. Its arms can seize large creatures and lull them to sleep, and its ink blinds and slows whatever follows. It makes oil at its leisure. Jellyfish trouble it only a little. It held my hand once, after. I let it.
+w Behavior: Only in very deep water; attacks players and tames; turns around to strike with its tentacles
+w Abilities: Grab slowly causes torpor / Ink propulsion speeds it up and blinds and slows others
+d Taming: Eats up to 50 of one food at a time
+d @Our data, from the wiki: Passive, Black Pearl, saddle at level 91
+d Abilities: Grabs medium to large creatures / Produces oil / Slowed, not stunned, by Cnidaria
+
+# Unicorn | Passive, Simple Kibble or Rockarrot
+W: There is only one. I do not mean that they are rare. I mean that on the whole of this island, at any time, there is one. I had been following a herd of Equus since dawn when the mist thinned, and it was standing with them, white, the horn catching the light. It saw me and went, as the others do. I have tried to write about it properly several times. My training tells me that such a creature should not be here. I have stopped listening to my training.
+D: It is tamed as an Equus is, by stealth, patience, and a steady seat, with rockarrots or simple kibble. Use no darts. It is far too delicate, and it would die of them. Clear the hills of hunters beforehand and carry it somewhere safe if you can. It will let you ride it. Whether it has gifts beyond those of a horse I am still trying to learn. I have not been trying very hard. Mostly I just sit with it.
+w Behavior: Rare variant of the Equus; runs from people; only one wild one at a time
+d Taming: Same as Equus; ghillie suit; knockout tools will kill it; can be moved to a pen with an Argentavis
+d @Our data, from the wiki: Simple Kibble; rideable
+d @Find-out-later list: Its abilities are not known, so the text says so
+
+# Woolly Rhino | Knockout, Superior Kibble
+W: I was sure that it had finished charging. It had not even begun. The Woolly Rhino is a mild creature of the cold lands, content to be ignored, and it will only fight if struck. Its neighbors feel strongly about that as well. The danger lies in giving it room. At a walk its horn is unpleasant. After a long run it carries several times the force, and I have seen it go through things that I would have sheltered behind. Find high ground. It only knows straight lines.
+D: Take the high ground, use darts, and bring superior kibble. Then find yourself a long, flat plain. The whole art of the Woolly Rhino is in the run. It gathers speed with every stride, and the faster it goes the harder it hits, until a single blow does eight times what it should. Stop, and it all has to be built up again. It is not much good in a small room. I have repaired the small room.
+w Behavior: Neutral unless attacked; nearby rhinos join in; attacks in a straight line
+w Abilities, Acceleration: Gains speed as it runs; damage rises up to 800%
+d Combat: High ground is safe
+d @Our data, from the wiki: Superior Kibble, saddle at level 53
+
+# Xiphactinus | Knockout, Superior Kibble
+W: The water turned red, and then it turned busy. The Xiphactinus travels in packs and devours whatever crosses its path, at a speed that makes the word 'devours' seem leisurely. It seizes small prey in its jaws and thrashes. From larger prey it simply rips pieces. The blood sends it into a frenzy in which its wounds close as it feeds. I made these notes from a boat. I have since learned that it can leap clear of the water, so I made the rest from the beach.
+D: Separate one from its pack if you can, and once it is asleep it will take superior kibble. I am told that riding it is like holding on to a harpoon. It lunges, it seizes, it shakes, and anything weakened enough dies at the next bite. Blood drives it on and heals it, though it burns through its food to manage this. It hunts better with its own kind, and it gathers up what it kills. Out of the water, it flops. It is still trying to bite you.
+w Behavior: Packs that devour anything in sight
+w Abilities: Lunge grabs targets under 210 drag weight, or rips flesh from bigger ones / Blood Frenzy heals it at the cost of food / Can jump out of the water
+d @Our data, from the wiki: Superior Kibble, saddle at level 55
+d Abilities: Kills a grabbed, weakened target with its next bite / Pack Leader and Pack Boost / Harvests its kills / Flops forward on land
+
+# Yutyrannus | Knockout, Extraordinary Kibble
+W: Feathers, I had written, very beautiful, and then it roared. I do not remember standing up. The Yutyrannus rules the snowfields, and it does not do so by strength alone. Its voice puts a terror in other creatures that makes them weak, then witless, running in any direction at all. A band of Carnotaurus often travels at its side, obedient as hounds. It is never truly cold where it lives. I expect it does not dare to be. I found my pencil the next day, a mile off.
+D: Bait it to the foot of a cliff and shoot from the top, then bring out extraordinary kibble. No army should march without one. It has two roars. The first saps the strength of its enemies and, given time, sends them mad with fear. The second gives heart to all your own creatures, so that they strike harder and suffer less. Wild Carnotaurus will even answer its call and fight for you, briefly. Ice cannot hold it. I stand just behind it. I feel very brave there.
+w Behavior: Hunts big herbivores and small carnivores with a pack of Carnotaurus; fear roar
+w Abilities, Fear Roar: Halves damage and resistance; full fear makes creatures run wild
+d Combat: Shoot from the top of a cliff
+d @Our data, from the wiki: Extraordinary Kibble, saddle at level 80
+d Abilities: Courage Roar: allies deal 25% more and take 20% less / Two roars recruit up to 3 wild Carnotaurus for 60 seconds / Cannot be completely frozen

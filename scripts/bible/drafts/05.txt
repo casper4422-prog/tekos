@@ -1,0 +1,142 @@
+# Moro Rex Gen 1 | Knockout, Extraordinary Kibble
+W: Nothing moved among the trees until one of the trees opened an eye. The Moro Rex is a tyrant of an uncommon kind, able to fade into its surroundings and stay there, patient as a stone, until it chooses to attack. Its roar fills lesser creatures with fear. Its claws leave wounds that bleed. When it is hurt it finds somewhere quiet and rests, and gets up healed. I have spent weeks among creatures that could kill me. This is the first that seemed to be deciding whether it would.
+D: It can be knocked out, though few who try it are asked how it went. There is a second way, through the laboratory: take its DNA, build an egg, and hatch your own. It wears no saddle. In battle its roars frighten wild creatures and lend courage to your own, and wild Raptors come to trust it. It can hold a victim in its jaws, and with each kill it bites harder. It may still vanish while you are upon it. One feels quite foolish.
+w @Moro's Indomitable Duo docs: Camouflage that ends when it attacks / Fear roar affects wild creatures / Claw swipe causes bleeding / Heals while resting
+d @Moro's Indomitable Duo docs: Knockout is extremely hard; or lab: extract DNA, DNA Sequencer, GMH Incubator / Courage buff for tames / Wins the trust of wild Raptors / Melee boost for each kill while grabbing
+d @Our data, from the mod: Extraordinary Kibble
+d @Your answer, 2026-12-23: Rideable; no saddle exists
+
+# Moro Rex Gen 2 | Knockout; the best food is not known
+W: I had thought there was only one kind. The second generation of the Moro Rex shares the gift of vanishing, but it is built to go where the first could not, slipping through gaps that I would have guessed barely wide enough for an Allosaurus. I had been counting on one such gap. It turns up in every sort of country, on every land I have visited. Its fearsome presence troubles all that come near, and I found I had stopped writing some time before I knew why.
+D: It is known to fall to tranquilizers, but nobody has been able to tell me what it prefers to eat afterward. No saddle is made for it, and it carries a rider without one. With somebody upon its back it spreads fear among enemies and courage among friends. It can bid others of its kind lie down or rise, and they do. It will breed with the older generation. There are more talents to it than these, I am told. I have not been told which.
+w @Moro author's Discord notes: Camouflage / Fits through gaps an Allosaurus can / Fear and courage effects while wild or ridden
+w @Moro's mod page: Spawns everywhere on all maps
+d @Moro mod file: Knockout
+d @Moro author's Discord notes: Makes nearby Gen 2 Rexes lie down or stand up / Can breed with Gen 1
+d @Your answer, 2026-12-23: Rideable; no saddle exists
+d @Find-out-later list: Taming food and full move list not known, and the text says so
+
+# Moro Raptor Gen 1 | Knockout, Superior Kibble
+W: I found it asleep. I was delighted, and I crept closer, and it smirked. The Moro Raptor goes about on two legs or on four, as it prefers, and on four it can search the dark by sound and see the warmth of living things. It pounces, it claws, and it tears at whatever it is holding. All of this is alarming enough. What troubles me is how well it lies. I have never known another animal so aware of what I was hoping to see.
+D: Darts will do it, but watch closely. It only pretends to sleep. If an eye opens, if the lip curls, if the tail lifts, get back at once or be stunned. Keep others away as well. Superior kibble suits it, or one may be grown in the laboratory from its DNA. It needs no saddle. Upright, it can guard itself but not move, and low to the ground it senses and weakens enemies. Standing still, it bites twice as hard. I sleep with my own door bolted.
+w @Moro's Indomitable Duo docs: Switches between two and four legs / Echolocation and thermal vision on four legs / Pounce, claw swipe, bite and rip / Fakes being asleep
+d @Moro's Indomitable Duo docs: Warning signs: eye opens, smirk, tail lifts; then it stuns you; keep creatures away / Lab route with DNA / Defense stance: less damage, cannot move or attack / Echolocation finds and weakens enemies / Double bite damage standing still
+d @Our data, from the mod: Superior Kibble
+d @Your answer, 2026-12-23: Rideable; no saddle exists
+
+# Moro Raptor Gen 2 | Knockout; the best food is not known
+W: It was green when I began the sketch. The second generation of the Moro Raptor can change the color of its hide, which makes it very hard to describe and harder to find again. It is a meat eater, it may turn up anywhere at all, and I have good reason to think it as clever as the first. I went back to correct the drawing and it was gone. I had the strong impression that it was standing exactly where I was looking.
+D: I can say with confidence that it may be knocked out, and that it carries a rider with no saddle at all. I cannot tell you which food it likes best. Those who keep them say that its abilities differ from those of the first generation, then smile and change the subject. I intend to find out. Until I do, I would sooner leave you a short page than a wrong one.
+w @Moro author's Discord notes: Can change color
+w @Moro's mod page: Spawns everywhere on all maps
+d @Moro mod file: Knockout
+d @Your answer, 2026-12-23: Rideable; no saddle exists
+d @Find-out-later list: Taming food and moves not known, and the text says so
+
+# Parasaur | Knockout, Basic Kibble
+W: Something honked, and forty yards of meadow emptied itself. The Parasaur will not fight you. It will not fight anyone, not even over its eggs. It runs, and it runs very well, and it goes on until it feels safe, which takes a while. Nearly every hunter on the island was raised on it. I watched a small herd by the river at first light, with the mist coming off the water, and for once I did not wonder which of them would be eaten. For a minute, anyway.
+D: It is an excellent first mount, easy to put to sleep, fond of basic kibble, and wearing one of the simplest of all saddles. Do not judge it by its bite. Its value is in its crest. With one call it shows you everything lurking nearby, and it can stand watch and do so by itself all night. With another it frightens small creatures clean away. I trusted it with my life long before I trusted anything with teeth.
+w Behavior: Never fights back, even over its eggs; one of the fastest sprinters
+d @Our data, from the wiki: Basic Kibble, saddle at level 9
+d Abilities: Scan shows targets nearby / Can scan by itself on guard / Roar scares small to medium creatures
+
+# Pegomastax | Passive, by letting it steal Mejoberries
+W: I reached for my notebook, and it was already leaving with it. The Pegomastax is a small creature with a beak, a great deal of nerve, and no sense of shame. It runs straight at survivors, gives them a nip, and is away with whatever comes to hand. It prefers the thing that you were keeping closest. The bite is nothing. I followed this one half a mile to recover my notes on the Pachycephalosaurus, which I admit it may have improved.
+D: One does not feed a Pegomastax. One is robbed by it, on purpose, and repeatedly. Leave berries, mejoberries above all, where it will snatch them, and carry nothing else that you value. In time it decides that you are too convenient to leave. It sits on the shoulder, picks through bushes, gathers seeds, and will steal from strangers whenever it is told to. Sometimes when it is not. I have become very good at apologizing.
+w Behavior: Attacks on sight for tiny damage and steals items, mostly from the last slot
+d Taming: It must steal the food from you, then runs off between feedings; it takes the whole stack
+d @Our data, from the wiki: Mejoberry, not rideable
+d Abilities: Shoulder pet / Steals from people, with different steal modes / Harvests bushes and collects seeds
+
+# Pelagornis | Knockout, Regular Kibble
+W: Far from land I saw a bird asleep on the waves, rising and falling like a little boat. The Pelagornis may spend its whole life at sea and never seem to miss the shore. It drifts, it dives, it swallows a fish, and it lifts away at the first unkind movement. It has no interest in people. After many weeks of being an object of interest to nearly everything, I cannot tell you how restful that is. I drifted too, for a while, some distance off.
+D: Bring it down with darts and offer regular kibble or fish, as it has no use for ordinary meat. In the air it is a fair mount. On the water it is a remarkable one, for it lands, folds its wings, and swims. One can sit upon its back with a fishing rod and pass an entire day. Small fish it kills at a stroke, and it gathers them itself, and polymer weighs little in its care. I have done some of my worst science there, very contentedly.
+w Behavior: Shy, flies away from conflict; lands and swims on the surface
+d Taming: Does not eat normal raw or cooked meat
+d @Our data, from the wiki: Regular Kibble, saddle at level 43
+d Abilities: Rider can use a fishing rod / Ten times damage to small fish / Harvests its kills automatically / Organic polymer weighs 80% less
+
+# Phiomia | Knockout, Basic Kibble
+W: Someone had put half a trunk on a pig, or so it seemed, and it was very sorry to be seen. The Phiomia is a plump grazer that wants only to eat. Frighten one and it bolts with surprising speed, usually directly into a rock, where it stands looking embarrassed until you go. It has nothing to defend itself with. It has never, I think, been told. I followed one for an hour and learned that it likes grass, and dislikes me.
+D: It is as simple a tame as the island offers, content with basic kibble, and its saddle is the first that most survivors learn to make. It is not fast, or strong, or brave. It does have one talent. Feed it stimberries, and it will produce fertilizer in quantities that I am unable to explain, growing very hungry in the process. Farmers prize it. I do too, from upwind. It has the kindest eyes of any animal I have been ashamed to visit.
+w Behavior: Runs when attacked; often cornered by rocks and cliffs
+d @Our data, from the wiki: Basic Kibble, saddle at level 5
+d Abilities, Feces Producer: Forced stimberries make it produce lots of feces, using up its food
+
+# Piranha | Fish Basket
+W: They were small, and there were four of them, and I had already put my foot in. The Piranha attacks anything in reach, and it is not troubled by scale. I have seen a handful of them go at a Rex that had only come down to drink. They achieved nothing, and they did not stop. Against a survivor in cloth or hide they achieve a good deal. It takes a few seconds. I cross rivers by raft now, and I keep my elbows in.
+D: A fish basket will hold one, and that is the only way to call it yours. I am at a loss to say what comes next. It does not grow with experience, it will not feed from a trough, and it cannot be ridden, though I hope that no one needed telling. It simply goes on biting, on your behalf. I kept mine for four days. I would describe our relationship as tense.
+w Behavior: Attacks anything nearby, even a Rex; groups of 4 to 5; tears through weak armor in seconds
+d Taming: Caught with a Fish Basket; earns no experience; does not eat from a trough
+d @Our data, from the wiki: Not rideable
+
+# Plesiosaur | Knockout, Superior Kibble
+W: A long neck rose out of the dark, and then another, and I began to go up. The Plesiosaur patrols the ocean's depths in twos and threes. It never surfaces. It is quick to attack and will chase a swimmer for a short way, but it loses interest as the water brightens, and I have been saved by this more than once. It is the creature that old sailors drew in the corners of maps. They got the neck right, and they were too kind about the teeth.
+D: Shoot down at it from above, where it will not follow, and mind the sharks that come to see. Superior kibble persuades it. This is the mount that turns the deep from a danger into a place. It is strong, it holds a great amount, and a platform may be built on its back to serve as a base beneath the waves. I painted the walls of mine yellow. One needs something to look at when it is dark for a week.
+w Behavior: Groups of two or three in the deep; never surfaces; chases a short distance and gives up if you go high
+d Combat: Can be shot from above, out of its reach; other sea creatures may join in
+d @Our data, from the wiki: Superior Kibble, saddle at level 64
+d Abilities, Platform Saddle: Can be built on
+
+# Procoptodon | Knockout, Rare Mushroom
+W: It went over the river. I had needed most of the morning and a rope. The Procoptodon is a kangaroo taller than any horse, and it roams about peacefully, asking for nothing. There are not many of them, and I came upon my first quite by chance. If threatened it can deliver a kick that sends a grown Raptor tumbling, but it would sooner not be there at all, and a moment later it is not. I measured one leap. I ran out of string.
+D: It is particular, preferring rare mushrooms to any kibble. Once tamed, there is no obstacle worth the name. Aim, and it clears walls, rivers, and small hills, landing more softly than it has a right to. The pouch will hold a friend, keeping them out of heat and cold, or else a baby. A mother with a mate nearby makes an exceptional nurse, and young ones raised in her pouch eat less and bond faster. I have traveled that way. I highly recommend it.
+w Behavior: Peaceful, fairly rare
+w Abilities, Kick: Strong knockback
+d @Our data, from the wiki: Knockout, Rare Mushroom, saddle at level 23
+d Abilities: Aimed long jumps; less fall damage / Pouch carries a player, a small creature or a baby / Pouch insulates against heat and cold / Mate-boosted females halve a baby's food use and double imprinting
+
+# Pteranodon | Knockout, Regular Kibble
+W: I spent my first weeks here looking at my feet, for good reasons. The Pteranodon was the first thing that made me look up. It is a shy creature that wants no part of whatever is happening below, and at any trouble it simply leaves by the one exit that the rest of us lack. Only the theft of an egg will turn it about. I watched one lift from a cliff and rise until I lost it in the sun, and I decided, there and then, that I was going up.
+D: A bola holds it long enough for a careful dart, since it is not robust, and regular kibble makes a friend. Nobody forgets a first flight. It is swift, it can snatch up a person or a small creature, and it can roll in the air like a thrown knife, striking all in its path. It tires, however, and it is best to land before it does. The island is very beautiful from above. It almost looks like somewhere one could live.
+w Behavior: Skittish; flies away when attacked; turns aggressive if its egg is stolen
+d @Our data, from the wiki: Regular Kibble, saddle at level 38
+d Abilities: Grabs players and small creatures / Barrel roll attack
+
+# Pulmonoscorpius | Knockout, Regular Kibble
+W: It was curious about me, and I would have been flattered, but for the tail. The Pulmonoscorpius comes to investigate nearly anything, and it dislikes nearly everything it finds. Above all it hates to be touched. As it insists on walking up to you, this is not easy to avoid. The sting does little damage by itself. What it does is make you sleep, a little more with every blow, and then it has all the time that it could want. I have learned to recognize the claws going up.
+D: It can be knocked out, and it takes regular kibble gladly, or spoiled meat, which costs nothing. I had not expected to ride one. The gait is quite smooth. Its sting puts other creatures to sleep, and a patient tamer who lacks good darts could do worse than bring one along. It recovers its strength by eating what has gone bad. I keep it at the far end of the camp, where it is very happy, near the bins.
+w Behavior: Approaches out of curiosity but attacks when touched; raises its claws when hostile
+w Abilities, Sting: Causes torpor, and a wild one's torpor keeps stacking
+d @Our data, from the wiki: Regular Kibble or Spoiled Meat, saddle at level 22
+d Abilities, Decomposer Diet: Heals from spoiled meat
+
+# Purlovia | Knockout, Regular Kibble
+W: Please watch the ground. I was watching the ground, and it still got me. The Purlovia digs itself into the earth until nothing shows, and it stays there with a patience that I find offensive. When something wanders by it erupts. The leap stuns whoever it strikes, person or beast, and it dines while they are still working out what has occurred. In a fair fight it is nothing special. It has arranged never to be in one.
+D: Make it leap when you are ready for it, and when it has nothing left to surprise you with, darts and regular kibble finish the matter. It is no mount. It is a trap that feeds itself. Order it to bury itself by your gate and strangers will see bare ground, up to the moment that they do not. Your own people can see where it lies, and I would insist on this. I forget regardless. I now greet it each morning, just in case.
+w Behavior: Burrows and ambushes; stuns, then feeds; not strong otherwise
+w Abilities, Ambush: Stuns for 10 seconds
+d Combat: Easy to fight once its ambush is over
+d @Our data, from the wiki: Regular Kibble, not rideable
+d Abilities, Bury: Invisible to people outside your tribe while buried; can ambush from there
+
+# Quetzal | Knockout, Exceptional Kibble
+W: A shadow went over the camp and took a long time to finish. The Quetzal is always in the air, wings barely moving, drifting along as though it were thinking of something else. So large an animal could be a terror. It is instead rather timid, and when startled it leaves with a speed that nobody would believe of it, then settles again a few moments later. I have never found where it sleeps. I am starting to suspect that it does not.
+D: It never comes down, so you must go up, and shoot it from the back of something faster, which is much harder than it sounds. It wants exceptional kibble. Then you will have the great carrier of the skies. In its claws it can lift creatures that no smaller flyer could, and with a platform on its back it becomes a flying house, workshop, or fortress. I hung a hammock in mine. I have never slept so well, or so high up.
+w Behavior: Always flying, slow when calm, very fast for a few seconds when startled; flees if attacked
+d @Our data, from the wiki: Exceptional Kibble, saddle at level 76
+d Abilities: Grabs medium to large creatures / Platform saddle can be built on
+
+# Raptor | Knockout, Simple Kibble
+W: Before anyone fears the Rex, they should meet the Raptor. It is no taller than I am. It is quick, it thinks, and it will attack almost anything, including creatures that could step on it. The leap pins you to the ground, and that is generally that. The leader's call drives the others to a frenzy, and I have seen a pack of them bring down an animal ten times their weight. More survivors have died to it than to anything else on these shores. I check behind me. Then I check again.
+D: It is a hunter's first real mount, knocked out without much trouble and won over with simple kibble. In the saddle one feels the whole creature leaning forward. It leaps, and it holds down anything small enough while it bites. With several, the strongest takes command, and its roar makes the entire pack faster, fiercer, and harder to kill. I had been so afraid of them. It rests its chin on my boot in the evenings. I do not move for hours.
+w Behavior: Attacks almost anything on sight, even much larger; most successful killer of people
+w Abilities: Pounce pins its target / Pack Roar boosts the pack
+d @Our data, from the wiki: Simple Kibble, saddle at level 18
+d Abilities: Highest level is pack leader; its roar buffs up to 6 others for 45 seconds
+
+# Rex | Knockout, Exceptional Kibble
+W: I had read about it since I was a child. I would like to say that this prepared me. The Rex attacks nearly everything that it sees, apart from those few creatures that are its equals. It is a great wall of muscle and it does not tire. When it roars, lesser beasts freeze where they stand, flyers drop to the ground, and I am sorry to report that many things soil themselves. I shall not say which. I crouched in the ferns, six years old again, and it walked by.
+D: One needs a strong trap, a rifle, a pile of darts, and exceptional kibble, and even so it takes a long time to go down. All of it is worthwhile. Here is a mount of immense endurance with a bite to match, that does further harm to plant eaters, and whose roar can stun a whole field of weaker creatures. It is what tribes take when they march upon the island's guardians. Mine is called Biscuit. She does not know what she is.
+w Behavior: Attacks most things in sight except other apex predators; huge health and good stamina
+w Abilities, Roar: Stuns for 3 seconds and grounds flyers, if lighter and lower level; makes them defecate
+d @Our data, from the wiki: Exceptional Kibble, saddle at level 74
+d Abilities, Herbivore Damage Boost: 15% more damage to herbivores
+
+# Rhyniognatha | Special: born from one of your own tames
+W: It is a dragonfly, in the way that a hurricane is a breeze. The Rhyniognatha attacks almost anything it notices and closes the distance terribly fast, slashing with blades where its forelegs should be, or spitting resin that hardens where it lands. The scream sends large animals running. Then there is the matter of how it breeds. The female puts her young into another living creature. I have seen what comes afterward. I have elected not to include the drawing.
+D: No wild one can be tamed. A survivor must take the scent of a male, weaken a female until she is almost dead, and offer her one of their own creatures as a host. The host does not live. The infant, once claimed, will. It flies as nothing else does, halting in the air in an instant, and turns sap to resin for needles, rockets, bombs, or armor. It lifts huge creatures, and even structures. I admire it. I do not think that I could ever do it.
+w Behavior: Attacks almost anything in sight, closes in fast, slashes or launches resin
+w Abilities, Scream: Scares medium to large creatures
+d Taming: Male's pheromone, female below 10% health, a tame as host, which dies; imprint on the baby
+d Abilities: Free flight in every direction / Turns sap into resin / Needle, rocket and bomb; resin armor cuts damage by 40% / Lifts creatures up to 600 drag weight, and structures

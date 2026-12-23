@@ -1,0 +1,1142 @@
+[
+ {
+  "name": "Ichthyornis",
+  "batch": 4,
+  "species": "Ichthyornis piscoquus",
+  "time": "Late Cretaceous",
+  "diet": "Piscivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "It stole my lunch, and then it stole the lunch I made to replace it. From a distance the Ichthyornis is a pleasant sight, circling over the beach and plucking fish from the shallows without missing. Do not let that fool you. It will dive on a survivor just as neatly, take something edible from their belongings, and sometimes knock the weapon from their hand for good measure. It does very little real harm. My pride has not entirely recovered.",
+  "domesticated": "One must bring it down with care, being so small, and regular kibble settles its nerves. It rides upon the shoulder and has a hunter's heart. Tell it to hunt and it will snatch up small creatures and eat them. Tell it to retrieve and it brings the catch back to you instead. Fish die the moment they are caught. I have dined well ever since, and I consider the matter of the lunches settled.",
+  "claims": [
+   {
+    "claim": "Circles beaches and catches fish; aggressive toward people",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Ichthyornis (Behavior)"
+   },
+   {
+    "claim": "Steals a random consumable; can make a person drop their weapon",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Ichthyornis (Abilities, Dive)"
+   },
+   {
+    "claim": "Knockout, Regular Kibble",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Shoulder pet",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Ichthyornis (Abilities)"
+   },
+   {
+    "claim": "Hunt mode, and Hunt and Retrieve mode",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Ichthyornis (Abilities)"
+   },
+   {
+    "claim": "Kills fish instantly",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Ichthyornis (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Ichthyosaurus",
+  "batch": 4,
+  "species": "Ichthyosaurus curiosa",
+  "time": "Late Triassic - Early Jurassic",
+  "diet": "Carnivore",
+  "temperament": "Curious",
+  "taming": "Passive, Simple Kibble or meat",
+  "wild": "I was too tired to swim any further, and something pushed me to the shore. I would like that on record before anything else. The Ichthyosaurus is as near to a dolphin as this sea contains. It comes to look at you out of simple curiosity, circles, and stays to play. In waters where nearly everything approaches with its mouth open, that is a very great comfort. I looked for it afterward, to thank it. It had gone off to look at a crab.",
+  "domesticated": "Place some meat or simple kibble in your hand and wait to be visited. It eats a little at a time, so be patient, and cut it off from open water if it tends to wander. It likes other tames and will nuzzle them, which helps. Its saddle is among the first a survivor can make. It is a quick and willing mount rather than a strong one. I would not take it to the depths, but I would take it anywhere else.",
+  "claims": [
+   {
+    "claim": "Friendly and curious, circles people, pushes exhausted swimmers ashore",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Ichthyosaurus (Behavior)"
+   },
+   {
+    "claim": "Hand-fed meat or kibble with waits between; likes to nuzzle tamed creatures; may swim away",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Ichthyosaurus (Taming)"
+   },
+   {
+    "claim": "Simple Kibble, saddle at level 13",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "Iguanodon",
+  "batch": 4,
+  "species": "Iguanodon vicissitudinis",
+  "time": "Late Jurassic",
+  "diet": "Herbivore",
+  "temperament": "Reactive",
+  "taming": "Knockout, Simple Kibble",
+  "wild": "It walks on four legs until it has something to say, and then it stands up. The Iguanodon is a gentle animal of the herds, and I have wandered among them without a glance. Strike one and it rears onto its hind legs and jabs with the spike it has for a thumb, and its companions join in. Once badly hurt it drops to all fours and runs. I had not known that a thumb could be alarming. My notes on the subject now run to six pages.",
+  "domesticated": "Knocked out and given simple kibble, it becomes a steady mount with two very different gaits. On four legs it runs without ever tiring. On two it turns tightly, jumps, and fights. A farmer has better reasons still to keep one, for it can turn berries and crops into seeds, which would take me an afternoon with a knife. I gave it a basket of berries once and received a garden.",
+  "claims": [
+   {
+    "claim": "Gentle; fights back on two legs with its thumb spikes; flees on four when hurt; helps its herd",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Iguanodon (Behavior)"
+   },
+   {
+    "claim": "Simple Kibble, saddle at level 30",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "On four legs running costs no stamina and is faster; on two it turns better, attacks and jumps",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Iguanodon (Abilities)"
+   },
+   {
+    "claim": "Turns berries and crops into seeds",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Iguanodon (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Kairuku",
+  "batch": 4,
+  "species": "Kairuku waitaki",
+  "time": "Late Paleogene",
+  "diet": "Carnivore",
+  "temperament": "Friendly",
+  "taming": "Knockout, Basic Kibble",
+  "wild": "They all turned to look at me together, and I am afraid that I waved. The Kairuku gathers in small colonies along the ice, parents and grandparents and fluffy little ones, and there is not an ounce of harm in any of them. If attacked they can only run, which they do poorly. Survivors hunt them for the polymer in their bodies. I understand why. I have also stood in the middle of a colony on a bitter night, and I will not be the one to do it.",
+  "domesticated": "It takes hardly anything to knock one out, and basic kibble delights it. You cannot ride a penguin. You can pick it up, and you should, because it gives off a gentle warmth that takes the edge from the cold. It pecks bravely from one's arms and will wear a helmet. I brought mine on an expedition strictly for warmth. It had a name by the second day, and a place by the fire by the third.",
+  "claims": [
+   {
+    "claim": "Passive; flees when attacked; small colonies of all ages",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Kairuku (Behavior)"
+   },
+   {
+    "claim": "Knockout, Basic Kibble, not rideable; gives organic polymer",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Carried by hand",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Kairuku (Abilities)"
+   },
+   {
+    "claim": "Protects from cold",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Kairuku (Abilities)"
+   },
+   {
+    "claim": "Wears helmets",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Kairuku (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Kaprosuchus",
+  "batch": 4,
+  "species": "Kaprosuchus paludentium",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Patient",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "The swamp was still, and then a piece of it jumped. The Kaprosuchus is a smaller cousin of the great crocodiles, and what it lacks in size it makes up in spring. It hides among the trees and the murk, waits for its moment, and launches itself at whatever passes, catching it in midair. Then it lets the struggle do the work, since every bite leaves its prey more exhausted. I had always been told not to panic. It turns out to be excellent advice.",
+  "domesticated": "Trap it or shoot from somewhere it cannot leap to, and offer regular kibble. It is a fine mount for a hunter who likes surprises. It pounces a long way, and small or middling creatures end up clamped in its jaws, there to be carried off. Its bite drains the stamina from those that fight back. Leeches leave it alone. It never looks as though it is about to jump, and I have not got used to this from above either.",
+  "claims": [
+   {
+    "claim": "Hides in swamps and attacks many creatures; hard to spot",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Kaprosuchus (Behavior)"
+   },
+   {
+    "claim": "Leap grabs the first small or medium creature it hits",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Kaprosuchus (Abilities)"
+   },
+   {
+    "claim": "Attacks drain stamina",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Kaprosuchus (Abilities)"
+   },
+   {
+    "claim": "Regular Kibble, saddle at level 39",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Grabs and carries small to medium creatures",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Kaprosuchus (Abilities)"
+   },
+   {
+    "claim": "Leeches ignore it once tamed",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Kaprosuchus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Kentrosaurus",
+  "batch": 4,
+  "species": "Kentrosaurus Aethiopicus",
+  "time": "Late Jurassic",
+  "diet": "Herbivore",
+  "temperament": "Short-Tempered",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "People see a small Stegosaurus. People should look again. The Kentrosaurus has a dreadful temper, and it wants no survivor and no tame anywhere near it, though it puts up with its fellow grazers. The spikes along its tail do not merely wound. They go through a creature and hold it there, bleeding, and nothing it drinks will help. To strike the animal in return is to hurt oneself. In a herd, each is fiercer for the rest. I went the long way around.",
+  "domesticated": "Keep your distance and use a bow, starting with the strongest of the herd, then offer regular kibble. It accepts no rider and no saddle, and I do not know who would volunteer. As a guard it is superb. Attackers are repaid part of every blow they land, and the small ones are left hanging from its tail. Keep up to five together and they grow stronger. I built my camp's fence around them. In truth, I think they are the fence.",
+  "claims": [
+   {
+    "claim": "Tolerates wild herbivores; attacks people and tames that come close",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Kentrosaurus (Behavior)"
+   },
+   {
+    "claim": "Tail impales small to medium targets, bleeds, and stops healing items",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Kentrosaurus (Abilities)"
+   },
+   {
+    "claim": "Reflects damage",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Kentrosaurus (Abilities)"
+   },
+   {
+    "claim": "Pack Boost up to 5",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Kentrosaurus (Abilities)"
+   },
+   {
+    "claim": "Use ranged weapons; deal with the highest level first",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Kentrosaurus (Combat)"
+   },
+   {
+    "claim": "Regular Kibble, not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "Leech",
+  "batch": 4,
+  "species": "Haementeria laetus",
+  "time": "Holocene",
+  "diet": "Sanguinivore",
+  "temperament": "Aggressive",
+  "taming": "Fish Basket",
+  "wild": "I have no kind words, so I shall use accurate ones. The Leech waits in swamp water for something warm to walk by, and then it jumps. Once it has hold it does not let go, and it drinks steadily while you search for it in places you would rather not search. Some carry a sickness besides. I went into the swamp a naturalist and came out a meal. I have since met survivors who burn everything they wore there, and I no longer consider them excessive.",
+  "domesticated": "It is possible to keep one. I record this only because somebody will ask. A fish basket will catch it, and that is as far as the arrangement goes. A Leech cannot be ridden, nor taught, and once it has fastened itself to something it will not come back to you. Its blood does have uses in medicine, which is the only reason I went looking twice. There are easier ways to be disliked by a small animal.",
+  "claims": [
+   {
+    "claim": "Waits in water and latches on to people and tames",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Leech (Behavior)"
+   },
+   {
+    "claim": "Drains health while attached; the Diseased Leech gives Swamp Fever",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Leech (Abilities)"
+   },
+   {
+    "claim": "Caught with a Fish Basket; will not return after it latches on to something",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Leech (Taming)"
+   },
+   {
+    "claim": "Not rideable; gives leech blood",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "Liopleurodon",
+  "batch": 4,
+  "species": "Liopleurodon magicus",
+  "time": "Mid - Late Jurassic",
+  "diet": "Omnivore",
+  "temperament": "Elusive",
+  "taming": "Passive, Giant Bee Honey",
+  "wild": "Sailors speak of it the way other people speak of ghosts. I saw one for perhaps ten seconds. The Liopleurodon wanders the sea in no particular direction, and it does not care to be hunted. The moment that something strikes it, it turns about and is simply gone. I do not mean that it swims away. I looked. I have written 'disappeared' in my notes, crossed it out, and written it in again. It remains the least scientific sentence in this book.",
+  "domesticated": "It will take honey from your hand, and nothing else that I have found. The friendship lasts about half an hour. Then it leaves, as it leaves everything. In that time one can ride it without a saddle, untroubled by jellyfish, eels, or the arms of the great squid. The oil on its skin is the true prize. Those near it need far less air underwater, and somehow find better things in every crate they open. I do not believe in luck. I have packed more honey.",
+  "claims": [
+   {
+    "claim": "Swims around until attacked, then spins and vanishes",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Liopleurodon (Behavior)"
+   },
+   {
+    "claim": "Hand-fed Giant Bee Honey; stays for 30 minutes, then disappears",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Liopleurodon (Taming)"
+   },
+   {
+    "claim": "Cuts oxygen use by 85% and slightly improves crate loot for allies nearby",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Liopleurodon (Abilities)"
+   },
+   {
+    "claim": "Immune to Cnidaria, Electrophorus and Tusoteuthis grabs",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Liopleurodon (Abilities)"
+   },
+   {
+    "claim": "Rideable with no saddle",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "Lystrosaurus",
+  "batch": 4,
+  "species": "Lystrosaurus amicifidelis",
+  "time": "Late Permian - Early Triassic",
+  "diet": "Herbivore",
+  "temperament": "Loyal",
+  "taming": "Passive, Rare Flower or Basic Kibble",
+  "wild": "One followed me for some distance today, for no reason I could determine. The Lystrosaurus trundles aimlessly about the lowlands, looking pleased with everything. It is not equipped for this island. It flees slowly, fights hardly at all, and is on every hunter's menu. Only for its eggs will it stand and bite. Yet there is something in its company that sharpens the mind. I wrote more that afternoon than I had all week. I assumed that this was a coincidence, and I was wrong.",
+  "domesticated": "Offer it a rare flower by hand, or berries, or simple food, and wait for it to finish each mouthful. That is all. It cannot carry you and it should never be asked to fight. Pet it, though, and it lifts the spirits of all your tames nearby, so that they learn from their experiences much faster. The effect fades if they wander off. I pet mine before every expedition. I would do so regardless.",
+  "claims": [
+   {
+    "claim": "Wanders aimlessly; flees slowly; attacks if its egg is stolen",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Lystrosaurus (Behavior)"
+   },
+   {
+    "claim": "Hand-fed; Rare Flower, Mejoberry, berries, with waits between",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Lystrosaurus (Taming)"
+   },
+   {
+    "claim": "Basic Kibble, not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Petting it gives nearby allies 35% more experience for 5 minutes",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Lystrosaurus (Abilities, Exp Boost)"
+   }
+  ]
+ },
+ {
+  "name": "Mammoth",
+  "batch": 4,
+  "species": "Mammuthus steincaput",
+  "time": "Early Pliocene",
+  "diet": "Herbivore",
+  "temperament": "Docile",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "I heard them before the snow thinned enough to see them, a low sound that I felt chiefly in my feet. Mammoths live in herds and stand by one another. Harm one and all the rest will come, tusks lowered, and you will wish you had not. But they are forgiving. Run a little way and they soon stop, satisfied that the point has been made. Even so, the great predators bring them down often. I saw a herd gather around a fallen one. I put my pencil away.",
+  "domesticated": "Shoot from a distance and expect the herd to object. Superior kibble brings one round. It is a creature of great strength and many uses. Its stomp splits trees, its tusks clear thatch and berries, and its trunk can lift a creature and throw it. A display of its tusks frightens enemies into weaker blows. There is even a drum upon the saddle, and when a passenger plays it well, those around are roused for battle. I play it badly. The Mammoth is very patient.",
+  "claims": [
+   {
+    "claim": "Herds defend each other; they stop chasing after a few seconds; often killed by big carnivores",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Mammoth (Behavior)"
+   },
+   {
+    "claim": "Other mammoths chase you too",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Mammoth (Combat)"
+   },
+   {
+    "claim": "Superior Kibble, saddle at level 31",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Stomp gives wood; swing gives thatch and berries",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Mammoth (Abilities)"
+   },
+   {
+    "claim": "Grabs and throws medium creatures",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Mammoth (Abilities)"
+   },
+   {
+    "claim": "Intimidate lowers enemy melee by 25%",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Mammoth (Abilities)"
+   },
+   {
+    "claim": "Drum passenger seat gives allies a war buff",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Mammoth (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Manta",
+  "batch": 4,
+  "species": "Manta mobula",
+  "time": "Early Oligocene - Holocene",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Passive, AnglerGel",
+  "wild": "They were flying. I know that they were not, but for a moment there was no other word. Three Mantas went over me with the sun behind them, and it was the loveliest thing I had seen in weeks. Then they turned around. The Manta has no patience with swimmers, and it need not be provoked. The barb on its tail goes through armor as if one had not bothered to wear any. I have been told they are docile. I have the scars to discuss it.",
+  "domesticated": "It takes only the gel of the Anglerfish, fed by hand, while it tries to stab you. It grows hungry faster when it is fighting, which is the only good thing about being attacked by your future mount. Once saddled it is quick and graceful, and its barb serves you instead. It can leap clear of the water, even across a stretch of land, though it suffers badly for every second spent ashore. I forgave it at the first leap.",
+  "claims": [
+   {
+    "claim": "Attacks swimmers nearby; groups of three; attacks parked water tames",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Manta (Behavior)"
+   },
+   {
+    "claim": "Goes through much of a target's armor",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Manta (Abilities, Tail Stab)"
+   },
+   {
+    "claim": "Hand-fed AnglerGel; gets hungry faster while attacking",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Manta (Taming)"
+   },
+   {
+    "claim": "Saddle at level 28",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Can jump out and move over land, but loses health every second",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Manta (Abilities, Jump)"
+   }
+  ]
+ },
+ {
+  "name": "Megalania",
+  "batch": 4,
+  "species": "Megalania muruspede",
+  "time": "Late Holocene",
+  "diet": "Carnivore",
+  "temperament": "Territorial",
+  "taming": "Knockout, Extraordinary Kibble",
+  "wild": "I had checked the floor of the cave with great care. The Megalania was on the ceiling. It clings to stone as if down were a matter of opinion, perfectly silent, and lets itself fall on whatever walks beneath. The other cave dwellers tolerate it, so one is seldom attacked by a Megalania alone. Its bite is not strong. Its bite is infected, and the fever that follows is worse than the wound. I spent two weeks learning this. I do not remember the first.",
+  "domesticated": "It can be knocked out and won with extraordinary kibble, though one must find one first, and they are happiest where I am not. I still think it worth the trouble. No cliff or cavern wall can stop it, and it tires only while it moves, so one can rest halfway up and admire the view. A fall from any height does it no harm. While riding it, one is safe from the fever it carries. I did ask it for this earlier.",
+  "claims": [
+   {
+    "claim": "Waits silently on cave walls and ceilings and pounces; does not fight other cave creatures",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Megalania (Behavior)"
+   },
+   {
+    "claim": "Bites give people Mega Rabies",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Megalania (Abilities)"
+   },
+   {
+    "claim": "Extraordinary Kibble, saddle at level 73",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Climbs walls, using stamina only while moving",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Megalania (Abilities)"
+   },
+   {
+    "claim": "No fall damage",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Megalania (Abilities)"
+   },
+   {
+    "claim": "Rider is immune to Mega Rabies",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Megalania (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Megaloceros",
+  "batch": 4,
+  "species": "Megaloceros latuscoronam",
+  "time": "Pliocene",
+  "diet": "Herbivore",
+  "temperament": "Skittish",
+  "taming": "Knockout, Simple Kibble",
+  "wild": "It stood at the edge of the snow with branches growing from its head, and I did not breathe until it left. The Megaloceros is a shy and lovely deer that runs at the first hint of harm. It clears a wall as tall as a man without slowing. The does run faster than the stags, having no great antlers to carry. The stags have nothing to fear from comparison. I drew one that evening from memory. It is the only drawing in this book I am proud of.",
+  "domesticated": "Expect a long chase between the first dart and the last, and have simple kibble ready. Choose with care, because the sexes make very different mounts. A stag fights with his antlers, and wounds a person so badly that medicines do nothing until the bleeding stops. A doe cannot fight at all, but runs a quarter faster. Both leap wonderfully. I chose the doe. I have never yet come across a trouble I would rather fight than outrun.",
+  "claims": [
+   {
+    "claim": "Runs away when attacked; females 25% faster; jumps one-wall obstacles",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Megaloceros (Behavior)"
+   },
+   {
+    "claim": "Simple Kibble, saddle at level 30",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Only males attack; antlers make people bleed and stop healing items",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Megaloceros (Abilities)"
+   },
+   {
+    "claim": "Females cannot attack",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Megaloceros (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Megalodon",
+  "batch": 4,
+  "species": "Carcharodon ultramegalodon",
+  "time": "Miocene-Pliocene",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "There is a moment, in deep water, when one becomes aware of being noticed. The Megalodon sees you from much farther off than you see it, and it is faster than you, and it is probably not alone. It keeps to the deep and seldom follows into the shallows, so the best place to study sharks is a beach. Each one near makes the others fiercer. I counted five that day. I counted them from a rock, which I then lived on until the following morning.",
+  "domesticated": "Tempt one or two into shallow water, where they are easier to separate and to shoot, and follow the darts with superior kibble. A tamed Megalodon leaves its enemies bleeding, which a wild one does not. In a school they are truly fearsome, each growing stronger and tougher with every companion, up to nine. I ride one now over the very water where I was hunted. I keep glancing down. It is a hard habit to break.",
+  "claims": [
+   {
+    "claim": "Stays in deep water; notices people from very far; often several at once; fast",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Megalodon (Behavior)"
+   },
+   {
+    "claim": "Stronger with others nearby, up to 9",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Megalodon (Abilities, Pack Boost)"
+   },
+   {
+    "claim": "Lure one or a few into the shallows, then tranquilize",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Megalodon (Taming)"
+   },
+   {
+    "claim": "Superior Kibble, saddle at level 47",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Tamed ones cause bleeding",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Megalodon (Abilities, Bite)"
+   }
+  ]
+ },
+ {
+  "name": "Megalosaurus",
+  "batch": 4,
+  "species": "Megalosaurus noctedominus",
+  "time": "Mid Jurassic",
+  "diet": "Carnivore",
+  "temperament": "Nocturnally Aggressive",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "It was asleep, and it was noon, so I sat down and sketched it. The Megalosaurus belongs to the night. By day it lies down wherever it is and dozes, and one may walk quite near, provided one does not touch. If woken it lumbers after you for a short while, slow and bad-tempered, as I am before breakfast. After dark it is another matter. It howls at the moon and hunts almost anything, and what it catches it shakes until it stops moving. I left at four.",
+  "domesticated": "Find it by day, and remember that many caves have doorways too small for it to leave by. Superior kibble suits it. Ride it by daylight and you will find it sluggish, weak, and rather sorry for itself. At night its bite more than doubles in strength. It can seize a creature up to a fair size, carry it off, and crush it in its jaws. Mine and I keep different hours. We meet at dusk, and we are both civil.",
+  "claims": [
+   {
+    "claim": "Hunts at night, sleeps by day; can be approached asleep but wakes if touched; weaker in daylight",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Megalosaurus (Behavior)"
+   },
+   {
+    "claim": "Howls at the moon; Shake Prey",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Megalosaurus (Abilities)"
+   },
+   {
+    "claim": "Cannot leave many of the caves it spawns in without a cryopod",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Megalosaurus (Taming)"
+   },
+   {
+    "claim": "Superior Kibble, saddle at level 57",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Bite is much stronger at night",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Megalosaurus (Abilities)"
+   },
+   {
+    "claim": "Grabs creatures with drag weight up to 150",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Megalosaurus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Megatherium",
+  "batch": 4,
+  "species": "Megatherium formipavor",
+  "time": "Late Pliocene - Early Holocene",
+  "diet": "Omnivore",
+  "temperament": "Neutral",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "I watched one doze against a tree for most of a morning, and I thought it the mildest creature alive. Then a beetle walked past. I have never seen a mood change so completely. The Megatherium is a slow and gentle giant until it finds an insect, and from that moment it is all claws and fury. The rage does not end with the beetle, either. For some minutes afterward it will attack anything within reach. I have started checking my hat for ants.",
+  "domesticated": "It sleeps soundly under darts, and is fond of superior kibble. There is one task for which nothing else compares, and that is clearing a cave of crawling things. Insects already suffer more from its blows. Let it kill just one, and it grows far stronger and hardly feels an injury for two whole minutes. Then find it another. It works on other enemies too, once roused. Between battles it likes to sit down, and so do I, and we do.",
+  "claims": [
+   {
+    "claim": "Slow, gentle and unprovoked; very aggressive around insects, then attacks others for a few minutes",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Megatherium (Behavior)"
+   },
+   {
+    "claim": "Superior Kibble, saddle at level 52",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "50% more damage to insects",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Megatherium (Abilities)"
+   },
+   {
+    "claim": "Killing an insect gives +150% damage and 75% less damage taken for 2 minutes",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Megatherium (Abilities)"
+   },
+   {
+    "claim": "Can sit",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Megatherium (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Mesopithecus",
+  "batch": 4,
+  "species": "Mesopithecus amicufur",
+  "time": "Late Miocene - Late Pliocene",
+  "diet": "Omnivore",
+  "temperament": "Curious",
+  "taming": "Passive, Mejoberry or Basic Kibble",
+  "wild": "It took my pencil, considered it, and gave it back. I suppose it did not care for the brand. The Mesopithecus is a small, curious monkey, very interested in people and very frightened of them. Move quickly and it is off through the trees. It has discovered that a well-aimed handful of its own dung will slow and sicken most enemies, and it bears this knowledge with pride. I have been hit twice. I have been treated worse by reviewers.",
+  "domesticated": "Crouch, move slowly, and hold out some mejoberries or basic kibble, no nearer than you must. If it bolts, do not chase it, only keep it in sight. It then rides on your shoulder, gathers from the bushes when set down, and throws what it throws at your enemies, even from up there. It can open simple doors from inside. One should think about that last point for a while. Several tribes have not, and I have read their diaries.",
+  "claims": [
+   {
+    "claim": "Curious; throws feces that slow and hurt",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Mesopithecus (Behavior)"
+   },
+   {
+    "claim": "Startles and runs if you get too close",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Mesopithecus (Taming)"
+   },
+   {
+    "claim": "Hand-fed while crouching; do not chase it",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Mesopithecus (Taming)"
+   },
+   {
+    "claim": "Mejoberry, Basic Kibble, not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Shoulder pet that throws poop from there",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Mesopithecus (Abilities)"
+   },
+   {
+    "claim": "Opens thatch and wood doors from the inside",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Mesopithecus (Abilities)"
+   },
+   {
+    "claim": "Harvests bushes by itself",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Mesopithecus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Microraptor",
+  "batch": 4,
+  "species": "Microraptor gnarilongus",
+  "time": "Early Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Simple Kibble",
+  "wild": "I was in the saddle, and then I was looking at the sky. The Microraptor glides from tree to tree upon four small wings, and it has worked out something that larger hunters never do. The person is the weak part. It leaps past the mount, knocks the rider to the ground, and leaves them stunned. Yet it does little with the advantage. Once I was down it seemed as startled as I was, and fled. I lay there and admired the plan.",
+  "domesticated": "It is easily trapped with a bola and easily killed by mistake, so choose a gentle dart, then simple kibble. It is much too small to ride. Carried on the shoulder, it is the finest answer I know to an enemy on a powerful mount. It glides straight for the rider and takes them out of the fight before their beast has turned around. Several at once are stronger still. I keep three. I no longer travel in open saddles.",
+  "claims": [
+   {
+    "claim": "Attacks people who come close, stuns them briefly, then usually flees",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Microraptor (Behavior)"
+   },
+   {
+    "claim": "Knocks riders off and stuns them for 10 seconds",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Microraptor (Abilities, Pounce)"
+   },
+   {
+    "claim": "Easily killed once trapped by a bola",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Microraptor (Combat)"
+   },
+   {
+    "claim": "Knockout, Simple Kibble",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Shoulder pet",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Microraptor (Abilities)"
+   },
+   {
+    "claim": "Glides straight at riders",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Microraptor (Abilities)"
+   },
+   {
+    "claim": "Pack Boost up to 5",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Microraptor (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Minotaurus",
+  "batch": 4,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Aggressive (Warrior Beast)",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "I know this story, and so I looked for a maze. There was only a field. The Minotaurus stands in open grassland, half bull and half something that studies you in return, and it does not seem to belong to the same world as the Dodo grazing behind it. It is a meat eater and it is aggressive, and that is as much as I could set down before we parted company. Whoever first told tales about such a creature did not, I now suspect, make very much up.",
+  "domesticated": "Those who have done it say that it can be knocked out like any other great beast, and that superior kibble will win it. It takes a saddle of its own. Beyond that I must be honest. I have not seen enough of it in service to say what it can do. I will leave this page half empty until I have. In my experience the empty half is where the trouble is.",
+  "claims": [
+   {
+    "claim": "Spawns in grassland areas",
+    "part": "Wild",
+    "source": "Astraeos Mythological mod page"
+   },
+   {
+    "claim": "Carnivore, aggressive",
+    "part": "Wild",
+    "source": "Our data, from ARK Smart Breeding and the mod"
+   },
+   {
+    "claim": "Knockout, Superior Kibble; own saddle, level unknown",
+    "part": "Domesticated",
+    "source": "Our data, from ARK Smart Breeding and the mod"
+   },
+   {
+    "claim": "Its abilities are not known, so the text says so",
+    "part": "Domesticated",
+    "source": "Find-out-later list"
+   }
+  ]
+ },
+ {
+  "name": "Cyclops",
+  "batch": 4,
+  "species": null,
+  "time": null,
+  "diet": "Carnivore",
+  "temperament": "Extremely Aggressive (Colossal Predator)",
+  "taming": "Knockout, Extraordinary Kibble",
+  "wild": "One eye is enough. I can report that it was enough to see me across a valley. The Cyclops keeps company with the greatest predators on the island, appearing in the same places as the Giganotosaurus, and I can think of no other creature that might feel at home there. It eats meat. It is colossal, and it is in a very bad temper. I made my sketch in some haste, and the hand shakes so much that you may count the eyes as you like.",
+  "domesticated": "That such a thing may be knocked out seems impossible, but it can be, and extraordinary kibble will bring it to your side. It accepts a saddle and a rider. What it does with them I cannot yet tell you, as I have found nobody willing to stand near one and take notes. I went so far as to volunteer. Then it looked at me, and I remembered another appointment.",
+  "claims": [
+   {
+    "claim": "Uses the Giganotosaurus spawn areas",
+    "part": "Wild",
+    "source": "Astraeos Mythological mod page"
+   },
+   {
+    "claim": "Carnivore, extremely aggressive",
+    "part": "Wild",
+    "source": "Our data, from ARK Smart Breeding and the mod"
+   },
+   {
+    "claim": "Knockout, Extraordinary Kibble; own saddle, level unknown",
+    "part": "Domesticated",
+    "source": "Our data, from ARK Smart Breeding and the mod"
+   },
+   {
+    "claim": "Its abilities are not known, so the text says so",
+    "part": "Domesticated",
+    "source": "Find-out-later list"
+   }
+  ]
+ },
+ {
+  "name": "Seahorse",
+  "batch": 4,
+  "species": "Hippocampus gigas",
+  "time": null,
+  "diet": "Herbivore",
+  "temperament": "Defensive",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "I had always thought of them as something one might find in a jar. This one could have worn a harness, and before the month was out it did. The Seahorse lives in the open ocean among far less delicate neighbors. It eats plants, bothers no one, and defends itself when it must. I drifted alongside it for as long as my breath allowed. Of all the beasts here that seem to have swum out of a legend, it is the only one that has not tried to kill me.",
+  "domesticated": "It has to be knocked out, which felt like a crime, and regular kibble helped us both to get past it. The saddle is not difficult to make. I have ridden it about the reefs, very happily, and found it an agreeable companion. As for special talents, I have none to record yet. I am still watching. If it has any, it is too polite to have mentioned them.",
+  "claims": [
+   {
+    "claim": "Spawns in ocean areas",
+    "part": "Wild",
+    "source": "Astraeos Mythological mod page"
+   },
+   {
+    "claim": "Herbivore, defensive",
+    "part": "Wild",
+    "source": "Our data, from ARK Smart Breeding and the mod"
+   },
+   {
+    "claim": "Knockout, Regular Kibble, saddle at level 30",
+    "part": "Domesticated",
+    "source": "Our data, from ARK Smart Breeding and the mod"
+   },
+   {
+    "claim": "Its abilities are not known, so the text says so",
+    "part": "Domesticated",
+    "source": "Find-out-later list"
+   }
+  ]
+ },
+ {
+  "name": "Mosasaurus",
+  "batch": 4,
+  "species": "Mosasaurus suspirita",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "The seabed moved, and I understood that I had been looking at a back. The Mosasaurus rules the deepest water, far from any shore, and a survivor may sail for months and never see one. That is the best way to know it. If you do come upon it, it will pursue you a long way through the deep. I have found, however, that it does not care to follow all the way up. I have found this only once, and I was moving very quickly at the time.",
+  "domesticated": "To knock one out you must go where it lives, with a strong mount, many darts, and somebody who will remember you. Exceptional kibble completes the work. Its bite has few rivals beneath the waves. It is so large that a platform can be fixed to its back and a base built there, and I once took tea in a room that was forty fathoms down and hunting. The tea was excellent. I drank it very slowly.",
+  "claims": [
+   {
+    "claim": "Deep ocean, often far from shore; chases a fair distance but does not follow to the surface",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Mosasaurus (Behavior)"
+   },
+   {
+    "claim": "Exceptional Kibble, saddle at level 78",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Bite 100 damage",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Mosasaurus (Abilities)"
+   },
+   {
+    "claim": "Platform saddle can be built on",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Mosasaurus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Moschops",
+  "batch": 4,
+  "species": "Moschops cibumutante",
+  "time": "Mid Permian",
+  "diet": "Omnivore",
+  "temperament": "Cowardly",
+  "taming": "Passive, whatever it asks for",
+  "wild": "I offered it a berry. It wanted a mushroom. I found a mushroom, and it wanted honey. The Moschops is a plump and timid animal that pays no attention to anybody until frightened, when it runs. A group is a little braver, particularly if there is an egg at stake. It eats nearly everything there is and has strong opinions on the order. I came to study its diet, and I believe that by the evening it had begun to study my patience.",
+  "domesticated": "It is fed by hand, and only with the exact thing it wants at that moment, be it sap, leech blood, raw meat, or honey. Bring everything. Your reward is the most careful gatherer on the island. It can be taught to favor particular goods, such as prime meat, rare flowers, sap, and organic polymer, and grows better at finding them. Left alone, it works through bushes, trees, and corpses. It needs no saddle, and it asks for nothing more. It has asked for plenty.",
+  "claims": [
+   {
+    "claim": "Passive; flees when threatened; groups may attack over a stolen egg",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Moschops (Behavior)"
+   },
+   {
+    "claim": "Asks for one random food at a time and must be given exactly that",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Moschops (Taming)"
+   },
+   {
+    "claim": "Levels can be spent on harvesting certain resources",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Moschops (Abilities)"
+   },
+   {
+    "claim": "Harvests bushes, trees and corpses with no rider",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Moschops (Abilities)"
+   },
+   {
+    "claim": "Rideable with no saddle",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "Onyc",
+  "batch": 4,
+  "species": "Onychonycteris specuncola",
+  "time": "Eocene",
+  "diet": "Omnivore",
+  "temperament": "Aggressive",
+  "taming": "Passive, Raw Mutton",
+  "wild": "The ceiling was breathing. I put out my lamp, which was foolish, and then I lit it, which was worse. The Onyc roosts in caves and comes at anyone who wanders near, usually from the side and usually with friends. It has some understanding with the insects down there, and will take up their quarrels as its own. The bite is painful. The fever that sometimes comes with it is worse, and being up on a mount is no protection. I have grown very fond of open fields.",
+  "domesticated": "It wants an experienced hand, with meat in it, and a thick coat of bug repellent over the rest of you. Wait until nothing distracts it, and feed it as often as it will allow. You cannot ride one, to answer a question I am asked more often than I expected. It will fly and fight at your side, and what it bites may fall ill. I let mine hang in the rafters. Guests rarely stay for supper.",
+  "claims": [
+   {
+    "claim": "Flies in caves and attacks when close; sides with cave insects",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Onyc (Behavior)"
+   },
+   {
+    "claim": "10% chance per hit of Mega Rabies, even when you are mounted",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Onyc (Abilities)"
+   },
+   {
+    "claim": "Level 65; bug repellent; remove distractions; hand-feed",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Onyc (Taming)"
+   },
+   {
+    "claim": "Raw Mutton",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Not rideable",
+    "part": "Domesticated",
+    "source": "Your answer, 2026-12-23"
+   }
+  ]
+ },
+ {
+  "name": "Otter",
+  "batch": 4,
+  "species": "Lutra peloso",
+  "time": "Early Miocene",
+  "diet": "Piscivore",
+  "temperament": "Friendly",
+  "taming": "Passive, freshly killed fish",
+  "wild": "I have been asked to keep these notes impartial. The Otter is perfect. It darts about in the rivers all day, never far from home, catching fish and prying things out of them. It has no fear of people and no quarrel with them. One floated by on its back with its paws upon its chest and regarded me with polite interest. I looked down to write, and when I looked up there were two. I have no further observations. I stayed until dark.",
+  "domesticated": "Catch a fish, bring it over still fresh, and hold it out. A large one makes a better impression. The Otter then lives upon your shoulder, where it keeps off the cold better than any coat, and helps with the heat besides. It hunts small fish for pearls, and now and then a black one, and comes to show you each in its little hands. It can also carry an artifact for you, and wear a helmet. As I said. Perfect.",
+  "claims": [
+   {
+    "claim": "Darts around in water near home; hunts fish",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Otter (Behavior)"
+   },
+   {
+    "claim": "Bring it dead fish; larger fish work better",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Otter (Taming)"
+   },
+   {
+    "claim": "Shoulder pet",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Otter (Abilities)"
+   },
+   {
+    "claim": "Insulates from cold and heat",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Otter (Abilities)"
+   },
+   {
+    "claim": "Gets silica pearls and sometimes black pearls from fish, and shows them to you",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Otter (Abilities)"
+   },
+   {
+    "claim": "Artifact backpack; wears helmets",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Otter (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Oviraptor",
+  "batch": 4,
+  "species": "Oviraptor philodator",
+  "time": "Late Cretaceous",
+  "diet": "Eggs",
+  "temperament": "Skittish",
+  "taming": "Knockout, eggs",
+  "wild": "The nest had held four eggs. I looked away to sharpen my pencil. The Oviraptor is common all over the island, a prancing, nervous, rather cheerful thing, and it runs the moment it is noticed. It is a thief, and a splendid one. It lives on the eggs of others and seems able to lift them without the parent ever learning who did it. I have tried the same. I can only say that whatever its secret may be, it is not simply a matter of walking quietly.",
+  "domesticated": "It is knocked out easily, and eggs are its only idea of a proper meal, the larger and rarer the better. It does not fight and cannot be ridden. Keep one near your other animals, though, and let it wander. The females around it lay considerably faster, and it goes about picking up every egg that they produce. It will gather from wild nests as well, and the owners never blame it. They do sometimes blame me.",
+  "claims": [
+   {
+    "claim": "Common, prances about, flees quickly",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Oviraptor (Behavior)"
+   },
+   {
+    "claim": "Picks up wild eggs without angering the owner",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Oviraptor (Abilities, Egg Collector)"
+   },
+   {
+    "claim": "Knockout, tamed with eggs, not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Wandering makes nearby females lay eggs faster",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Oviraptor (Abilities)"
+   },
+   {
+    "claim": "Collects eggs from allied tames in range; some wild eggs, such as Wyvern and Rock Drake, are excluded",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Oviraptor (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Ovis",
+  "batch": 4,
+  "species": "Ovis arcam",
+  "time": "Cenozoic",
+  "diet": "Herbivore",
+  "temperament": "Stupid",
+  "taming": "Passive, Sweet Vegetable Cake",
+  "wild": "It walked up a cliff. I should explain that there was no path. The Ovis is a sheep, and it shares with sheep a total lack of concern about the future. It ignores people, ignores predators, and when at last it is bitten it runs, often straight up something that I would need ropes to climb. The surest way to lose one is to chase it. I sat at the foot of the rock and it looked down at me, chewing, and I felt that a comparison was being made.",
+  "domesticated": "One piece of sweet vegetable cake is all it takes, offered by hand, no matter how strong the animal. The cake is the hard part. Getting it home past everything that likes mutton is the other hard part. It needs no saddle and will carry you up slopes that seem nearly sheer. Its wool grows back after shearing, faster if it is well fed. Some keep it for the meat. I have named mine, so that is out of the question.",
+  "claims": [
+   {
+    "claim": "Peaceful; ignores everything; flees up steep rocks",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Ovis (Behavior)"
+   },
+   {
+    "claim": "One Sweet Vegetable Cake tames it at any level; predators are the danger",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Ovis (Taming)"
+   },
+   {
+    "claim": "Wool can be sheared; it regrows with the Food stat",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Ovis (Abilities)"
+   },
+   {
+    "claim": "Climbs nearly vertical slopes",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Ovis (Abilities)"
+   },
+   {
+    "claim": "Rideable with no saddle; gives mutton",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "Pachycephalosaurus",
+  "batch": 4,
+  "species": "Pachycephalosaurus leniproelia",
+  "time": "Late Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Passive",
+  "taming": "Knockout, Simple Kibble",
+  "wild": "I have met philosophers with less bone in their heads, but not many. The Pachycephalosaurus grazes quietly and wants no trouble. It is slow, too, or so I had written down when somebody startled it. Then it lowered that great dome of a skull and came on like something fired from a gun. The blow does not kill so much as switch you off. I woke up some time later. It had gone back to grazing, about four feet away, and bore me no ill will at all.",
+  "domesticated": "It is a good tame for someone young in the craft, being easily knocked out and glad of simple kibble. Its charge goes on for as long as the rider can hold it, and it leaves its target dazed and sinking into sleep, which makes the animal a very useful partner in taming others. It is quick when it charges and unhurried otherwise. The saddle is among the simplest to make. I recommend a cushion. I recommend, too, looking where you are going.",
+  "claims": [
+   {
+    "claim": "Passive unless provoked; slow, but very fast when charging",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Pachycephalosaurus (Behavior)"
+   },
+   {
+    "claim": "Headbutt causes torpor",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Pachycephalosaurus (Abilities)"
+   },
+   {
+    "claim": "Simple Kibble, saddle at level 14",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Runs until the rider stops it; causes a lot of torpor",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Pachycephalosaurus (Abilities, Ram)"
+   }
+  ]
+ },
+ {
+  "name": "Pachyrhinosaurus",
+  "batch": 4,
+  "species": "Pachyrhinosaurus mitisaura",
+  "time": "Late Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Evasive",
+  "taming": "Knockout, Bug Repellant",
+  "wild": "It let me pass, and I thought no more of it, which I suspect was the idea. The Pachyrhinosaurus grazes and minds its own affairs, and many survivors decide that it is dull. If hurt it will charge, as a Triceratops might. But it has a subtler gift, held in a scent it can release at will. One breath of it and hunters look straight through the beast. Another, and every creature about flies into a rage. I sneezed, and my eyes ran for a minute, and I never did see where it went.",
+  "domesticated": "It does not want kibble. It wants bug repellent, and I have stopped asking why. Under a rider its two scents become tools. The first hides it from anything up to the size of an Allosaurus, so that you may ride through a pack and out again. The second provokes them all to attack you, a thing I have so far had no wish to do. It carries a passenger as well. Mine rode behind me the whole way with her eyes closed.",
+  "claims": [
+   {
+    "claim": "Not aggressive; charges when attacked",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Pachyrhinosaurus (Behavior)"
+   },
+   {
+    "claim": "Calm and Rage pheromones; Rage blurs the vision of nearby people who are not allies",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Pachyrhinosaurus (Abilities)"
+   },
+   {
+    "claim": "Knockout, Bug Repellant, saddle at level 27",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Calm: creatures up to Allosaurus size ignore it for 20 seconds",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Pachyrhinosaurus (Abilities)"
+   },
+   {
+    "claim": "Rage: they attack it",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Pachyrhinosaurus (Abilities)"
+   },
+   {
+    "claim": "1 rider and 1 passenger",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Pachyrhinosaurus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Paraceratherium",
+  "batch": 4,
+  "species": "Paraceratherium gigamicus",
+  "time": "Oligocene",
+  "diet": "Herbivore",
+  "temperament": "Docile",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "Its knees were level with my eyes, and it had not noticed me, and I stood in its shade for some time before it moved on. The Paraceratherium is so large that very little can trouble it, and so it troubles nobody. It travels alone. I have grown used to assuming that size means danger, and it was good for me to be corrected. All the same, keep clear of its feet and do not make it angry. There is a great deal of it to be angry.",
+  "domesticated": "It is a simple matter to hit and a slow matter to put to sleep, and superior kibble is what it likes. You will not win a race on it. What you will have is a home. The platform saddle lets you build on its back, and it can be had much sooner than the one for a Brontosaurus. I crossed the island that way, asleep for much of it, in a bed, with a door that I could close. I have never traveled better.",
+  "claims": [
+   {
+    "claim": "Docile, ignores others unless provoked, dangerous once attacked, solitary",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Paraceratherium (Behavior)"
+   },
+   {
+    "claim": "Superior Kibble, saddle at level 41; platform saddle at 50, against 82 for the Brontosaurus",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Can be built on",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Paraceratherium (Abilities, Platform Saddle)"
+   }
+  ]
+ }
+]

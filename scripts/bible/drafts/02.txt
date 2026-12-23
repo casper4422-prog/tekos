@@ -1,0 +1,155 @@
+# Araneo | Not settled: our sources disagree
+W: I heard nothing at all, which with spiders is the worst possible news. The Araneo waits in dark caves, usually in a swarm, and it is quite content on walls. Its bite brings on sleep, and every strike leaves more webbing behind. Enough of it, and a victim can neither run nor jump. Worst of all is the one hanging from a thread overhead, for it hits hardest in the moments after it lets go. I now look up when entering a cave. It has not made me any happier.
+D: As a mount it changes how one thinks about a cave. A saddle lets me cling to walls, swing on lines of web, and drop from any height without a scratch. It can step in any direction without turning. Its webs bind whatever it fights, and creatures that die wrapped in them give up silk. It feeds on spoiled meat, and heals a little with every piece. I have grown fond of mine, provided I do not catch sight of it unexpectedly.
+w Abilities, Active: Bite causes torpor
+w Abilities, Webbed: Attacks stack webbing that slows; at full stacks the target cannot jump or sprint
+w Abilities, Ambush: Hits 50% harder just after dropping from a wall or web line
+w Behavior: Lives in cave swarms
+d Abilities: Climbs, web lines, no fall damage, moves in every direction / Webbed kills give silk
+d Abilities, Carrion Feeder: Heals from spoiled meat
+d @Our data, from the wiki: Saddle at level 40
+
+# Basilosaurus | Passive, Exceptional Kibble
+W: Something the size of a ship drifted beneath me, and I waited to be eaten. It went past. The Basilosaurus is among the gentlest giants in these waters, strolling through the shallows and tolerating anything that does not attack it. The difficulty is its company. Mantas follow it about in numbers, and sharks are seldom far behind them. It keeps near the surface for good reason, since its wounds close quickly there, while the depths slowly do it harm. I envy it the one habit and share the other.
+D: It is fed by hand and will not strike back, though its escorts gladly will. Exceptional kibble serves best, and one must be prompt, for it loses patience if meals are late. Once saddled, it keeps its rider comfortable in any water, warm or freezing. Jellyfish and eels cannot shock it, and the great squid cannot take hold of it. It also produces oil in its own time. Keep it out of the deep, however, where its health drains away.
+w Behavior: Peaceful unless attacked, strolls in shallow water with Mantas and others around it
+w Abilities, Quick Regeneration: Heals faster near the surface, loses health in the deep
+w Taming: Mantas and Megalodons are common around it
+d Taming: Hand-fed; will not fight back; loses effectiveness fast if not fed
+d Abilities: Immune to Cnidaria and Electrophorus shocks; Tusoteuthis cannot grab it / Insulates its rider against heat and cold / Produces oil
+
+# Beelzebufo | Knockout, Regular Kibble
+W: It sat on its log and looked at me as though I were late for something. The Beelzebufo passes its days hopping about the swamps, untroubled by most of what goes on there. I mistook that calm for helplessness. Strike one and it answers with a long, poisoned tongue that leaves its victim drowsy, then drowsier still. For insects it has no mercy whatever. I have watched it clear the air of dragonflies in moments, and for that alone I would forgive it a great deal.
+D: One knocks it out, which feels rude, and regular kibble makes amends. It is a splendid mount for swamps: it leaps, it swims, and leeches leave it be. Its tongue puts enemies to sleep, either one at a time or in a wide sweep. Its true worth is stranger. Insects take five times the harm from it, and from the small ones it swallows it returns cementing paste. My camp has never been better built, nor so full of frog.
+w Behavior: Hops around swamps, fights back with its poison tongue if attacked
+w Abilities, Torpor Inflictor: All attacks cause torpor that stacks twice
+w Abilities, Insect Boosted Damage: Five times damage to small insects
+d Abilities: Single lick and area lick; jumps / Turns small insects into cementing paste / Leeches ignore it once tamed / Collects its kills automatically
+d @Our data, from the wiki: Regular Kibble, saddle at level 40
+
+# Brontosaurus | Knockout, Exceptional Kibble
+W: I paced one out from nose to tail and lost count, partly from the distance and partly from fear of the tail. The Brontosaurus has no quarrel with anybody. It has no need of one. A single sweep of that tail reaches astonishingly far and throws whatever it strikes clean away, and even an absent-minded footstep can kill. I have learned to admire them from the side, at a distance, and never while something else is annoying them. It is remarkable how much danger can be contained in an animal with no ill will at all.
+D: Bringing one down takes a great many darts and a clear path of retreat, after which it prefers exceptional kibble. It will never be quick or subtle. What it offers is room. With a platform saddle, a tribe can build on its back, and I have been a guest in a house that walked. Its tail swings wide to either side, and it harvests berries by the bushel. One does not steer a Brontosaurus so much as suggest a direction and wait.
+w Behavior: Not aggressive; very long, wide tail swipe with heavy knockback; can hurt things by stepping on them / Large amount of health
+d @Our data, from the wiki: Exceptional Kibble / Harvests berries
+d Abilities, Platform Saddle: Can be built on
+d Abilities, Tail Swing: Swings left or right
+
+# Carbonemys | Knockout, Regular Kibble
+W: Of all the creatures here, I feel this one and I might have been friends. The Carbonemys is a turtle of patient habits, slow on land and in no hurry to be otherwise. It asks only to be left alone, along with its eggs and its neighbors. Trouble any of those and it will bite, and bite well. It is easy enough to walk away from, but wearing one down takes a very long time. I sat beside one for an entire afternoon. It did not mind, and nor did I.
+D: It is a sensible first challenge for a new tamer, since anyone who keeps moving will not be caught. It takes regular kibble once asleep. The saddle is simple to make, and the animal beneath it carries on through a great deal of punishment. On land one learns to appreciate the scenery. In the water it is a good deal more useful. I would not choose it to escape anything, but I would happily choose it to stand in front of me.
+w Behavior: Neutral; fights back if attacked, if its eggs are taken, or to defend its own kind / Very slow on land, very large health
+d Behavior: Slow enough to be kited
+d @Our data, from the wiki: Regular Kibble, saddle at level 10, lives on land and in water
+
+# Carnotaurus | Knockout, Regular Kibble
+W: Its arms are absurd, and I have not once managed to laugh at them. The Carnotaurus attacks on sight, and it notices trouble from a good way off, though I have found it often prefers a dinosaur to a scientist. The horns are the thing to watch. A headbutt opens a bleeding wound and shoves its victim backward, which is a poor thing to happen beside a cliff. In the snow I have seen three of them trailing after a Yutyrannus, like bodyguards behind a monarch.
+D: It must be knocked out, and regular kibble wins it over. It is a good, honest hunting mount for a survivor who has outgrown Raptors but is not ready for anything grander. Its bite goes through armor better than one would expect, and its horns leave wounds that go on bleeding after the blow. Choose where you stand when it charges. I have lost two specimens and one hat over the edge of the same hill.
+w Behavior: Attacks on sight from fairly far, seems to prefer dinosaurs to people / Headbutt bleeds and knocks back / Groups of 3 follow a wild Yutyrannus in the snow
+d @Our data, from the wiki: Regular Kibble, saddle at level 46
+d Abilities: Bite ignores 30% of armor / Headbutt causes bleeding
+
+# Castoroides | Knockout, Superior Kibble
+W: I took one log. One. The Castoroides is as mild as any creature I have studied until its dam is touched, and then the entire family comes to discuss the matter. The dams are worth the temptation. Inside I have found wood, cementing paste, rare flowers, rare mushrooms, and silica pearls, all stored with great care. Away from them the beavers bother no one. I cannot call them unreasonable. I would be cross too if someone came through my roof for the furniture.
+D: It is knocked out and won with superior kibble, preferably well away from its dam. There is no better companion for a carpenter. It fells trees on its own when left near them, and wood, thatch, fiber, and stone all weigh half as much in its keeping. Its saddle holds a complete smithy, so one can build where one stands. It swims as happily as it walks. I have never seen an animal so plainly satisfied by a day's work.
+w Behavior: Friendly unless provoked; defends its dams, including when things are taken from them / Dams hold wood, cementing paste, rare flowers, rare mushrooms, silica pearls
+d @Our data, from the wiki: Superior Kibble, land and water
+d Abilities: Harvests nearby trees with no rider / Halves the weight of wood, thatch, fiber and stone / Saddle works as a smithy
+
+# Cat | Passive, Raw Prime Fish Meat | temp=Differs for every survivor
+W: Of every creature on this island, the cat is the one I expected to understand. I was wrong. Each has its own opinion of each person it meets. One let me sit beside it. Another fled from me. A third leapt onto my face and stayed there, scratching, until I had the wit to run into the sea. The very same animal purred for my companion the next day. I can find no pattern in it, and I suspect that they would be pleased to hear so.
+D: Only a cat that is already at ease with you will take your fish, so if it hisses, ask a friend to try. Afterward it rides on the shoulder and keeps small pests at a distance, Compys, Pegomastax, and biting insects among them. It enjoys being petted, though now and then this ends in a hairball. It will even consent to a helmet. Stranger still, a dead cat may not stay so. I counted, and the old saying about nine lives holds.
+w Behavior: Passive, angry or scared, different for each survivor
+w Abilities, Pounce: Can latch on to the face; water makes it let go
+d Taming: Only a cat that is passive toward you can be tamed; hand-fed
+d Abilities: Shoulder pet / Scares away Compy, Ichthyornis, Meganeura, Microraptor, Pegomastax and Titanomyrma / Petting has a 10% chance of a hairball / Wears helmets / Has 9 lives and can be revived
+
+# Ceratosaurus | Passive, using Hemogoblin Cocktail, Extraordinary Kibble
+W: I heard the trumpeting long before I saw it, and I was glad of the warning. The Ceratosaurus is not especially large, but nobody appears to have told it. I have watched one attack a Rex as if the matter were already decided. It gains speed the longer it runs. Its spines carry a venom, passed on whenever it strikes or is struck, and when that venom has run its course the Ceratosaurus is healed by it. There is one mercy. It swims very badly, and I swim rather well.
+D: Darts are no use here. One of your own creatures must drink a cocktail made from its venom spines, which draws the Ceratosaurus in. It grows drunk on what it bites, and only then can it be fed. It asks for an experienced tamer and Extraordinary Kibble. Tamed, it builds speed as it runs, lashes its tail at whatever is behind it, and poisons all it fights. The healing that follows is shared with other carnivores beside it.
+w Behavior: Attacks anything, even Rexes; heard from far away
+w Abilities: Gains speed the longer it runs / Envenoms when it attacks or is hit, then heals when the venom ends
+w Combat: Terrible swimmer; deep water is an escape
+d Taming: Feed one of your tames a Hemogoblin Cocktail (made with venom spines, level 60) to attract it; it gets blood drunk / Extraordinary Kibble
+d Abilities: Tail spin hits behind and beside it / Healing is shared with nearby tamed carnivores
+
+# Chalicotherium | Passive, Beer Jar
+W: A troop of them was having a snowball fight. I lowered my telescope, cleaned it, and looked again, and they still were. The Chalicotherium is cleverer than it appears, and it values its privacy. Come too near and the snowballs become mud, or something I have chosen to call mud, thrown fast and with very good aim. It slows the feet, sickens the stomach, and clouds the edges of one's vision. I withdrew. Behind me, I am nearly certain, the game started up again.
+D: It cannot be put to sleep. It can, however, be bought a drink. Beer is the only thing it wants, offered by hand one jar at a time, and it insists on finishing before the next. Tamed, it hurls boulders large enough to damage stone walls, and it can be told to hold a spot and bombard anything that approaches. When not at war it likes to sit, eating less and recovering its strength. I know several people exactly like it.
+w Behavior: Throws snowballs at others of its kind for fun / Hostile when approached
+w Abilities, Mud Throw: Slows, drains health, stops healing for a while
+d Taming: Hand-fed Beer Jars, waiting between feedings
+d Abilities: Rock throw damages stone structures / Turret mode / Sitting halves food use and restores health up to 50%
+
+# Coelacanth | Fish Basket | temp=Reactive
+W: Not everything here is trying to kill me, and I like to record the exceptions. The Coelacanth is simply a fish. It drifts lazily about, offends nobody, and is eaten by nearly everything. When attacked it tries to swim away, though not fast enough to discourage a determined survivor with a spear. I have a good deal of sympathy for it. On an island of monsters, it has decided to go on being a fish, and I am not certain that takes less courage.
+D: No kibble or dart will win over a Coelacanth. It has to be caught in a fish basket. It cannot be ridden and it will not fight for you, so its keeper should expect company rather than service. I kept one near my camp for a week. It went around and around, and I found myself telling it about my day. It is, I believe, the only creature here that has never once interrupted me.
+w Behavior: Harmless, swims lazily, flees when provoked
+w Combat: Slow enough to catch while it flees
+d @Our data, from the wiki: Caught with a Fish Basket; not rideable
+
+# Compy | Knockout, Raw Prime Meat
+W: The first one was charming. It trotted up, tilted its head, and simply looked at me, as curious as a kitten. I was so taken with it that I did not count the others. A single Compy means no harm and may follow a survivor about for the pleasure of watching. Its calls bring more, however, and once there are several, curiosity turns to appetite. Each is braver for the others beside it. After the fight, I am sorry to say, the hungry ones eat their fallen friends.
+D: It is so small that knocking it out calls for a light touch. Prime meat will do, as no kibble has ever tempted one. It cannot be ridden, being the size of a chicken, but it rides very well on a shoulder and bites from there. Alone it is a companion. In numbers it is something else: every Compy grows stronger with each packmate, until nine or more make a small, shrieking army. I keep one. One is enough.
+w Behavior: Curious about people, harmless alone, aggressive in a group / May eat fallen packmates when hungry
+w Abilities, Pack Boost: Draws more Compys; stronger with each one nearby
+d @Our data, from the wiki: Knockout, prime meat, no kibble
+d @Your answer, 2026-12-23: Shoulder pet, not rideable
+d Abilities, Shoulder Pet: Attacks from your shoulder
+d Abilities, Pack Boost: Bonus grows up to a group of 9
+
+# Cryolophosaurus | Knockout, Exceptional Kibble
+W: My ink froze, and that was the second worst thing to happen that hour. The Cryolophosaurus lives in the snow and drinks it, storing the cold within its body until it is wanted. It then comes out either as a spit that numbs a creature toward sleep or as a breath that freezes it where it stands. Patterns glow along its hide when it works itself into a frenzy. The sight of a helpless victim excites it further. I was, briefly, very nearly helpless.
+D: It is quick and evasive, so slow it down with a trap before trying to knock it out. Exceptional kibble suits it. It must be allowed to drink from water or snow, for that is its ammunition. It can then spit torpor or breathe ice, and an ally caught in that breath is better protected for being frozen. In its frenzy it runs faster and bites harder, each bite chilling its enemy further. It also darts backward beautifully, which I had not known I needed.
+w Behavior: Lives in snowy regions; takes in water or snow to make Cryo Liquid; spits it for torpor or breathes it to freeze; excited by frozen or sleeping creatures
+w Abilities, Hyper State: Glowing patterns
+d Combat: Traps help slow it down
+d @Our data, from the wiki: Exceptional Kibble, saddle at level 60
+d Abilities: Refills in water or snow / Freezing allies gives them 20% damage reduction / Hyper state: 30% faster, 15% more damage, bites chill / Backward evade
+
+# Daeodon | Knockout, Superior Kibble
+W: I have seen better table manners in a landslide. The Daeodon travels in packs, eating anything and everything it can see, and a passing naturalist qualifies. What makes the pack so dangerous is not the teeth but the kindness. When a fight begins, one or more will give off a scent that heals its companions, and wounds I had thought serious closed while I watched. One must kill quickly or not begin. I had not begun, fortunately. I was in a tree, taking notes.
+D: Weaken the pack before attempting to knock one out, or the others will undo your work. It favors superior kibble, and it will need a great deal of ordinary food as well. That appetite pays for its gift. A Daeodon can heal every ally around it in quick bursts, or slowly over time without a rider at all. Titans are beyond its help. I have watched one bring a whole war party back from ruin, stopping only to be fed.
+w Behavior: Travels in packs, attacks anything in sight, releases a scent that heals the pack
+d Combat: Healing makes groups much harder to beat
+d @Our data, from the wiki: Superior Kibble, saddle at level 59
+d Abilities: Heals up to 30 allies nearby, at the cost of food / Passive healing works with no rider / Cannot heal the Titans or Titanosaur
+
+# Deinosuchus | Passive, Superior Kibble
+W: That was not a riverbank. I would like to stop there, but science insists. The Deinosuchus lies about in swamps, rivers, and even the sea, or suns itself at the edge with its mouth wide open, waiting for something to come close enough. Its hide turns aside arrows, its skull even more so, and a full bite can break bone. Even piranhas make way when it swims. It is less formidable ashore than afloat, a fact I recommend learning from my notes rather than in person.
+D: It is tamed by running up while it basks and putting food into its open mouth. I have read that sentence several times, and it is correct. Superior kibble is best, and a ghillie suit improves one's prospects. Tamed, it can float with its back above the water like a raft, or dive as it pleases. Its jaws build up to one terrible bite that fractures whatever it closes on, and on land its tail clears the ground around it.
+w Behavior: Swims in swamps, rivers and oceans, or basks on the bank
+w Abilities: Fully charged bite fractures / Arrows and darts do far less damage / Scares piranhas
+w Combat: More vulnerable on land; head takes half damage
+d Taming: Feed it by hand while it basks with its mouth open; Superior Kibble preferred; a ghillie suit helps
+d Abilities: Surface swimming like a raft, or free swimming / Giga Bite charge / Tail swipe on land
+
+# Deinotherium | Passive, Beer Jar or Superior Kibble
+W: It gave me a warning, which was more than I deserved. Do not suppose that because the Deinotherium eats plants it is safe. Few creatures here have less patience with survivors. It takes a stance and waits for you to leave. If you do not, it calls its herd and charges. A tame at your side earns no warning whatever. They stand together, stronger for each other's company, and against meat eaters they fight harder still. I left. I left so quickly that I am missing a page.
+D: It will accept a survivor of great experience, a jar of beer, and nothing hurried. Approach alone and watch its face: if the trunk curls up or the ears flatten, retreat and try again. Superior kibble also serves. Its trunk strips wood from trees by the cartload, and wood weighs far less in its care. A male's rallying call strengthens everyone near, but he will not call while another male is close. Pride, it seems, needs room.
+w Behavior: Takes a defensive stance, then calls its herd and charges; gives tamed creatures no warning
+w Abilities: Pack Boost up to 5 / 15% more damage to carnivores
+d Taming: Player level 85; Beer Jar offered slowly; do not feed when the trunk rolls up or the ears are held back
+d Abilities: Trunk swipe gives lots of wood / Wood weighs 75% less / Rally Call gives nearby allies 15% more damage; males will not do it near another male
+
+# Dilophosaur | Knockout, Basic Kibble
+W: It is about the size of a dog, and I had leaned down to greet it. I would urge others not to. When a Dilophosaur stops, spreads its frill, and draws back its head, one has perhaps a second to jump aside. The spit burns, slows the legs, and blinds, and the rush of bites comes straight afterward. Yet for all that it is a fragile creature and rather a nervous one, just as likely to flee as to fight. I spent that afternoon washing my eyes in a stream.
+D: It makes a good first tame, being easily knocked out and fond of the simplest kibble. It is too small to ride, so its worth is as a sentry. Told to hold its position, it will spit at anything unfriendly that comes near, and few intruders stay bold once they cannot see. Several together do this better than one. Mine greets me at the gate each evening with the frill half raised, and I have chosen to believe that this is affection.
+w Behavior: Very small aggression range; blinds and slows with spit, then strikes; sometimes flees; low health
+w Combat: Stands still, spreads its frill and pulls its head back before spitting; can be dodged
+d @Our data, from the wiki: Knockout, Basic Kibble, not rideable
+d Abilities, Turret Mode: Holds position and spits venom
+
+# Dimetrodon | Knockout, Regular Kibble
+W: The mud had a sail. I noted this calmly, and then the mud opened its mouth. The Dimetrodon buries itself in shallow swamp water, where it is very difficult to see and very easy to step on. It hunts small fish for the most part and has little interest in anyone who has little interest in it. If provoked it will certainly bite, but so slowly does it move that a brisk walk is all the escape required. I took a brisk walk. My boot remained behind.
+D: Knocking one out presents little trouble, and it is partial to regular kibble. It cannot be ridden and it is no great fighter. It is, instead, the best stove I have ever owned. To stand beside a Dimetrodon is to be warm in the cold and cool in the heat, and the stronger the animal, the greater the comfort. The closer one stands, the better it works. I have written most of this chapter leaning against one.
+w Behavior: Burrows in shallow water; attacks small fish; slow and easy to outrun
+d @Our data, from the wiki: Knockout, Regular Kibble, not rideable
+d Abilities, Insulation: Protects from heat and cold nearby, falls off with distance, grows with its melee damage
+
+# Dimorphodon | Knockout, Simple Kibble
+W: They keep together in little groups and pay me no attention, which I have come to regard as a courtesy. The Dimorphodon is a small flyer with a head too large for it and a temper to match, once roused. Harm one, or take an egg, and it darts in, bites, and is gone before the blow aimed at it arrives. I swung at one for some minutes. I struck a tree, a rock, and my own knee. My notes from that day are brief.
+D: It falls easily to a careful dart, and simple kibble satisfies it. It is far too small to ride, so it does the riding, perched on a shoulder and quite at home there. Its great value is in battle, where it has an unsporting habit: it flies past the mount and goes directly for the person in the saddle. A flock of them can empty a great many saddles. I have asked mine not to look at me like that when I am riding.
+w Behavior: Groups of 2 to 5; attacks only if provoked or an egg is stolen; darts in and out; hard to hit
+d @Our data, from the wiki: Knockout, Simple Kibble
+d Abilities: Shoulder pet / Attacks riders instead of mounts

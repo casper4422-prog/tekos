@@ -1,0 +1,766 @@
+[
+ {
+  "name": "Diplocaulus",
+  "batch": 3,
+  "species": "Diplocaulus natatorinutrix",
+  "time": "Permian",
+  "diet": "Piscivore",
+  "temperament": "Skittish",
+  "taming": "Knockout, Simple Kibble",
+  "wild": "Everything here eats the Diplocaulus, and the Diplocaulus knows it. It is an amphibian with a head like a boomerang, forever poised to leave. At the first ripple it is off through the reeds, and I cannot fault its judgment, as I have yet to see it win an argument with anything larger than a trilobite. Trilobites, however, it devours with real ferocity. Every creature, I suppose, needs something to feel superior to.",
+  "domesticated": "Knocking one out is easy if you are quiet, and simple kibble does the rest. Surprisingly, it can be ridden, and without a saddle. It is not fast or fierce, but it has one marvelous talent. It stores air, and shares it with its rider or with any friend who asks, so one may stay underwater far longer than lungs would allow. Leeches ignore it. It breaks open trilobites with ease, which makes it a fine partner for gathering pearls and oil.",
+  "claims": [
+   {
+    "claim": "Prey animal, runs at the first sign of danger",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Diplocaulus (Behavior)"
+   },
+   {
+    "claim": "Ten times damage to trilobites",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Diplocaulus (Abilities, Bite)"
+   },
+   {
+    "claim": "Simple Kibble; rideable with no saddle",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Shares its oxygen with its rider or an ally",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Diplocaulus (Abilities)"
+   },
+   {
+    "claim": "Leeches ignore it once tamed",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Diplocaulus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Diplodocus",
+  "batch": 3,
+  "species": "Diplodocus insulaprincep",
+  "time": "Late Jurassic",
+  "diet": "Herbivore",
+  "temperament": "Naive",
+  "taming": "Passive, Regular Kibble",
+  "wild": "I have been shoved off a hill by an animal that adored me. The Diplodocus is enormous, playful, and entirely without a sense of its own size. It keeps to the warmer woods, and when it meets a stranger its first wish is to nuzzle them. The nuzzle does no harm. The ground, some distance later, may. Running only convinces it that you have understood the rules. I have met few creatures so innocent, and I hope very much that nothing here ever teaches it better.",
+  "domesticated": "It can be won by hand with regular kibble, berries, or crops. A few tamers still use darts. I could not. Mind your footing while you feed it, for its gratitude has the same force as its greeting. It will never be a fighter, as it can only push. What it will do is carry eleven of you at once, ten passengers and a rider, and seem delighted by all the company.",
+  "claims": [
+   {
+    "claim": "Playful; nuzzles animals and people; no damage but strong knockback; fast and persistent; warmer, wooded areas",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Diplodocus (Behavior)"
+   },
+   {
+    "claim": "Passive or knockout; Regular Kibble, berries",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Diplodocus (Taming)"
+   },
+   {
+    "claim": "Its push can cause fall damage",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Diplodocus (Taming)"
+   },
+   {
+    "claim": "Push does no damage",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Diplodocus (Abilities)"
+   },
+   {
+    "claim": "1 rider and 10 passenger seats",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Diplodocus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Dire Bear",
+  "batch": 3,
+  "species": "Arctodus dirus",
+  "time": "Mid Pleistocene - Early Holocene",
+  "diet": "Omnivore",
+  "temperament": "Territorial",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "I was following a trail of honey, and so was the bear. The Dire Bear eats berries and meat alike, and it dislikes being crowded while it does either. Give it room and it will usually let you go. Give it none and it charges, starting slowly and gathering speed until there is no outrunning it. Bees swarm it to no effect whatever. It will put its whole face into a hive and look perfectly content. I yielded the honey. We both felt this was correct.",
+  "domesticated": "It is knocked out and won with superior kibble. In the saddle one finds that it gains speed the longer it runs, and hardly seems to tire. Its claws, used standing still, take honey straight from a wild hive, and while I ride it the smaller bees cannot sting me at all. On cold nights it is as good as a hearth. I had not expected a bear to be so comfortable, nor so sticky.",
+  "claims": [
+   {
+    "claim": "Eats berries and meat; territorial if not given space; charges",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dire_Bear (Behavior)"
+   },
+   {
+    "claim": "Gains speed the longer it runs",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dire_Bear (Abilities)"
+   },
+   {
+    "claim": "Immune to bees",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dire_Bear (Abilities)"
+   },
+   {
+    "claim": "Superior Kibble, saddle at level 45",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Claw strike collects honey, only while standing still",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dire_Bear (Abilities)"
+   },
+   {
+    "claim": "Rider immune to bee attacks except the giant worker bee",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dire_Bear (Abilities)"
+   },
+   {
+    "claim": "Warms and insulates people beside it",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dire_Bear (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Direwolf",
+  "batch": 3,
+  "species": "Canis maxdirus",
+  "time": "Pleistocene",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "If you can see one wolf, count again. The Direwolf hunts in packs through cold country, and it attacks on sight. Alone, one is no worse than a Sabertooth. Together they are something else, each bolder for the others, all of them following the strongest. When that one howls the rest take up the call, and they come on harder than before. It is a beautiful sound. I have only ever heard it while running, so I cannot say much more about its musical qualities.",
+  "domesticated": "One must be separated from its pack to be knocked out in peace, and superior kibble is what it likes. It needs no saddle. I advise keeping several, for the strongest will lead, and its howl lends the whole pack greater strength. Their noses are extraordinary. A rider can tell at a glance which creatures are wounded, and a good sniff finds hidden things, buried creatures and lost notes among them. Some of those notes were mine.",
+  "claims": [
+   {
+    "claim": "Packs, attacks on sight",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Direwolf (Behavior)"
+   },
+   {
+    "claim": "Pack Boost up to 5; highest level leads",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Direwolf (Abilities)"
+   },
+   {
+    "claim": "Howl gives the pack 25% more damage",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Direwolf (Abilities)"
+   },
+   {
+    "claim": "Superior Kibble; no saddle needed",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Rider sees which targets are below half health",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Direwolf (Abilities)"
+   },
+   {
+    "claim": "Sniff reveals explorer notes and buried or hidden creatures",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Direwolf (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Dodo",
+  "batch": 3,
+  "species": "Raphus replicare",
+  "time": "Late Holocene",
+  "diet": "Herbivore",
+  "temperament": "Oblivious",
+  "taming": "Knockout, Basic Kibble",
+  "wild": "I have tried to write about the Dodo with scientific detachment, and I have failed each time. It waddles about the beaches and the hills without a plan. When attacked, it does not fight. It flees, technically. Take an egg from under one and it will scarcely notice. Everything on this island can beat it, and nearly everything has. And yet there are always more of them, blinking in the sun, and I have started to wonder which of us truly understands survival.",
+  "domesticated": "Anyone can tame a Dodo, and most of us did so first. It falls asleep almost at the sight of a club and is happy with the plainest kibble. It cannot be ridden. It can be carried, and it will peck at things from your arms with great conviction. It lays far more eggs than other creatures do, which is reason enough to keep a few. Do keep them clean, though, because they can catch diseases and pass them on.",
+  "claims": [
+   {
+    "claim": "Wanders beaches, hills and forests; flees slowly; does not react to its egg being taken",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dodo (Behavior)"
+   },
+   {
+    "claim": "Knockout, Basic Kibble, not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Carried by hand and can peck from there",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dodo (Abilities)"
+   },
+   {
+    "claim": "Lays eggs more often",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dodo (Abilities)"
+   },
+   {
+    "claim": "Can catch and spread diseases",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dodo (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Doedicurus",
+  "batch": 3,
+  "species": "Doedicurus custosaxum",
+  "time": "Plestiocene – Holocene",
+  "diet": "Herbivore",
+  "temperament": "Docile",
+  "taming": "Knockout, Regular Kibble",
+  "wild": "I threw a pebble at a boulder to frighten a snake, and the boulder came after me. The Doedicurus will not start trouble, but it has very firm ideas about ending it. It swings a heavy club of a tail, and once badly hurt it curls into its shell, where almost nothing reaches it. There it waits and mends. Then it uncurls, and it has not forgotten you. I advise being elsewhere by that point, preferably uphill. It can roll.",
+  "domesticated": "Knock it out before it can curl up, and feed it regular kibble. A tribe that builds in stone will never regret the effort, for its tail breaks rock better than any pick, and stone weighs a quarter as much in its care. It can be told to gather nothing but stone or nothing but sand. Under a rider it also rolls, and at quite a pace. I have not found a dignified way to sit on it while it does so.",
+  "claims": [
+   {
+    "claim": "Attacks only when provoked; rolls into its shell when badly hurt, then comes back out angry",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Doedicurus (Behavior)"
+   },
+   {
+    "claim": "Below about a third of its health, 90% less damage from creatures",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Doedicurus (Abilities, Roll Up)"
+   },
+   {
+    "claim": "Regular Kibble, saddle at level 34",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Tail harvests; stone weighs 75% less",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Doedicurus (Abilities)"
+   },
+   {
+    "claim": "Harvest Only: stone or sand",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Doedicurus (Abilities)"
+   },
+   {
+    "claim": "Rolls faster than it sprints",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Doedicurus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Dung Beetle",
+  "batch": 3,
+  "species": "Scarabidae gigas",
+  "time": "Holocene",
+  "diet": "Coprophagic",
+  "temperament": "Passive",
+  "taming": "Passive, Large Animal Feces",
+  "wild": "Somebody has to. The Dung Beetle spends its days in the dark of the caves, content among things that would ruin mine. It has no interest in fighting and no interest in me, and it goes about its work with the air of a craftsman. The caves around it are full of creatures that are not nearly so agreeable, and reaching one is by far the most dangerous part of studying it. I held my breath for two reasons.",
+  "domesticated": "I shall be brief about the bait. It is dung, the larger the better, offered by hand, and best done after drawing the beetle away from its neighbors. In return it is one of the most useful creatures any farmer could own. Left to wander, it gathers droppings from the ground around it and slowly turns them into fertilizer and oil. It can be lifted and carried about. I do wash my hands. I wash them a great deal.",
+  "claims": [
+   {
+    "claim": "Passive; lives in caves",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dung_Beetle (Behavior)"
+   },
+   {
+    "claim": "Passive, large animal feces",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Draw it toward the cave entrance for safety",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dung_Beetle (Taming)"
+   },
+   {
+    "claim": "Makes fertilizer and oil from feces while wandering",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dung_Beetle (Abilities)"
+   },
+   {
+    "claim": "Collects feces around it",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dung_Beetle (Abilities)"
+   },
+   {
+    "claim": "Carried by hand",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dung_Beetle (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Dunkleosteus",
+  "batch": 3,
+  "species": "Dunkleosteus loricaruptor",
+  "time": "Late Devonian",
+  "diet": "Carnivore",
+  "temperament": "Territorial",
+  "taming": "Knockout, Superior Kibble",
+  "wild": "Imagine a safe that has decided to swim. The Dunkleosteus is armored from the jaw back, slow to turn, and in no hurry to go anywhere. It does not hunt survivors. It simply objects to them at close range, and that bite was made for things harder than I am. Hurt it and it comes without mercy, though if you hold your ground it may lose its nerve and go. I once watched one eat a rock. I think it was enjoying itself.",
+  "domesticated": "Tranquilizing it means a harpoon and patience, followed by superior kibble. It is the great miner of the sea. Its jaws break up the stone and oil rocks on the ocean floor, and in its keeping metal, crystal, oil, stone, and black pearls weigh half as much, obsidian even less. It can be told to gather only metal, only stone, or only flint. It is no racer, but with an animal so hard to hurt, one may take one's time.",
+  "claims": [
+   {
+    "claim": "Slow; ignores people unless hurt or too close; flees if the attacker holds its ground",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Dunkleosteus (Behavior)"
+   },
+   {
+    "claim": "Superior Kibble, saddle at level 44",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Halves the weight of black pearls, crystal, metal, oil and stone; obsidian 75% less",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dunkleosteus (Abilities)"
+   },
+   {
+    "claim": "Harvest Only: metal, stone or flint",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Dunkleosteus (Abilities)"
+   },
+   {
+    "claim": "Harvests underwater rocks",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "Electrophorus",
+  "batch": 3,
+  "species": "Electrophorus beluadomito",
+  "time": "Holocene",
+  "diet": "Carnivore",
+  "temperament": "Extremely Territorial",
+  "taming": "Passive, Bio Toxin",
+  "wild": "The first shock took the strength from my arms. The second took the rest of the afternoon. The Electrophorus is a great eel with a poor opinion of visitors, and once it has seen you it will follow you all the way to the surface. A single one can stun a swimmer. Several together are far worse, for each adds to the others' power. They swim faster than jellyfish, too, which removes the only comfort jellyfish have ever given me.",
+  "domesticated": "No darts here, only bio toxin offered by hand to a creature intent on electrocuting that hand. My advice is a Basilosaurus. The eel's shocks do nothing to it, so one may sit safely upon it, feed the eel between attacks, and climb back on. It cannot be ridden afterward. One keeps a school of them instead. Together they stun whatever they meet, weaken it, and put it to sleep, though I confess a tame eel shocks far less than a wild one.",
+  "claims": [
+   {
+    "claim": "Attacks on sight, follows to the surface, faster than Cnidaria",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Electrophorus (Behavior)"
+   },
+   {
+    "claim": "Shock stuns and gets stronger with more eels nearby",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Electrophorus (Abilities)"
+   },
+   {
+    "claim": "Hand-fed Bio Toxin; ride a Basilosaurus, which its shocks do not harm",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Electrophorus (Taming)"
+   },
+   {
+    "claim": "Attacks cause torpor; Electrocuted lowers damage and speed",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Electrophorus (Abilities)"
+   },
+   {
+    "claim": "Tamed eels do much less damage",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Electrophorus (Abilities)"
+   },
+   {
+    "claim": "Not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ },
+ {
+  "name": "Equus",
+  "batch": 3,
+  "species": "Equus magnus",
+  "time": "Pleistocene",
+  "diet": "Herbivore",
+  "temperament": "Loyal",
+  "taming": "Passive, Simple Kibble or Rockarrot",
+  "wild": "For a moment I forgot where I was. The Equus trots about the grasslands much as horses must have done before we met them, wary and quick and lovely to look at. It means nobody any harm. Step too near, though, and it is gone, and whatever stands behind it when it leaves will remember its heels. I went back three mornings in a row, and sat a little closer each time. I got very little writing done, and I do not regret it.",
+  "domesticated": "Come up quietly, crouched and well hidden, with a rockarrot or simple kibble in hand. Climb on after it eats, and be ready to calm it when it bucks. Afterward there is no more willing friend. It is the only mount from which one can throw a lasso, and its saddle doubles as a mortar and pestle. Cementing paste, sand, clay, and stone all travel lighter. Its kick puts things to sleep, which I discovered from the proper end.",
+  "claims": [
+   {
+    "claim": "Harmless; flees when people come near",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Equus (Behavior)"
+   },
+   {
+    "claim": "Approach crouched in a ghillie suit; feed, then ride and keep it calm; Rockarrot or Simple Kibble",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Equus (Taming)"
+   },
+   {
+    "claim": "Rider can use a lasso",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Equus (Abilities)"
+   },
+   {
+    "claim": "Saddle works as a mortar and pestle",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Equus (Abilities)"
+   },
+   {
+    "claim": "Reduces the weight of cementing paste, sand, clay, stone and others",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Equus (Abilities)"
+   },
+   {
+    "claim": "Kick causes torpor",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Equus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Gallimimus",
+  "batch": 3,
+  "species": "Gallimimus evolovelox",
+  "time": "Late Cretaceous",
+  "diet": "Herbivore",
+  "temperament": "Skittish",
+  "taming": "Knockout, Simple Kibble",
+  "wild": "I never once saw a Gallimimus stand still. It trots about with its head up, watching for teeth, and it is generally right to do so. Startle one and the whole meadow seems to leave at once. Nothing I have timed on land goes off with less warning. It has no real means of defending itself and appears to have accepted this, choosing instead to be somewhere else. Water slows it badly, and that is where I have most often found its bones.",
+  "domesticated": "Take care with the darts, as it is delicate, and even a tranquilizer arrow can kill it. Simple kibble finishes the job. It is a mount for people who would rather not fight. It runs, it leaps, and it seats three, which makes it the best way I know to take two friends out of a bad situation. It will bite if asked. I have stopped asking, since we were both embarrassed.",
+  "claims": [
+   {
+    "claim": "Skittish, always moving at a trot; runs very fast when hurt; slowed in water",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Gallimimus (Behavior)"
+   },
+   {
+    "claim": "Low health compared to its torpor; tranq arrows can kill it",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gallimimus (Combat)"
+   },
+   {
+    "claim": "Simple Kibble, saddle at level 29",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "1 rider and 2 passengers; jumps",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gallimimus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Giant Bee",
+  "batch": 3,
+  "species": "Apis lithohermaea",
+  "time": "Middle Miocene",
+  "diet": "Herbivore",
+  "temperament": "Territorial",
+  "taming": "Passive, Rare Flower or Simple Kibble",
+  "wild": "One disturbs a hive only once. I had wanted a little honey. What I received was the Giant Bee, larger than my hand and backed by every sister it had. The sting saps the strength, slows the legs, and will throw a rider clean out of the saddle. They appear when their hive is damaged, and the queen among them is larger still, able to call up more as she needs them. I lay under a fern for an hour and hummed, hoping to be mistaken for something.",
+  "domesticated": "It is the queen you want, and gentleness that gets her. Go hidden, with bug repellent, and offer rare flowers or simple kibble by hand once she has been drawn into a trap. She cannot be ridden. She can, however, be asked to become a hive of her own. Keep her in rare flowers, and there will be honey, slowly but without end. She may also summon a swarm to fight for you, although each bee lost costs her a little of her own life.",
+  "claims": [
+   {
+    "claim": "Queen and drones appear when a wild hive is damaged or destroyed",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Giant_Bee (Behavior)"
+   },
+   {
+    "claim": "Sting drains health, slows, and dismounts riders",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Giant_Bee (Abilities)"
+   },
+   {
+    "claim": "The queen summons more bees",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Giant_Bee (Abilities)"
+   },
+   {
+    "claim": "Ghillie suit and bug repellent help; trap the queen; hand-feed",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Giant_Bee (Taming)"
+   },
+   {
+    "claim": "Rare Flower, Simple Kibble, not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Turns into a bee hive that makes honey from rare flowers",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Giant_Bee (Abilities)"
+   },
+   {
+    "claim": "Loses 3% health for every minion that dies",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Giant_Bee (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Giganotosaurus",
+  "batch": 3,
+  "species": "Giganotosaurus furiosa",
+  "time": "Late Cretaceous",
+  "diet": "Carnivore",
+  "temperament": "Extremely Aggressive",
+  "taming": "Knockout, Exceptional Kibble",
+  "wild": "The forest went quiet, and then the forest got out of its way. There is nothing that hunts the Giganotosaurus. It strolls wherever it likes and kills whatever it finds there, with no more malice than weather. One bite leaves a wound that bleeds and a leg that will hardly carry you. Most creatures weaken as they are hurt. This one hits harder and shrugs off more. I have nothing clever to say about it. I watched from very far away, and it was not far enough.",
+  "domesticated": "Taming one is the work of a whole tribe, a strong trap, more darts than seems reasonable, and exceptional kibble. I would ask why you want to before I asked how. What you will have is the strongest bite I have recorded, a stomp and tail slam that slow all they strike, and jaws that ignore even a stone hide. The more it is wounded, the more dangerous it becomes, and allies beside it share in some of that fury.",
+  "claims": [
+   {
+    "claim": "Wanders anywhere, kills everything in its path, no natural predators",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Giganotosaurus (Behavior)"
+   },
+   {
+    "claim": "Wild bite bleeds and slows by 90%",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Giganotosaurus (Abilities)"
+   },
+   {
+    "claim": "Gains damage and resistance as it loses health",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Giganotosaurus (Abilities)"
+   },
+   {
+    "claim": "Exceptional Kibble, saddle at level 96",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Stomp and tail slam slow the target",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Giganotosaurus (Abilities)"
+   },
+   {
+    "claim": "Ignores natural armor such as Rock Elementals'",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Giganotosaurus (Abilities)"
+   },
+   {
+    "claim": "Shares half of its buff with nearby allies",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Giganotosaurus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Gigantopithecus",
+  "batch": 3,
+  "species": "Gigantopithecus fibrarator",
+  "time": "Pleistocene",
+  "diet": "Herbivore",
+  "temperament": "Territorial",
+  "taming": "Passive, Regular Kibble or Mejoberry",
+  "wild": "He was eating berries, and he let me watch, and for an hour that was the whole of the world. The Gigantopithecus is a peaceful giant that wanders the woods alone, stripping one bush after another. There is a single rule, and it is a fair one. Do not touch him. Brush against his fur and the great hands stop picking berries and turn to you. I have shared meals with colleagues who were easier to offend and much worse company.",
+  "domesticated": "No darts are needed, only berries or regular kibble offered at arm's length, and the discipline not to bump into him while he eats. If he takes offense, step out of sight until he forgets. He needs no saddle and gathers fiber from bushes better than any tool. He can hurl his rider a surprising distance, carry a smaller tame upon his shoulder, throw that as well, and travel along ziplines. He wears a helmet beautifully. I believe that he knows it.",
+  "claims": [
+   {
+    "claim": "Peaceful, eats berries in forests, usually alone; attacks if touched",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Gigantopithecus (Behavior)"
+   },
+   {
+    "claim": "Level 30; hand-fed; attacks if you touch it, calms down when you leave its sight",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gigantopithecus (Taming)"
+   },
+   {
+    "claim": "Regular Kibble, Mejoberry; no saddle",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   },
+   {
+    "claim": "Collects fiber",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gigantopithecus (Abilities)"
+   },
+   {
+    "claim": "Launches its rider; carries and throws small creatures on its shoulder",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gigantopithecus (Abilities)"
+   },
+   {
+    "claim": "Uses ziplines; wears helmets",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gigantopithecus (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Gigantoraptor",
+  "batch": 3,
+  "species": "Gigantoraptor nutritor",
+  "time": "Late Cretaceous",
+  "diet": "Omnivore",
+  "temperament": "Territorial",
+  "taming": "Raised from a wild chick, using fertilized eggs",
+  "wild": "I came upon a nest and thought, unwisely, how sweet. The parent was behind me. The Gigantoraptor is devoted to its young beyond anything I have seen here, and beyond all reason. It guards them against every creature that approaches, and it does not distinguish between a thief and a scientist. It cannot resist a strange egg, however. I have watched one leave its post to crack open another creature's, and be furious at whatever came out. I am ashamed to say that I made use of this.",
+  "domesticated": "An adult can never be won. The chick can, while its parent is kept busy with fertilized eggs left a safe distance away. The grown bird is the finest nanny on the island. It carries babies in its saddle, warms any egg at all, and with a call can find orphaned young for miles around and change what a fussing infant wants. It kicks well and glides down from heights. I have never felt so thoroughly less capable than a bird.",
+  "claims": [
+   {
+    "claim": "Very protective of its nest and babies",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Gigantoraptor (Behavior)"
+   },
+   {
+    "claim": "Distracted by fertilized eggs; attacks what hatches",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Gigantoraptor (Taming)"
+   },
+   {
+    "claim": "Adults cannot be tamed, only their babies, with the adult alive and distracted",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gigantoraptor (Taming)"
+   },
+   {
+    "claim": "Carries babies in its saddle; incubates any egg",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gigantoraptor (Abilities)"
+   },
+   {
+    "claim": "Baby Call marks wild babies and changes what nearby babies want",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gigantoraptor (Abilities)"
+   },
+   {
+    "claim": "Kick; glides without fall damage",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Gigantoraptor (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Helicoprion",
+  "batch": 3,
+  "species": "Helicoprion frendo",
+  "time": "Early Permian",
+  "diet": "Carnivore",
+  "temperament": "Docile",
+  "taming": "Passive, looted gear",
+  "wild": "It has a saw where its lower jaw should be, and I spent some time deciding whether to believe it. For all that, the Helicoprion is mild. It cruises about, minding its business, eating squid and other soft things, and it troubled me not at all until I troubled it. The answer came in two parts: a bite that chewed through my armor, and a slap of the tail that left me floating and unable to move. I had time to reflect. I concluded that it was my fault.",
+  "domesticated": "This one does not want food. It wants your treasure. Drop a piece of looted gear beside it, never something you made, and it will swallow it and let you climb aboard. Then hold on, and answer its bucking correctly, or be thrown and thoroughly slapped. A tame one is a workshop with fins. Its saddle is a smithy, and in its belly found equipment may become a blueprint, or may simply be lost. It skims the surface, too, leaping as it goes.",
+  "claims": [
+   {
+    "claim": "Minds its business unless attacked; bites and stuns with a tail swipe",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Helicoprion (Behavior)"
+   },
+   {
+    "claim": "Bite does 10 times damage to armor",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Helicoprion (Abilities)"
+   },
+   {
+    "claim": "Drop looted (not crafted) equipment near it, then ride it through a timing game; mistakes make it hostile",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Helicoprion (Taming)"
+   },
+   {
+    "claim": "Turns looted items into blueprints, with a chance to lose them",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Helicoprion (Abilities)"
+   },
+   {
+    "claim": "Saddle works as a smithy",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Helicoprion (Abilities)"
+   },
+   {
+    "claim": "Surface swimming is faster and lets it jump",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Helicoprion (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Hesperornis",
+  "batch": 3,
+  "species": "Hesperornis avenatantes",
+  "time": "Late Cretaceous",
+  "diet": "Piscivore",
+  "temperament": "Passive",
+  "taming": "Passive, freshly killed fish",
+  "wild": "From the bank it looks like a duck. It is taller than my waist, and it has teeth, but the attitude is precisely that of a duck. The Hesperornis paddles along after fish and ignores everyone. If you crowd it, it gives you one sharp nip and leaves. On land it can barely manage its own feet. In the water it is quick and graceful, and no small fish within reach lives long. I watched it for a whole morning and laughed twice.",
+  "domesticated": "Kill a fish and drag it over, for this bird insists on fresh delivery, and the bigger the fish the more impressed it is. It rides on the shoulder rather than carrying you. Take it hunting, and for every few fish a hen eats she will lay an egg. Most of these cook down into oil. Now and then one is golden, and whoever eats a golden egg learns remarkably fast. I have checked every egg since, with undignified hope.",
+  "claims": [
+   {
+    "claim": "Ignores others unless too close; bites once, then flees; eats fish",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Hesperornis (Behavior)"
+   },
+   {
+    "claim": "Kills any small fish at once",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Hesperornis (Abilities)"
+   },
+   {
+    "claim": "Bring it dead fish; bigger fish work better",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Hesperornis (Taming)"
+   },
+   {
+    "claim": "Shoulder pet",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Hesperornis (Abilities)"
+   },
+   {
+    "claim": "Female lays an egg every 5 fish; regular eggs cook into oil",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Hesperornis (Abilities)"
+   },
+   {
+    "claim": "Golden eggs give bonus experience",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Hesperornis (Abilities)"
+   }
+  ]
+ },
+ {
+  "name": "Hyaenodon",
+  "batch": 3,
+  "species": "Hyaenodon dirus",
+  "time": "Late Eocene - Early Miocene",
+  "diet": "Carnivore",
+  "temperament": "Opportunistic",
+  "taming": "Passive, by petting it",
+  "wild": "Alone, it slunk off with its ears down, and I thought it a coward. I met it again that evening with its friends. The Hyaenodon is entirely a creature of circumstance. One will run from you, unless it smells that you are hurt. A pack will not run from anything, and each animal grows bolder and tougher with every companion beside it. They heal with alarming speed when they reach a carcass. I have decided to judge no animal by its first impression, and no evening by its afternoon.",
+  "domesticated": "It wants no food from you. It wants to be petted, crouching, in secret, over and over, and well away from the pack's leader. Miss your moment and its trust drains away. I have never worked so hard to stroke a dog. It cannot be ridden, but with a pack on its back it keeps meat fresh far longer and makes it much lighter. A good petting before battle leaves it fighting twice as hard. The same has been said of me.",
+  "claims": [
+   {
+    "claim": "Skittish alone unless you are injured; aggressive in a pack",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Hyaenodon (Behavior)"
+   },
+   {
+    "claim": "Pack Boost up to 7",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Hyaenodon (Abilities)"
+   },
+   {
+    "claim": "Recovers a lot of health from corpses",
+    "part": "Wild",
+    "source": "ark.wiki.gg/wiki/Hyaenodon (Abilities)"
+   },
+   {
+    "claim": "Pet it every 30 seconds while crouching, away from the pack leader; progress drops fast",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Hyaenodon (Taming)"
+   },
+   {
+    "claim": "Meatpack keeps meat 8 times longer in total and cuts its weight by 60%",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Hyaenodon (Abilities)"
+   },
+   {
+    "claim": "Petting halves damage taken and doubles damage dealt for 2 minutes",
+    "part": "Domesticated",
+    "source": "ark.wiki.gg/wiki/Hyaenodon (Abilities)"
+   },
+   {
+    "claim": "Not rideable",
+    "part": "Domesticated",
+    "source": "Our data, from the wiki"
+   }
+  ]
+ }
+]
