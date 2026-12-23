@@ -142,22 +142,21 @@ d Combat: Easily killed once trapped by a bola
 d @Our data, from the wiki: Knockout, Simple Kibble
 d Abilities: Shoulder pet / Glides straight at riders / Pack Boost up to 5
 
-# Minotaurus | Knockout, Superior Kibble
+# Minotaurus | Knockout, Exceptional Kibble
 W: I know this story, and so I looked for a maze. There was only a field. The Minotaurus stands in open grassland, half bull and half something that studies you in return, and it does not seem to belong to the same world as the Dodo grazing behind it. It is a meat eater and it is aggressive, and that is as much as I could set down before we parted company. Whoever first told tales about such a creature did not, I now suspect, make very much up.
-D: Those who have done it say that it can be knocked out like any other great beast, and that superior kibble will win it. It will breed. It takes a saddle of its own, but do not go to your workbench for one. They come down in the island's supply drops, and one must be lucky. Its maker calls it a strong mount, and says no more than that. I have not seen enough of it in service to add to the account. In my experience the empty half of a page is where the trouble is.
+D: Shoot it from the air, or shut it between stone gateways it cannot fit through, for it can knock a rider clean out of the saddle. Exceptional kibble will win it. It runs at an enemy and sends it flying. It smashes the ground, it leaps, and when an enemy keeps away it picks up a rock and throws that. One may ride it bareback, though I recommend the saddle. They come down in the island's supply drops as well. I looked for the maze again, on the way home. It seemed only polite.
 w @Astraeos Mythological mod page: Spawns in grassland areas
 w @Our data, from ARK Smart Breeding and the mod: Carnivore, aggressive
-d @Our data, from ARK Smart Breeding and the mod: Knockout, Superior Kibble; own saddle, level unknown
-d @Find-out-later list: Its abilities are not known, so the text says so
 d @Astraeos Mythological mod page: A strong mount; knockout tame; breeds / Saddles are found in blue, purple and yellow drops on The Island
+d @ClickTockClock's Minotaur guide (YouTube): Exceptional Kibble; saddle at level 55; rideable without one / Dash attack with heavy knockback, smash, rock throw, jump / Can dismount riders; can't pass stone gateways
 
-# Cyclops | Knockout, Extraordinary Kibble
+# Cyclops | Knockout, Exceptional Kibble
 W: One eye is enough. I can report that it was enough to see me across a valley. The Cyclops keeps company with the greatest predators on the island, appearing in the same places as the Giganotosaurus, and I can think of no other creature that might feel at home there. It eats meat. It is colossal, and it is in a very bad temper. I made my sketch in some haste, and the hand shakes so much that you may count the eyes as you like.
-D: That such a thing may be knocked out seems impossible, but it can be, and extraordinary kibble will bring it to your side. It is said to be as strong as a Giganotosaurus, and to keep going for longer, which is not a sentence I enjoyed writing. It will breed. Its saddle cannot be had for the asking. One must find it in a supply drop. I went so far as to volunteer for the first ride. Then it looked at me, and I remembered another appointment.
+D: Trap it first, and bring more narcotics than seems sane, for it wakes very quickly. Exceptional kibble will bring it to your side. It is as strong as a Giganotosaurus, and it keeps going for longer, which is not a sentence I enjoyed writing. It swings a club, or it spins with it in a full circle, and may strike the same poor creature twice. Then it roars, for no reason but the pleasure of it. It cannot swim. It sinks, and walks along the bottom, and appears to like it there.
 w @Astraeos Mythological mod page: Uses the Giganotosaurus spawn areas
 w @Our data, from ARK Smart Breeding and the mod: Carnivore, extremely aggressive
-d @Our data, from ARK Smart Breeding and the mod: Knockout, Extraordinary Kibble; own saddle, level unknown
 d @Astraeos Mythological mod page: Strong as a Giga with better stamina; knockout tame; breeds / Saddles are found in blue, purple and yellow drops on The Island
+d @ClickTockClock's Cyclops guide (YouTube): Exceptional Kibble; saddle at level 96; torpor falls very fast / Club swing; 360 spin that can hit twice; cosmetic roar / Sinks and runs along the bottom in water
 
 # Seahorse | Knockout, Regular Kibble
 W: I had always thought of them as something one might find in a jar. This one could have worn a harness, and before the month was out it did. The Seahorse lives in the open ocean among far less delicate neighbors. It eats plants, bothers no one, and defends itself when it must. I drifted alongside it for as long as my breath allowed. Of all the beasts here that seem to have swum out of a legend, it is the only one that has not tried to kill me.

@@ -28058,19 +28058,19 @@
   "favoriteFood": "Exceptional Kibble",
   "tamingSpeed": "Medium",
   "torpor": {
-   "baseValue": 80,
+   "baseValue": 100,
    "depleteRate": "N/A"
   },
   "specialRequirements": "Must hold torch to attract, complete timed XP challenges, feed from last hotbar slot",
   "baseStats": {
-   "health": 80,
-   "stamina": 100,
+   "health": 150,
+   "stamina": 150,
    "oxygen": 150,
-   "food": 500,
-   "weight": 25,
-   "melee": 8,
+   "food": 1000,
+   "weight": 65,
+   "melee": 10,
    "speed": 100,
-   "torpor": 80
+   "torpor": 100
   },
   "statScaling": {
    "health": 16,
@@ -28196,7 +28196,7 @@
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
-    "sources": "none",
+    "sources": "ark.wiki.gg",
     "disputes": [],
     "resolved": [],
     "stillOpen": null
@@ -28213,6 +28213,20 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "replaced": {
+    "checkedAt": "2026-12-23",
+    "old": {
+     "health": 80,
+     "stamina": 100,
+     "oxygen": 150,
+     "food": 500,
+     "weight": 25,
+     "melee": 8,
+     "speed": 100,
+     "torpor": 80
+    },
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -28268,19 +28282,19 @@
   "favoriteFood": "Exceptional Kibble",
   "tamingSpeed": "Medium",
   "torpor": {
-   "baseValue": 80,
+   "baseValue": 100,
    "depleteRate": "N/A"
   },
   "specialRequirements": "Must hold torch to attract, complete timed XP challenges, feed from last hotbar slot",
   "baseStats": {
-   "health": 80,
-   "stamina": 100,
+   "health": 150,
+   "stamina": 150,
    "oxygen": 150,
-   "food": 500,
-   "weight": 25,
-   "melee": 8,
+   "food": 1000,
+   "weight": 65,
+   "melee": 10,
    "speed": 100,
-   "torpor": 80
+   "torpor": 100
   },
   "statScaling": {
    "health": 16,
@@ -28411,7 +28425,7 @@
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
-    "sources": "none",
+    "sources": "ark.wiki.gg",
     "disputes": [],
     "resolved": [],
     "stillOpen": null
@@ -28428,6 +28442,20 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "replaced": {
+    "checkedAt": "2026-12-23",
+    "old": {
+     "health": 80,
+     "stamina": 100,
+     "oxygen": 150,
+     "food": 500,
+     "weight": 25,
+     "melee": 8,
+     "speed": 100,
+     "torpor": 80
+    },
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -28483,19 +28511,19 @@
   "favoriteFood": "Exceptional Kibble",
   "tamingSpeed": "Medium",
   "torpor": {
-   "baseValue": 80,
+   "baseValue": 100,
    "depleteRate": "N/A"
   },
   "specialRequirements": "Must hold torch to attract, complete timed XP challenges, feed from last hotbar slot",
   "baseStats": {
-   "health": 80,
-   "stamina": 100,
+   "health": 150,
+   "stamina": 150,
    "oxygen": 150,
-   "food": 500,
-   "weight": 25,
-   "melee": 8,
+   "food": 1000,
+   "weight": 65,
+   "melee": 10,
    "speed": 100,
-   "torpor": 80
+   "torpor": 100
   },
   "statScaling": {
    "health": 16,
@@ -28622,7 +28650,7 @@
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
-    "sources": "none",
+    "sources": "ark.wiki.gg",
     "disputes": [],
     "resolved": [],
     "stillOpen": null
@@ -28639,6 +28667,20 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "replaced": {
+    "checkedAt": "2026-12-23",
+    "old": {
+     "health": 80,
+     "stamina": 100,
+     "oxygen": 150,
+     "food": 500,
+     "weight": 25,
+     "melee": 8,
+     "speed": 100,
+     "torpor": 80
+    },
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -29567,28 +29609,28 @@
   "favoriteFood": "Metal",
   "tamingSpeed": null,
   "torpor": {
-   "baseValue": 1800,
-   "depleteRate": "N/A"
+   "baseValue": 5000,
+   "depleteRate": "Very Slow"
   },
   "specialRequirements": "Must complete Mad Mark mission on Alpha difficulty, extremely rare drop",
   "baseStats": {
-   "health": 18000,
+   "health": 25000,
    "stamina": 300,
    "oxygen": 150,
-   "food": 5000,
-   "weight": 8000,
-   "melee": 500,
+   "food": 6000,
+   "weight": 660,
+   "melee": 120,
    "speed": 100,
-   "torpor": 1800
+   "torpor": 5000
   },
   "statScaling": {
-   "health": 3600,
-   "stamina": 30,
-   "oxygen": 15,
-   "food": 500,
-   "weight": 160,
-   "melee": 25,
-   "speed": 1
+   "health": 312.5,
+   "stamina": 30.0,
+   "oxygen": 15.0,
+   "food": 600.0,
+   "weight": 13.2,
+   "melee": 6.0,
+   "speed": 0
   },
   "saddleLevel": 70,
   "saddleType": "Rock Golem Saddle",
@@ -29694,7 +29736,7 @@
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
-    "sources": "none",
+    "sources": "ark.wiki.gg + wikily.gg",
     "disputes": [],
     "resolved": [],
     "stillOpen": null
@@ -29711,6 +29753,20 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "replaced": {
+    "checkedAt": "2026-12-23",
+    "old": {
+     "health": 18000,
+     "stamina": 300,
+     "oxygen": 150,
+     "food": 5000,
+     "weight": 8000,
+     "melee": 500,
+     "speed": 100,
+     "torpor": 1800
+    },
+    "source": "ark.wiki.gg + wikily.gg"
    }
   },
   "saddle": {
@@ -29730,7 +29786,17 @@
    "combat",
    "tank",
    "harvesting"
-  ]
+  ],
+  "statScalingTamed": {
+   "health": 0.135,
+   "stamina": 0.1,
+   "oxygen": 0.1,
+   "food": 0.1,
+   "weight": 0.04,
+   "torpor": 0,
+   "melee": 0.1,
+   "speed": 0.01
+  }
  },
  "Tek Parasaur": {
   "id": "TEK_PARASAUR_142",
@@ -43512,7 +43578,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Melee",
+   "Acid Cone"
+  ],
   "canCarry": null,
   "primaryRole": "Ultimate boss challenge",
   "secondaryRoles": [
@@ -43635,6 +43704,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "canDamage": [
@@ -45816,7 +45889,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Lightning Breath",
+   "Poison Breath"
+  ],
   "canCarry": null,
   "primaryRole": "Seasonal event boss challenge",
   "secondaryRoles": [
@@ -45937,6 +46014,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "canDamage": [
@@ -46012,7 +46093,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite"
+  ],
   "canCarry": null,
   "primaryRole": "Ultimate aerial boss challenge",
   "secondaryRoles": [
@@ -46134,6 +46217,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "canDamage": [
@@ -46398,7 +46485,13 @@
   "saddleArmor": 0,
   "platformLimit": 1,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Ground Slam",
+   "Tail Swipe",
+   "Ice Ball Spit",
+   "Ice Breath",
+   "Leap"
+  ],
   "canCarry": null,
   "primaryRole": "Ultimate siege weapon and area control",
   "secondaryRoles": [
@@ -46516,6 +46609,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "rideable": true,
@@ -46611,7 +46708,12 @@
   "saddleArmor": 0,
   "platformLimit": 1,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Swipe / Stomp",
+   "Root Attack",
+   "Vine Grab",
+   "Protect"
+  ],
   "canCarry": null,
   "primaryRole": "Ultimate siege weapon and crowd control",
   "secondaryRoles": [
@@ -46728,6 +46830,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "rideable": true,
@@ -46823,7 +46929,11 @@
   "saddleArmor": 0,
   "platformLimit": 1,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite / Tail Slap",
+   "Lightning Strike",
+   "Deploy / Recall Flocks"
+  ],
   "canCarry": null,
   "primaryRole": "Ultimate aerial warship and mobile base",
   "secondaryRoles": [
@@ -46942,6 +47052,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "rideable": true,
@@ -48065,7 +48179,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Lightning Breath"
+  ],
   "canCarry": [],
   "primaryRole": "Aerial and space superiority fighter",
   "secondaryRoles": [
@@ -48197,6 +48314,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "rideable": true,
@@ -49870,7 +49991,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Melee",
+   "Throw Rock"
+  ],
   "canCarry": null,
   "primaryRole": "Ultimate land-based boss challenge",
   "secondaryRoles": [
@@ -49990,6 +50114,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "canDamage": [
@@ -50723,14 +50851,14 @@
   },
   "specialRequirements": "Must be summoned in its arena with all other Fjordur boss trophies",
   "baseStats": {
-   "health": 1500000,
-   "stamina": 20000,
-   "oxygen": 150,
-   "food": 20000,
-   "weight": 20000,
-   "melee": 3000,
+   "health": 385000,
+   "stamina": 1320,
+   "oxygen": 600,
+   "food": 5000,
+   "weight": 1200,
+   "melee": 200,
    "speed": 100,
-   "torpor": 3000000
+   "torpor": 2500
   },
   "statScaling": {
    "health": 300000,
@@ -50836,7 +50964,7 @@
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
-    "sources": "none",
+    "sources": "ark.wiki.gg",
     "disputes": [],
     "resolved": [],
     "stillOpen": null
@@ -50853,6 +50981,20 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "replaced": {
+    "checkedAt": "2026-12-23",
+    "old": {
+     "health": 1500000,
+     "stamina": 20000,
+     "oxygen": 150,
+     "food": 20000,
+     "weight": 20000,
+     "melee": 3000,
+     "speed": 100,
+     "torpor": 3000000
+    },
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -50911,7 +51053,12 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Claw and Fangs",
+   "Quill Attack",
+   "Poison Ball",
+   "Poison Sting"
+  ],
   "canCarry": null,
   "primaryRole": "Scorched Earth's final boss challenge",
   "secondaryRoles": [
@@ -51030,6 +51177,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "canDamage": [
@@ -55015,8 +55166,8 @@
   "sizeClass": "Large",
   "tamingMethod": "Knockout",
   "tamingType": "Strong warrior creature with charging attacks",
-  "preferredKibble": "Superior Kibble",
-  "favoriteFood": "Superior Kibble",
+  "preferredKibble": "Exceptional Kibble",
+  "favoriteFood": "Exceptional Kibble",
   "tamingSpeed": "Medium",
   "torpor": {
    "baseValue": 1550,
@@ -55046,8 +55197,18 @@
   "saddleType": "Minotaurus Saddle",
   "saddleArmor": 25,
   "platformLimit": 0,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Dash has heavy knockback",
+   "Can knock a rider off their mount",
+   "Can be ridden without a saddle"
+  ],
+  "attackTypes": [
+   "Melee",
+   "Dash Attack",
+   "Smash",
+   "Rock Throw",
+   "Jump"
+  ],
   "canCarry": null,
   "primaryRole": "Heavy combat mount and tactical warrior",
   "secondaryRoles": [
@@ -55181,6 +55342,10 @@
    "modDocs": {
     "checkedAt": "2026-12-23",
     "source": "Nekatus code sheet + mod 1122696 page"
+   },
+   "moves": {
+    "checkedAt": "2026-12-23",
+    "source": "ClickTockClock on YouTube (EP3EekOmiiE)"
    }
   },
   "saddle": {
@@ -55188,9 +55353,9 @@
     "Minotaurus Saddle"
    ],
    "levels": {
-    "Minotaurus Saddle": null
+    "Minotaurus Saddle": 55
    },
-   "level": null
+   "level": 55
   },
   "dododexTags": null,
   "carriedBy": null,
@@ -55247,7 +55412,9 @@
   "saddleType": "Seahorse Saddle",
   "saddleArmor": 25,
   "platformLimit": 0,
-  "specialAbilities": null,
+  "specialAbilities": [
+   "Harvests pearls"
+  ],
   "attackTypes": null,
   "canCarry": null,
   "primaryRole": "Pearl harvesting specialist and underwater exploration",
@@ -55431,8 +55598,8 @@
   "sizeClass": "Colossal",
   "tamingMethod": "Knockout",
   "tamingType": "Colossal predator with energy attacks and boulder throwing",
-  "preferredKibble": "Extraordinary Kibble",
-  "favoriteFood": "Extraordinary Kibble",
+  "preferredKibble": "Exceptional Kibble",
+  "favoriteFood": "Exceptional Kibble",
   "tamingSpeed": "Extremely Slow",
   "torpor": {
    "baseValue": 10000,
@@ -55462,8 +55629,15 @@
   "saddleType": "Cyclops Saddle",
   "saddleArmor": 0,
   "platformLimit": 1,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Spin can hit the same target twice",
+   "Walks along the bottom underwater"
+  ],
+  "attackTypes": [
+   "Club Swing",
+   "Spin Attack",
+   "Roar (cosmetic)"
+  ],
   "canCarry": null,
   "primaryRole": "Ultimate colossal combat mount and construction specialist",
   "secondaryRoles": [
@@ -55599,6 +55773,10 @@
    "modDocs": {
     "checkedAt": "2026-12-23",
     "source": "Nekatus code sheet + mod 1122696 page"
+   },
+   "moves": {
+    "checkedAt": "2026-12-23",
+    "source": "ClickTockClock on YouTube (9aw7dp58Me0)"
    }
   },
   "saddle": {
@@ -55606,9 +55784,9 @@
     "Cyclops Saddle"
    ],
    "levels": {
-    "Cyclops Saddle": null
+    "Cyclops Saddle": 96
    },
-   "level": null
+   "level": 96
   },
   "dododexTags": null,
   "carriedBy": null,
@@ -65142,28 +65320,28 @@
   "favoriteFood": "Extraordinary Kibble",
   "tamingSpeed": "Slow",
   "torpor": {
-   "baseValue": 8000,
+   "baseValue": 5000,
    "depleteRate": "Very Slow"
   },
   "specialRequirements": "Cannon or rocket launcher required — head shots only. Cannot be transferred off Valguero. Cryopodding may prevent deployment.",
   "baseStats": {
-   "health": 4000,
-   "stamina": 800,
-   "oxygen": 0,
-   "food": 3000,
-   "weight": 800,
-   "melee": 100,
+   "health": 25000,
+   "stamina": 300,
+   "oxygen": 150,
+   "food": 6000,
+   "weight": 660,
+   "melee": 120,
    "speed": 100,
-   "torpor": 8000
+   "torpor": 5000
   },
   "statScaling": {
-   "health": 800,
-   "stamina": 80,
-   "oxygen": 0,
-   "food": 300,
-   "weight": 16,
-   "melee": 5,
-   "speed": 0.5
+   "health": 312.5,
+   "stamina": 30.0,
+   "oxygen": 15.0,
+   "food": 600.0,
+   "weight": 13.2,
+   "melee": 6.0,
+   "speed": 0
   },
   "saddleLevel": 70,
   "saddleType": "Rock Golem Saddle",
@@ -65275,7 +65453,7 @@
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
-    "sources": "none",
+    "sources": "ark.wiki.gg + wikily.gg",
     "disputes": [],
     "resolved": [],
     "stillOpen": null
@@ -65292,6 +65470,20 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "replaced": {
+    "checkedAt": "2026-12-23",
+    "old": {
+     "health": 4000,
+     "stamina": 800,
+     "oxygen": 0,
+     "food": 3000,
+     "weight": 800,
+     "melee": 100,
+     "speed": 100,
+     "torpor": 8000
+    },
+    "source": "ark.wiki.gg + wikily.gg"
    }
   },
   "saddle": {
@@ -65311,7 +65503,17 @@
    "combat",
    "tank",
    "harvesting"
-  ]
+  ],
+  "statScalingTamed": {
+   "health": 0.135,
+   "stamina": 0.1,
+   "oxygen": 0.1,
+   "food": 0.1,
+   "weight": 0.04,
+   "torpor": 0,
+   "melee": 0.1,
+   "speed": 0.01
+  }
  },
  "Crystal Wyvern Ember": {
   "id": "CRYSTAL_WYVERN_EMBER_312",
@@ -66877,7 +67079,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite"
+  ],
   "canCarry": null,
   "primaryRole": "Event world boss",
   "secondaryRoles": [
@@ -66997,6 +67201,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "rideable": true,
@@ -67294,14 +67502,14 @@
   },
   "specialRequirements": "Boss minion, cannot be tamed.",
   "baseStats": {
-   "health": 180,
-   "stamina": 800,
-   "oxygen": 150,
-   "food": 1500,
-   "weight": 140,
-   "melee": 15,
+   "health": 3200,
+   "stamina": 300,
+   "oxygen": null,
+   "food": 100,
+   "weight": 850,
+   "melee": 175,
    "speed": 100,
-   "torpor": 400
+   "torpor": 1500.5
   },
   "statScaling": {
    "health": 36,
@@ -67395,7 +67603,7 @@
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
-    "sources": "none",
+    "sources": "ark.wiki.gg",
     "disputes": [],
     "resolved": [],
     "stillOpen": null
@@ -67416,6 +67624,20 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "replaced": {
+    "checkedAt": "2026-12-23",
+    "old": {
+     "health": 180,
+     "stamina": 800,
+     "oxygen": 150,
+     "food": 1500,
+     "weight": 140,
+     "melee": 15,
+     "speed": 100,
+     "torpor": 400
+    },
+    "source": "ark.wiki.gg"
    }
   },
   "rideable": false,
@@ -68612,27 +68834,27 @@
   "favoriteFood": "Extraordinary Kibble",
   "tamingSpeed": "Slow",
   "torpor": {
-   "baseValue": 10000,
-   "depleteRate": "N/A"
+   "baseValue": 5000,
+   "depleteRate": "Very Slow"
   },
   "specialRequirements": "Cannon or rocket launcher required — head shots only. Cannot be transferred off Valguero. Cryopodding may prevent deployment.",
   "baseStats": {
-   "health": 30000,
-   "stamina": 500,
+   "health": 25000,
+   "stamina": 300,
    "oxygen": 150,
-   "food": 2000,
-   "weight": 1500,
-   "melee": 100,
+   "food": 6000,
+   "weight": 660,
+   "melee": 120,
    "speed": 100,
-   "torpor": 10000
+   "torpor": 5000
   },
   "statScaling": {
-   "health": 6000,
-   "stamina": 50,
-   "oxygen": 15,
-   "food": 200,
-   "weight": 30,
-   "melee": 5,
+   "health": 312.5,
+   "stamina": 30.0,
+   "oxygen": 15.0,
+   "food": 600.0,
+   "weight": 13.2,
+   "melee": 6.0,
    "speed": 0
   },
   "saddleLevel": 70,
@@ -68735,7 +68957,7 @@
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
-    "sources": "none",
+    "sources": "ark.wiki.gg + wikily.gg",
     "disputes": [],
     "resolved": [],
     "stillOpen": null
@@ -68752,6 +68974,20 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "replaced": {
+    "checkedAt": "2026-12-23",
+    "old": {
+     "health": 30000,
+     "stamina": 500,
+     "oxygen": 150,
+     "food": 2000,
+     "weight": 1500,
+     "melee": 100,
+     "speed": 100,
+     "torpor": 10000
+    },
+    "source": "ark.wiki.gg + wikily.gg"
    }
   },
   "saddle": {
@@ -68771,7 +69007,17 @@
    "combat",
    "tank",
    "harvesting"
-  ]
+  ],
+  "statScalingTamed": {
+   "health": 0.135,
+   "stamina": 0.1,
+   "oxygen": 0.1,
+   "food": 0.1,
+   "weight": 0.04,
+   "torpor": 0,
+   "melee": 0.1,
+   "speed": 0.01
+  }
  },
  "Iceworm Male": {
   "id": "ICEWORM_MALE_342",
@@ -70502,7 +70748,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Melee",
+   "Throw Rock",
+   "Swipe"
+  ],
   "canCarry": null,
   "primaryRole": "Mission Boss",
   "secondaryRoles": [
@@ -70610,6 +70860,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "canDamage": [
@@ -72883,7 +73137,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite"
+  ],
   "canCarry": null,
   "primaryRole": "Environmental hazard",
   "secondaryRoles": [
@@ -72999,6 +73255,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "rideable": false,
@@ -82229,7 +82489,9 @@
   "saddleArmor": 0,
   "platformLimit": 1,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Stomp"
+  ],
   "canCarry": [],
   "primaryRole": "Mobile harvesting and logistics platform",
   "secondaryRoles": [
@@ -82353,6 +82615,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "rideable": true,
@@ -83104,7 +83370,12 @@
   "saddleArmor": 25,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Melee",
+   "Rear Kick",
+   "Whinny",
+   "Lasso"
+  ],
   "canCarry": [],
   "primaryRole": "High-speed transport and status symbol",
   "secondaryRoles": [
@@ -83225,6 +83496,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "rideable": true,
@@ -94392,7 +94667,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Venom Spit"
+  ],
   "canCarry": null,
   "primaryRole": "Alpha Predator",
   "secondaryRoles": [
@@ -94508,6 +94786,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "canDamage": [
@@ -94747,7 +95029,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Gore"
+  ],
   "canCarry": null,
   "primaryRole": "Alpha Predator",
   "secondaryRoles": [
@@ -94871,6 +95156,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "canDamage": [
@@ -95130,7 +95419,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite"
+  ],
   "canCarry": null,
   "primaryRole": "Alpha Predator (wild encounter)",
   "secondaryRoles": [
@@ -95251,6 +95542,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "canDamage": [
@@ -95322,7 +95617,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Claw",
+   "Double Claw Smash"
+  ],
   "canCarry": null,
   "primaryRole": "Alpha Predator",
   "secondaryRoles": [
@@ -95439,6 +95737,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "rideable": false,
@@ -95504,7 +95806,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite"
+  ],
   "canCarry": null,
   "primaryRole": "Alpha Predator",
   "secondaryRoles": [
@@ -95623,6 +95927,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "canDamage": [
@@ -95692,7 +96000,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite"
+  ],
   "canCarry": null,
   "primaryRole": "Alpha Predator",
   "secondaryRoles": [
@@ -95811,6 +96121,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "canDamage": [
@@ -96056,7 +96370,10 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Pounce"
+  ],
   "canCarry": null,
   "primaryRole": "Alpha Predator",
   "secondaryRoles": [
@@ -96179,6 +96496,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "canDamage": [
@@ -96250,7 +96571,13 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Tail Swipe",
+   "Tail Spike",
+   "Web",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": "Alpha Predator",
   "secondaryRoles": [
@@ -96362,6 +96689,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "rideable": false,
@@ -96427,7 +96758,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite"
+  ],
   "canCarry": null,
   "primaryRole": "Alpha Predator",
   "secondaryRoles": [
@@ -96549,6 +96882,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "canDamage": [
@@ -96949,14 +97286,14 @@
   },
   "specialRequirements": "Alpha variant, untameable. Wild encounter only. Requires Lost Colony Expansion Pass.",
   "baseStats": {
-   "health": 28000,
-   "stamina": 600,
+   "health": 13500,
+   "stamina": 150,
    "oxygen": 150,
-   "food": 5000,
-   "weight": 1200,
-   "melee": 280,
+   "food": 1200,
+   "weight": 140,
+   "melee": null,
    "speed": 100,
-   "torpor": 20000
+   "torpor": 180
   },
   "statScaling": {
    "health": 5600,
@@ -97065,7 +97402,7 @@
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
-    "sources": "none",
+    "sources": "wikily.gg",
     "disputes": [],
     "resolved": [],
     "stillOpen": null
@@ -97088,6 +97425,20 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "replaced": {
+    "checkedAt": "2026-12-23",
+    "old": {
+     "health": 28000,
+     "stamina": 600,
+     "oxygen": 150,
+     "food": 5000,
+     "weight": 1200,
+     "melee": 280,
+     "speed": 100,
+     "torpor": 20000
+    },
+    "source": "wikily.gg"
    }
   },
   "rideable": false,
@@ -97145,7 +97496,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Claws",
+   "Bite",
+   "Icicle"
+  ],
   "canCarry": null,
   "primaryRole": "Alpha Predator (Lost Colony wild encounter)",
   "secondaryRoles": [
@@ -97272,6 +97627,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "rideable": false,
@@ -97490,14 +97849,14 @@
   },
   "specialRequirements": "Event-specific untameable creature.",
   "baseStats": {
-   "health": 1725,
-   "stamina": 400,
+   "health": 8000,
+   "stamina": 600,
    "oxygen": 150,
-   "food": 2000,
+   "food": 1800,
    "weight": 400,
-   "melee": 80,
+   "melee": 140,
    "speed": 100,
-   "torpor": 1550
+   "torpor": 725
   },
   "statScaling": {
    "health": 345,
@@ -97513,7 +97872,9 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite"
+  ],
   "canCarry": null,
   "primaryRole": "Event aerial hazard",
   "secondaryRoles": [
@@ -97604,7 +97965,7 @@
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
-    "sources": "none",
+    "sources": "wikily.gg (Alpha Skeletal Fire Wyvern)",
     "disputes": [],
     "resolved": [],
     "stillOpen": null
@@ -97627,6 +97988,24 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
+   },
+   "replaced": {
+    "checkedAt": "2026-12-23",
+    "old": {
+     "health": 1725,
+     "stamina": 400,
+     "oxygen": 150,
+     "food": 2000,
+     "weight": 400,
+     "melee": 80,
+     "speed": 100,
+     "torpor": 1550
+    },
+    "source": "wikily.gg (Alpha Skeletal Fire Wyvern)"
    }
   },
   "canDamage": [
@@ -100580,7 +100959,12 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Slash",
+   "Talon Kick",
+   "Pounce",
+   "Fang Grab"
+  ],
   "canCarry": null,
   "primaryRole": "Elite enemy and Aureliax taming source",
   "secondaryRoles": [
@@ -100691,6 +101075,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "rideable": false,
@@ -100891,14 +101279,14 @@
   },
   "specialRequirements": "Must earn Sigils by conquering outposts before the Citadel unlocks. Defeating the Lost King and Lost Queen together awards a Gigadesmodus Egg Sac to all surviving players.",
   "baseStats": {
-   "health": 250000,
-   "stamina": 9999,
+   "health": 400000,
+   "stamina": 750,
    "oxygen": 150,
-   "food": 10000,
-   "weight": 9999,
-   "melee": 200,
+   "food": 1500,
+   "weight": 600,
+   "melee": null,
    "speed": 100,
-   "torpor": 99999
+   "torpor": 2000
   },
   "statScaling": {
    "health": 0,
@@ -100993,7 +101381,7 @@
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
-    "sources": "none",
+    "sources": "ark.wiki.gg + wikily.gg",
     "disputes": [],
     "resolved": [],
     "stillOpen": null
@@ -101014,6 +101402,20 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "replaced": {
+    "checkedAt": "2026-12-23",
+    "old": {
+     "health": 250000,
+     "stamina": 9999,
+     "oxygen": 150,
+     "food": 10000,
+     "weight": 9999,
+     "melee": 200,
+     "speed": 100,
+     "torpor": 99999
+    },
+    "source": "ark.wiki.gg + wikily.gg"
    }
   },
   "saddle": null,
@@ -101047,14 +101449,14 @@
   },
   "specialRequirements": "Part of the combined Lost King and Lost Queen boss encounter in the Citadel. All surviving players who ascend receive a Gigadesmodus Egg Sac.",
   "baseStats": {
-   "health": 200000,
-   "stamina": 9999,
-   "oxygen": 150,
-   "food": 10000,
-   "weight": 9999,
-   "melee": 175,
+   "health": 100000,
+   "stamina": 650,
+   "oxygen": 2000,
+   "food": 2600,
+   "weight": 4000,
+   "melee": null,
    "speed": 100,
-   "torpor": 99999
+   "torpor": 350
   },
   "statScaling": {
    "health": 0,
@@ -101149,7 +101551,7 @@
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
-    "sources": "none",
+    "sources": "ark.wiki.gg + wikily.gg",
     "disputes": [],
     "resolved": [],
     "stillOpen": null
@@ -101170,6 +101572,20 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "replaced": {
+    "checkedAt": "2026-12-23",
+    "old": {
+     "health": 200000,
+     "stamina": 9999,
+     "oxygen": 150,
+     "food": 10000,
+     "weight": 9999,
+     "melee": 175,
+     "speed": 100,
+     "torpor": 99999
+    },
+    "source": "ark.wiki.gg + wikily.gg"
    }
   },
   "saddle": null,
@@ -105569,7 +105985,11 @@
   "saddleArmor": 0,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Claw Shred",
+   "Claw Combos",
+   "Bite"
+  ],
   "canCarry": null,
   "primaryRole": "Guardian Boss — Valguero Ascended primary boss",
   "secondaryRoles": [
@@ -105683,6 +106103,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -105892,14 +106316,14 @@
   },
   "specialRequirements": "Requires Genesis Part 1 DLC. Underwater fight — all tames must be able to fight underwater. Sea creatures permitted (sea creature drag weight restrictions do not apply). Maximum 10 survivors and 20 creatures. Moeder heals if damage stops — maintain continuous pressure.",
   "baseStats": {
-   "health": 1500000,
-   "stamina": 9999,
-   "oxygen": 9999,
-   "food": 9999,
-   "weight": 9999,
-   "melee": 250,
+   "health": 490000,
+   "stamina": 600,
+   "oxygen": null,
+   "food": 12000,
+   "weight": 2000,
+   "melee": 180,
    "speed": 100,
-   "torpor": 99999
+   "torpor": 5000
   },
   "statScaling": {
    "health": 0,
@@ -106002,7 +106426,7 @@
   "audit": {
    "numbers": {
     "checkedAt": "2026-12-22",
-    "sources": "none",
+    "sources": "ark.wiki.gg",
     "disputes": [],
     "resolved": [],
     "stillOpen": null
@@ -106019,6 +106443,20 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "replaced": {
+    "checkedAt": "2026-12-23",
+    "old": {
+     "health": 1500000,
+     "stamina": 9999,
+     "oxygen": 9999,
+     "food": 9999,
+     "weight": 9999,
+     "melee": 250,
+     "speed": 100,
+     "torpor": 99999
+    },
+    "source": "ark.wiki.gg"
    }
   },
   "saddle": null,
@@ -106858,8 +107296,15 @@
   "saddleType": "Xeranox Saddle",
   "saddleArmor": null,
   "platformLimit": 0,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Wounds build its fury",
+   "Calms down to heal"
+  ],
+  "attackTypes": [
+   "Taunt",
+   "Dive",
+   "Shockwave"
+  ],
   "canCarry": [],
   "primaryRole": "Aerial assassin",
   "secondaryRoles": [
@@ -106969,6 +107414,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "moves": {
+    "checkedAt": "2026-12-23",
+    "source": "Studio Wildcard launch post + cixgaming.com"
    }
   },
   "equipment": [
@@ -107047,8 +107496,20 @@
   "saddleType": "Khoron Saddle",
   "saddleArmor": null,
   "platformLimit": 0,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Quartz Shield",
+   "Quartz walls, domes and traps",
+   "Guided toxic projectile",
+   "Mark Vulnerability",
+   "Two riders"
+  ],
+  "attackTypes": [
+   "Quartz Heavy Bite",
+   "Toxic Heavy Bite",
+   "Quartz Beam",
+   "Toxic Cone Breath",
+   "Toxic Ball"
+  ],
   "canCarry": [],
   "primaryRole": "Tank shredding (poison)",
   "secondaryRoles": [
@@ -107154,6 +107615,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "moves": {
+    "checkedAt": "2026-12-23",
+    "source": "Studio Wildcard launch post + wikily.gg skill tree"
    }
   },
   "equipment": [
@@ -107231,8 +107696,13 @@
   "saddleType": null,
   "saddleArmor": null,
   "platformLimit": 0,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Steals wild eggs unseen",
+   "Shields its rider"
+  ],
+  "attackTypes": [
+   "Explosive launch, then flies back"
+  ],
   "canCarry": [],
   "primaryRole": "Shoulder pet",
   "secondaryRoles": [
@@ -107335,6 +107805,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "moves": {
+    "checkedAt": "2026-12-23",
+    "source": "Studio Wildcard launch post"
    }
   },
   "equipment": [
@@ -107404,8 +107878,17 @@
   "saddleType": "Vitryon Saddle",
   "saddleArmor": null,
   "platformLimit": 0,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Collects crystals from the air",
+   "Stuns",
+   "Shocking crystal fields"
+  ],
+  "attackTypes": [
+   "Electric Ball",
+   "Electric Crystal",
+   "Storm Crystal",
+   "Static Aura"
+  ],
   "canCarry": [],
   "primaryRole": "Aerial dogfighter",
   "secondaryRoles": [
@@ -107511,6 +107994,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "moves": {
+    "checkedAt": "2026-12-23",
+    "source": "Studio Wildcard launch post + wikily.gg skill tree"
    }
   },
   "equipment": [
@@ -107585,8 +108072,15 @@
   "saddleType": "Silvanor Saddle",
   "saddleArmor": null,
   "platformLimit": 0,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Heal Aura",
+   "Roots drain health",
+   "Drops potions"
+  ],
+  "attackTypes": [
+   "Root projectiles",
+   "Root Aura"
+  ],
   "canCarry": [],
   "primaryRole": "Healing support",
   "secondaryRoles": [
@@ -107696,6 +108190,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "moves": {
+    "checkedAt": "2026-12-23",
+    "source": "Studio Wildcard launch post + wikily.gg skill tree"
    }
   },
   "equipment": [
@@ -107770,8 +108268,16 @@
   "saddleType": "Nanuqo Saddle",
   "saddleArmor": null,
   "platformLimit": 0,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Freeze",
+   "Cold Shield"
+  ],
+  "attackTypes": [
+   "Frost Spike Spit",
+   "Frost Rain",
+   "Shatter Bite",
+   "Frost Recount"
+  ],
   "canCarry": [],
   "primaryRole": "Freeze-and-shatter",
   "secondaryRoles": [
@@ -107876,6 +108382,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "moves": {
+    "checkedAt": "2026-12-23",
+    "source": "Studio Wildcard launch post + wikily.gg skill tree"
    }
   },
   "equipment": [
@@ -107950,8 +108460,17 @@
   "saddleType": "Pyraxus Saddle",
   "saddleArmor": null,
   "platformLimit": 0,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Fire Charges",
+   "Heavy Fire heals it and finishes weakened enemies",
+   "Fire attacks cost Food"
+  ],
+  "attackTypes": [
+   "Fireball",
+   "Fire Breath",
+   "Heavy Fire",
+   "Volcanic Eruption"
+  ],
   "canCarry": [],
   "primaryRole": "Stacking burn damage",
   "secondaryRoles": [
@@ -108057,6 +108576,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "moves": {
+    "checkedAt": "2026-12-23",
+    "source": "Studio Wildcard launch post + wikily.gg skill tree"
    }
   },
   "equipment": [
@@ -108131,8 +108654,21 @@
   "saddleType": "Qilin Saddle",
   "saddleArmor": null,
   "platformLimit": 0,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Gale Gallop",
+   "Wind Bridge",
+   "Dash Parry",
+   "Air Jump",
+   "Wind Booster Ring",
+   "Craft from the saddle"
+  ],
+  "attackTypes": [
+   "Kick",
+   "Charged Ram",
+   "Dive Bomb",
+   "Wing Slash",
+   "Wing Tempest"
+  ],
   "canCarry": [],
   "primaryRole": "Travel mount",
   "secondaryRoles": [
@@ -108235,6 +108771,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "moves": {
+    "checkedAt": "2026-12-23",
+    "source": "Studio Wildcard launch post + wikily.gg skill tree"
    }
   },
   "equipment": [
@@ -111419,7 +111959,7 @@
    "oxygen": 150,
    "food": 5000,
    "weight": 500,
-   "melee": null,
+   "melee": 150,
    "speed": 100,
    "torpor": 5000
   },
@@ -111437,7 +111977,15 @@
   "saddleArmor": null,
   "platformLimit": 0,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Tusk Gore",
+   "Hog's Wrath",
+   "Fiery Slam",
+   "Hog's Breath",
+   "KABOOM!",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": "Hostile wild encounter",
   "secondaryRoles": [],
@@ -111525,6 +112073,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -115742,8 +116294,13 @@
   "saddleType": "Drathorak Platform Saddle",
   "saddleArmor": null,
   "platformLimit": 0,
-  "specialAbilities": null,
-  "attackTypes": null,
+  "specialAbilities": [
+   "Teleport"
+  ],
+  "attackTypes": [
+   "Fire Breath",
+   "Tail Attack"
+  ],
   "canCarry": [],
   "primaryRole": "Arena boss",
   "secondaryRoles": [],
@@ -115835,6 +116392,10 @@
     "fields": [
      "saddle"
     ]
+   },
+   "moves": {
+    "checkedAt": "2026-12-23",
+    "source": "cixgaming.com (player test)"
    }
   },
   "equipment": [
@@ -116166,14 +116727,14 @@
   },
   "specialRequirements": "Summon tribute: Corrupt Heart ×2, Alpha Rex Trophy ×1, Alpha Raptor Claw ×5, Acro Adrenal Gland ×10, Astral Soul ×10",
   "baseStats": {
-   "health": null,
-   "stamina": null,
-   "oxygen": null,
-   "food": null,
-   "weight": null,
+   "health": 200000,
+   "stamina": 1320,
+   "oxygen": 300,
+   "food": 5000,
+   "weight": 600,
    "melee": null,
    "speed": null,
-   "torpor": null
+   "torpor": 2500
   },
   "statScaling": {
    "health": null,
@@ -116273,6 +116834,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg + ark.wiki.gg/wiki/Colossus"
    }
   },
   "rideable": false,
@@ -119772,7 +120337,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Acid Spit"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -119831,6 +120399,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -119903,7 +120475,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Headbutt"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -119962,6 +120537,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -120034,7 +120613,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Hand Strike",
+   "Bite",
+   "Throw Boulder"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -120093,6 +120676,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -120165,7 +120752,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Venom Spit"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -120224,6 +120814,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -120279,7 +120873,7 @@
    "oxygen": 150,
    "food": 900,
    "weight": 50,
-   "melee": null,
+   "melee": 23,
    "speed": 100,
    "torpor": 100
   },
@@ -120296,7 +120890,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Attack a Rider"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -120355,6 +120952,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -120427,7 +121028,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite / Tail Sweep",
+   "Gnash",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -120486,6 +121091,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -120558,7 +121167,9 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Stomp"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -120617,6 +121228,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -120689,7 +121304,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Barrel Roll"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -120748,6 +121366,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -120820,7 +121442,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Pounce",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -120879,6 +121505,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -120934,7 +121564,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 415,
-   "melee": null,
+   "melee": 75,
    "speed": 100,
    "torpor": 925
   },
@@ -121018,6 +121648,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -121090,7 +121724,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -121149,6 +121786,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -121221,7 +121862,12 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Camouflage",
+   "Climb",
+   "Glide"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -121280,6 +121926,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -121335,7 +121985,7 @@
    "oxygen": 650,
    "food": 2600,
    "weight": 350,
-   "melee": null,
+   "melee": 40,
    "speed": 100,
    "torpor": 850
   },
@@ -121352,7 +122002,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite / Claw Swipe",
+   "Switch Stance",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -121411,6 +122065,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -121483,7 +122141,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Tail Swing",
+   "Impale",
+   "Plate Mode"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -121542,6 +122204,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -121614,7 +122280,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Horn Attack",
+   "Ram"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -121673,6 +122342,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -122123,7 +122796,7 @@
    "oxygen": 150,
    "food": 10000,
    "weight": 1600,
-   "melee": null,
+   "melee": 60,
    "speed": 100,
    "torpor": 2000
   },
@@ -122140,7 +122813,9 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Tail Swipe"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -122210,6 +122885,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -122265,7 +122944,7 @@
    "oxygen": 150,
    "food": 2000,
    "weight": 300,
-   "melee": null,
+   "melee": 35,
    "speed": 100,
    "torpor": 350
   },
@@ -122282,7 +122961,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Headbutt"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -122352,6 +123034,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -122407,7 +123093,7 @@
    "oxygen": 150,
    "food": 450,
    "weight": 45,
-   "melee": null,
+   "melee": 10,
    "speed": 100,
    "torpor": 75
   },
@@ -122424,7 +123110,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Venom Spit"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -122494,6 +123183,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -122549,7 +123242,7 @@
    "oxygen": 150,
    "food": 900,
    "weight": 50,
-   "melee": null,
+   "melee": 23,
    "speed": 100,
    "torpor": 100
   },
@@ -122566,7 +123259,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Attack a Rider"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -122636,6 +123332,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -122691,7 +123391,7 @@
    "oxygen": 150,
    "food": 1200,
    "weight": 170,
-   "melee": null,
+   "melee": 33,
    "speed": 100,
    "torpor": 450
   },
@@ -122708,7 +123408,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Pack Howl"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -122778,6 +123481,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -122833,7 +123540,7 @@
    "oxygen": 150,
    "food": 1800,
    "weight": 375,
-   "melee": null,
+   "melee": 25,
    "speed": 100,
    "torpor": 210
   },
@@ -122850,7 +123557,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Thumb Spike Attack",
+   "Switch Stance",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -122920,6 +123631,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -122975,7 +123690,7 @@
    "oxygen": 150,
    "food": 1200,
    "weight": 425,
-   "melee": null,
+   "melee": 60,
    "speed": 100,
    "torpor": 2450
   },
@@ -122992,7 +123707,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Teleport Attack"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -123062,6 +123780,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -123117,7 +123839,7 @@
    "oxygen": 150,
    "food": 5000,
    "weight": 500,
-   "melee": null,
+   "melee": 48,
    "speed": 100,
    "torpor": 550
   },
@@ -123134,7 +123856,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Tusk Sweep",
+   "Stomp",
+   "Trunk Grab"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -123204,6 +123930,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -123259,7 +123989,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 500,
-   "melee": null,
+   "melee": 95,
    "speed": 100,
    "torpor": 1550
   },
@@ -123276,7 +124006,12 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Claw Swipe / Bite",
+   "Icicle Rain",
+   "Snowball / Mudball",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -123346,6 +124081,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -123401,7 +124140,7 @@
    "oxygen": 150,
    "food": 1500,
    "weight": 480,
-   "melee": null,
+   "melee": 12,
    "speed": 100,
    "torpor": 150
   },
@@ -123418,7 +124157,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Melee",
+   "Frighten"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -123488,6 +124230,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -123543,7 +124289,7 @@
    "oxygen": 150,
    "food": 1200,
    "weight": 120,
-   "melee": null,
+   "melee": 18,
    "speed": 100,
    "torpor": 120
   },
@@ -123560,7 +124306,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Barrel Roll"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -123630,6 +124379,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -123685,7 +124438,7 @@
    "oxygen": 150,
    "food": 1200,
    "weight": 140,
-   "melee": null,
+   "melee": 15,
    "speed": 100,
    "torpor": 180
   },
@@ -123702,7 +124455,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Pounce",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -123772,6 +124529,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -123827,7 +124588,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 500,
-   "melee": null,
+   "melee": 62,
    "speed": 100,
    "torpor": 1550
   },
@@ -123844,7 +124605,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -123914,6 +124678,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -123969,7 +124737,7 @@
    "oxygen": 150,
    "food": 1200,
    "weight": 200,
-   "melee": null,
+   "melee": 29,
    "speed": 100,
    "torpor": 500
   },
@@ -123986,7 +124754,9 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -124056,6 +124826,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -124111,7 +124885,7 @@
    "oxygen": 650,
    "food": 2600,
    "weight": 350,
-   "melee": null,
+   "melee": 40,
    "speed": 100,
    "torpor": 850
   },
@@ -124128,7 +124902,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite / Claw Swipe",
+   "Switch Stance",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -124198,6 +124976,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -124253,7 +125035,7 @@
    "oxygen": 150,
    "food": 6000,
    "weight": 500,
-   "melee": null,
+   "melee": 42,
    "speed": 100,
    "torpor": 500
   },
@@ -124270,7 +125052,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Tail Swing",
+   "Impale",
+   "Plate Mode"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -124340,6 +125126,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -124395,7 +125185,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 365,
-   "melee": null,
+   "melee": 52,
    "speed": 100,
    "torpor": 925
   },
@@ -124412,7 +125202,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Claw Attack",
+   "Cross Swipe"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -124482,6 +125275,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -124537,7 +125334,7 @@
    "oxygen": 150,
    "food": 200,
    "weight": 140,
-   "melee": null,
+   "melee": 7,
    "speed": 100,
    "torpor": 180
   },
@@ -124554,7 +125351,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Venomous Bite",
+   "Jump"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -124624,6 +125424,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -124679,7 +125483,7 @@
    "oxygen": 150,
    "food": 1200,
    "weight": 200,
-   "melee": null,
+   "melee": 7,
    "speed": 100,
    "torpor": 450
   },
@@ -124696,7 +125500,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Frosting Bite",
+   "Teleport Attack"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -124766,6 +125573,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -124821,7 +125632,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 500,
-   "melee": null,
+   "melee": 55,
    "speed": 100,
    "torpor": 1550
   },
@@ -124838,7 +125649,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Fear Roar",
+   "Courage Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -124908,6 +125723,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -124958,14 +125777,14 @@
   },
   "specialRequirements": "Cannot be tamed.",
   "baseStats": {
-   "health": null,
-   "stamina": null,
-   "oxygen": null,
-   "food": null,
-   "weight": null,
+   "health": 600,
+   "stamina": 150,
+   "oxygen": 150,
+   "food": 1200,
+   "weight": 140,
    "melee": null,
    "speed": null,
-   "torpor": null
+   "torpor": 180
   },
   "statScaling": {
    "health": null,
@@ -125038,6 +125857,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -125088,14 +125911,14 @@
   },
   "specialRequirements": "Cannot be tamed.",
   "baseStats": {
-   "health": null,
-   "stamina": null,
-   "oxygen": null,
-   "food": null,
-   "weight": null,
+   "health": 900,
+   "stamina": 150,
+   "oxygen": 150,
+   "food": 1200,
+   "weight": 140,
    "melee": null,
    "speed": null,
-   "torpor": null
+   "torpor": 180
   },
   "statScaling": {
    "health": null,
@@ -125166,6 +125989,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -125221,7 +126048,7 @@
    "oxygen": 150,
    "food": 2000,
    "weight": 300,
-   "melee": null,
+   "melee": 35,
    "speed": 100,
    "torpor": 350
   },
@@ -125238,7 +126065,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Headbutt"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -125308,6 +126138,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -125363,7 +126197,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 350,
-   "melee": null,
+   "melee": 25,
    "speed": 100,
    "torpor": 500
   },
@@ -125380,7 +126214,12 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Horn Thrust / Tail Spin",
+   "Sliding Horn Thrust",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -125450,6 +126289,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -125505,7 +126348,7 @@
    "oxygen": 250,
    "food": 1200,
    "weight": 500,
-   "melee": null,
+   "melee": 27,
    "speed": 100,
    "torpor": 4000
   },
@@ -125522,7 +126365,13 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Torpor Spit",
+   "Frost Breath",
+   "Hyper State",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -125592,6 +126441,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -125647,7 +126500,7 @@
    "oxygen": 150,
    "food": 1600,
    "weight": 350,
-   "melee": null,
+   "melee": 40,
    "speed": 100,
    "torpor": 450
   },
@@ -125664,7 +126517,13 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Life Steal",
+   "Grab",
+   "Echolocation",
+   "Invisibility"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -125734,6 +126593,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -125789,7 +126652,7 @@
    "oxygen": 270,
    "food": 3000,
    "weight": 650,
-   "melee": null,
+   "melee": 50,
    "speed": 100,
    "torpor": 1000
   },
@@ -125806,7 +126669,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Claw Swipe",
+   "Stand Upright"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -125876,6 +126743,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -125931,7 +126802,7 @@
    "oxygen": 150,
    "food": 1200,
    "weight": 425,
-   "melee": null,
+   "melee": 20,
    "speed": 100,
    "torpor": 2450
   },
@@ -125948,7 +126819,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Teleport Attack"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -126018,6 +126892,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -126073,7 +126951,7 @@
    "oxygen": 270,
    "food": 3000,
    "weight": 725,
-   "melee": null,
+   "melee": 32,
    "speed": 100,
    "torpor": 1000
   },
@@ -126090,7 +126968,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Claw / Bite",
+   "Slam"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -126160,6 +127041,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -126215,7 +127100,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 500,
-   "melee": null,
+   "melee": 95,
    "speed": 100,
    "torpor": 1550
   },
@@ -126232,7 +127117,12 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Claw Swipe / Bite",
+   "Icicle Rain",
+   "Snowball / Mudball",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -126302,6 +127192,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -126357,7 +127251,7 @@
    "oxygen": 150,
    "food": 1500,
    "weight": 200,
-   "melee": null,
+   "melee": 15,
    "speed": 100,
    "torpor": 150
   },
@@ -126374,7 +127268,9 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Sting"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -126444,6 +127340,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -126499,7 +127399,7 @@
    "oxygen": 150,
    "food": 1200,
    "weight": 140,
-   "melee": null,
+   "melee": 15,
    "speed": 100,
    "torpor": 180
   },
@@ -126516,7 +127416,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Pounce",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -126586,6 +127490,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -126641,7 +127549,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 500,
-   "melee": null,
+   "melee": 62,
    "speed": 100,
    "torpor": 1550
   },
@@ -126658,7 +127566,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -126728,6 +127639,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -126783,7 +127698,7 @@
    "oxygen": 150,
    "food": 1200,
    "weight": 200,
-   "melee": null,
+   "melee": 29,
    "speed": 100,
    "torpor": 500
   },
@@ -126800,7 +127715,9 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -126870,6 +127787,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -126925,7 +127846,7 @@
    "oxygen": 650,
    "food": 2600,
    "weight": 350,
-   "melee": null,
+   "melee": 40,
    "speed": 100,
    "torpor": 850
   },
@@ -126942,7 +127863,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite / Claw Swipe",
+   "Switch Stance",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -127012,6 +127937,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -127067,7 +127996,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 365,
-   "melee": null,
+   "melee": 52,
    "speed": 100,
    "torpor": 925
   },
@@ -127084,7 +128013,12 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Claw Attack",
+   "Claw Harvest",
+   "Bite Harvest",
+   "Cross Swipe"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -127154,6 +128088,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -127209,7 +128147,7 @@
    "oxygen": 200,
    "food": 1500,
    "weight": 400,
-   "melee": null,
+   "melee": 40,
    "speed": 100,
    "torpor": 700
   },
@@ -127226,7 +128164,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Claw",
+   "Climb / Pounce",
+   "Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -127296,6 +128238,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -127351,7 +128297,7 @@
    "oxygen": 100,
    "food": 3000,
    "weight": 750,
-   "melee": null,
+   "melee": 40,
    "speed": 100,
    "torpor": 600
   },
@@ -127368,7 +128314,10 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Horn Attack",
+   "Charging Horn Attack"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -127438,6 +128387,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -127493,7 +128446,7 @@
    "oxygen": 150,
    "food": 3000,
    "weight": 500,
-   "melee": null,
+   "melee": 55,
    "speed": 100,
    "torpor": 1550
   },
@@ -127510,7 +128463,11 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Bite",
+   "Fear Roar",
+   "Courage Roar"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -127580,6 +128537,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -133085,10 +134046,10 @@
   "baseStats": {
    "health": 1050,
    "stamina": 400,
-   "oxygen": null,
+   "oxygen": 0,
    "food": 2500,
    "weight": 1000,
-   "melee": null,
+   "melee": 35,
    "speed": 100,
    "torpor": 2000
   },
@@ -133105,7 +134066,13 @@
   "saddleType": null,
   "platformLimit": null,
   "specialAbilities": null,
-  "attackTypes": null,
+  "attackTypes": [
+   "Swipe / Slam",
+   "Suffocate",
+   "Pressure Pulse",
+   "Grab",
+   "Throw"
+  ],
   "canCarry": null,
   "primaryRole": null,
   "secondaryRoles": [],
@@ -133176,6 +134143,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -138106,14 +139077,14 @@
   },
   "specialRequirements": "Cannot be tamed.",
   "baseStats": {
-   "health": null,
-   "stamina": null,
-   "oxygen": null,
-   "food": null,
-   "weight": null,
+   "health": 4000,
+   "stamina": 150,
+   "oxygen": 150,
+   "food": 1200,
+   "weight": 140,
    "melee": null,
    "speed": null,
-   "torpor": null
+   "torpor": 180
   },
   "statScaling": {
    "health": null,
@@ -138187,6 +139158,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -138237,14 +139212,14 @@
   },
   "specialRequirements": "Cannot be tamed.",
   "baseStats": {
-   "health": null,
-   "stamina": null,
-   "oxygen": null,
-   "food": null,
-   "weight": null,
+   "health": 4000,
+   "stamina": 150,
+   "oxygen": 150,
+   "food": 1200,
+   "weight": 140,
    "melee": null,
    "speed": null,
-   "torpor": null
+   "torpor": 180
   },
   "statScaling": {
    "health": null,
@@ -138318,6 +139293,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,
@@ -138368,14 +139347,14 @@
   },
   "specialRequirements": "Cannot be tamed.",
   "baseStats": {
-   "health": null,
-   "stamina": null,
-   "oxygen": null,
-   "food": null,
-   "weight": null,
+   "health": 4000,
+   "stamina": 150,
+   "oxygen": 150,
+   "food": 1200,
+   "weight": 140,
    "melee": null,
    "speed": null,
-   "torpor": null
+   "torpor": 180
   },
   "statScaling": {
    "health": null,
@@ -138449,6 +139428,10 @@
    "fill": {
     "checkedAt": "2026-12-22",
     "sameAsNormal": null
+   },
+   "wikily": {
+    "checkedAt": "2026-12-23",
+    "source": "wikily.gg"
    }
   },
   "saddle": null,

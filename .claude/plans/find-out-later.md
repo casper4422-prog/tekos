@@ -5,10 +5,18 @@ Made 2026-12-22. Nothing here is guessed on the site: these fields are empty unt
 ## Check in-game
 
 1. **Alpha Ice, Lightning and Poison Wyverns**: they are in Dragontopia's files but not on its spawn map. Does anything in game bring them out?
-2. Saddle levels nobody has published: S-Direwolf, S-Griffin, S-Titanoscorpius, Minotaurus, Cyclops (the last two find their saddles in drops).
-3. The full move list for both **Moro Gen 2s**. The author says they have "some different abilities" from Gen 1 but doesn't list them.
+2. Saddle levels nobody has published: S-Direwolf, S-Griffin, S-Titanoscorpius.
+3. The full move list for both **Moro Gen 2s** (Casper: skip the food). The author says they have "some different abilities" from Gen 1 but doesn't list them.
 4. What S-Titanoscorpius's **new stinger attack** is. A player asked in Nekatus's Discord on 2026-12-23; check for a reply.
-5. **Exo-mek**: the wiki lists its modes (combat, storage, carry, RTS), but that page only covers the old game. Is it the same in ASA?
+5. **Exo-mek**: comes with Genesis Part 2, which reaches ASA in Q2 2027. Check its modes then.
+
+## Two sources give different numbers (ours kept)
+
+- Regular Revenant health: 900 (wiki) or 200 (wikily, which gives 900 to the Hulking one)
+- Thrall Marksman health: 200 or 4000. Alpha Ossidon melee: 240 or 255. Corrupted Giganotosaurus melee: 250 or 500
+- Alpha Basilisk melee: 55 or 160. Deathworm melee: 225 or 130. Neophyte melee: 100 or 27. Unicorn melee: 12 or 9
+- Titans' melee shows 0 on the site; wikily: Desert 3000, Forest 2850
+- Macrophage health: 1000 or 500. Alpha X-Triceratops health: 3500 or 3608
 
 ## Skeletal creatures: Casper's memory and the sources disagree
 
@@ -19,9 +27,7 @@ Casper said on 2026-12-22 that Skeletal Bronto, Carno, Raptor, Rex, Stego and Tr
 1. **Araneo and Aberrant Araneo**: knockout with Superior Kibble since the May 2026 rework. The site says passive.
 2. **S-Deinonychus**: hatched from an egg, like the normal one. The site says knockout.
 3. **Scrap Golem**: rare reward for beating the Mad Mark mission on Alpha (Club ARK, needs Bob's Tall Tales). The site only says "Special".
-4. **Minotaurus, Cyclops, Seahorse**: saddles are found in blue, purple and yellow drops.
-5. **Dragontopia dragons**: moves for Khoron, Xeranox, Zuffin, Qilin, Silvanor, Vitryon, Nanuqo, Pyraxus and Drathorak are blank on the site and now known.
-6. **Fenrir**: ownable as the Fenrisulfr reward, but listed on Wild & Bosses. The Desert, Forest and Ice Titans are temporary tames.
+4. **Fenrir**: ownable as the Fenrisulfr reward, but listed on Wild & Bosses. The Desert, Forest and Ice Titans are temporary tames.
 
 Checked and fine as they are: Lamprey (passive, caught with a Fish Basket), S-Megaraptor (the torch fight is how you knock it out), S-Carcharodontosaurus (same as the normal one), Anglerfish and Archelon (the wiki's own page says both things).
 
@@ -33,11 +39,11 @@ Checked and fine as they are: Lamprey (passive, caught with a Fish Basket), S-Me
 
 ## Only base melee missing (3)
 
-- S-Magmasaur (more than 120), S-Titanoscorpius (more than 62), Moro Raptor Gen 2
+- S-Magmasaur, S-Titanoscorpius, Moro Raptor Gen 2
 
-## Abilities (16)
+## Abilities (9)
 
-- Voidwyrm, Aberrant Trilobite, Minotaurus, Cyclops, S-Queen Bee, S-Unicorn, Exo-mek, Tek Stryder, Trilobite, Unicorn, S-Khoron, S-Qilin, S-Xeranox, S-Zuffin, Moro Rex Gen 2, Moro Raptor Gen 2
+- Aberrant Trilobite, S-Queen Bee, S-Unicorn, Exo-mek, Trilobite, S-Khoron, S-Qilin, S-Xeranox, S-Zuffin
 
 ## What can pick it up (28)
 
@@ -64,35 +70,17 @@ Checked and fine as they are: Lamprey (passive, caught with a Fish Basket), S-Me
 
 # Wild and bosses
 
-## No stats at all (35)
+## No stats at all (29)
 
-- Colossus, Bloated Revenant, Hulking Revenant, Abominable Snowman, Santa's Big Helper, Jerboa Elf, Pegomastax Grouch, Flovis, Stone Juggernaut, Stone Sentinel
-- **Alphas** (13): Gargantar, Khoron, Lumina, Nanuqo, Pyraxus, Qilin, Silvanor, Umbra, Vitryon, Zuffin, Ice Wyvern, Lightning Wyvern, Poison Wyvern
-- **Astral** (1): Pulmonoscorpius Monarch
-- **Lightning** (2): Deathworm, Fire Wyvern
-- **Ghost** (6): Bloodstalker, Burrowbuck, Gargantar, Megaraptor, Therizinosaur, Tidepup
-- **Thrall types** (3): Bounty Hunter, Cavalry Commander, Forgemaster
+- Alpha Gargantar, Alpha Khoron, Alpha Lumina, Alpha Nanuqo, Alpha Pyraxus, Alpha Qilin, Alpha Silvanor, Alpha Umbra, Alpha Vitryon, Alpha Zuffin, Alpha Ice Wyvern, Alpha Lightning Wyvern, Alpha Poison Wyvern, Astral Pulmonoscorpius Monarch, Lightning Deathworm, Lightning Fire Wyvern, Bloodstalker Ghost, Burrowbuck Ghost, Gargantar Ghost, Megaraptor Ghost, Therizinosaur Ghost, Tidepup Ghost, Abominable Snowman, Santa's Big Helper, Jerboa Elf, Pegomastax Grouch, Flovis, Stone Juggernaut, Stone Sentinel
 
-## Only base melee missing (88)
+## Only base melee missing (55)
 
-- Kroaratos, S-Reaper Queen, Rhyniognatha Drone, Diseased Leech
-- **Astral** (12): Argentavis, Boaratos, Carnotaurus, Deinosuchus, Direwolf, Mammoth, Megalodon, Mosasaurus, Raptor, Rock Drake, Rex, Tusoteuthis
-- **Lightning** (15): Infused Rex, Arthropluera, Carnotaurus, Chalicotherium, Dilophosaur, Dimorphodon, Giganotosaurus, Paraceratherium, Pteranodon, Raptor, Reaper King, Rock Drake, Spinosaurus, Stegosaurus, Triceratops
-- **Corrupted** (3): Dimorphodon, Reaper King, Spinosaurus
-- **Revenant** (20): Brontosaurus, Carnotaurus, Dilophosaur, Dimorphodon, Direwolf, Iguanodon, Malwyn, Mammoth, Ossidon, Parasaur, Pteranodon, Raptor, Rex, Sabertooth, Spinosaurus, Stegosaurus, Therizinosaur, Troodon, Veilwyn, Yutyrannus
-- **Lost** (17): Carnotaurus, Ceratosaurus, Cryolophosaurus, Desmodus, Dire Bear, Malwyn, Megatherium, Ossidon, Pulmonoscorpius, Raptor, Rex, Sabertooth, Spinosaurus, Therizinosaur, Thylacoleo, Woolly Rhino, Yutyrannus
-- **Ghost** (16): Anglerfish, Ankylosaurus, Argentavis, Cat, Ceratosaurus, Deinonychus, Gigantoraptor, Megalodon, Otter, Spinosaurus, Veilwyn, Yi Ling, Autumn Drakeling, Spring Drakeling, Summer Drakeling, Winter Drakeling
-- **Alphas** (1): Palaeoctopus
+- Alpha Hulking Revenant, Lost King, Lost Queen, Astral Argentavis, Astral Carnotaurus, Astral Deinosuchus, Astral Direwolf, Astral Mammoth, Astral Megalodon, Astral Mosasaurus, Astral Raptor, Astral Rock Drake, Astral Rex, Astral Tusoteuthis, Lightning Infused Rex, Lightning Arthropluera, Lightning Carnotaurus, Lightning Chalicotherium, Lightning Dilophosaur, Lightning Dimorphodon, Lightning Giganotosaurus, Lightning Paraceratherium, Lightning Pteranodon, Lightning Raptor, Lightning Reaper King, Lightning Rock Drake, Lightning Spinosaurus, Lightning Stegosaurus, Colossus, Kroaratos, Bloated Revenant, Hulking Revenant, Anglerfish Ghost, Ankylosaurus Ghost, Argentavis Ghost, Cat Ghost, Ceratosaurus Ghost, Deinonychus Ghost, Gigantoraptor Ghost, Megalodon Ghost, Otter Ghost, Spinosaurus Ghost, Veilwyn Ghost, Yi Ling Ghost, Autumn Drakeling Ghost, Spring Drakeling Ghost, Summer Drakeling Ghost, Winter Drakeling Ghost, S-Reaper Queen, Lightning Triceratops, Rhyniognatha Drone, Diseased Leech, Thrall Bounty Hunter, Thrall Cavalry Commander, Thrall Forgemaster
 
-## Abilities (182)
+## Abilities (105)
 
-- Broodmother Lysrix, Dodo Wyvern, Dragon, Ice Titan, Forest Titan, Desert Titan, King Titan, Summoner, Megapithecus, Overseer, Rockwell, Crystal Wyvern Queen, Dinopithecus King, Fenrisulfr, Manticore, DodoRex, Eel Minion, GachaClaus, Hati and Sköll, Iceworm Male, Insect Swarm, Lava Elemental, Love Bug, Macrophage, Nameless, Reindeer, Steinbjörn, Super Turkey, Beyla, Iceworm Queen, Macro-Summoner, Rockwell Prime, Bone Fire Wyvern, Bunny Oviraptor, Neophyte, Revenant, Lost King, Lost Queen, Natrix, Thodes, Thanatos, Kirayli, Hydraskos, Pulmonoscorpius Monarch, Minotarchos, Erymanthian and Kalydonios, Grendel, Nunatak, Moeder, Abyssalus, Shallocis, Colossus, Kroaratos, Bloated Revenant, Hulking Revenant, Abominable Snowman, Santa's Big Helper, Jerboa Elf, Pegomastax Grouch, Flovis, S-Reaper Queen, Skeleton Piercer, Skeleton Snarer, Skeleton Warden, Cave Minotaur, Stone Juggernaut, Stone Sentinel, Light Bug
-- **Corrupted** (17): Master Controller, Arthropluera, Carnotaurus, Chalicotherium, Dilophosaur, Dimorphodon, Giganotosaurus, Paraceratherium, Pteranodon, Raptor, Rex, Rock Drake, Spinosaurus, Stegosaurus, Triceratops, Enraged Rex, Enraged Triceratops
-- **Alphas** (29): Basilisk, Blood Crystal Wyvern, Carnotaurus, Deathworm, Fire Wyvern, Karkinos, Leedsichthys, Megalodon, Raptor, Surface Reaper King, T-Rex, Tusoteuthis, X-Triceratops, Hulking Revenant, Ossidon, Gargantar, Khoron, Lumina, Nanuqo, Pyraxus, Qilin, Silvanor, Umbra, Vitryon, Zuffin, Ice Wyvern, Lightning Wyvern, Poison Wyvern, Palaeoctopus
-- **Astral** (13): Argentavis, Boaratos, Carnotaurus, Deinosuchus, Direwolf, Mammoth, Megalodon, Mosasaurus, Raptor, Rock Drake, Pulmonoscorpius Monarch, Rex, Tusoteuthis
-- **Lightning** (18): Enraged Rex, Infused Rex, Enraged Triceratops, Arthropluera, Carnotaurus, Chalicotherium, Deathworm, Dilophosaur, Dimorphodon, Fire Wyvern, Giganotosaurus, Paraceratherium, Pteranodon, Raptor, Rock Drake, Spinosaurus, Stegosaurus, Triceratops
-- **Revenant** (20): Brontosaurus, Carnotaurus, Dilophosaur, Dimorphodon, Direwolf, Iguanodon, Malwyn, Mammoth, Ossidon, Parasaur, Pteranodon, Raptor, Rex, Sabertooth, Spinosaurus, Stegosaurus, Therizinosaur, Troodon, Veilwyn, Yutyrannus
-- **Lost** (17): Carnotaurus, Ceratosaurus, Cryolophosaurus, Desmodus, Dire Bear, Malwyn, Megatherium, Ossidon, Pulmonoscorpius, Raptor, Rex, Sabertooth, Spinosaurus, Therizinosaur, Thylacoleo, Woolly Rhino, Yutyrannus
+- Corrupted Master Controller, King Titan, Summoner, Overseer, Rockwell, Crystal Wyvern Queen, Dinopithecus King, Fenrisulfr, Eel Minion, GachaClaus, Hati and Sköll, Iceworm Male, Insect Swarm, Love Bug, Macrophage, Reindeer, Steinbjörn, Super Turkey, Beyla, Iceworm Queen, Macro-Summoner, Rockwell Prime, Alpha Blood Crystal Wyvern, Alpha Deathworm, Alpha Tusoteuthis, Alpha X-Triceratops, Alpha Hulking Revenant, Bunny Oviraptor, Revenant, Lost King, Lost Queen, Natrix, Thodes, Thanatos, Kirayli, Hydraskos, Pulmonoscorpius Monarch, Minotarchos, Erymanthian and Kalydonios, Nunatak, Moeder, Alpha Gargantar, Alpha Khoron, Alpha Lumina, Alpha Nanuqo, Alpha Pyraxus, Alpha Qilin, Alpha Silvanor, Alpha Umbra, Alpha Vitryon, Alpha Zuffin, Alpha Ice Wyvern, Alpha Lightning Wyvern, Alpha Poison Wyvern, Astral Argentavis, Astral Carnotaurus, Astral Deinosuchus, Astral Direwolf, Astral Mammoth, Astral Megalodon, Astral Mosasaurus, Astral Raptor, Astral Rock Drake, Astral Pulmonoscorpius Monarch, Astral Rex, Astral Tusoteuthis, Enraged Lightning Rex, Lightning Infused Rex, Enraged Lightning Triceratops, Lightning Arthropluera, Lightning Carnotaurus, Lightning Chalicotherium, Lightning Deathworm, Lightning Dilophosaur, Lightning Dimorphodon, Lightning Fire Wyvern, Lightning Giganotosaurus, Lightning Paraceratherium, Lightning Pteranodon, Lightning Raptor, Lightning Rock Drake, Lightning Spinosaurus, Lightning Stegosaurus, Abyssalus, Shallocis, Colossus, Kroaratos, Enraged Corrupted Rex, Enraged Corrupted Triceratops, Bloated Revenant, Hulking Revenant, Abominable Snowman, Santa's Big Helper, Jerboa Elf, Pegomastax Grouch, Flovis, S-Reaper Queen, Skeleton Piercer, Skeleton Snarer, Skeleton Warden, Cave Minotaur, Lightning Triceratops, Stone Juggernaut, Stone Sentinel, Light Bug
 
 ## How it moves (15)
 
