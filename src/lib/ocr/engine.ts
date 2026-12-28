@@ -17,7 +17,7 @@
 
 import wasmUrl from 'onnxruntime-web/ort-wasm-simd-threaded.wasm?url';
 import { findTextLines } from './lineBoxes';
-import { findPanel, readStatText, type Area, type ReadResult } from './statText';
+import { combineLooks, findPanel, lookAt, readStatText, type Area, type ReadResult } from './statText';
 
 const MODELS = 'https://cdn.jsdelivr.net/npm/@gutenye/ocr-models@1.4.2/assets/';
 const MAX_SIDE = 2000; // phone photos are 12 MP+; this keeps memory and time sane
@@ -123,10 +123,25 @@ export async function readStats(file: Blob): Promise<ReadResult> {
 	try {
 		const scale = Math.min(1, MAX_SIDE / Math.max(bmp.width, bmp.height));
 		const lines = await readBitmap(bmp, { x: 0, y: 0, w: bmp.width, h: bmp.height }, scale);
-		let best = readStatText(lines);
+		const looks = [lookAt(lines)];
+		let best = looks[0].result;
 		if (best.check === 'verified') return best;
 		const found = findPanel(lines);
-		if (!found) return best;
+		if (!found) {
+			// Close-up phone photos of a monitor show the screen's own pixel lines, which break up
+			// the numbers at full size. Smaller copies blur those lines away.
+			if (best.check === 'repaired') return best;
+			for (const side of [1200, 850, 1600, 700]) {
+				if (side > Math.max(bmp.width, bmp.height)) continue;
+				const look = lookAt(await readBitmap(bmp, { x: 0, y: 0, w: bmp.width, h: bmp.height }, side / Math.max(bmp.width, bmp.height)));
+				looks.push(look);
+				if (better(look.result, best)) best = look.result;
+				if (best.check === 'verified' || best.check === 'repaired') return best;
+				const together = combineLooks(looks);
+				if (together) return together;
+			}
+			return best;
+		}
 		const x = Math.max(0, found.x / scale), y = Math.max(0, found.y / scale);
 		const area = { x, y, w: Math.min(bmp.width, (found.x + found.w) / scale) - x, h: Math.min(bmp.height, (found.y + found.h) / scale) - y };
 		if (area.w < 20 || area.h < 20) return best;

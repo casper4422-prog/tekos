@@ -22,6 +22,15 @@
     const LAYOUT_LABEL: Record<string, string> = { egg: 'Egg', twoCol: 'Binocular panel', vertical: 'Stat panel' };
     const speciesByLower = new Map((SPECIES as string[]).map(s => [s.toLowerCase(), s]));
 
+    // Exact name, or a long name with a single misread letter ("Anhylosaurus") if only one species fits
+    function matchSpecies(text: string): string | null {
+        const t = text.toLowerCase();
+        const exact = speciesByLower.get(t);
+        if (exact || t.length < 8) return exact ?? null;
+        const near = [...speciesByLower].filter(([s]) => s.length === t.length && [...s].filter((ch, i) => ch !== t[i]).length === 1);
+        return near.length === 1 ? near[0][1] : null;
+    }
+
     let phase = $state<'idle' | 'loading' | 'reading' | 'done' | 'error'>('idle');
     let error = $state('');
     let imgUrl = $state<string | null>(null);
@@ -35,8 +44,8 @@
         if (!result) return { species: null as string | null, name: null as string | null };
         const hint = result.speciesHint ? speciesByLower.get(result.speciesHint.toLowerCase()) ?? null : null;
         if (result.layout === 'egg') return { species: hint, name: null };
-        const title = (result.title ?? '').replace(/\s*-?\s*lvl\s*\d+.*$/i, '').trim();
-        const asSpecies = speciesByLower.get(title.toLowerCase()) ?? null;
+        const title = (result.title ?? '').replace(/\s*-?\s*l[uv][l1i]?[.\s:]*\d+.*$/i, '').trim();
+        const asSpecies = matchSpecies(title) ?? matchSpecies(title.replace(/^(baby|juvenile|adolescent)\s*/i, ''));
         return { species: hint ?? asSpecies, name: asSpecies ? null : title || null };
     });
     const total = $derived(result ? 1 + Object.values(result.stats).reduce((a, t) => a + (t ? t[0] + t[1] + t[2] : 0), 0) : 0);

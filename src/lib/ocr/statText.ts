@@ -36,6 +36,7 @@ export type ReadResult = {
 
 export type Line = { text: string; box?: number[][] };
 
+const MAIN: StatName[] = ['Health', 'Stamina', 'Oxygen', 'Food', 'Weight', 'Melee'];
 const LAYOUT_ROWS: Record<Layout, StatName[]> = {
 	egg: ['Health', 'Stamina', 'Weight', 'Melee', 'Oxygen', 'Food', 'Speed'],
 	twoCol: ['Health', 'Weight', 'Stamina', 'Melee', 'Oxygen', 'Speed', 'Food', 'Crafting'],
@@ -65,7 +66,7 @@ const MAX_BASE = 255, MAX_MUT = 255, MAX_DOM = 999;
  * misread separator (cost 1). A separator may be missing between two digits (cost 2).
  */
 function splits(raw: string, parts: 2 | 3): Cand[] {
-	const s = digitize(raw).replace(/[^0-9/|()]/g, '');
+	const s = digitize(raw).replace(/[^0-9/|()Ba]/g, '');
 	const chars = [...s];
 	if (!chars.length || chars.length > 14) return [];
 	const out: Cand[] = [];
@@ -88,6 +89,12 @@ function splits(raw: string, parts: 2 | 3): Cand[] {
 		if (c === '/' || c === '|' || c === '(' || c === ')') {
 			if (cur) walk(i + 1, [...groups, cur], '', cost);
 			else walk(i + 1, groups, '', cost + (groups.length ? 1 : 0)); // doubled separator
+			return;
+		}
+		// "34" on a monitor photo comes back as "B4" or "a4"
+		if (c === 'B' || c === 'a') {
+			walk(i + 1, groups, cur + '3', cost + 1);
+			if (c === 'B') walk(i + 1, groups, cur + '8', cost + 2);
 			return;
 		}
 		// keep as digit
@@ -124,10 +131,22 @@ function findLevel(lines: string[], layout: Layout | null): number | null {
 		return null;
 	}
 	for (const l of lines) {
-		const m = l.match(/\bleve\w\s*:?\s*(\d{1,4})/i) ?? l.match(/(\d{1,4})\s*lvl\b/i) ?? l.match(/\blvl\s*:?\s*(\d{1,4})/i);
+		const m = l.match(/\bleve\w\s*:?\s*(\d{1,4})/i) ?? l.match(/(\d{1,4})\s*lvl\b/i) ?? l.match(/(?:\b|-)l[uv][l1i]?[.\s:]*(\d{1,4})/i); // "Lvl" also comes back as "Lul" or "Lv."
 		if (m) return +m[1];
 	}
 	return null;
+}
+
+/**
+ * The "38|0|0" part of a one-column row such as "744.1/6,020.1(38|0|0)" or "334.0%(34|0|0)".
+ * Phone photos of a monitor lose the decimal points and the last bracket ("1355.0/B2002(34|010"),
+ * so only the slash or percent sign and the opening bracket are needed.
+ */
+function verticalCell(l: string): string | null {
+	const m = l.match(/(?:\/[^(/]*|%\s*)\(([^%]*)$/) ?? l.match(/[\d,]+(?:\.\d)?\/[\d,]+\.\d(.*)$/) ?? l.match(/%\s*\(?(\d.*)$/);
+	if (!m) return null;
+	const cell = m[1].replace(/^\(/, '').replace(/\s/g, '');
+	return /[(|)]|\d{3,}/.test(cell) && (digitize(cell).match(/\d/g)?.length ?? 0) >= 3 ? cell : null;
 }
 
 function detectLayout(lines: string[]): Layout | null {
@@ -136,7 +155,7 @@ function detectLayout(lines: string[]): Layout | null {
 		if (/\d\(\d{1,3}\)?(\s|$)/.test(l) && !/[./]/.test(l)) egg++;
 		if (/incubation|spoils|mutations/i.test(l)) egg += 0.5;
 		if (/(^|\s)\d{1,3}\/\d{1,3}\/\d{1,3}(\s|$)/.test(l)) two++;
-		if (/\d\.\d\/[\d,]+\.\d.*[(|]/.test(l)) vert++;
+		if (verticalCell(l)) vert++;
 	}
 	const best = Math.max(egg, two, vert);
 	if (best < 1.5) return null;
@@ -148,9 +167,8 @@ function gridRows(lines: string[], layout: Layout): string[][] {
 	const rows: string[][] = [];
 	for (const l of lines) {
 		if (layout === 'vertical') {
-			// "<value>/<max>(<b>|<m>|<d>)" — the bracket is whatever follows the max's decimal
-			const m = l.match(/[\d,]+(?:\.\d)?\/[\d,]+\.\d(.*)$/) ?? l.match(/%\s*\(?(\d.*)$/);
-			if (m && /\d/.test(m[1]) && /[(|)]|\d{3,}/.test(m[1])) rows.push([m[1].replace(/^\(/, '')]);
+			const cell = verticalCell(l);
+			if (cell) rows.push([cell]);
 			continue;
 		}
 		let toks = l.split(/\s+/).filter(Boolean);
@@ -245,6 +263,37 @@ function gridByPosition(lines: Line[], layout: 'egg' | 'twoCol'): Array<string |
 	return out;
 }
 
+/**
+ * One-column panel: rows are HP, STA, Torpor (no bracket), FOOD, WGT, OXY, MEL at even spacing.
+ * Melee is the only row with a percent sign, so the others are counted up from it.
+ */
+function columnByPosition(lines: Line[]): Array<string | null> | null {
+	const quads = lines.filter(l => l.box?.length === 4).map(l => {
+		const [a, b, c, d] = l.box!;
+		const w = Math.hypot(b[0] - a[0], b[1] - a[1]), h = Math.hypot(d[0] - a[0], d[1] - a[1]);
+		return { text: norm(l.text), x: (a[0] + b[0] + c[0] + d[0]) / 4, y: (a[1] + b[1] + c[1] + d[1]) / 4, w, h, angle: Math.atan2(b[1] - a[1], b[0] - a[0]) };
+	});
+	const angles = quads.filter(q => q.w > q.h * 3).map(q => q.angle).sort((a, b) => a - b);
+	const tilt = angles.length ? angles[angles.length >> 1] : 0;
+	const rows = quads.map(q => ({ cell: verticalCell(q.text), pct: q.text.includes('%'), y: q.y * Math.cos(tilt) - q.x * Math.sin(tilt) }))
+		.filter(r => r.cell !== null).sort((a, b) => a.y - b.y);
+	const last = rows.findIndex(r => r.pct);
+	if (last < 1) return null;
+	const gaps = rows.slice(1, last + 1).map((r, i) => r.y - rows[i].y);
+	const step = Math.min(...gaps);
+	if (step <= 0) return null;
+	const SLOT = [0, 1, -1, 2, 3, 4, 5]; // panel row → index in LAYOUT_ROWS.vertical (-1 = Torpor)
+	const out: Array<string | null> = Array(6).fill(null);
+	let row = 6;
+	for (let i = last; i >= 0; i--) {
+		if (i < last) row -= Math.max(1, Math.round(gaps[i] / step));
+		if (row < 0) break;
+		if (SLOT[row] < 0) return null; // something sits where Torpor should be: spacing can't be trusted
+		out[SLOT[row]] = rows[i].cell;
+	}
+	return out;
+}
+
 // ── where the panel is ──────────────────────────────────────────────────────
 export type Area = { x: number; y: number; w: number; h: number };
 
@@ -268,7 +317,7 @@ export function findPanel(lines: Line[]): Area | null {
 
 // ── checksum solver ─────────────────────────────────────────────────────────
 /** Pick one candidate per cell: cheapest total that adds up to level − 1 (prefer even mutation levels). */
-function solve(cells: Cand[][], target: number | null): { picks: Cand[]; ok: boolean } {
+function solve(cells: Cand[][], target: number | null, limit = 8): { picks: Cand[]; ok: boolean } {
 	const evenPenalty = (c: Cand) => (c.t[1] % 2 ? 3 : 0);
 	const score = (c: Cand) => c.cost + evenPenalty(c);
 	const top = cells.map(cs => cs.slice().sort((a, b) => score(a) - score(b))[0]);
@@ -287,16 +336,50 @@ function solve(cells: Cand[][], target: number | null): { picks: Cand[]; ok: boo
 		dp = next;
 	}
 	const hit = dp.get(target);
-	if (!hit || hit.cost > 8) return { picks: top, ok: false };
+	if (!hit || hit.cost > limit) return { picks: top, ok: false };
 	return { picks: hit.path.map((j, i) => cells[i][j]), ok: true };
 }
 
+/** Every reading of every cell from several looks at the same picture; index matches LAYOUT_ROWS. */
+export type Look = { result: ReadResult; cells: Cand[][] };
+
+/**
+ * No single look added up. Put the looks together: each stat may come from any of them, and
+ * the level has to agree. Only used when all looks saw the same kind of panel.
+ */
+export function combineLooks(looks: Look[]): ReadResult | null {
+	const layout = looks.find(l => l.result.layout)?.result.layout;
+	if (layout !== 'vertical') return null;
+	const same = looks.filter(l => l.result.layout === layout);
+	const votes = new Map<number, number>();
+	for (const l of same) if (l.result.level !== null) votes.set(l.result.level, (votes.get(l.result.level) ?? 0) + 1);
+	const level = [...votes].sort((a, b) => b[1] - a[1])[0]?.[0];
+	if (level === undefined) return null;
+	const names = LAYOUT_ROWS[layout];
+	// A reading's cost is its average over the looks that read that row, so one odd look can't win.
+	const cells = names.map((_, i) => {
+		const seen = same.map(l => l.cells[i] ?? []).filter(c => c.length);
+		const total = new Map<string, Cand>();
+		for (const c of seen.flat()) total.set(c.t.join('|'), { t: c.t, cost: 0 });
+		for (const [k, c] of total) c.cost = seen.reduce((sum, look) => sum + (look.find(x => x.t.join('|') === k)?.cost ?? 7), 0) / seen.length;
+		return [...total.values()];
+	});
+	if (cells.some(c => !c.length)) return null;
+	const { picks, ok } = solve(cells, level - 1, 24);
+	const extra = picks.reduce((sum, p, i) => sum + p.cost - Math.min(...cells[i].map(c => c.cost)), 0);
+	if (!ok || extra > 1 || picks.some(p => p.t[1] % 2)) return null;
+	const first = same.find(l => l.result.level === level)!.result;
+	return { ...first, level, check: 'repaired', flagged: [], notes: [], stats: Object.fromEntries(names.map((n, i) => [n, picks[i].t])) };
+}
+
 // ── main entry ──────────────────────────────────────────────────────────────
-export function readStatText(input: Line[] | string[]): ReadResult {
+export function readStatText(input: Line[] | string[]): ReadResult { return lookAt(input).result; }
+
+export function lookAt(input: Line[] | string[]): Look {
 	const lines = input.map(l => norm(typeof l === 'string' ? l : l.text)).filter(Boolean);
 	const layout = detectLayout(lines);
 	const res: ReadResult = { layout, level: null, speciesHint: null, title: lines.slice(0, 3).find(l => /[a-z]{2}/i.test(l) && !/^\W*(leve\w|lat)\b/i.test(l) && !/^\W*lat\s*:/i.test(l)) ?? null, gender: null, stats: {}, check: 'unchecked', flagged: [], notes: [] };
-	if (!layout) { res.notes.push("Couldn't find a stat panel or egg tooltip in this picture."); return res; }
+	if (!layout) { res.notes.push("Couldn't find a stat panel or egg tooltip in this picture."); return { result: res, cells: [] }; }
 
 	res.level = findLevel(lines, layout);
 	// "MaleGargantar" happens (no space) — so no word boundary after it; check female first
@@ -312,14 +395,23 @@ export function readStatText(input: Line[] | string[]): ReadResult {
 	}
 
 	const names = LAYOUT_ROWS[layout];
-	const placed = layout === 'vertical' ? null : gridByPosition(input.map(l => (typeof l === 'string' ? { text: l } : l)), layout);
+	const withBoxes = input.map(l => (typeof l === 'string' ? { text: l } : l));
+	const placed = layout === 'vertical' ? columnByPosition(withBoxes) : gridByPosition(withBoxes, layout);
 	const tokens = (placed ?? gridRows(lines, layout).flat()).slice(0, names.length);
 	const cells = tokens.map(t => (t === null ? [] : layout === 'egg' ? eggCell(t) : splits(t, 3)));
 	const known = cells.map((c, i) => (c.length ? i : -1)).filter(i => i >= 0);
-	if (!known.length) { res.notes.push('Found the panel but could not read any stats.'); return res; }
+	if (!known.length) { res.notes.push('Found the panel but could not read any stats.'); return { result: res, cells }; }
 
 	const target = res.level !== null ? res.level - 1 : null;
-	const { picks, ok } = solve(known.map(i => cells[i]), target);
+	const solved = solve(known.map(i => cells[i]), target);
+	// With enough repairs almost any leftovers can be made to add up, so a match only counts
+	// when all six main stats were read and no repair invented an odd mutation level.
+	const complete = MAIN.every(n => known.includes(names.indexOf(n)));
+	// The one-column panel is read at several sizes, so one look only counts if every stat's
+	// likeliest reading already adds up: swapping in unlikely readings can hide a digit that was dropped elsewhere.
+	const extra = solved.picks.reduce((sum, p, k) => sum + p.cost - cells[known[k]][0].cost, 0);
+	const ok = solved.ok && complete && (layout !== 'vertical' || extra === 0) && !solved.picks.some(p => p.cost > 0 && p.t[1] % 2);
+	const picks = ok || !solved.ok ? solved.picks : known.map(i => cells[i][0]);
 	known.forEach((i, k) => { res.stats[names[i]] = picks[k].t; });
 
 	if (ok) res.check = picks.some(p => p.cost > 0) ? 'repaired' : 'verified';
@@ -335,7 +427,7 @@ export function readStatText(input: Line[] | string[]): ReadResult {
 	}
 	if (!ok) {
 		// A missing line can shift the ones around it, so with one missing nothing is certain.
-		const missing = (['Health', 'Stamina', 'Oxygen', 'Food', 'Weight', 'Melee'] as StatName[]).some(n => !res.stats[n]);
+		const missing = MAIN.some(n => !res.stats[n]);
 		// A dropped first digit ("53" read as "3") leaves a stat far below the rest.
 		const bases = known.map((_, k) => picks[k].t[0]).filter(Boolean).sort((x, y) => x - y);
 		const usual = bases[bases.length >> 1] ?? 0;
@@ -345,5 +437,5 @@ export function readStatText(input: Line[] | string[]): ReadResult {
 		});
 	}
 	if (known.length < names.length - 2) res.notes.push(`Only found ${known.length} of ${names.length} stats.`);
-	return res;
+	return { result: res, cells };
 }

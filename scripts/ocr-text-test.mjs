@@ -3,7 +3,7 @@
 //  - ocr-fixtures/browser-lines.json  the real in-browser engine (src/lib/ocr/engine.ts), captured from Chrome
 // Run: node --experimental-strip-types scripts/ocr-text-test.mjs
 import fs from 'node:fs';
-import { readStatText } from '../src/lib/ocr/statText.ts';
+import { combineLooks, lookAt, readStatText } from '../src/lib/ocr/statText.ts';
 const sets = ['paddle-lines', 'browser-lines'].map(n => [n, JSON.parse(fs.readFileSync(new URL(`./ocr-fixtures/${n}.json`, import.meta.url)))]);
 // Ground truth: .claude/memory/ocr-ground-truth.md
 const T = (s) => s.split('|').map(Number);
@@ -55,4 +55,16 @@ for (const [key, lines] of Object.entries(rough)) {
 	if (bad.length) console.log(`  ${key} ${r.check} ${bad.join(', ')}`);
 }
 console.log(Object.entries(by).map(([k, [a, b]]) => `${k} ${a}/${b}`).join(' · '), `· wrong but not flagged: ${lied}`);
-process.exit(ok === all && !lied ? 0 : 1);
+
+// Casper's phone photos of his monitor (Baby Ankylosaurus, 2026-12-28), read at five sizes and put together.
+const BABY = { Health: '38|0|0', Stamina: '29|0|0', Food: '34|0|0', Weight: '31|0|0', Oxygen: '34|0|0', Melee: '34|0|0' };
+let missed = 0;
+for (const [name, sizes] of Object.entries(JSON.parse(fs.readFileSync(new URL('./ocr-fixtures/monitor-photo-looks.json', import.meta.url))))) {
+	const looks = sizes.map(l => lookAt(l));
+	const right = r => r && r.level === 201 && Object.entries(BABY).every(([k, v]) => r.stats[k]?.join('|') === v);
+	const falseOk = looks.some(l => ['verified', 'repaired'].includes(l.result.check) && !right(l.result));
+	const good = right(combineLooks(looks)) && !falseOk;
+	if (!good) missed++;
+	console.log(`${good ? '✓' : '✗'} ${name} from ${looks.length} looks`);
+}
+process.exit(ok === all && !lied && !missed ? 0 : 1);
