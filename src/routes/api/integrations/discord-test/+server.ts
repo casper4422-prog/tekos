@@ -11,7 +11,7 @@ import { env } from '$env/dynamic/private';
  * POST /api/integrations/discord-test — send one test message to the SAVED personal webhook.
  * Uses the saved URL only (never a URL from the request), so it can't be used to hit other addresses.
  */
-export const POST: RequestHandler = async ({ locals, url }) => {
+export const POST: RequestHandler = async ({ locals }) => {
 	const uid = requireUser(locals).id;
 	if (rateLimit(`discord-test:${uid}`, 5, 60 * 60 * 1000)) return json({ error: 'Test limit reached — try again in an hour.' }, { status: 429 });
 
@@ -25,7 +25,7 @@ export const POST: RequestHandler = async ({ locals, url }) => {
 		const res = await discordFetch(hook, {
 			method: 'POST',
 			headers: { 'Content-Type': 'application/json' },
-			body: JSON.stringify({ username: 'TekOS', content: `✅ TekOS is connected to this channel.\n${url.origin}/settings?tab=integrations`, allowed_mentions: { parse: [] } }),
+			body: JSON.stringify({ username: 'TekOS', content: `✅ TekOS is connected to this channel.`, allowed_mentions: { parse: [] } }),
 			signal: AbortSignal.timeout(8000)
 		});
 		if (res.ok) return json({ ok: true });

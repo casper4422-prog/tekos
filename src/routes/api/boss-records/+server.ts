@@ -9,7 +9,7 @@ export const GET: RequestHandler = async ({ locals }) => {
 	return json(records);
 };
 
-export const POST: RequestHandler = async ({ request, locals, url }) => {
+export const POST: RequestHandler = async ({ request, locals }) => {
 	const uid = requireUser(locals).id;
 	const { bossName, mapName, difficulty, outcome, notes, creaturesUsed, squadMembers, duration } = await request.json();
 	// Pack squad + duration into creaturesUsed so no schema migration is needed.
@@ -25,7 +25,7 @@ export const POST: RequestHandler = async ({ request, locals, url }) => {
 	{
 		const won = (outcome ?? 'success') === 'success';
 		postToUserDiscord(uid, 'warRoom',
-			`${won ? '🏆 Defeated' : '💀 Fell to'} **${plain(bossName)}**${difficulty ? ` · ${plain(String(difficulty).toUpperCase(), 10)}` : ''}${mapName ? ` · ${plain(mapName, 40)}` : ''}\n${url.origin}/badges`
+			`${won ? '🏆 Defeated' : '💀 Fell to'} **${plain(bossName)}**${difficulty ? ` · ${plain(String(difficulty).toUpperCase(), 10)}` : ''}${mapName ? ` · ${plain(mapName, 40)}` : ''}`
 		).catch(() => {});
 	}
 	return json(record, { status: 201 });

@@ -12,12 +12,12 @@ export const GET: RequestHandler = async ({ locals }) => {
 	return json(rows.map(r => ({ ...r.data as object, id: r.id, createdAt: r.createdAt })));
 };
 
-export const POST: RequestHandler = async ({ request, locals, url }) => {
+export const POST: RequestHandler = async ({ request, locals }) => {
 	if (!locals.user) return json({ error: 'Unauthorized' }, { status: 401 });
 	const data = await request.json();
 	const creature = await db.creature.create({ data: { userId: locals.user.id, data } });
 	// Log to activity feed
 	await db.activityEvent.create({ data: { userId: locals.user.id, type: 'creature_add', data: { species: data.species, name: data.name, level: data.level } } }).catch(() => {});
-	announceBadgeGains(locals.user.id, creature.id, null, data, url.origin);
+	announceBadgeGains(locals.user.id, null, data);
 	return json({ ...data, id: creature.id, createdAt: creature.createdAt }, { status: 201 });
 };

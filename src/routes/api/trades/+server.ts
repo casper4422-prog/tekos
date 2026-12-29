@@ -3,7 +3,7 @@ import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import type { Prisma } from '@prisma/client';
 import { db } from '$lib/db';
-import { postToUserDiscord, plain } from '$lib/discordWebhook';
+import { creatureCard, postToUserDiscord, plain } from '$lib/discordWebhook';
 import { requireUser } from '$lib/auth';
 
 export const GET: RequestHandler = async ({ url, locals }) => {
@@ -17,7 +17,7 @@ export const GET: RequestHandler = async ({ url, locals }) => {
 	return json(trades);
 };
 
-export const POST: RequestHandler = async ({ request, locals, url }) => {
+export const POST: RequestHandler = async ({ request, locals }) => {
 	if (!locals.user) return json({ error: 'Unauthorized' }, { status: 401 });
 	const uid = locals.user.id;
 	const { creatureId, creatureData, wanted, price, listingType, metadata, direction } = await request.json();
@@ -46,7 +46,7 @@ export const POST: RequestHandler = async ({ request, locals, url }) => {
 			? (cd.name ? `"${plain(cd.name)}" (${plain(cd.species)})` : plain(cd.species))
 			: plain(finalMeta.item ?? finalMeta.wantedSpecies ?? validType);
 		const verb = isBuy ? 'is looking for' : 'listed';
-		postToUserDiscord(uid, 'trade', `💱 ${verb} ${what} on the TekOS Marketplace${price ? ` · ${plain(price, 40)}` : ''}\n${url.origin}/marketplace`).catch(() => {});
+		postToUserDiscord(uid, 'trade', `💱 ${verb} ${what} on the TekOS Marketplace${price ? ` · ${plain(price, 40)}` : ''}${!isBuy && cd?.species && cd.baseStats ? `\n${creatureCard(cd)}` : ''}`).catch(() => {});
 	}
 	postTradeCard(trade.id).catch(() => {});
 	return json(trade, { status: 201 });

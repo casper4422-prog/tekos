@@ -2,6 +2,7 @@ import { db } from '$lib/db';
 import { isValidDiscordWebhookUrl } from '$lib/discordTribeWebhook';
 import { computeBadges, type Stats, type CreatureBadges } from '$lib/badges';
 import { discordFetch } from '$lib/discordFetch';
+import { formatCreatureForDiscord } from '$lib/discordShare';
 
 /**
  * Personal Discord webhook — posts to the channel a survivor pasted into
@@ -103,13 +104,20 @@ export function newBadgeTiers(before: Record<string, unknown> | null, after: Rec
 	return out;
 }
 
+/** Stat card for a tame, same as the Share button. Posts never carry links (Casper, 2026-12-29). */
+export function creatureCard(d: Record<string, unknown>): string {
+	return formatCreatureForDiscord({
+		name: plain(d.name), species: plain(d.species), gender: String(d.gender ?? ''), level: Number(d.level) || undefined,
+		baseStats: (d.baseStats ?? {}) as Stats, mutations: (d.mutations ?? {}) as Stats, domestic: d.domestic as Stats,
+		availableForBreeding: d.availableForBreeding === true, availableForTrade: d.availableForTrade === true
+	});
+}
+
 /** Fire-and-forget: post to the owner's channel if a creature save earned a new tier. */
 export function announceBadgeGains(
 	userId: number,
-	creatureId: number,
 	before: Record<string, unknown> | null,
-	after: Record<string, unknown>,
-	origin: string
+	after: Record<string, unknown>
 ): void {
 	const gains = newBadgeTiers(before, after);
 	if (!gains.length) return;
@@ -117,6 +125,6 @@ export function announceBadgeGains(
 	postToUserDiscord(
 		userId,
 		'badge',
-		`🏅 ${who} just hit **${gains.join('** and **')}** on TekOS\n${origin}/specimens/${creatureId}`
+		`🏅 ${who} just hit **${gains.join('** and **')}** on TekOS\n${creatureCard(after)}`
 	).catch(() => {});
 }

@@ -28,17 +28,15 @@ function cardMessage(trade: { id: number; status: string; listingType: string; c
 	const fields: Array<{ name: string; value: string; inline?: boolean }> = [];
 	if (trade.price) fields.push({ name: buying ? 'Paying' : 'Price', value: clean(trade.price, 200), inline: true });
 	if (trade.wanted) fields.push({ name: buying ? 'Details' : 'Wants', value: clean(trade.wanted, 300), inline: true });
-	const site = siteUrl();
 	return {
 		embeds: [{
 			title: `${buying ? '🛒 Looking for' : '💱 For trade'}: ${what}`,
-			url: `${site}/marketplace`,
 			description: (cd?.baseStats ? statBlock(cd.baseStats as Stats, cd.mutations as Stats) : '') + (open ? '' : '\n**This listing is closed.**'),
 			color: open ? (buying ? COLORS.amber : COLORS.green) : COLORS.grey,
 			fields,
 			footer: { text: `Listed by ${clean(sellerName, 40)} on TekOS` }
 		}],
-		components: [row(linkButton('View on TekOS', `${site}/marketplace`), button(open ? 'Make an offer' : 'Closed', `tm:${trade.id}`, 1, !open))],
+		components: [row(button(open ? 'Make an offer' : 'Closed', `tm:${trade.id}`, 1, !open))],
 		allowed_mentions: { parse: [] }
 	};
 }

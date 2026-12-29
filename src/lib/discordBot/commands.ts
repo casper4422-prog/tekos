@@ -107,8 +107,7 @@ async function cmdTame(i: Interaction): Promise<Reply> {
 	if (!q) return say('Give a tame name, e.g. `/tame name:Big Red`.');
 	const rows = await findTames(owner!.id, q, 5);
 	if (!rows.length) return say(`No tame named "${clean(q, 40)}" in ${owner!.id === me?.id ? 'your' : `${clean(display(owner!), 40)}'s`} vault.`);
-	const site = siteUrl();
-	const embeds = [tameEmbed(rows[0].id, rows[0].data, display(owner!), site)];
+	const embeds = [tameEmbed(rows[0].data, display(owner!))];
 	const exact = String(rows[0].data.name ?? '').toLowerCase() === q.toLowerCase();
 	let content = '';
 	if (!exact && rows.length > 1) content = 'Closest matches: ' + rows.slice(1).map(r => `**${clean(r.data.name, 30)}** (${clean(r.data.species, 20)})`).join(', ');
@@ -175,7 +174,6 @@ async function cmdBadges(i: Interaction): Promise<Reply> {
 			allowed_mentions: { parse: [] },
 			embeds: [{
 				title: `${clean(display(target), 40)}'s badges`,
-				url: `${siteUrl()}/badges`,
 				color: COLORS.purple,
 				fields: [
 					{ name: 'Breeder Rank', value: clean(rankName, 60), inline: true },

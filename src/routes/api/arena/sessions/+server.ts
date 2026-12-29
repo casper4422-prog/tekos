@@ -16,7 +16,7 @@ export const GET: RequestHandler = async ({ locals }) => {
 	return json(sessions.map(s => ({ ...s, memberCount: s._count.members, creatureCount: s._count.creatures })));
 };
 
-export const POST: RequestHandler = async ({ request, locals, url }) => {
+export const POST: RequestHandler = async ({ request, locals }) => {
 	const uid = requireUser(locals).id;
 	const { bossId, bossName, difficulty, scheduledAt: rawStart } = await request.json();
 	const scheduledAt = parseStart(rawStart);
@@ -45,7 +45,7 @@ export const POST: RequestHandler = async ({ request, locals, url }) => {
 	postToUserDiscord(uid, 'warRoom',
 		`⚔️ War room opened: **${plain(bossName)}** · ${plain(String(difficulty ?? 'alpha').toUpperCase(), 10)}` +
 		(scheduledAt ? ` · starts <t:${Math.floor(scheduledAt.getTime() / 1000)}:R>` : '') +
-		` · join code \`${joinCode}\`\n${url.origin}/overseer`
+		` · join code \`${joinCode}\``
 	).catch(() => {});
 
 	return json(session, { status: 201 });

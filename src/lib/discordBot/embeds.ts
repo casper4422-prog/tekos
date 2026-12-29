@@ -34,7 +34,7 @@ export function badgeLine(data: Record<string, unknown>): string {
 }
 
 /** Embed for one tame. */
-export function tameEmbed(id: number, data: Record<string, unknown>, ownerName: string, site: string) {
+export function tameEmbed(data: Record<string, unknown>, ownerName: string) {
 	const g = String(data.gender ?? '');
 	const sym = /^m/i.test(g) ? ' ♂' : /^f/i.test(g) ? ' ♀' : '';
 	const badges = badgeLine(data);
@@ -44,7 +44,6 @@ export function tameEmbed(id: number, data: Record<string, unknown>, ownerName: 
 	if (counter) fields.push({ name: 'Mutation counter', value: counter.maternal !== undefined ? `${counter.maternal.toLocaleString()} mother · ${counter.paternal?.toLocaleString()} father` : `${counter.total.toLocaleString()} total`, inline: true });
 	return {
 		title: `${clean(data.name || 'Unnamed')}${sym}`,
-		url: `${site}/specimens/${id}`,
 		description: `**${clean(data.species, 60)}** · Level ${Number(data.level) || '?'} · owned by ${clean(ownerName, 40)}\n${statBlock(data.baseStats as Stats, data.mutations as Stats, data.domestic as Stats)}`,
 		color: COLORS.blue,
 		fields,
