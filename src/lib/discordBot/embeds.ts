@@ -1,5 +1,6 @@
 // Discord message building blocks shared by the bot's commands, trade cards and DMs.
 import { computeBadges, type Stats } from '$lib/badges';
+import { stripLinks } from '$lib/noLinks';
 import { readCounter } from '$lib/mutationCounter';
 
 export const EPHEMERAL = 64;
@@ -11,7 +12,7 @@ const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 /** Plain text safe for embeds (no mentions, no markdown links). */
 export function clean(v: unknown, max = 80): string {
-	return String(v ?? '').replace(/@/g, '@\u200b').replace(/[`*_~|<>[\]]/g, '').replace(/\s+/g, ' ').trim().slice(0, max);
+	return stripLinks(String(v ?? '')).replace(/@/g, '@\u200b').replace(/[`*_~|<>[\]]/g, '').replace(/\s+/g, ' ').trim().slice(0, max);
 }
 
 /** "HP   52 +4" style table in a code block — lines up on phones too. */

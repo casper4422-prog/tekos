@@ -1,6 +1,7 @@
 import { db } from '$lib/db';
 import { isValidDiscordWebhookUrl } from '$lib/discordTribeWebhook';
 import { computeBadges, type Stats, type CreatureBadges } from '$lib/badges';
+import { stripLinks } from '$lib/noLinks';
 import { discordFetch } from '$lib/discordFetch';
 import { formatCreatureForDiscord } from '$lib/discordShare';
 
@@ -37,7 +38,7 @@ export async function postToUserDiscord(
 		if (events[eventKind] === false) return false;
 
 		const body: Record<string, unknown> = {
-			content: content.slice(0, 2000),
+			content: stripLinks(content).slice(0, 2000),
 			username: (opts.username ?? 'TekOS').slice(0, 80),
 			// Never let user-supplied names ping @everyone / roles / people.
 			allowed_mentions: { parse: [] }

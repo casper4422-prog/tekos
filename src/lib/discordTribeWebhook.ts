@@ -1,4 +1,5 @@
 import { db } from '$lib/db';
+import { stripLinksDeep } from '$lib/noLinks';
 import { discordFetch } from '$lib/discordFetch';
 
 /**
@@ -44,7 +45,7 @@ export async function postToTribeChannel(tribeId: number, embed: DiscordEmbed): 
         const res = await discordFetch(url, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ embeds: [embed] })
+            body: JSON.stringify({ embeds: [stripLinksDeep(embed)] })
         });
         return res.ok;
     } catch (e) {
