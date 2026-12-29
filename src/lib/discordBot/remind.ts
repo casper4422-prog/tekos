@@ -17,7 +17,23 @@ export async function addReminder(discordId: string, what: string, when: string)
 	if ((await db.discordReminder.count({ where: { discordId } })) >= MAX_OPEN) return { ok: false, error: `You already have ${MAX_OPEN} reminders waiting.` };
 	const dueAt = new Date(Date.now() + ms);
 	const r = await db.discordReminder.create({ data: { discordId, text, dueAt, nextTryAt: dueAt }, select: { id: true } });
+	wakeAt(dueAt.getTime());
 	return { ok: true, id: r.id, text, dueAt };
+}
+
+// The background job only looks once a minute, so the next reminder due before its next look gets its own timer.
+let timer: ReturnType<typeof setTimeout> | null = null;
+let timerAt = Infinity;
+function wakeAt(at: number): void {
+	const now = Date.now();
+	if (at - now > 65_000 || (timer && timerAt <= at)) return;
+	if (timer) clearTimeout(timer);
+	timerAt = at;
+	timer = setTimeout(() => {
+		timer = null; timerAt = Infinity;
+		sendDueDiscordReminders().catch(e => console.error('[discord-bot] reminder failed:', (e as Error).message));
+	}, Math.max(0, at - now) + 20);
+	timer.unref?.();
 }
 
 /** Only your own. False when it was already sent or cancelled. */
@@ -25,7 +41,7 @@ export async function cancelReminder(discordId: string, id: number): Promise<boo
 	return (await db.discordReminder.deleteMany({ where: { id, discordId } })).count === 1;
 }
 
-/** Runs once a minute. A failed DM is tried again twice, then dropped (the person blocks DMs). */
+/** Runs once a minute, and at the exact time of the next reminder. A failed DM is tried again twice, then dropped (the person blocks DMs). */
 export async function sendDueDiscordReminders(now = Date.now()): Promise<number> {
 	if (!botConfigured()) return 0;
 	const due = await db.discordReminder.findMany({ where: { nextTryAt: { lte: new Date(now) } }, orderBy: { nextTryAt: 'asc' }, take: 50 });
@@ -40,5 +56,7 @@ export async function sendDueDiscordReminders(now = Date.now()): Promise<number>
 		if (ok) sent++;
 		if (ok || r.attempts + 1 >= TRIES) await db.discordReminder.deleteMany({ where: { id: r.id } });
 	}
+	const next = await db.discordReminder.findFirst({ orderBy: { nextTryAt: 'asc' }, select: { nextTryAt: true } });
+	if (next) wakeAt(next.nextTryAt.getTime());
 	return sent;
 }
