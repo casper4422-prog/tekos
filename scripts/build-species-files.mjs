@@ -5,6 +5,7 @@
 //   static/species-database.js        creatures a player can own (obtain: tame | other | basket | ask) → window.EXPANDED_SPECIES_DATABASE
 //   static/wild-creatures.js          bosses / wild-only (obtain: wild)                                  → window.WILD_CREATURES_DATABASE
 //   src/lib/import/tekosSpecies.json  vault species names (importer + bulk API accept only these)
+//   src/lib/discordBot/speciesCards.json  what the Discord bot's /tame shows
 //   src/lib/speciesCategory.json      species → vault filter group
 //
 // Audit evidence for each verdict: .claude/audit/*.json. Plan + rules: .claude/plans/species-audit.md.
@@ -44,6 +45,21 @@ fs.writeFileSync(
 );
 
 fs.writeFileSync('src/lib/import/tekosSpecies.json', JSON.stringify(Object.keys(vault).sort()));
+
+// What the Discord bot's /tame and /roulette show (server-side only). Spawn maps are limited to the ones out in ASA.
+const ASA_MAPS = ['The Island', 'Scorched Earth', 'The Center', 'Aberration', 'Extinction', 'Ragnarok', 'Valguero', 'Lost Colony', 'Genesis Part 1', 'Astraeos', 'Dragontopia'];
+const card = (s, isWild) => ({
+	name: s.name, icon: s.icon ?? '', wild: isWild, obtain: s.obtain, mod: (s.badgeCategories ?? []).includes('mod'),
+	diet: s.dossier?.diet ?? null, temperament: s.dossier?.temperament ?? null,
+	taming: s.dossier?.taming || s.tamingMethod || null, tamingNotes: s.tamingNotes ?? null,
+	saddle: s.saddle ? { items: s.saddle.items ?? [], levels: s.saddle.levels ?? {}, tekgram: !!s.saddle.tekgram } : null,
+	rideable: s.rideable ?? null, saddleUnknown: !!s.saddleUnknown, dragWeight: s.dragWeight ?? null,
+	maps: ASA_MAPS.filter((m) => (s.spawnMaps ?? []).includes(m)), colors: (s.colorRegionNames ?? []).filter(Boolean),
+	wildText: s.dossier?.wild ?? null
+});
+fs.writeFileSync('src/lib/discordBot/speciesCards.json', JSON.stringify(Object.fromEntries([
+	...Object.entries(vault).map(([k, s]) => [k, card(s, false)]), ...Object.entries(wild).map(([k, s]) => [k, card(s, true)])
+])));
 
 // Vault filter group from the database category (same mapping as before; becomes movement + roles in the format pass).
 const GROUP = { combat: 'combat', alpha: 'combat', flyer: 'flyer', aquatic: 'water', harvesting: 'resource',

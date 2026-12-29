@@ -29,7 +29,7 @@ export async function botApi<T = unknown>(method: string, path: string, body?: u
 			res = await discordFetch(API + path, init);
 		}
 		const data = res.status === 204 ? null : ((await res.json().catch(() => null)) as T | null);
-		if (!res.ok) console.warn(`[discord-bot] ${method} ${path} → ${res.status}`, JSON.stringify(data)?.slice(0, 300));
+		if (!res.ok) console.warn(`[discord-bot] ${method} ${path.replace(/(\/webhooks\/\d+\/)[^/]+/, '$1…')} → ${res.status}`, JSON.stringify(data)?.slice(0, 300));
 		return { ok: res.ok, status: res.status, data };
 	} catch (e) {
 		console.warn(`[discord-bot] ${method} ${path} failed:`, (e as Error).message);

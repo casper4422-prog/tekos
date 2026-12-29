@@ -472,6 +472,21 @@ model SentReminder {
   @@map("sent_reminders")
 }
 
+// /remind in Discord: a DM at dueAt. Keyed by Discord account (no TekOS account needed). Deleted once sent.
+model DiscordReminder {
+  id        Int      @id @default(autoincrement())
+  discordId String   @map("discord_id")
+  text      String
+  dueAt     DateTime @map("due_at")
+  nextTryAt DateTime @map("next_try_at")
+  attempts  Int      @default(0)
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@index([nextTryAt])
+  @@index([discordId])
+  @@map("discord_reminders")
+}
+
 // Lines read from a server's own game log over RCON. Pruned after 7 days.
 // shared = the server's identity was confirmed AND the line is public news (boss / announcement);
 // everything else is only ever shown to the admin who connected the server.

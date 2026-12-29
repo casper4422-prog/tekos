@@ -46,6 +46,10 @@ async function sellerName(userId: number) {
 	return u?.nickname ?? u?.discordName ?? 'a survivor';
 }
 
+type Listing = Parameters<typeof cardMessage>[0];
+/** The listing's card on its own, for /market. */
+export const listingEmbed = (trade: Listing, seller: string) => cardMessage(trade, seller).embeds[0];
+
 /** Post a new listing to the community trade channel. */
 export async function postTradeCard(tradeId: number): Promise<void> {
 	if (!botConfigured() || !env.DISCORD_TRADE_CHANNEL_ID) return;

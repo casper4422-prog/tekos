@@ -1,5 +1,5 @@
 // Discord message building blocks shared by the bot's commands, trade cards and DMs.
-import { computeBadges, type Stats } from '$lib/badges';
+import { badgeProgress, computeBadges, type Stats } from '$lib/badges';
 import { stripLinks } from '$lib/noLinks';
 import { readCounter } from '$lib/mutationCounter';
 
@@ -32,6 +32,14 @@ export function badgeLine(data: Record<string, unknown>): string {
 	if (b.bossReady) parts.push(`⚔️ Boss Ready: ${cap(b.bossReady)}`);
 	if (b.underdog) parts.push(`🐾 Underdog: ${cap(b.underdog)}`);
 	return parts.join(' · ');
+}
+
+/** The badge this tame is closest to, and what it still needs. */
+export function nextBadgeLine(data: Record<string, unknown>): string {
+	const next = badgeProgress(data.baseStats as Stats, data.mutations as Stats, String(data.species ?? ''), data.domestic as Stats)
+		.filter(p => p.next).sort((a, b) => b.pct - a.pct)[0];
+	if (!next) return '';
+	return `**${next.next}** (${next.pct}% there)\n${next.needs.map(x => `${x.stat} ${x.have}/${x.need}`).join(' · ')}`;
 }
 
 /** Embed for one tame. */
