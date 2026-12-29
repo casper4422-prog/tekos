@@ -22,6 +22,8 @@ export type StatName = 'Health' | 'Stamina' | 'Oxygen' | 'Food' | 'Weight' | 'Me
 export type Triple = [number, number, number];
 export type Layout = 'egg' | 'twoCol' | 'vertical' | 'cryo';
 
+export type Counter = { maternal: number; paternal: number };
+
 export type ReadResult = {
 	layout: Layout | null;
 	level: number | null;
@@ -29,6 +31,7 @@ export type ReadResult = {
 	title: string | null;         // first text line — a custom name or the species
 	titles?: string[];            // the title as read by each look (engine.ts)
 	gender: 'Male' | 'Female' | null;
+	counter?: Counter | null;     // lineage mutation counter (cryopod tooltip)
 	stats: Partial<Record<StatName, Triple>>;
 	check: 'verified' | 'repaired' | 'mismatch' | 'unchecked';
 	flagged: StatName[];          // stats the player should look at
@@ -159,6 +162,25 @@ const podCells = (l: string) => [...l.matchAll(/\(([\dOolIBa|[\]/]{3,})\)?/g)]
 	.map(m => ({ tok: m[1].replace(/[[\]]/g, '|').replace(/\|$/, ''), at: m.index + m[0].length / 2 }))
 	.filter(c => (digitize(c.tok).match(/\d/g)?.length ?? 0) >= 3);
 const POD_WORDS = /cryo(pod|fridge)|deploy|\(mat\b|\d\s*mutations/i;
+
+/**
+ * "0 Mutations (Mat.) 256 Mutations" → both sides of the lineage counter. The right-hand label is
+ * cut off on the tooltip, so an unlabelled number is only taken as the father's next to a labelled mother's.
+ * Both or nothing: a missing side would be saved as 0.
+ */
+function podCounter(lines: string[]): Counter | null {
+	const found = lines.flatMap(l => [...l.matchAll(/(?<![\dA-Za-z.,])([\dOoDQ][\dOoDQ,.]*)\s*mutations?\s*(?:\(?\s*(mat|pat))?/gi)])
+		.map(m => ({ n: Number(m[1].replace(/[OoDQ]/g, '0').replace(/[,.]/g, '')), side: m[2]?.toLowerCase() }));
+	const mat = found.filter(f => f.side === 'mat'), pat = found.filter(f => f.side === 'pat'), bare = found.filter(f => !f.side);
+	if (found.length !== 2 || mat.length !== 1 || pat.length + bare.length !== 1) return null;
+	return { maternal: mat[0].n, paternal: (pat[0] ?? bare[0]).n };
+}
+
+/** Nothing on the tooltip double-checks the counter, so it needs more than half of the looks that saw one. */
+export function agreeCounter(seen: Array<Counter | null | undefined>): Counter | null {
+	const all = seen.filter((c): c is Counter => !!c);
+	return all.find(c => all.filter(d => d.maternal === c.maternal && d.paternal === c.paternal).length > all.length / 2) ?? null;
+}
 
 function detectLayout(lines: string[]): Layout | null {
 	const pods = lines.map(l => podCells(l).length);
@@ -416,6 +438,7 @@ export function lookAt(input: Line[] | string[]): Look {
 	res.level = findLevel(lines, layout);
 	// "MK. V - LVL 818 (S-ACROCANTHOSAURUS)"
 	if (layout === 'cryo') res.title = lines.find(l => /l[uv][l1i]?[.\s:]*\d+\s*\(/i.test(l)) ?? res.title;
+	if (layout === 'cryo') res.counter = podCounter(lines);
 	// "MaleGargantar" happens (no space) — so no word boundary after it; check female first
 	const g = lines.join(' ').match(/(female|male)/i);
 	if (g) res.gender = g[1].toLowerCase() === 'male' ? 'Male' : 'Female';

@@ -17,7 +17,7 @@
 
 import wasmUrl from 'onnxruntime-web/ort-wasm-simd-threaded.wasm?url';
 import { findTextLines } from './lineBoxes';
-import { combineLooks, findPanel, findPod, lookAt, readStatText, type Area, type ReadResult } from './statText';
+import { agreeCounter, combineLooks, findPanel, findPod, lookAt, readStatText, type Area, type Counter, type ReadResult } from './statText';
 
 const MODELS = 'https://cdn.jsdelivr.net/npm/@gutenye/ocr-models@1.4.2/assets/';
 const MAX_SIDE = 2000; // phone photos are 12 MP+; this keeps memory and time sane
@@ -124,11 +124,12 @@ const clip = (a: Area, bmp: ImageBitmap): Area => {
  */
 export async function readStats(file: Blob): Promise<ReadResult> {
 	const titles: string[] = [];
-	const result = await readLooks(file, titles);
-	return { ...result, titles: result.title ? [result.title, ...titles] : titles };
+	const counters: Array<Counter | null | undefined> = [];
+	const result = await readLooks(file, titles, counters);
+	return { ...result, counter: agreeCounter(counters), titles: result.title ? [result.title, ...titles] : titles };
 }
 
-async function readLooks(file: Blob, titles: string[]): Promise<ReadResult> {
+async function readLooks(file: Blob, titles: string[], counters: Array<Counter | null | undefined>): Promise<ReadResult> {
 	await loadOcrEngine();
 	const bmp = await createImageBitmap(file);
 	try {
@@ -137,6 +138,7 @@ async function readLooks(file: Blob, titles: string[]): Promise<ReadResult> {
 		const looks = [lookAt(lines)];
 		let best = looks[0].result;
 		if (best.title) titles.push(best.title);
+		counters.push(best.counter);
 		if (best.check === 'verified') return best;
 		const found = findPanel(lines);
 		if (!found) {
@@ -152,6 +154,7 @@ async function readLooks(file: Blob, titles: string[]): Promise<ReadResult> {
 				const look = lookAt(await readBitmap(bmp, area, side / Math.max(area.w, area.h)));
 				looks.push(look);
 				if (look.result.title) titles.push(look.result.title);
+				counters.push(look.result.counter);
 				if (better(look.result, best)) best = look.result;
 				if (best.check === 'verified' || best.check === 'repaired') return best;
 				const together = combineLooks(looks);

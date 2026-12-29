@@ -4,7 +4,7 @@
 // Run: node --experimental-strip-types scripts/ocr-text-test.mjs
 import fs from 'node:fs';
 import { matchPodTitle, matchTitle } from '../src/lib/ocr/speciesName.ts';
-import { combineLooks, lookAt, readStatText } from '../src/lib/ocr/statText.ts';
+import { agreeCounter, combineLooks, lookAt, readStatText } from '../src/lib/ocr/statText.ts';
 const sets = ['paddle-lines', 'browser-lines'].map(n => [n, JSON.parse(fs.readFileSync(new URL(`./ocr-fixtures/${n}.json`, import.meta.url)))]);
 // Ground truth: .claude/memory/ocr-ground-truth.md
 const T = (s) => s.split('|').map(Number);
@@ -77,6 +77,27 @@ for (const [name, sizes] of Object.entries(JSON.parse(fs.readFileSync(new URL('.
 	const good = right(combineLooks(looks)) && looks.every(l => l.result.check === 'mismatch' || right(l.result));
 	const m = matchPodTitle(looks.map(l => l.result.title), JSON.parse(fs.readFileSync(new URL('../src/lib/import/tekosSpecies.json', import.meta.url))));
 	if (!good || m.species !== 'S-Acrocanthosaurus' || m.name !== 'MK.V') { missed++; console.log('✗ cryopod', m); } else console.log('✓ cryopod tooltip');
+}
+
+// Its lineage counter: both sides or nothing, and the looks have to agree.
+{
+	const looks = Object.values(JSON.parse(fs.readFileSync(new URL('./ocr-fixtures/cryopod-looks.json', import.meta.url))));
+	const read = line => lookAt(looks[1].map(l => (/mutations/i.test(l.text) ? { ...l, text: line } : l))).result.counter;
+	const C = (m, p) => ({ maternal: m, paternal: p });
+	const cases = [
+		...looks.map(l => [lookAt(l).result.counter, C(0, 256)]),
+		[read('12,422 Mutations (Mat.) 7,571 Mutations (Pat.)'), C(12422, 7571)],
+		[read('OMutations(Mat.)256Mutations'), C(0, 256)],
+		[read('256 Mutations'), null],
+		[read('0 Mutations (Mat.)'), null],
+		[read('x3 Mutations (Mat.) 256 Mutations'), null],
+		[agreeCounter([C(0, 256), C(0, 256), C(0, 25)]), C(0, 256)],
+		[agreeCounter([C(0, 256), C(0, 25)]), null],
+		[agreeCounter([null, undefined]), null]
+	];
+	const bad = cases.filter(([got, want]) => JSON.stringify(got) !== JSON.stringify(want));
+	missed += bad.length;
+	console.log(bad.length ? '✗ mutation counter' : `✓ mutation counter (${cases.length} cases)`, ...bad.map(b => JSON.stringify(b)));
 }
 
 // Name line → species, including what Casper's phone made of "Baby Ankylosaurus".

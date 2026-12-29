@@ -124,7 +124,9 @@
         if (r.species) fSpecies = r.species;
         if (r.name) fName = r.name;
         if (r.level) fLevel = r.level;
-        if (r.gender) fGender = r.gender === 'Male' ? 'M' : 'F';
+        // Not read and not tapped → Unknown, never the form's Male default
+        fGender = r.gender === 'Male' ? 'M' : r.gender === 'Female' ? 'F' : '?';
+        if (r.counter) { fMutsM = String(r.counter.maternal); fMutsP = String(r.counter.paternal); }
         mode = 'manual';
         tick().then(() => document.getElementById('manualArea')?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
     }

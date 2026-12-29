@@ -2,7 +2,7 @@
     // Photo / screenshot → stats. Engine: src/lib/ocr/engine.ts (PaddleOCR on-device).
     // Parser + level check: src/lib/ocr/statText.ts.
     import { readStats, loadOcrEngine } from '$lib/ocr/engine';
-    import type { ReadResult, StatName } from '$lib/ocr/statText';
+    import type { Counter, ReadResult, StatName } from '$lib/ocr/statText';
     import { matchPodTitle, matchTitle } from '$lib/ocr/speciesName';
     import SPECIES from '$lib/import/tekosSpecies.json';
 
@@ -11,6 +11,7 @@
         name: string | null;
         level: number | null;
         gender: 'Male' | 'Female' | null;
+        counter: Counter | null;
         stats: ReadResult['stats'];
     };
 
@@ -27,6 +28,7 @@
     let error = $state('');
     let imgUrl = $state<string | null>(null);
     let result = $state<ReadResult | null>(null);
+    let picked = $state<'Male' | 'Female' | null>(null); // tapped, when the picture doesn't say
     let started = 0;
     let elapsed = $state(0);
     let timer: ReturnType<typeof setInterval> | null = null;
@@ -48,7 +50,7 @@
         if (!file) return;
         if (imgUrl) URL.revokeObjectURL(imgUrl);
         imgUrl = URL.createObjectURL(file);
-        result = null; error = '';
+        result = null; picked = null; error = '';
         phase = 'loading';
         started = Date.now(); elapsed = 0;
         timer = setInterval(() => (elapsed = Math.round((Date.now() - started) / 1000)), 500);
@@ -70,7 +72,7 @@
 
     function apply() {
         if (!result) return;
-        onapply({ species: suggestion.species, name: suggestion.name, level: result.level ?? total, gender: result.gender, stats: result.stats });
+        onapply({ species: suggestion.species, name: suggestion.name, level: result.level ?? total, gender: result.gender ?? picked, counter: result.counter ?? null, stats: result.stats });
     }
 </script>
 
@@ -114,7 +116,16 @@
                 {#if suggestion.species}<span class="pill">{suggestion.species}</span>{/if}
                 {#if suggestion.name}<span class="pill">“{suggestion.name}”</span>{/if}
                 {#if result.gender}<span class="pill">{result.gender === 'Male' ? '♂' : '♀'} {result.gender}</span>{/if}
+                {#if result.counter}<span class="pill">🧬 Mutations: {result.counter.maternal.toLocaleString()} mother · {result.counter.paternal.toLocaleString()} father</span>{/if}
             </div>
+            {#if !result.gender}
+                <div class="psr-sex">
+                    <span>Male or female?</span>
+                    {#each ['Male', 'Female'] as const as g}
+                        <button type="button" class:on={picked === g} aria-pressed={picked === g} onclick={() => (picked = g)}>{g === 'Male' ? '♂' : '♀'} {g}</button>
+                    {/each}
+                </div>
+            {/if}
 
             {#if result.check === 'verified' || result.check === 'repaired'}
                 <div class="psr-check ok">✓ Checked: the stats add up to level {result.level}.</div>
@@ -170,6 +181,9 @@
 .psr-result { display: flex; flex-direction: column; gap: 10px; }
 .psr-meta { display: flex; flex-wrap: wrap; gap: 6px; }
 .pill { font-size: 0.75rem; font-weight: 700; padding: 4px 9px; border-radius: 4px; background: rgba(0,180,255,0.12); color: #7dd3fc; }
+.psr-sex { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.86rem; color: #cbd5e1; }
+.psr-sex button { font: inherit; font-weight: 700; padding: 9px 14px; border-radius: 6px; cursor: pointer; background: transparent; color: #7dd3fc; border: 1px solid rgba(0,180,255,0.35); }
+.psr-sex button.on { background: rgba(0,180,255,0.25); border-color: #00b4ff; color: #fff; }
 .psr-check { font-size: 0.86rem; padding: 9px 12px; border-left: 3px solid; line-height: 1.45; }
 .psr-check.ok { border-color: #10b981; background: rgba(16,185,129,0.08); color: #6ee7b7; }
 .psr-check.bad { border-color: #ef4444; background: rgba(239,68,68,0.08); color: #fca5a5; }
