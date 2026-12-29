@@ -27,6 +27,7 @@ export type ReadResult = {
 	level: number | null;
 	speciesHint: string | null;   // e.g. "Gargantar" from an egg's parent line
 	title: string | null;         // first text line — a custom name or the species
+	titles?: string[];            // the title as read by each look (engine.ts)
 	gender: 'Male' | 'Female' | null;
 	stats: Partial<Record<StatName, Triple>>;
 	check: 'verified' | 'repaired' | 'mismatch' | 'unchecked';

@@ -3,6 +3,7 @@
 //  - ocr-fixtures/browser-lines.json  the real in-browser engine (src/lib/ocr/engine.ts), captured from Chrome
 // Run: node --experimental-strip-types scripts/ocr-text-test.mjs
 import fs from 'node:fs';
+import { matchTitle } from '../src/lib/ocr/speciesName.ts';
 import { combineLooks, lookAt, readStatText } from '../src/lib/ocr/statText.ts';
 const sets = ['paddle-lines', 'browser-lines'].map(n => [n, JSON.parse(fs.readFileSync(new URL(`./ocr-fixtures/${n}.json`, import.meta.url)))]);
 // Ground truth: .claude/memory/ocr-ground-truth.md
@@ -67,4 +68,28 @@ for (const [name, sizes] of Object.entries(JSON.parse(fs.readFileSync(new URL('.
 	if (!good) missed++;
 	console.log(`${good ? '✓' : '✗'} ${name} from ${looks.length} looks`);
 }
+
+// Name line → species, including what Casper's phone made of "Baby Ankylosaurus".
+const SPECIES = JSON.parse(fs.readFileSync(new URL('../src/lib/import/tekosSpecies.json', import.meta.url)));
+const NAMES = [
+	['BabyAnhylopauruo', 'Ankylosaurus', 'Baby Ankylosaurus'], ['BabyAnhylosaurus-Lvl201', 'Ankylosaurus', 'Baby Ankylosaurus'],
+	['Ankylosaurus-Lul 201', 'Ankylosaurus', 'Ankylosaurus'], ['S-Desmodus', 'S-Desmodus', 'S-Desmodus'], ['Baby Rex - Lvl 150', 'Rex', 'Baby Rex'],
+	['Juvenile Spino', 'Spinosaurus', 'Juvenile Spinosaurus'], ['Hauler', null, 'Hauler'], ['Alap', null, 'Alap'], ['Big Bertha', null, 'Big Bertha'], ['Babylon', null, 'Babylon'], ['Rexy', null, 'Rexy']
+];
+for (const [title, species, name] of NAMES) {
+	const m = matchTitle([title], SPECIES);
+	if (m.species !== species || m.name !== name) { missed++; console.log(`✗ "${title}" → ${m.species} / ${m.name}`); }
+}
+for (const s of SPECIES) for (const t of [s, 'Baby ' + s]) if (matchTitle([t], SPECIES).species !== s) { missed++; console.log(`✗ "${t}" → ${matchTitle([t], SPECIES).species}`); }
+// Every species with 1–3 random wrong letters: a miss is fine, a different species is not.
+let seed = 7; const rnd = n => (seed = (seed * 1103515245 + 12345) % 2147483648) % n;
+const tally = { right: 0, none: 0, wrong: 0 };
+for (const s of SPECIES) for (let k = 1; k <= 3; k++) {
+	const a = [...('Baby ' + s)];
+	for (let i = 0; i < k; i++) a[5 + rnd(a.length - 5)] = 'abcdefghilmnoprstu'[rnd(18)];
+	const got = matchTitle([a.join('')], SPECIES).species;
+	tally[got === s ? 'right' : got ? 'wrong' : 'none']++;
+	if (got && got !== s) console.log(`  "${a.join('')}" → ${got}`);
+}
+console.log('misread names:', JSON.stringify(tally));
 process.exit(ok === all && !lied && !missed ? 0 : 1);

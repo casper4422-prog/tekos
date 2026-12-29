@@ -118,6 +118,12 @@ const better = (a: ReadResult, b: ReadResult) => (RANK[a.check] !== RANK[b.check
  * whole-screen photos, a second panel on screen, and panels only a few hundred pixels wide.
  */
 export async function readStats(file: Blob): Promise<ReadResult> {
+	const titles: string[] = [];
+	const result = await readLooks(file, titles);
+	return { ...result, titles: result.title ? [result.title, ...titles] : titles };
+}
+
+async function readLooks(file: Blob, titles: string[]): Promise<ReadResult> {
 	await loadOcrEngine();
 	const bmp = await createImageBitmap(file);
 	try {
@@ -125,6 +131,7 @@ export async function readStats(file: Blob): Promise<ReadResult> {
 		const lines = await readBitmap(bmp, { x: 0, y: 0, w: bmp.width, h: bmp.height }, scale);
 		const looks = [lookAt(lines)];
 		let best = looks[0].result;
+		if (best.title) titles.push(best.title);
 		if (best.check === 'verified') return best;
 		const found = findPanel(lines);
 		if (!found) {
@@ -135,6 +142,7 @@ export async function readStats(file: Blob): Promise<ReadResult> {
 				if (side > Math.max(bmp.width, bmp.height)) continue;
 				const look = lookAt(await readBitmap(bmp, { x: 0, y: 0, w: bmp.width, h: bmp.height }, side / Math.max(bmp.width, bmp.height)));
 				looks.push(look);
+				if (look.result.title) titles.push(look.result.title);
 				if (better(look.result, best)) best = look.result;
 				if (best.check === 'verified' || best.check === 'repaired') return best;
 				const together = combineLooks(looks);
