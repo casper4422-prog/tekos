@@ -3,7 +3,7 @@
     // Parser + level check: src/lib/ocr/statText.ts.
     import { readStats, loadOcrEngine } from '$lib/ocr/engine';
     import type { ReadResult, StatName } from '$lib/ocr/statText';
-    import { matchTitle } from '$lib/ocr/speciesName';
+    import { matchPodTitle, matchTitle } from '$lib/ocr/speciesName';
     import SPECIES from '$lib/import/tekosSpecies.json';
 
     export type PhotoApply = {
@@ -20,7 +20,7 @@
         ['Health', 'HP'], ['Stamina', 'STA'], ['Oxygen', 'OXY'], ['Food', 'FOOD'],
         ['Weight', 'WGT'], ['Melee', 'MEL'], ['Crafting', 'CRA'], ['Speed', 'SPD']
     ];
-    const LAYOUT_LABEL: Record<string, string> = { egg: 'Egg', twoCol: 'Binocular panel', vertical: 'Stat panel' };
+    const LAYOUT_LABEL: Record<string, string> = { egg: 'Egg', twoCol: 'Binocular panel', vertical: 'Stat panel', cryo: 'Cryopod' };
     const speciesByLower = new Map((SPECIES as string[]).map(s => [s.toLowerCase(), s]));
 
     let phase = $state<'idle' | 'loading' | 'reading' | 'done' | 'error'>('idle');
@@ -36,7 +36,7 @@
         if (!result) return { species: null as string | null, name: null as string | null };
         const hint = result.speciesHint ? speciesByLower.get(result.speciesHint.toLowerCase()) ?? null : null;
         if (result.layout === 'egg') return { species: hint, name: null };
-        const m = matchTitle(result.titles ?? [result.title ?? ''], SPECIES as string[]);
+        const m = (result.layout === 'cryo' ? matchPodTitle : matchTitle)(result.titles ?? [result.title ?? ''], SPECIES as string[]);
         return { species: hint ?? m.species, name: m.name };
     });
     const total = $derived(result ? 1 + Object.values(result.stats).reduce((a, t) => a + (t ? t[0] + t[1] + t[2] : 0), 0) : 0);
@@ -79,6 +79,7 @@
         <div class="psr-head">Read stats from a picture</div>
         <ul class="psr-list">
             <li><b>Egg tooltip</b>: hover an egg in an inventory. Gets the baby's stats and mutation levels before it hatches.</li>
+            <li><b>Cryopod tooltip</b>: hover a filled cryopod.</li>
             <li><b>Tek / u+ Binoculars</b> stat panel.</li>
         </ul>
         <p class="psr-tip">Phone photo or full screenshot both work. For photos: straight on, panel filling most of the picture, no glare across the numbers. Runs on your device; nothing is uploaded.</p>

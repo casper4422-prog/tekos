@@ -3,7 +3,7 @@
 //  - ocr-fixtures/browser-lines.json  the real in-browser engine (src/lib/ocr/engine.ts), captured from Chrome
 // Run: node --experimental-strip-types scripts/ocr-text-test.mjs
 import fs from 'node:fs';
-import { matchTitle } from '../src/lib/ocr/speciesName.ts';
+import { matchPodTitle, matchTitle } from '../src/lib/ocr/speciesName.ts';
 import { combineLooks, lookAt, readStatText } from '../src/lib/ocr/statText.ts';
 const sets = ['paddle-lines', 'browser-lines'].map(n => [n, JSON.parse(fs.readFileSync(new URL(`./ocr-fixtures/${n}.json`, import.meta.url)))]);
 // Ground truth: .claude/memory/ocr-ground-truth.md
@@ -67,6 +67,16 @@ for (const [name, sizes] of Object.entries(JSON.parse(fs.readFileSync(new URL('.
 	const good = right(combineLooks(looks)) && !falseOk;
 	if (!good) missed++;
 	console.log(`${good ? '✓' : '✗'} ${name} from ${looks.length} looks`);
+}
+
+// Casper's cryopod tooltip (S-Acrocanthosaurus, 255-capped mutations, 2026-12-29) at five sizes.
+{
+	const POD = { Health: '57|255|0', Stamina: '49|0|0', Weight: '48|0|0', Melee: '58|255|0', Oxygen: '45|0|0', Food: '50|0|0' };
+	const looks = Object.values(JSON.parse(fs.readFileSync(new URL('./ocr-fixtures/cryopod-looks.json', import.meta.url)))).map(l => lookAt(l));
+	const right = r => r?.layout === 'cryo' && r.level === 818 && Object.entries(POD).every(([k, v]) => r.stats[k]?.join('|') === v);
+	const good = right(combineLooks(looks)) && looks.every(l => l.result.check === 'mismatch' || right(l.result));
+	const m = matchPodTitle(looks.map(l => l.result.title), JSON.parse(fs.readFileSync(new URL('../src/lib/import/tekosSpecies.json', import.meta.url))));
+	if (!good || m.species !== 'S-Acrocanthosaurus' || m.name !== 'MK.V') { missed++; console.log('✗ cryopod', m); } else console.log('✓ cryopod tooltip');
 }
 
 // Name line → species, including what Casper's phone made of "Baby Ankylosaurus".

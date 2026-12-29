@@ -20,7 +20,7 @@
 
 export type StatName = 'Health' | 'Stamina' | 'Oxygen' | 'Food' | 'Weight' | 'Melee' | 'Speed' | 'Crafting';
 export type Triple = [number, number, number];
-export type Layout = 'egg' | 'twoCol' | 'vertical';
+export type Layout = 'egg' | 'twoCol' | 'vertical' | 'cryo';
 
 export type ReadResult = {
 	layout: Layout | null;
@@ -37,9 +37,13 @@ export type ReadResult = {
 
 export type Line = { text: string; box?: number[][] };
 
+/** Mutations add 2 levels each, so an odd count is a misread — except at the 255 cap. */
+const oddMut = (t: Triple) => t[1] % 2 === 1 && t[1] !== MAX_MUT;
 const MAIN: StatName[] = ['Health', 'Stamina', 'Oxygen', 'Food', 'Weight', 'Melee'];
 const LAYOUT_ROWS: Record<Layout, StatName[]> = {
 	egg: ['Health', 'Stamina', 'Weight', 'Melee', 'Oxygen', 'Food', 'Speed'],
+	// Cryopod tooltip, "89013.7 / 89013.7 (57|255|0)" — same order as the egg
+	cryo: ['Health', 'Stamina', 'Weight', 'Melee', 'Oxygen', 'Food', 'Speed'],
 	twoCol: ['Health', 'Weight', 'Stamina', 'Melee', 'Oxygen', 'Speed', 'Food', 'Crafting'],
 	vertical: ['Health', 'Stamina', 'Food', 'Weight', 'Oxygen', 'Melee']
 };
@@ -150,7 +154,15 @@ function verticalCell(l: string): string | null {
 	return /[(|)]|\d{3,}/.test(cell) && (digitize(cell).match(/\d/g)?.length ?? 0) >= 3 ? cell : null;
 }
 
+/** Bracket groups of a cryopod row: "2360.0 / 2360.0 (491010)" → the "491010" part, with where it starts. */
+const podCells = (l: string) => [...l.matchAll(/\(([\dOolIBa|[\]/]{3,})\)?/g)]
+	.map(m => ({ tok: m[1].replace(/[[\]]/g, '|').replace(/\|$/, ''), at: m.index + m[0].length / 2 }))
+	.filter(c => (digitize(c.tok).match(/\d/g)?.length ?? 0) >= 3);
+const POD_WORDS = /cryo(pod|fridge)|deploy|\(mat\b|\d\s*mutations/i;
+
 function detectLayout(lines: string[]): Layout | null {
+	const pods = lines.map(l => podCells(l).length);
+	if (pods.reduce((a, n) => a + n, 0) >= 3 && (pods.some(n => n > 1) || lines.some(l => POD_WORDS.test(l)))) return 'cryo';
 	let egg = 0, two = 0, vert = 0;
 	for (const l of lines) {
 		if (/\d\(\d{1,3}\)?(\s|$)/.test(l) && !/[./]/.test(l)) egg++;
@@ -167,6 +179,7 @@ function detectLayout(lines: string[]): Layout | null {
 function gridRows(lines: string[], layout: Layout): string[][] {
 	const rows: string[][] = [];
 	for (const l of lines) {
+		if (layout === 'cryo') { const c = podCells(l).map(p => p.tok); if (c.length) rows.push(c); continue; }
 		if (layout === 'vertical') {
 			const cell = verticalCell(l);
 			if (cell) rows.push([cell]);
@@ -206,6 +219,14 @@ function placedCells(lines: Line[], layout: Layout): Cell[] {
 	const h = heights[heights.length >> 1] ?? 1;
 	const out: Cell[] = [];
 	for (const q of quads) {
+		if (layout === 'cryo') {
+			for (const c of podCells(q.text)) {
+				const f = c.at / q.text.length;
+				const x = q.left[0] + (q.right[0] - q.left[0]) * f, y = q.left[1] + (q.right[1] - q.left[1]) * f;
+				out.push({ tok: c.tok, partial: false, x: x * cos - y * sin, y: x * sin + y * cos, h, odd: false });
+			}
+			continue;
+		}
 		if (/[%:]|\d\.\d|\dk\b/i.test(q.text)) continue;
 		for (const m of q.text.matchAll(/\S+/g)) {
 			const tok = layout === 'vertical' ? m[0] : digitize(m[0]);
@@ -227,9 +248,9 @@ function placedCells(lines: Line[], layout: Layout): Cell[] {
  * engine missed leaves a hole instead of pushing every stat below it up one place.
  * Returns null when there isn't enough position data to tell.
  */
-function gridByPosition(lines: Line[], layout: 'egg' | 'twoCol'): Array<string | null> | null {
+function gridByPosition(lines: Line[], layout: 'egg' | 'twoCol' | 'cryo'): Array<string | null> | null {
 	const cells = placedCells(lines, layout);
-	const strong = (c: Cell) => (layout === 'egg' ? c.tok.includes('(') : c.tok.split('/').length >= 3);
+	const strong = (c: Cell) => layout === 'cryo' || (layout === 'egg' ? c.tok.includes('(') : c.tok.split('/').length >= 3);
 	type Row = { y: number; cells: Cell[] };
 	const rows: Row[] = [];
 	for (const c of cells.filter(c => !c.odd).sort((a, b) => a.y - b.y)) {
@@ -316,10 +337,19 @@ export function findPanel(lines: Line[]): Area | null {
 	return { x: left - step * 2.6, y: rows[0].y - step * 11, w: step * 13.4, h: step * 17 };
 }
 
+/** Where a cryopod tooltip sits in a bigger picture, from its stat rows (panel is ~1.17 row-widths wide). */
+export function findPod(lines: Line[]): Area | null {
+	const rows = lines.filter(l => l.box?.length === 4 && podCells(norm(l.text)).length);
+	if (rows.length < 2) return null;
+	const xs = rows.flatMap(l => l.box!.map(p => p[0])), ys = rows.flatMap(l => l.box!.map(p => p[1]));
+	const x = Math.min(...xs), y = Math.min(...ys), w = Math.max(...xs) - x;
+	return { x: x - w * 0.12, y: y - w * 0.5, w: w * 1.2, h: Math.max(...ys) - y + w * 0.62 };
+}
+
 // ── checksum solver ─────────────────────────────────────────────────────────
 /** Pick one candidate per cell: cheapest total that adds up to level − 1 (prefer even mutation levels). */
 function solve(cells: Cand[][], target: number | null, limit = 8): { picks: Cand[]; ok: boolean } {
-	const evenPenalty = (c: Cand) => (c.t[1] % 2 ? 3 : 0);
+	const evenPenalty = (c: Cand) => (oddMut(c.t) ? 3 : 0);
 	const score = (c: Cand) => c.cost + evenPenalty(c);
 	const top = cells.map(cs => cs.slice().sort((a, b) => score(a) - score(b))[0]);
 	if (target === null) return { picks: top, ok: false };
@@ -350,7 +380,7 @@ export type Look = { result: ReadResult; cells: Cand[][] };
  */
 export function combineLooks(looks: Look[]): ReadResult | null {
 	const layout = looks.find(l => l.result.layout)?.result.layout;
-	if (layout !== 'vertical') return null;
+	if (layout !== 'vertical' && layout !== 'cryo') return null;
 	const same = looks.filter(l => l.result.layout === layout);
 	const votes = new Map<number, number>();
 	for (const l of same) if (l.result.level !== null) votes.set(l.result.level, (votes.get(l.result.level) ?? 0) + 1);
@@ -365,10 +395,11 @@ export function combineLooks(looks: Look[]): ReadResult | null {
 		for (const [k, c] of total) c.cost = seen.reduce((sum, look) => sum + (look.find(x => x.t.join('|') === k)?.cost ?? 7), 0) / seen.length;
 		return [...total.values()];
 	});
+	names.forEach((n, i) => { if (!cells[i].length && !MAIN.includes(n)) cells[i].push({ t: [0, 0, 0], cost: 0 }); });
 	if (cells.some(c => !c.length)) return null;
 	const { picks, ok } = solve(cells, level - 1, 24);
 	const extra = picks.reduce((sum, p, i) => sum + p.cost - Math.min(...cells[i].map(c => c.cost)), 0);
-	if (!ok || extra > 1 || picks.some(p => p.t[1] % 2)) return null;
+	if (!ok || extra > 1 || picks.some(p => oddMut(p.t))) return null;
 	const first = same.find(l => l.result.level === level)!.result;
 	return { ...first, level, check: 'repaired', flagged: [], notes: [], stats: Object.fromEntries(names.map((n, i) => [n, picks[i].t])) };
 }
@@ -383,6 +414,8 @@ export function lookAt(input: Line[] | string[]): Look {
 	if (!layout) { res.notes.push("Couldn't find a stat panel or egg tooltip in this picture."); return { result: res, cells: [] }; }
 
 	res.level = findLevel(lines, layout);
+	// "MK. V - LVL 818 (S-ACROCANTHOSAURUS)"
+	if (layout === 'cryo') res.title = lines.find(l => /l[uv][l1i]?[.\s:]*\d+\s*\(/i.test(l)) ?? res.title;
 	// "MaleGargantar" happens (no space) — so no word boundary after it; check female first
 	const g = lines.join(' ').match(/(female|male)/i);
 	if (g) res.gender = g[1].toLowerCase() === 'male' ? 'Male' : 'Female';
@@ -411,7 +444,7 @@ export function lookAt(input: Line[] | string[]): Look {
 	// The one-column panel is read at several sizes, so one look only counts if every stat's
 	// likeliest reading already adds up: swapping in unlikely readings can hide a digit that was dropped elsewhere.
 	const extra = solved.picks.reduce((sum, p, k) => sum + p.cost - cells[known[k]][0].cost, 0);
-	const ok = solved.ok && complete && (layout !== 'vertical' || extra === 0) && !solved.picks.some(p => p.cost > 0 && p.t[1] % 2);
+	const ok = solved.ok && complete && ((layout !== 'vertical' && layout !== 'cryo') || extra === 0) && !solved.picks.some(p => p.cost > 0 && oddMut(p.t));
 	const picks = ok || !solved.ok ? solved.picks : known.map(i => cells[i][0]);
 	known.forEach((i, k) => { res.stats[names[i]] = picks[k].t; });
 
@@ -419,11 +452,11 @@ export function lookAt(input: Line[] | string[]): Look {
 	else if (target !== null) {
 		res.check = 'mismatch';
 		// the cells most likely wrong: any that needed a repair, else everything with an odd mutation level
-		known.forEach((i, k) => { if (picks[k].cost > 0 || picks[k].t[1] % 2) res.flagged.push(names[i]); });
+		known.forEach((i, k) => { if (picks[k].cost > 0 || oddMut(picks[k].t)) res.flagged.push(names[i]); });
 		if (!res.flagged.length) known.forEach(i => res.flagged.push(names[i]));
 		res.notes.push(`Stats add up to level ${1 + picks.reduce((a, p) => a + p.t[0] + p.t[1] + p.t[2], 0)}, but the picture says ${res.level}. Check the highlighted stats.`);
 	} else {
-		known.forEach((i, k) => { if (picks[k].cost > 0 || picks[k].t[1] % 2) res.flagged.push(names[i]); });
+		known.forEach((i, k) => { if (picks[k].cost > 0 || oddMut(picks[k].t)) res.flagged.push(names[i]); });
 		res.notes.push("Couldn't read the level, so the stats weren't double-checked.");
 	}
 	if (!ok) {

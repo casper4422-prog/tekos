@@ -17,7 +17,7 @@
 
 import wasmUrl from 'onnxruntime-web/ort-wasm-simd-threaded.wasm?url';
 import { findTextLines } from './lineBoxes';
-import { combineLooks, findPanel, lookAt, readStatText, type Area, type ReadResult } from './statText';
+import { combineLooks, findPanel, findPod, lookAt, readStatText, type Area, type ReadResult } from './statText';
 
 const MODELS = 'https://cdn.jsdelivr.net/npm/@gutenye/ocr-models@1.4.2/assets/';
 const MAX_SIDE = 2000; // phone photos are 12 MP+; this keeps memory and time sane
@@ -112,6 +112,11 @@ const count = (r: ReadResult) => Object.keys(r.stats).length;
 // Up close beats far away when neither could be checked.
 const better = (a: ReadResult, b: ReadResult) => (RANK[a.check] !== RANK[b.check] ? RANK[a.check] > RANK[b.check] : count(a) >= count(b));
 
+const clip = (a: Area, bmp: ImageBitmap): Area => {
+	const x = Math.max(0, a.x), y = Math.max(0, a.y);
+	return { x, y, w: Math.min(bmp.width, a.x + a.w) - x, h: Math.min(bmp.height, a.y + a.h) - y };
+};
+
 /**
  * Picture → stats. Reads the whole picture once; unless that already adds up, it finds the
  * stat panel, cuts it out of the full-size original and reads it again up close. That handles
@@ -138,9 +143,13 @@ async function readLooks(file: Blob, titles: string[]): Promise<ReadResult> {
 			// Close-up phone photos of a monitor show the screen's own pixel lines, which break up
 			// the numbers at full size. Smaller copies blur those lines away.
 			if (best.check === 'repaired') return best;
-			for (const side of [1200, 850, 1600, 700]) {
-				if (side > Math.max(bmp.width, bmp.height)) continue;
-				const look = lookAt(await readBitmap(bmp, { x: 0, y: 0, w: bmp.width, h: bmp.height }, side / Math.max(bmp.width, bmp.height)));
+			const whole = { x: 0, y: 0, w: bmp.width, h: bmp.height }, longest = Math.max(bmp.width, bmp.height);
+			const pod = best.layout === 'cryo' ? findPod(lines) : null;
+			// Cryopod tooltips are small and sharp: look closer instead of further away.
+			const area = pod ? clip({ x: pod.x / scale, y: pod.y / scale, w: pod.w / scale, h: pod.h / scale }, bmp) : whole;
+			const sides = pod ? [1200, 900, 1500] : [1200, 850, 1600, 700].filter(s => s <= longest);
+			for (const side of sides) {
+				const look = lookAt(await readBitmap(bmp, area, side / Math.max(area.w, area.h)));
 				looks.push(look);
 				if (look.result.title) titles.push(look.result.title);
 				if (better(look.result, best)) best = look.result;

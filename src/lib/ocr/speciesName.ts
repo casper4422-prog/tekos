@@ -64,3 +64,10 @@ export function matchTitle(titles: string[], speciesList: string[]): NameMatch {
 	if (best) return { species: best.species, name: best.stage ? `${best.stage} ${best.species}` : best.species };
 	return { species: null, name: cleaned[0] ?? null };
 }
+
+/** Cryopod title: "MK. V - LVL 818 (S-ACROCANTHOSAURUS)" → its name, and the species from the brackets. */
+export function matchPodTitle(titles: string[], speciesList: string[]): NameMatch {
+	const inside = titles.map(t => t.match(/l[uv][l1i]?[.\s:]*\d+\s*\(([^()]+)\)?/i)?.[1]).filter((t): t is string => !!t);
+	const title = matchTitle(titles, speciesList), species = matchTitle(inside, speciesList).species ?? title.species;
+	return { species, name: title.species === species ? title.name : cleanTitle(titles[0] ?? '') || null };
+}
