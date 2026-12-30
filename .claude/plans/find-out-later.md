@@ -113,10 +113,6 @@ All 252 were compared with their wiki page, the wiki's group pages and Dododex. 
 - Nunatak: how much Element it gives (flag + trophies are known)
 - Astral creatures without a loot type: Argentavis, Boaratos, Carnotaurus, Raptor, Rex, Rock Drake, Pulmonoscorpius Monarch (Astral Souls are known)
 
-## Stats (28)
-
-- Alpha Gargantar, Alpha Khoron, Alpha Lumina, Alpha Nanuqo, Alpha Pyraxus, Alpha Qilin, Alpha Silvanor, Alpha Umbra, Alpha Vitryon, Alpha Zuffin, Alpha Ice Wyvern, Alpha Lightning Wyvern, Alpha Poison Wyvern, Lightning Deathworm, Lightning Fire Wyvern, Bloodstalker Ghost, Burrowbuck Ghost, Gargantar Ghost, Megaraptor Ghost, Therizinosaur Ghost, Tidepup Ghost, Abominable Snowman, Santa's Big Helper, Jerboa Elf, Pegomastax Grouch, Flovis, Stone Juggernaut, Stone Sentinel
-
 ## Smaller ones
 
 - Pegomastax Grouch's temperament. Light Bug's diet.
