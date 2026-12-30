@@ -17,6 +17,19 @@ const dossiers = {};
 for (const f of fs.readdirSync('data/dossiers')) if (/^batch-\d+\.json$/.test(f))
 	for (const b of JSON.parse(fs.readFileSync(`data/dossiers/${f}`, 'utf8')))
 		dossiers[b.name] = { diet: b.diet || null, temperament: b.temperament || null, taming: b.taming || null, wild: b.wild || null, domesticated: b.domesticated || null };
+// Maps not out in ASA yet stay in data/species.json but are left off the site and the bot. The switch is data/maps.json.
+const { _how, ...mapSwitch } = JSON.parse(fs.readFileSync('data/maps.json', 'utf8'));
+const RELEASED = Object.keys(mapSwitch).filter((m) => mapSwitch[m]);
+const HIDDEN_MAPS = Object.keys(mapSwitch).filter((m) => !mapSwitch[m]);
+const releasedOnly = (s, key) => {
+	const maps = s.spawnMaps ?? [];
+	for (const m of maps) if (!(m in mapSwitch)) throw new Error(`${key}: "${m}" is not in data/maps.json`);
+	const spawnMaps = maps.filter((m) => mapSwitch[m]);
+	let habitat = s.habitat;
+	for (const m of HIDDEN_MAPS) habitat = habitat?.replace(new RegExp(`\\s*\\(${m}\\)|,\\s*${m}\\b|^${m}\\b(,\\s*)?`, 'g'), '');
+	// mapsPending: every map it spawns on is still to come
+	return { ...s, spawnMaps, habitat: habitat || null, ...(maps.length && !spawnMaps.length ? { mapsPending: true } : {}) };
+};
 const missing = [];
 const vault = {};
 const wild = {};
@@ -25,7 +38,7 @@ for (const [key, entry] of Object.entries(data)) {
 	if (entry.obtain === 'hidden') continue;
 	const { dossierText, ...rest } = entry; // the old, unchecked text never reaches the site
 	if (!dossiers[key]) missing.push(key);
-	(entry.obtain === 'wild' ? wild : vault)[key] = { ...rest, dossier: dossiers[key] ?? null };
+	(entry.obtain === 'wild' ? wild : vault)[key] = { ...releasedOnly(rest, key), dossier: dossiers[key] ?? null };
 }
 if (missing.length) console.warn(`NO DOSSIER (${missing.length}): ${missing.join(', ')}`);
 
@@ -46,15 +59,14 @@ fs.writeFileSync(
 
 fs.writeFileSync('src/lib/import/tekosSpecies.json', JSON.stringify(Object.keys(vault).sort()));
 
-// What the Discord bot's /tame and /roulette show (server-side only). Spawn maps are limited to the ones out in ASA.
-const ASA_MAPS = ['The Island', 'Scorched Earth', 'The Center', 'Aberration', 'Extinction', 'Ragnarok', 'Valguero', 'Lost Colony', 'Genesis Part 1', 'Astraeos', 'Dragontopia'];
+// What the Discord bot's /tame and /roulette show (server-side only). Spawn maps: released ones only (above).
 const card = (s, isWild) => ({
 	name: s.name, icon: s.icon ?? '', wild: isWild, obtain: s.obtain, mod: (s.badgeCategories ?? []).includes('mod'),
 	diet: s.dossier?.diet ?? null, temperament: s.dossier?.temperament ?? null,
 	taming: s.dossier?.taming || s.tamingMethod || null, tamingNotes: s.tamingNotes ?? null,
 	saddle: s.saddle ? { items: s.saddle.items ?? [], levels: s.saddle.levels ?? {}, tekgram: !!s.saddle.tekgram } : null,
 	rideable: s.rideable ?? null, saddleUnknown: !!s.saddleUnknown, dragWeight: s.dragWeight ?? null,
-	maps: ASA_MAPS.filter((m) => (s.spawnMaps ?? []).includes(m)), colors: (s.colorRegionNames ?? []).filter(Boolean),
+	maps: RELEASED.filter((m) => (s.spawnMaps ?? []).includes(m)), colors: (s.colorRegionNames ?? []).filter(Boolean),
 	wildText: s.dossier?.wild ?? null
 });
 fs.writeFileSync('src/lib/discordBot/speciesCards.json', JSON.stringify(Object.fromEntries([

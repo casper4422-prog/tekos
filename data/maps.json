@@ -1,0 +1,18 @@
+{
+	"_how": "Maps out in ARK: Survival Ascended. When one releases, change false to true, then run: node scripts/build-species-files.mjs. Its spawns come back on the Dex, the Dex map filter and the bot's /tame and /roulette.",
+	"The Island": true,
+	"Scorched Earth": true,
+	"The Center": true,
+	"Aberration": true,
+	"Extinction": true,
+	"Ragnarok": true,
+	"Valguero": true,
+	"Lost Colony": true,
+	"Genesis Part 1": true,
+	"Astraeos": true,
+	"Dragontopia": true,
+	"Genesis Part 2": false,
+	"Crystal Isles": false,
+	"Lost Island": false,
+	"Fjordur": false
+}

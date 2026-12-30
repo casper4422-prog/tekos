@@ -396,6 +396,13 @@
 								<div class="cmp-nick">{maps.length} spawn {maps.length === 1 ? 'map' : 'maps'}</div>
 							</div>
 						</div>
+					{:else if s.mapsPending}
+						<div class="compact {catClass}">
+							<span class="cmp-tier">Maps</span>
+							<div class="cmp-identity">
+								<div class="cmp-species">No ASA map listed yet</div>
+							</div>
+						</div>
 					{/if}
 
 				</div>
