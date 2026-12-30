@@ -98,17 +98,17 @@ export const BOSSES: Boss[] = [
 
 	// ─── Extinction (Dec 2024) ───
 	{ id:'forest_titan', name:'Forest Titan', map:'Extinction', kind:'tame', difficulties:[],
-	  description:'Open-world titan. Cannot be killed — destroy corruption nodes around the body to tame. 24-hour duration tame.',
+	  description:'Destroy the corruption nodes on its body to tame it for a while, or kill it for the trophy the King Titan fight needs.',
 	  maxPlayers:10, maxTames:20,
-	  tributeNotes:'No tribute — locate in the wild (Forest cave region).' },
+	  tributeNotes:'Summon it at the Forest Titan Terminal in the Forest Cave. Artifact of Growth ×1, Corrupt Heart ×100, Sauropod Vertebra ×10, Tyrannosaurus Arm ×10.' },
 	{ id:'ice_titan', name:'Ice Titan', map:'Extinction', kind:'tame', difficulties:[],
-	  description:'Snow biome titan. Strike weak points on its back during stagger windows. Tame, not kill.',
+	  description:'Snow biome titan. Destroy its corruption nodes to tame it, or kill it for the trophy the King Titan fight needs.',
 	  maxPlayers:10, maxTames:20,
-	  tributeNotes:'No tribute — locate in the wild (Snow Dome region).' },
+	  tributeNotes:'Summon it at the Ice Titan Terminal in the Snow Dome. Artifact of the Void ×1, Corrupt Heart ×100, Spinosaurus Sail ×10, Therizino Claws ×10.' },
 	{ id:'desert_titan', name:'Desert Titan', map:'Extinction', kind:'tame', difficulties:[],
-	  description:'Flying titan raining lightning. Tame as a massive flying platform.',
+	  description:'Flying titan raining lightning. Tame it as a massive flying platform, or kill it for the trophy the King Titan fight needs.',
 	  maxPlayers:10, maxTames:20,
-	  tributeNotes:'No tribute — locate in the wild (Desert biome).' },
+	  tributeNotes:'Summon it at the Desert Titan Terminal in the Desert Cave. Artifact of Chaos ×1, Corrupt Heart ×100, Fire Talon ×10, Sarcosuchus Skin ×10.' },
 	{ id:'king_titan', name:'King Titan', map:'Extinction', kind:'killable', difficulties:['gamma','beta','alpha'],
 	  description:'Open-arena fight at the Forbidden Zone. Target the corruption nodes on its body. Every tier needs the Desert, Forest and Ice Titan trophies; Beta and Alpha also need the previous tier\'s King Titan trophy.',
 	  maxPlayers:10, maxTames:20,
@@ -148,17 +148,17 @@ export const BOSSES: Boss[] = [
 	  maxPlayers:10, maxTames:20,
 	  tributeNotes:'No tribute — wait for natural spawn in Therokis.' },
 	{ id:'pulmonoscorpius_monarch', name:'Pulmonoscorpius Monarch', map:'Astraeos', kind:'killable', difficulties:['gamma'],
-	  description:'Astraeos cave system miniboss — a stepping stone before major bosses.',
+	  description:'Giant scorpion that roams the dunes of Pyranthos looking for prey. You find it, you don\'t summon it.',
 	  maxPlayers:10, maxTames:20,
-	  tributeNotes:'No tribute — encounter inside Astraeos caves.' },
+	  tributeNotes:'No tribute — it wanders the dunes of Pyranthos.' },
 	{ id:'minotarchos', name:'Minotarchos', map:'Astraeos', kind:'killable', difficulties:['gamma'],
-	  description:'Minotaur-themed miniboss.',
+	  description:'Giant Minotaur with golden chains, inside his Labyrinth. Reward: Artifact of the Strong + 30 Element.',
 	  maxPlayers:10, maxTames:20,
-	  tributeNotes:'No tribute — encounter in cave.' },
+	  tribute: { gamma: ['Corrupt Heart ×2','Corrupted Nodule ×25','Lightning Talon ×5','Megalodon Tooth ×25','Thylacoleo Hook-Claw ×10'] } },
 	{ id:'erymanthian_kalydonios', name:'Erymanthian & Kalydonios', map:'Astraeos', kind:'killable', difficulties:['gamma'],
-	  description:'Dual-boar miniboss encounter.',
+	  description:'Two giant Daeodons at once, terminal in northern Lemnokis. Erymanthian burns, Kalydonios spreads poison gas. 125,000 HP each. Reward: 30 Element each.',
 	  maxPlayers:10, maxTames:20,
-	  tributeNotes:'No tribute — encounter in cave.' },
+	  tribute: { gamma: ['Corrupt Heart ×2','Corrupted Nodule ×25','Fire Talon ×5','Poison Talon ×5','Therizino Claws ×10'] } },
 
 	// ─── Astraeos: Heaven & Abyss (Aug 2026) — two Kraken finales + new minibosses ───
 	{ id:'abyssalus', name:'Abyssalus, the Void Beneath', map:'Astraeos', kind:'killable', difficulties:['gamma','beta','alpha'],
@@ -241,7 +241,7 @@ export const BOSSES: Boss[] = [
 	  description:'Colossal stone dragon, Dragontopia finale. Flyers only. Break every armor plate, then hit its energy crystal with a Draconic Tek Sword while Stone Constructs guard it. Chance to earn a tamed Drathorak (25 / 50 / 75%).',
 	  maxPlayers:10, maxTames:20,
 	  tribute: {
-		gamma: ['Player level 55+','Corrupted Alchemy Crystal ×3','Gold Ingot ×25','Zuffin Scale ×5','Qilin Scales ×5','Silvanor Scales ×5','Relight every Watchtower first','Draconic Tek Sword for the crystal phase'],
+		gamma: ['Player level 55+','Corrupted Alchemy Crystal ×3','Gold Ingot ×25','Zuffin Scales ×5','Qilin Scales ×5','Silvanor Scales ×5','Relight every Watchtower first','Draconic Tek Sword for the crystal phase'],
 		beta:  ['Player level 70+','Corrupted Alchemy Crystal ×8','Gold Ingot ×50','Pyraxus Scales ×10','Lumina Scales ×10','Nanuqo Scales ×10','Vitryon Scales ×10','Relight every Watchtower first','Draconic Tek Sword for the crystal phase'],
 		alpha: ['Player level 95+','Corrupted Alchemy Crystal ×15','Gold Ingot ×100','Umbra Scales ×10','Xeranox Scales ×10','Khoron Quartz Scales ×5','Khoron Toxic Scales ×5','Relight every Watchtower first','Draconic Tek Sword for the crystal phase']
 	  } },
@@ -264,3 +264,16 @@ export const BOSSES: Boss[] = [
 	  maxPlayers:10, maxTames:20,
 	  tributeNotes:'Release pending.' }
 ];
+
+/** Boss entry → the Dex creature(s) you fight there. */
+const FIGHTS: Record<string, string[]> = {
+	broodmother: ['Broodmother Lysrix'], megapithecus: ['Megapithecus'], dragon: ['Dragon'], overseer: ['Overseer'], manticore: ['Manticore'],
+	center_combo: ['Broodmother Lysrix', 'Megapithecus'], rockwell: ['Rockwell'], forest_titan: ['Forest Titan'], ice_titan: ['Ice Titan'],
+	desert_titan: ['Desert Titan'], king_titan: ['King Titan'], hydraskos: ['Hydraskos'], natrix: ['Natrix'], thodes: ['Thodes'], thanatos: ['Thanatos'],
+	pulmonoscorpius_monarch: ['Pulmonoscorpius Monarch'], minotarchos: ['Minotarchos'], erymanthian_kalydonios: ['Erymanthian and Kalydonios'],
+	abyssalus: ['Abyssalus'], shallocis: ['Shallocis'], colossus: ['Colossus'], kroaratos: ['Kroaratos'], nunatak: ['Nunatak'], iceworm_queen: ['Iceworm Queen'],
+	grendel: ['Grendel'], lost_combo: ['Lost King', 'Lost Queen'], moeder: ['Moeder'], master_controller: ['Corrupted Master Controller'], drathorak: ['Drathorak']
+};
+
+/** The fights a Dex creature appears in (what it takes to start each one). */
+export const bossesFor = (species: string): Boss[] => BOSSES.filter((b) => b.kind !== 'soon' && FIGHTS[b.id]?.includes(species));

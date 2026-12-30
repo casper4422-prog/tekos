@@ -33,3 +33,4 @@ Every tribute was re-checked against non-wiki sources (arkcommands.com, arkstatu
 - **Disputed:** Hydraskos — arkstatus, wikily and the wiki say artifacts only on Gamma / ×5 Beta / ×10 Alpha (what we show); blendsgaming says apex drops on Gamma too. Kept the majority.
 - **Unconfirmed for ASA:** Master Controller mission counts 58/116/168 (every source cites the ASE numbers).
 - **Lesson:** the wiki's merged table cells read as "Gamma only" through the page summarizer — that caused the Nunatak error. Verify artifact rows against a second source.
+- **Fixed 2026-12-30:** Forest, Ice and Desert Titan, Minotarchos and Erymanthian & Kalydonios said "No tribute". They all have one on the wiki (Minotarchos' is in its Combat section). Pulmonoscorpius Monarch roams Pyranthos, it isn't in a cave.

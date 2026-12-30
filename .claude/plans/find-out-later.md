@@ -79,9 +79,9 @@ S- creatures use the normal creature's base melee (the mod's +10% only applies o
 
 Every creature you can own was compared with its full wiki page. These are the gaps nobody has an answer for yet.
 
-## What the baby eats (54)
+## What the baby eats (16)
 
-- Moschops, Phoenix, Basilisk, Featherlight, Glowtail, Yi Ling, Elderclaw, Veilwyn, Cosmo, Armadoggo, Aberrant Moschops, Ferox, Astrodelphis, Maewing, Shadowmane, Dinopithecus, Andrewsarchus, Pyromane, Aberrant Gigantoraptor, Archelon, Maeguana, Dreadmare, S-Maeguana, S-Maewing, Gigantoraptor, Solwyn, Gloon, S-Pyromane, S-Dreadmare, S-Andrewsarchus, Grand Tortugar, Umbra, Lumina, Gargantar, Xeranox, Khoron, Zuffin, Vitryon, Silvanor, Nanuqo, Pyraxus, Qilin, Parrot, Enigmasaur, Boaratos, S-Gargantar, X-Archelon, S-Khoron, S-Lumina, S-Umbra, S-Qilin, S-Xeranox, S-Zuffin, S-Titanoscorpius
+- Phoenix, S-Maeguana, S-Maewing, S-Pyromane, S-Dreadmare, S-Andrewsarchus, Enigmasaur, S-Gargantar, X-Archelon, S-Khoron, S-Lumina, S-Umbra, S-Qilin, S-Xeranox, S-Zuffin, S-Titanoscorpius
 
 ## Temperament of S-, X- and R- creatures not confirmed (37)
 
@@ -94,8 +94,32 @@ They can act differently from the normal one. Shown now, with the normal creatur
 - Region numbers known, names not (55): S-Allosaurus, S-Ankylo, S-Basilosaurus, S-Carcharodontosaurus, S-Ceratosaurus, S-Daeodon, S-Deinonychus, S-Deinosuchus, S-Dire Bear, S-Doedicurus, S-Fasolasuchus, S-Fenrir, S-Fire Wyvern, S-Griffin, S-Ice Wyvern, S-Lightning Wyvern, S-Maeguana, S-Maewing, S-Mantis, S-Megalodon, S-Megalosaurus, S-Mosasaurus, S-Otter, S-Poison Wyvern, S-Queen Bee, S-Reaper, S-Rex, S-Rhyniognatha, S-Rock Drake, S-Shinehorn, S-Snow Owl, S-Spinosaurus, S-Therizinosaurus, S-Thylacoleo, S-Triceratops, S-Unicorn, S-Velonasaur, S-Pyromane, S-Acrocanthosaurus, S-Andrewsarchus, S-Argentavis, S-Castoroides, S-Direwolf, S-Desmodus, S-Managarmr, S-Megaraptor, S-Ossidon, S-Araneo, S-Giganotosaurus, S-Helicoprion, S-Hesperornis, S-Magmasaur, S-Yutyrannus, S-Gargantar, S-Mammoth
 - Nothing known (46): Scrap Golem, Aberrant Salmon, Crystal Wyvern, Aberrant Trilobite, Moro Rex Gen 1, Moro Raptor Gen 1, Minotaurus, Chalk Golem, Crystal Wyvern Ember, Crystal Wyvern Tropical, Crystal Wyvern Blood, Drakeling, Exo-mek, Ice Golem, Leech, Skeletal Brontosaurus, Skeletal Carnotaurus, Skeletal Raptor, Skeletal Rex, Skeletal Stegosaurus, Skeletal Triceratops, Trilobite, Unicorn, X-Spinosaurus, Thrall, S-Dreadmare, Dire Polar Bear, S-Khoron, S-Lumina, S-Umbra, S-Qilin, S-Xeranox, S-Zuffin, Thrall Archer, Thrall Marksman, Thrall Deadeye, Thrall Demolisher, Thrall Enforcer, Thrall Gunslinger, Thrall Herald, Thrall Marauder, Thrall Piercer, Thrall Scattershot, Thrall Snarer, Thrall Subjugator, Thrall Warden
 
-## What it gathers: no list found (152)
+## What it gathers: no list found (125)
 
 Some of these probably gather nothing.
 
-- Achatina, Araneo, Carcharodontosaurus, Coelacanth, Compy, Diplodocus, Giant Bee, Rhyniognatha, Titanoboa, Onyc, Shastasaurus, Cat, Yi Ling, Dreadnoughtus, Scout, Bison, Megaraptor, Elderclaw, Spring Drakeling, Winter Drakeling, Autumn Drakeling, Veilwyn, Oasisaur, Cosmo, Armadoggo, Scrap Golem, Aberrant Achatina, Aberrant Araneo, Aberrant Coelacanth, Aberrant Diplodocus, Aberrant Piranha, Aberrant Salmon, Bloodstalker, Megachelon, Astrodelphis, Noglin, Shadowmane, Amargasaurus, Dinopithecus, Sinomacrops, Andrewsarchus, Fjordhawk, Desmodus, Pyromane, Aberrant Trilobite, Aberrant Titanoboa, Aberrant Gigantoraptor, Archelon, Ceratosaurus, Deinosuchus, Xiphactinus, Acrocanthosaurus, Moro Rex Gen 1, Moro Raptor Gen 1, Maeguana, Dreadmare, Minotaurus, Seahorse, Cyclops, S-Carcharodontosaurus, S-Ceratosaurus, S-Deinosuchus, S-Fenrir, S-Maeguana, S-Queen Bee, S-Rhyniognatha, S-Unicorn, Chalk Golem, Deinotherium, Drakeling, Exo-mek, Gigantoraptor, Helicoprion, Ice Golem, Lamprey, Leech, Piranha, Sabertooth Salmon, Trilobite, Tropeognathus, Unicorn, X-Sabertooth Salmon, Solwyn, Malwyn, Ossidon, Gloon, Aureliax, Gigadesmodus, Cryolophosaurus, Thrall, S-Pyromane, S-Dreadmare, S-Acrocanthosaurus, S-Andrewsarchus, S-Cat, S-Desmodus, S-Megaraptor, S-Ossidon, Grand Tortugar, Umbra, Lumina, Gargantar, Xeranox, Khoron, Zuffin, Vitryon, Silvanor, Nanuqo, Pyraxus, Qilin, Tidepup, Parrot, Burrowbuck, Cerberax, Enigmasaur, Boaratos, Drathorak, S-Araneo, S-Helicoprion, S-Gargantar, Concavenator, Aberrant Concavenator, X-Concavenator, Palaeoctopus, X-Archelon, X-Helicoprion, X-Xiphactinus, X-Acrocanthosaurus, X-Cryolophosaurus, X-Deinosuchus, S-Khoron, S-Lumina, S-Umbra, S-Qilin, S-Xeranox, S-Zuffin, S-Titanoscorpius, Moro Rex Gen 2, Moro Raptor Gen 2, Thrall Archer, Thrall Marksman, Thrall Deadeye, Thrall Demolisher, Thrall Enforcer, Thrall Gunslinger, Thrall Herald, Thrall Marauder, Thrall Piercer, Thrall Scattershot, Thrall Snarer, Thrall Subjugator, Thrall Warden
+- Araneo, Coelacanth, Titanoboa, Onyc, Cat, Dreadnoughtus, Scout, Spring Drakeling, Winter Drakeling, Autumn Drakeling, Veilwyn, Oasisaur, Cosmo, Armadoggo, Scrap Golem, Aberrant Achatina, Aberrant Araneo, Aberrant Coelacanth, Aberrant Diplodocus, Aberrant Piranha, Aberrant Salmon, Noglin, Dinopithecus, Sinomacrops, Fjordhawk, Pyromane, Aberrant Trilobite, Aberrant Titanoboa, Aberrant Gigantoraptor, Ceratosaurus, Xiphactinus, Acrocanthosaurus, Moro Rex Gen 1, Moro Raptor Gen 1, Dreadmare, Minotaurus, Seahorse, Cyclops, S-Carcharodontosaurus, S-Ceratosaurus, S-Deinosuchus, S-Fenrir, S-Maeguana, S-Queen Bee, S-Rhyniognatha, S-Unicorn, Chalk Golem, Drakeling, Exo-mek, Gigantoraptor, Ice Golem, Lamprey, Leech, Piranha, Sabertooth Salmon, Trilobite, X-Sabertooth Salmon, Solwyn, Malwyn, Ossidon, Aureliax, Gigadesmodus, Cryolophosaurus, Thrall, S-Pyromane, S-Dreadmare, S-Acrocanthosaurus, S-Andrewsarchus, S-Cat, S-Desmodus, S-Megaraptor, S-Ossidon, Umbra, Lumina, Gargantar, Xeranox, Khoron, Zuffin, Vitryon, Silvanor, Nanuqo, Pyraxus, Qilin, Tidepup, Parrot, Burrowbuck, Cerberax, Enigmasaur, Boaratos, Drathorak, S-Araneo, S-Helicoprion, S-Gargantar, Concavenator, Aberrant Concavenator, X-Concavenator, Palaeoctopus, X-Archelon, X-Helicoprion, X-Xiphactinus, X-Acrocanthosaurus, X-Cryolophosaurus, X-Deinosuchus, S-Khoron, S-Lumina, S-Umbra, S-Qilin, S-Xeranox, S-Zuffin, S-Titanoscorpius, Moro Rex Gen 2, Moro Raptor Gen 2, Thrall Archer, Thrall Marksman, Thrall Deadeye, Thrall Demolisher, Thrall Enforcer, Thrall Gunslinger, Thrall Herald, Thrall Marauder, Thrall Piercer, Thrall Scattershot, Thrall Snarer, Thrall Subjugator, Thrall Warden
+
+# Wild & Bosses gap check, 2026-12-30
+
+All 252 were compared with their wiki page, the wiki's group pages and Dododex. These are the gaps nobody has an answer for yet.
+
+## What it drops (62)
+
+- Revenant creatures (20): Brontosaurus, Carnotaurus, Dilophosaur, Dimorphodon, Direwolf, Iguanodon, Malwyn, Mammoth, Ossidon, Parasaur, Pteranodon, Raptor, Rex, Sabertooth, Spinosaurus, Stegosaurus, Therizinosaur, Troodon, Veilwyn, Yutyrannus
+- Lost creatures, the ones Thralls ride (17): Carnotaurus, Ceratosaurus, Cryolophosaurus, Desmodus, Dire Bear, Malwyn, Megatherium, Ossidon, Pulmonoscorpius, Raptor, Rex, Sabertooth, Spinosaurus, Therizinosaur, Thylacoleo, Woolly Rhino, Yutyrannus
+- Dragontopia Alphas (10): Gargantar, Khoron, Lumina, Nanuqo, Pyraxus, Qilin, Silvanor, Umbra, Vitryon, Zuffin
+- Others (15): Summoner, Spirit Direwolf, Eel Minion, Macrophage, Spirit Dire Bear, Zomdodo, R-Reaper Queen, Experimental Giganotosaurus, Macro-Summoner, Bunny Dodo, Forest Wyvern, S-Reaper Queen, Rhyniognatha Drone, Stone Juggernaut, Stone Sentinel
+- Nunatak: how much Element it gives (flag + trophies are known)
+- Astral creatures without a loot type: Argentavis, Boaratos, Carnotaurus, Raptor, Rex, Rock Drake, Pulmonoscorpius Monarch (Astral Souls are known)
+
+## Stats (28)
+
+- Alpha Gargantar, Alpha Khoron, Alpha Lumina, Alpha Nanuqo, Alpha Pyraxus, Alpha Qilin, Alpha Silvanor, Alpha Umbra, Alpha Vitryon, Alpha Zuffin, Alpha Ice Wyvern, Alpha Lightning Wyvern, Alpha Poison Wyvern, Lightning Deathworm, Lightning Fire Wyvern, Bloodstalker Ghost, Burrowbuck Ghost, Gargantar Ghost, Megaraptor Ghost, Therizinosaur Ghost, Tidepup Ghost, Abominable Snowman, Santa's Big Helper, Jerboa Elf, Pegomastax Grouch, Flovis, Stone Juggernaut, Stone Sentinel
+
+## Smaller ones
+
+- Pegomastax Grouch's temperament. Light Bug's diet.
+- The wiki gives no diet for bosses and machines, so the site shows none (the old ones, like "Elemental Energy", were made up).
+- **Magmasaur babies:** Dododex lists only Ambergris. The wiki and patch 341.28 say Sulfur works too. The site says both. Worth a try in game.
+- King Titan Tek unlocks in ASA: the wiki has no ASA list.

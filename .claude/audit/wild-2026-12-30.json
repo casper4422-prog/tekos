@@ -1,0 +1,9906 @@
+{
+"_about": "Read 2026-12-30 from ark.wiki.gg (creature, group, item pages) and dododex.com/taming/<creature>.",
+"page": {
+"Aberrant Cnidaria": "Cnidaria",
+"Broodmother Lysrix": "Broodmother Lysrix",
+"Corrupted Master Controller": "Corrupted Master Controller",
+"Cnidaria": "Cnidaria",
+"Dodo Wyvern": "Dodo Wyvern",
+"Dragon": "Dragon",
+"Jug Bug": "Jug Bug",
+"Ice Titan": "Ice Titan",
+"Forest Titan": "Forest Titan",
+"Desert Titan": "Desert Titan",
+"King Titan": "King Titan",
+"Summoner": "Summoner",
+"Fenrir": "Fenrir",
+"Megapithecus": "Megapithecus",
+"Overseer": "Overseer",
+"Rockwell": "Rockwell",
+"Crystal Wyvern Queen": "Crystal Wyvern Queen",
+"Dinopithecus King": "Dinopithecus King",
+"Fenrisulfr": "Fenrisúlfr",
+"Manticore": "Manticore",
+"Aberrant Meganeura": "Meganeura",
+"Ammonite": "Ammonite",
+"Attack Drone": "Attack Drone",
+"Deathworm": "Deathworm",
+"Defense Unit": "Defense Unit",
+"Spirit Direwolf": "Direwolf",
+"DodoRex": "DodoRex",
+"Eel Minion": "Moeder, Master of the Ocean",
+"Eurypterid": "Eurypterid",
+"GachaClaus": "GachaClaus",
+"Hati and Sköll": "Hati and Sköll",
+"Iceworm Male": "Iceworm Male",
+"Insect Swarm": "Insect Swarm",
+"Lava Elemental": "Lava Elemental",
+"Leedsichthys": "Leedsichthys",
+"Love Bug": "Love Bug",
+"Macrophage": "Macrophage",
+"Meganeura": "Meganeura",
+"Nameless": "Nameless",
+"Party Dodo": "Dodo",
+"Reindeer": "Reindeer",
+"Rex Ghost": "Rex",
+"Rubble Golem": "Rock Elemental",
+"Seeker": "Seeker",
+"Skeletal Giganotosaurus": "Giganotosaurus",
+"Skeletal Jerboa": "Jerboa",
+"Skeletal Quetzal": "Quetzal",
+"Snow Owl Ghost": "Snow Owl",
+"Spirit Dire Bear": "Dire Bear",
+"Steinbjörn": "Steinbjörn",
+"Super Turkey": "Super Turkey",
+"Surface Reaper King Ghost": "Reaper",
+"Titanomyrma": "Titanomyrma",
+"Zomdodo": "Dodo",
+"R-Reaper Queen": "Reaper",
+"Beyla": "Beyla",
+"Experimental Giganotosaurus": "Giganotosaurus",
+"Iceworm Queen": "Iceworm Queen",
+"Macro-Summoner": "Summoner",
+"Rockwell Prime": "Rockwell Prime",
+"Alpha Basilisk": "Alpha Basilisk",
+"Alpha Blood Crystal Wyvern": "Alpha Blood Crystal Wyvern",
+"Alpha Carnotaurus": "Alpha Carnotaurus",
+"Alpha Deathworm": "Alpha Deathworm",
+"Alpha Fire Wyvern": "Alpha Fire Wyvern",
+"Alpha Karkinos": "Alpha Karkinos",
+"Alpha Leedsichthys": "Alpha Leedsichthys",
+"Alpha Megalodon": "Alpha Megalodon",
+"Alpha Mosasaur": "Alpha Mosasaur",
+"Alpha Raptor": "Alpha Raptor",
+"Alpha Surface Reaper King": "Alpha Surface Reaper King",
+"Alpha T-Rex": "Alpha T-Rex",
+"Alpha Tusoteuthis": "Alpha Tusoteuthis",
+"Alpha X-Triceratops": "Alpha X-Triceratops",
+"Alpha Hulking Revenant": "Alpha Hulking Revenant",
+"Alpha Ossidon": "Alpha Ossidon",
+"Basilisk Ghost": "Basilisk",
+"Bone Fire Wyvern": "Alpha Fire Wyvern",
+"Bulbdog Ghost": "Bulbdog",
+"Bunny Dodo": "Dodo",
+"Bunny Oviraptor": "Bunny Oviraptor",
+"Direwolf Ghost": "Direwolf",
+"Mantis Ghost": "Mantis",
+"Neophyte": "Neophyte",
+"Revenant": "Revenant",
+"Lost King": "Lost King",
+"Lost Queen": "Lost Queen",
+"Natrix": "Natrix",
+"Thodes": "Thodes",
+"Thanatos": "Thanatos",
+"Kirayli": "Kirayli",
+"Hydraskos": "Hydraskos",
+"Pulmonoscorpius Monarch": "Pulmonoscorpius Monarch",
+"Minotarchos": "Minotarchos",
+"Grendel": "Grendel",
+"Nunatak": "Nunatak",
+"Moeder": "Moeder, Master of the Ocean",
+"Forest Wyvern": "Wyvern",
+"Alpha Ice Wyvern": "Alpha Ice Wyvern",
+"Alpha Lightning Wyvern": "Alpha Lightning Wyvern",
+"Alpha Poison Wyvern": "Alpha Poison Wyvern",
+"Astral Argentavis": "Argentavis",
+"Astral Boaratos": "Boaratos",
+"Astral Carnotaurus": "Alpha Carnotaurus",
+"Astral Deinosuchus": "Deinosuchus",
+"Astral Direwolf": "Direwolf",
+"Astral Mammoth": "Mammoth",
+"Astral Megalodon": "Alpha Megalodon",
+"Astral Raptor": "Alpha Raptor",
+"Astral Rock Drake": "Rock Drake",
+"Astral Pulmonoscorpius Monarch": "Pulmonoscorpius Monarch",
+"Astral Rex": "Alpha T-Rex",
+"Astral Tusoteuthis": "Alpha Tusoteuthis",
+"Enraged Lightning Rex": "Enraged Corrupted Rex",
+"Lightning Infused Rex": "Rex",
+"Enraged Lightning Triceratops": "Enraged Triceratops",
+"Lightning Arthropluera": "Arthropluera",
+"Lightning Carnotaurus": "Carnotaurus",
+"Lightning Chalicotherium": "Chalicotherium",
+"Lightning Deathworm": "Deathworm",
+"Lightning Dilophosaur": "Dilophosaur",
+"Lightning Dimorphodon": "Dimorphodon",
+"Lightning Fire Wyvern": "Wyvern",
+"Lightning Giganotosaurus": "Giganotosaurus",
+"Lightning Paraceratherium": "Paraceratherium",
+"Lightning Pteranodon": "Pteranodon",
+"Lightning Raptor": "Raptor",
+"Lightning Reaper King": "Reaper",
+"Lightning Rock Drake": "Rock Drake",
+"Lightning Stegosaurus": "Stegosaurus",
+"Abyssalus": "Abyssalus",
+"Shallocis": "Shallocis",
+"Colossus": "Colossus",
+"Kroaratos": "Kroaratos",
+"Reaper Queen": "Reaper",
+"Surface Reaper King": "Reaper",
+"Corrupted Arthropluera": "Arthropluera",
+"Corrupted Carnotaurus": "Carnotaurus",
+"Corrupted Chalicotherium": "Chalicotherium",
+"Corrupted Dilophosaur": "Dilophosaur",
+"Corrupted Dimorphodon": "Dimorphodon",
+"Corrupted Giganotosaurus": "Giganotosaurus",
+"Corrupted Paraceratherium": "Paraceratherium",
+"Corrupted Pteranodon": "Pteranodon",
+"Corrupted Raptor": "Raptor",
+"Corrupted Reaper King": "Reaper",
+"Corrupted Rex": "Rex",
+"Corrupted Rock Drake": "Rock Drake",
+"Corrupted Stegosaurus": "Stegosaurus",
+"Corrupted Triceratops": "Triceratops",
+"Corrupted Wyvern": "Wyvern",
+"Enraged Corrupted Rex": "Enraged Corrupted Rex",
+"Enraged Corrupted Triceratops": "Enraged Triceratops",
+"Revenant Brontosaurus": "Brontosaurus",
+"Revenant Carnotaurus": "Carnotaurus",
+"Revenant Dilophosaur": "Dilophosaur",
+"Revenant Dimorphodon": "Dimorphodon",
+"Revenant Direwolf": "Direwolf",
+"Revenant Iguanodon": "Iguanodon",
+"Revenant Malwyn": "Malwyn",
+"Revenant Mammoth": "Mammoth",
+"Revenant Ossidon": "Ossidon",
+"Revenant Parasaur": "Parasaur",
+"Revenant Pteranodon": "Pteranodon",
+"Revenant Raptor": "Raptor",
+"Revenant Rex": "Rex",
+"Revenant Sabertooth": "Sabertooth",
+"Revenant Stegosaurus": "Stegosaurus",
+"Revenant Therizinosaur": "Therizinosaur",
+"Revenant Troodon": "Troodon",
+"Revenant Veilwyn": "Veilwyn",
+"Revenant Yutyrannus": "Yutyrannus",
+"Bloated Revenant": "Revenant",
+"Hulking Revenant": "Revenant",
+"Lost Carnotaurus": "Carnotaurus",
+"Lost Ceratosaurus": "Ceratosaurus",
+"Lost Cryolophosaurus": "Cryolophosaurus",
+"Lost Desmodus": "Desmodus",
+"Lost Dire Bear": "Dire Bear",
+"Lost Malwyn": "Malwyn",
+"Lost Megatherium": "Megatherium",
+"Lost Ossidon": "Ossidon",
+"Lost Pulmonoscorpius": "Pulmonoscorpius",
+"Lost Raptor": "Raptor",
+"Lost Rex": "Rex",
+"Lost Sabertooth": "Sabertooth",
+"Lost Therizinosaur": "Therizinosaur",
+"Lost Thylacoleo": "Thylacoleo",
+"Lost Woolly Rhino": "Woolly Rhino",
+"Lost Yutyrannus": "Yutyrannus",
+"Anglerfish Ghost": "Anglerfish",
+"Ankylosaurus Ghost": "Ankylosaurus",
+"Argentavis Ghost": "Argentavis",
+"Bloodstalker Ghost": "Bloodstalker",
+"Burrowbuck Ghost": "Burrowbuck",
+"Cat Ghost": "Cat",
+"Ceratosaurus Ghost": "Ceratosaurus",
+"Deinonychus Ghost": "Deinonychus",
+"Gargantar Ghost": "Gargantar",
+"Gigantoraptor Ghost": "Gigantoraptor",
+"Megalodon Ghost": "Megalodon",
+"Megaraptor Ghost": "Megaraptor",
+"Otter Ghost": "Otter",
+"Therizinosaur Ghost": "Therizinosaur",
+"Tidepup Ghost": "Tidepup",
+"Veilwyn Ghost": "Veilwyn",
+"Yi Ling Ghost": "Yi Ling",
+"Autumn Drakeling Ghost": "Drakeling",
+"Spring Drakeling Ghost": "Drakeling",
+"Summer Drakeling Ghost": "Drakeling",
+"Winter Drakeling Ghost": "Drakeling",
+"Abominable Snowman": "Abominable Snowman",
+"Santa's Big Helper": "Santa's Big Helper",
+"Jerboa Elf": "Jerboa Elf",
+"Pegomastax Grouch": "Pegomastax Grouch",
+"Flovis": "Flovis",
+"Subterranean Reaper King": "Reaper",
+"Elemental Reaper King": "Reaper",
+"S-Reaper Queen": "Reaper",
+"Skeleton Piercer": "Skeleton",
+"Skeleton Snarer": "Skeleton",
+"Skeleton Warden": "Skeleton",
+"Cave Minotaur": "Minotaur",
+"Rhyniognatha Drone": "Rhyniognatha",
+"Stone Juggernaut": "Stone Construct",
+"Stone Sentinel": "Stone Construct",
+"Alpha Palaeoctopus": "Alpha Palaeoctopus",
+"Yeti": "Yeti",
+"Polar Bear": "Dire Bear",
+"Diseased Leech": "Leech",
+"Light Bug": "Light Bug",
+"Thrall Bounty Hunter": "Thrall",
+"Thrall Cavalry Commander": "Thrall",
+"Thrall Forgemaster": "Thrall"
+},
+"own": {
+"Broodmother Lysrix": {
+"diet": true
+},
+"Corrupted Master Controller": {
+"diet": false
+},
+"Cnidaria": {
+"diet": true
+},
+"Dodo Wyvern": {
+"diet": true
+},
+"Dragon": {
+"diet": false
+},
+"Jug Bug": {
+"diet": true
+},
+"Ice Titan": {
+"diet": false
+},
+"Forest Titan": {
+"diet": false
+},
+"Desert Titan": {
+"diet": false
+},
+"King Titan": {
+"diet": false
+},
+"Summoner": {
+"diet": false
+},
+"Fenrir": {
+"diet": true
+},
+"Megapithecus": {
+"diet": false
+},
+"Overseer": {
+"diet": false
+},
+"Rockwell": {
+"diet": false
+},
+"Crystal Wyvern Queen": {
+"diet": false
+},
+"Dinopithecus King": {
+"diet": false
+},
+"Fenrisulfr": {
+"diet": false
+},
+"Manticore": {
+"diet": false
+},
+"Ammonite": {
+"diet": false
+},
+"Attack Drone": {
+"diet": false
+},
+"Deathworm": {
+"diet": true
+},
+"Defense Unit": {
+"diet": false
+},
+"DodoRex": {
+"diet": true
+},
+"Eurypterid": {
+"diet": true
+},
+"GachaClaus": {
+"diet": true
+},
+"Hati and Sköll": {
+"diet": false
+},
+"Iceworm Male": {
+"diet": true
+},
+"Insect Swarm": {
+"diet": true
+},
+"Lava Elemental": {
+"diet": true
+},
+"Leedsichthys": {
+"diet": true
+},
+"Love Bug": {
+"diet": false
+},
+"Macrophage": {
+"diet": false
+},
+"Meganeura": {
+"diet": true
+},
+"Nameless": {
+"diet": true
+},
+"Reindeer": {
+"diet": true
+},
+"Seeker": {
+"diet": true
+},
+"Steinbjörn": {
+"diet": false
+},
+"Super Turkey": {
+"diet": true
+},
+"Titanomyrma": {
+"diet": true
+},
+"Beyla": {
+"diet": false
+},
+"Iceworm Queen": {
+"diet": true
+},
+"Rockwell Prime": {
+"diet": false
+},
+"Alpha Basilisk": {
+"diet": true
+},
+"Alpha Blood Crystal Wyvern": {
+"diet": true
+},
+"Alpha Carnotaurus": {
+"diet": true
+},
+"Alpha Deathworm": {
+"diet": true
+},
+"Alpha Fire Wyvern": {
+"diet": true
+},
+"Alpha Karkinos": {
+"diet": true
+},
+"Alpha Leedsichthys": {
+"diet": true
+},
+"Alpha Megalodon": {
+"diet": true
+},
+"Alpha Mosasaur": {
+"diet": true
+},
+"Alpha Raptor": {
+"diet": true
+},
+"Alpha Surface Reaper King": {
+"diet": true
+},
+"Alpha T-Rex": {
+"diet": true
+},
+"Alpha Tusoteuthis": {
+"diet": true
+},
+"Alpha X-Triceratops": {
+"diet": true
+},
+"Alpha Hulking Revenant": {
+"diet": true
+},
+"Alpha Ossidon": {
+"diet": true
+},
+"Bunny Oviraptor": {
+"diet": true
+},
+"Neophyte": {
+"diet": true
+},
+"Revenant": {
+"diet": true
+},
+"Lost King": {
+"diet": false
+},
+"Lost Queen": {
+"diet": false
+},
+"Natrix": {
+"diet": false
+},
+"Thodes": {
+"diet": false
+},
+"Thanatos": {
+"diet": false
+},
+"Kirayli": {
+"diet": true
+},
+"Hydraskos": {
+"diet": false
+},
+"Pulmonoscorpius Monarch": {
+"diet": true
+},
+"Minotarchos": {
+"diet": false
+},
+"Grendel": {
+"diet": false
+},
+"Nunatak": {
+"diet": false
+},
+"Moeder": {
+"diet": false
+},
+"Alpha Ice Wyvern": {
+"diet": true
+},
+"Alpha Lightning Wyvern": {
+"diet": true
+},
+"Alpha Poison Wyvern": {
+"diet": true
+},
+"Abyssalus": {
+"diet": false
+},
+"Shallocis": {
+"diet": false
+},
+"Colossus": {
+"diet": false
+},
+"Kroaratos": {
+"diet": false
+},
+"Enraged Corrupted Rex": {
+"diet": true
+},
+"Abominable Snowman": {
+"diet": true
+},
+"Santa's Big Helper": {
+"diet": true
+},
+"Jerboa Elf": {
+"diet": true
+},
+"Pegomastax Grouch": {
+"diet": true
+},
+"Flovis": {
+"diet": true
+},
+"Alpha Palaeoctopus": {
+"diet": true
+},
+"Yeti": {
+"diet": true
+},
+"Light Bug": {
+"diet": false
+}
+},
+"group": {
+"Aberrant Cnidaria": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Aberrant Creatures"
+},
+"Broodmother Lysrix": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Bosses, Fantasy Creatures"
+},
+"Corrupted Master Controller": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Bosses, Fantasy Creatures"
+},
+"Cnidaria": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"Dodo Wyvern": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Event creatures, Bosses"
+},
+"Dragon": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Bosses, Fantasy Creatures"
+},
+"Jug Bug": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Passive"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"Ice Titan": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Creatures, Bosses, Titans, Fantasy Creatures"
+},
+"Forest Titan": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Creatures, Bosses, Titans, Fantasy Creatures"
+},
+"Desert Titan": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Creatures, Bosses, Titans, Fantasy Creatures"
+},
+"King Titan": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Creatures, Bosses, Titans, Fantasy Creatures"
+},
+"Summoner": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Unknown"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"Fenrir": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Unknown"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"Megapithecus": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Bosses, Fantasy Creatures"
+},
+"Overseer": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Bosses, Fantasy Creatures"
+},
+"Rockwell": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Bosses, Fantasy Creatures"
+},
+"Crystal Wyvern Queen": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Bosses"
+},
+"Dinopithecus King": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Bosses"
+},
+"Manticore": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Bosses, Fantasy Creatures"
+},
+"Aberrant Meganeura": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Reactive"
+],
+"from": "Aberrant Creatures"
+},
+"Ammonite": {
+"diet": [
+"Bottom Feeder"
+],
+"temperament": [
+"Passive"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"Attack Drone": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Unknown"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"Deathworm": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Extremely Territorial"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"Defense Unit": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Unknown"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"DodoRex": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Event creatures, Bosses"
+},
+"Eurypterid": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"GachaClaus": {
+"diet": [
+"Omnivore"
+],
+"temperament": [
+"Docile"
+],
+"from": "Event creatures"
+},
+"Hati and Sköll": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Bosses"
+},
+"Insect Swarm": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"Lava Elemental": {
+"diet": [
+"Minerals"
+],
+"temperament": [
+"Extremely Territorial"
+],
+"from": "Bosses"
+},
+"Leedsichthys": {
+"diet": [
+"Piscivore"
+],
+"temperament": [
+"Defensive"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"Love Bug": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Event creatures"
+},
+"Macrophage": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Unknown"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"Meganeura": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Reactive"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"Nameless": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"Party Dodo": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Oblivious"
+],
+"from": "Event creatures"
+},
+"Reindeer": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Unknown"
+],
+"from": "Event creatures"
+},
+"Rex Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Seeker": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"Skeletal Giganotosaurus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Event creatures"
+},
+"Skeletal Jerboa": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Cowardly"
+],
+"from": "Event creatures"
+},
+"Skeletal Quetzal": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Skittish"
+],
+"from": "Event creatures"
+},
+"Snow Owl Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Steinbjörn": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Bosses"
+},
+"Super Turkey": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Docile"
+],
+"from": "Event creatures, Bosses"
+},
+"Surface Reaper King Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Zomdodo": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Event creatures"
+},
+"Beyla": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Bosses"
+},
+"Experimental Giganotosaurus": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Bosses"
+},
+"Iceworm Queen": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Extremely Territorial"
+],
+"from": "Alpha Creatures, Bosses"
+},
+"Macro-Summoner": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Bosses"
+},
+"Rockwell Prime": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Bosses, Fantasy Creatures"
+},
+"Alpha Basilisk": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Alpha Creatures"
+},
+"Alpha Blood Crystal Wyvern": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Alpha Creatures"
+},
+"Alpha Carnotaurus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Alpha Creatures"
+},
+"Alpha Deathworm": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Extremely Territorial"
+],
+"from": "Alpha Creatures"
+},
+"Alpha Fire Wyvern": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Alpha Creatures"
+},
+"Alpha Karkinos": {
+"diet": [
+"Omnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Alpha Creatures"
+},
+"Alpha Leedsichthys": {
+"diet": [
+"Piscivore"
+],
+"temperament": [
+"Defensive"
+],
+"from": "Alpha Creatures"
+},
+"Alpha Megalodon": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Alpha Creatures"
+},
+"Alpha Mosasaur": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Alpha Creatures"
+},
+"Alpha Raptor": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Alpha Creatures"
+},
+"Alpha Surface Reaper King": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Alpha Creatures"
+},
+"Alpha T-Rex": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Alpha Creatures"
+},
+"Alpha Tusoteuthis": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Alpha Creatures"
+},
+"Alpha X-Triceratops": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Alpha Creatures"
+},
+"Alpha Hulking Revenant": {
+"diet": [
+"Omnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Alpha Creatures, Revenant Creatures"
+},
+"Alpha Ossidon": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Territorial"
+],
+"from": "Alpha Creatures"
+},
+"Basilisk Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Bulbdog Ghost": {
+"diet": [
+"Omnivore"
+],
+"temperament": [
+"Passive"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Bunny Dodo": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Oblivious"
+],
+"from": "Event creatures"
+},
+"Bunny Oviraptor": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Skittish"
+],
+"from": "Event creatures"
+},
+"Direwolf Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Mantis Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Neophyte": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"Revenant": {
+"diet": [
+"Omnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Lost King": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Bosses, Fantasy Creatures"
+},
+"Lost Queen": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Bosses, Fantasy Creatures"
+},
+"Natrix": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Bosses, Fantasy Creatures"
+},
+"Thodes": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Bosses, Fantasy Creatures"
+},
+"Thanatos": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Titans"
+},
+"Hydraskos": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Bosses, Fantasy Creatures"
+},
+"Minotarchos": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Bosses"
+},
+"Grendel": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Bosses"
+},
+"Nunatak": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Bosses"
+},
+"Alpha Ice Wyvern": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Alpha Creatures"
+},
+"Alpha Lightning Wyvern": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Alpha Creatures"
+},
+"Alpha Poison Wyvern": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Alpha Creatures"
+},
+"Astral Argentavis": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Astral Creatures"
+},
+"Astral Boaratos": {
+"diet": [
+"Omnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Astral Creatures"
+},
+"Astral Carnotaurus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Astral Creatures"
+},
+"Astral Deinosuchus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Astral Creatures"
+},
+"Astral Direwolf": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Astral Creatures"
+},
+"Astral Mammoth": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Astral Creatures"
+},
+"Astral Megalodon": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Astral Creatures"
+},
+"Astral Mosasaurus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Astral Creatures"
+},
+"Astral Raptor": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Astral Creatures"
+},
+"Astral Rock Drake": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Astral Creatures"
+},
+"Astral Pulmonoscorpius Monarch": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Astral Creatures, Bosses"
+},
+"Astral Rex": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Astral Creatures"
+},
+"Astral Tusoteuthis": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Astral Creatures"
+},
+"Enraged Lightning Rex": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures, Enraged Creatures"
+},
+"Lightning Infused Rex": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures"
+},
+"Enraged Lightning Triceratops": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures, Enraged Creatures"
+},
+"Lightning Arthropluera": {
+"diet": [
+"Carrion feeder"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures"
+},
+"Lightning Carnotaurus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures"
+},
+"Lightning Chalicotherium": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures"
+},
+"Lightning Deathworm": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Extremely Territorial"
+],
+"from": "Lightning Creatures"
+},
+"Lightning Dilophosaur": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures"
+},
+"Lightning Dimorphodon": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures"
+},
+"Lightning Fire Wyvern": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures"
+},
+"Lightning Giganotosaurus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures"
+},
+"Lightning Paraceratherium": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures"
+},
+"Lightning Pteranodon": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures"
+},
+"Lightning Raptor": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures"
+},
+"Lightning Reaper King": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures"
+},
+"Lightning Rock Drake": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures"
+},
+"Lightning Spinosaurus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures"
+},
+"Lightning Stegosaurus": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lightning Creatures"
+},
+"Abyssalus": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Bosses, Fantasy Creatures"
+},
+"Shallocis": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Bosses"
+},
+"Colossus": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Bosses, Fantasy Creatures"
+},
+"Kroaratos": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Bosses"
+},
+"Corrupted Arthropluera": {
+"diet": [
+"Carrion feeder"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures"
+},
+"Corrupted Carnotaurus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures"
+},
+"Corrupted Chalicotherium": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures"
+},
+"Corrupted Dilophosaur": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures"
+},
+"Corrupted Dimorphodon": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures"
+},
+"Corrupted Giganotosaurus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures"
+},
+"Corrupted Paraceratherium": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures"
+},
+"Corrupted Pteranodon": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures"
+},
+"Corrupted Raptor": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures"
+},
+"Corrupted Reaper King": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures"
+},
+"Corrupted Rex": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures"
+},
+"Corrupted Rock Drake": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures"
+},
+"Corrupted Spinosaurus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures"
+},
+"Corrupted Stegosaurus": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures"
+},
+"Corrupted Triceratops": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures"
+},
+"Corrupted Wyvern": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures"
+},
+"Enraged Corrupted Rex": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures, Enraged Creatures"
+},
+"Enraged Corrupted Triceratops": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Highly Aggressive"
+],
+"from": "Corrupted Creatures, Enraged Creatures"
+},
+"Revenant Brontosaurus": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Carnotaurus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Dilophosaur": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Dimorphodon": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Direwolf": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Iguanodon": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Malwyn": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Mammoth": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Ossidon": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Parasaur": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Pteranodon": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Raptor": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Rex": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Sabertooth": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Spinosaurus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Stegosaurus": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Therizinosaur": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Troodon": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Veilwyn": {
+"diet": [
+"Omnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Revenant Yutyrannus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Bloated Revenant": {
+"diet": [
+"Omnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Hulking Revenant": {
+"diet": [
+"Omnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Revenant Creatures"
+},
+"Lost Carnotaurus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Lost Ceratosaurus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Lost Cryolophosaurus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Lost Desmodus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Lost Dire Bear": {
+"diet": [
+"Omnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Lost Malwyn": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Lost Megatherium": {
+"diet": [
+"Omnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Lost Ossidon": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Lost Pulmonoscorpius": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Lost Raptor": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Lost Rex": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Lost Sabertooth": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Lost Spinosaurus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Lost Therizinosaur": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Lost Thylacoleo": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Lost Woolly Rhino": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Lost Yutyrannus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Lost Creatures"
+},
+"Anglerfish Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Opportunistic"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Ankylosaurus Ghost": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Docile"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Argentavis Ghost": {
+"diet": [
+"Carrion feeder"
+],
+"temperament": [
+"Territorial"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Bloodstalker Ghost": {
+"diet": [
+"Sanguinivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Burrowbuck Ghost": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Skittish"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Cat Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Neutral"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Ceratosaurus Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Extremely Aggressive"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Deinonychus Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Gargantar Ghost": {
+"diet": [
+"Omnivore"
+],
+"temperament": [
+"Neutral"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Gigantoraptor Ghost": {
+"diet": [
+"Omnivore"
+],
+"temperament": [
+"Territorial"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Megalodon Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Megaraptor Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Extremely Aggressive"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Otter Ghost": {
+"diet": [
+"Piscivore"
+],
+"temperament": [
+"Friendly"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Spinosaurus Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Territorial"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Therizinosaur Ghost": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Territorial"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Tidepup Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Curious"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Veilwyn Ghost": {
+"diet": [
+"Omnivore"
+],
+"temperament": [
+"Skittish (Aggressive in Groups)"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Yi Ling Ghost": {
+"diet": [
+"Omnivore"
+],
+"temperament": [
+"Extremely Aggressive"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Autumn Drakeling Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Curious"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Spring Drakeling Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Curious"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Summer Drakeling Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Curious"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Winter Drakeling Ghost": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Curious"
+],
+"from": "Ghost Creatures, Event creatures"
+},
+"Abominable Snowman": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Unknown"
+],
+"from": "Event creatures"
+},
+"Santa's Big Helper": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Unknown"
+],
+"from": "Event creatures"
+},
+"Jerboa Elf": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Unknown"
+],
+"from": "Event creatures"
+},
+"Pegomastax Grouch": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Unknown"
+],
+"from": "Event creatures"
+},
+"Flovis": {
+"diet": [
+"Herbivore"
+],
+"temperament": [
+"Skittish"
+],
+"from": "Event creatures"
+},
+"Stone Juggernaut": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Aggressive"
+],
+"from": "Creatures, Fantasy Creatures"
+},
+"Alpha Palaeoctopus": {
+"diet": [
+"Carnivore"
+],
+"temperament": [
+"Unknown"
+],
+"from": "Alpha Creatures"
+},
+"Light Bug": {
+"diet": [
+"Unknown"
+],
+"temperament": [
+"Passive"
+],
+"from": "Creatures, Fantasy Creatures"
+}
+},
+"info": {
+"Broodmother Lysrix": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone",
+"Metal",
+"Tek"
+],
+"dragWeight": 1200,
+"torporImmune": true
+},
+"Corrupted Master Controller": {
+"torporImmune": true
+},
+"Cnidaria": {
+"canDamage": [
+"Thatch",
+"Greenhouse"
+],
+"torporImmune": true
+},
+"Dodo Wyvern": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone",
+"Metal",
+"Tek"
+],
+"dragWeight": 1000,
+"torporImmune": true
+},
+"Dragon": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone",
+"Metal",
+"Tek"
+],
+"dragWeight": 1000,
+"torporImmune": true
+},
+"Jug Bug": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood"
+],
+"torporImmune": true
+},
+"Ice Titan": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone",
+"Metal",
+"Tek"
+],
+"dragWeight": 6000,
+"torporImmune": true
+},
+"Forest Titan": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone",
+"Metal",
+"Tek"
+],
+"dragWeight": 6000,
+"torporImmune": true
+},
+"Desert Titan": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone",
+"Metal",
+"Tek"
+],
+"torporImmune": true
+},
+"King Titan": {
+"torporImmune": true
+},
+"Summoner": {
+"dragWeight": 1000,
+"torporImmune": true
+},
+"Fenrir": {
+"dragWeight": 180
+},
+"Megapithecus": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone",
+"Metal",
+"Tek"
+],
+"dragWeight": 1200,
+"torporImmune": true
+},
+"Overseer": {
+"dragWeight": 1000,
+"torporImmune": true
+},
+"Rockwell": {
+"torporImmune": true
+},
+"Crystal Wyvern Queen": {
+"dragWeight": 1110,
+"torporImmune": true
+},
+"Dinopithecus King": {
+"torporImmune": true
+},
+"Fenrisulfr": {
+"torporImmune": true
+},
+"Manticore": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone"
+],
+"dragWeight": 1000,
+"torporImmune": true
+},
+"Ammonite": {
+"torporImmune": true
+},
+"Attack Drone": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood"
+],
+"dragWeight": 149,
+"torporImmune": true
+},
+"Deathworm": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone"
+],
+"dragWeight": 1000,
+"torporImmune": true
+},
+"Defense Unit": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone",
+"Metal",
+"Tek"
+],
+"dragWeight": 300,
+"torporImmune": true
+},
+"DodoRex": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone",
+"Metal",
+"Tek"
+],
+"dragWeight": 1000,
+"torporImmune": true
+},
+"Eurypterid": {
+"canDamage": [
+"Thatch",
+"Greenhouse"
+],
+"torporImmune": true
+},
+"GachaClaus": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone"
+],
+"dragWeight": 350,
+"torporImmune": false
+},
+"Hati and Sköll": {
+"torporImmune": true
+},
+"Iceworm Male": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone"
+],
+"torporImmune": true
+},
+"Insect Swarm": {
+"dragWeight": 70,
+"torporImmune": true
+},
+"Lava Elemental": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone"
+],
+"torporImmune": true
+},
+"Leedsichthys": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood"
+],
+"dragWeight": 1300,
+"torporImmune": true
+},
+"Macrophage": {
+"dragWeight": 70,
+"torporImmune": true
+},
+"Meganeura": {
+"canDamage": [
+"Thatch",
+"Greenhouse"
+],
+"torporImmune": true
+},
+"Nameless": {
+"canDamage": [
+"Thatch",
+"Greenhouse"
+]
+},
+"Seeker": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood"
+],
+"torporImmune": true
+},
+"Steinbjörn": {
+"torporImmune": true
+},
+"Super Turkey": {
+"dragWeight": 1000,
+"torporImmune": true
+},
+"Titanomyrma": {
+"canDamage": [
+"Thatch",
+"Greenhouse"
+],
+"torporImmune": true
+},
+"Beyla": {
+"torporImmune": true
+},
+"Iceworm Queen": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone"
+],
+"torporImmune": true
+},
+"Rockwell Prime": {
+"torporImmune": true
+},
+"Alpha Basilisk": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone"
+],
+"dragWeight": 425,
+"torporImmune": true
+},
+"Alpha Blood Crystal Wyvern": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone"
+],
+"dragWeight": 416,
+"torporImmune": true
+},
+"Alpha Carnotaurus": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone"
+],
+"dragWeight": 250,
+"torporImmune": true
+},
+"Alpha Deathworm": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone"
+],
+"dragWeight": 1000,
+"torporImmune": true
+},
+"Alpha Fire Wyvern": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone"
+],
+"dragWeight": 555,
+"torporImmune": false
+},
+"Alpha Karkinos": {
+"dragWeight": 450,
+"torporImmune": true
+},
+"Alpha Leedsichthys": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood"
+],
+"dragWeight": 1300,
+"torporImmune": true
+},
+"Alpha Megalodon": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone"
+],
+"dragWeight": 250,
+"torporImmune": true
+},
+"Alpha Mosasaur": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone"
+],
+"dragWeight": 899,
+"torporImmune": true
+},
+"Alpha Raptor": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone"
+],
+"dragWeight": 400,
+"torporImmune": true
+},
+"Alpha Surface Reaper King": {
+"dragWeight": 525,
+"torporImmune": true
+},
+"Alpha T-Rex": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone"
+],
+"dragWeight": 550,
+"torporImmune": true
+},
+"Alpha Tusoteuthis": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone"
+],
+"dragWeight": 1500,
+"torporImmune": true
+},
+"Alpha X-Triceratops": {
+"dragWeight": 450,
+"torporImmune": true
+},
+"Alpha Hulking Revenant": {
+"torporImmune": true
+},
+"Alpha Ossidon": {
+"torporImmune": true
+},
+"Bunny Oviraptor": {
+"canDamage": [
+"Thatch"
+],
+"dragWeight": 40,
+"torporImmune": true
+},
+"Revenant": {
+"torporImmune": true
+},
+"Lost King": {
+"torporImmune": true
+},
+"Lost Queen": {
+"torporImmune": true
+},
+"Natrix": {
+"torporImmune": true
+},
+"Thodes": {
+"torporImmune": true
+},
+"Thanatos": {
+"torporImmune": true
+},
+"Kirayli": {
+"torporImmune": true
+},
+"Hydraskos": {
+"torporImmune": true
+},
+"Pulmonoscorpius Monarch": {
+"torporImmune": true
+},
+"Minotarchos": {
+"torporImmune": true
+},
+"Grendel": {
+"torporImmune": true
+},
+"Nunatak": {
+"torporImmune": true
+},
+"Moeder": {
+"dragWeight": 7500,
+"torporImmune": true
+},
+"Abyssalus": {
+"torporImmune": true
+},
+"Shallocis": {
+"torporImmune": true
+},
+"Colossus": {
+"torporImmune": true
+},
+"Kroaratos": {
+"torporImmune": true
+},
+"Enraged Corrupted Rex": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood",
+"Adobe",
+"Stone",
+"Metal",
+"Tek"
+],
+"dragWeight": 550,
+"torporImmune": true
+},
+"Alpha Palaeoctopus": {
+"torporImmune": true
+},
+"Yeti": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood"
+],
+"dragWeight": 150,
+"torporImmune": false
+},
+"Light Bug": {
+"canDamage": [
+"Thatch",
+"Greenhouse",
+"Wood"
+],
+"torporImmune": true
+}
+},
+"drops": {
+"Broodmother Lysrix": {
+"Harvests": [
+"Chitin",
+"Organic Polymer",
+"Raw Meat",
+"Raw Prime Meat"
+]
+},
+"Corrupted Master Controller": {
+"": [
+"Master Controller Trophy",
+"VR Boss Flag"
+]
+},
+"Cnidaria": {
+"": [
+"Bio Toxin"
+]
+},
+"Dodo Wyvern": {
+"": [
+"DodoWyvern Mask Skin",
+"Hide",
+"Raw Meat",
+"Raw Prime Meat",
+"Vampire Eyes Skin",
+"Werewolf Mask Skin"
+]
+},
+"Dragon": {
+"Harvests": [
+"Hide",
+"Raw Meat"
+]
+},
+"Jug Bug": {
+"": [
+"Chitin",
+"Raw Meat"
+]
+},
+"Ice Titan": {
+"Harvest": [
+"Corrupted Nodule",
+"Hide",
+"Pelt",
+"Raw Meat",
+"Raw Prime Meat"
+]
+},
+"Forest Titan": {
+"Harvest": [
+"Corrupted Nodule",
+"Fungal Wood",
+"Thatch"
+]
+},
+"Desert Titan": {
+"Harvest": [
+"Corrupted Nodule",
+"Hide",
+"Raw Meat",
+"Raw Prime Meat"
+]
+},
+"King Titan": {},
+"Fenrir": {
+"": [
+"Hide",
+"Raw Meat"
+]
+},
+"Megapithecus": {
+"Harvests": [
+"Hide",
+"Raw Meat"
+]
+},
+"Crystal Wyvern Queen": {
+"": [
+"Crystal Wyvern Queen Flag",
+"Crystal Wyvern Queen Trophy",
+"Element"
+]
+},
+"Dinopithecus King": {
+"": [
+"Dinopithecus King Flag",
+"Dinopithecus King Trophy",
+"Element"
+]
+},
+"Ammonite": {
+"": [
+"Ammonite Bile",
+"Black Pearl",
+"Chitin",
+"Oil",
+"Raw Meat",
+"Silica Pearls"
+]
+},
+"Attack Drone": {
+"": [
+"Element"
+]
+},
+"Deathworm": {
+"Harvest": [
+"Deathworm Horn",
+"Hide",
+"Keratin",
+"Raw Meat",
+"Raw Prime Meat"
+],
+"Random Special Loot": [
+"AnglerGel",
+"Black Pearls",
+"Leech Blood",
+"Organic Polymer"
+]
+},
+"Defense Unit": {},
+"DodoRex": {
+"": [
+"DodoRex Mask Skin",
+"Hide",
+"Raw Meat",
+"Raw Prime Meat"
+]
+},
+"Eurypterid": {
+"": [
+"Black Pearl",
+"Chitin",
+"Oil",
+"Raw Meat",
+"Silica Pearls"
+]
+},
+"Hati and Sköll": {
+"": [
+"Hati Relic",
+"Sköll Relic",
+"2*15 × Element"
+]
+},
+"Iceworm Male": {
+"Harvest": [
+"Hide",
+"Keratin",
+"Raw Meat",
+"Raw Prime Meat",
+"Deathworm Horn"
+],
+"Random Special Loot": [
+"AnglerGel",
+"Black Pearls",
+"Leech Blood",
+"Organic Polymer"
+]
+},
+"Insect Swarm": {
+"": [
+"Chitin",
+"Raw Meat"
+]
+},
+"Lava Elemental": {
+"": [
+"Crystal",
+"Metal",
+"Obsidian",
+"Oil",
+"Stone",
+"Sulfur"
+]
+},
+"Leedsichthys": {
+"": [
+"Hide",
+"Raw Fish Meat",
+"Raw Prime Fish Meat"
+]
+},
+"Love Bug": {
+"": [
+"Chitin",
+"Raw Meat"
+]
+},
+"Meganeura": {
+"": [
+"Chitin",
+"Raw Meat"
+]
+},
+"Nameless": {
+"": [
+"Hide",
+"Nameless Venom",
+"Raw Meat"
+]
+},
+"Reindeer": {
+"": [
+"Hide",
+"Raw Meat"
+],
+"Guaranteed Special Loot": [
+"Coal",
+"Mistletoe"
+]
+},
+"Seeker": {
+"": [
+"Berries",
+"Hide",
+"Mushrooms",
+"Oil",
+"Raw Meat",
+"Raw Prime Meat"
+]
+},
+"Steinbjörn": {
+"": [
+"Steinbjörn Relic",
+"Element"
+]
+},
+"Super Turkey": {
+"": [
+"Hide",
+"Raw Meat",
+"Wishbone"
+]
+},
+"Titanomyrma": {
+"": [
+"Cementing Paste",
+"Chitin",
+"Raw Meat"
+]
+},
+"Beyla": {
+"": [
+"Beyla Relic",
+"30 × Element",
+"Quality ranging from 3 to 7.",
+"Armors : SCUBA Flippers SCUBA Mask SCUBA Leggings SCUBA Tank Flak Boots Flak Gauntlets Flak Helmet Flak Leggings Flak Chestpiece Riot Boots Riot Gauntlets Riot Helmet Riot Leggings Riot Chestpiece Hazard Suit Boots Hazard Suit Hat Hazard Suit Pants Hazard Suit Shirt Hazard Suit Gloves Metal Shield Riot Shield Glider Suit Skin",
+"SCUBA Flippers",
+"SCUBA Mask",
+"SCUBA Leggings",
+"SCUBA Tank",
+"Flak Boots",
+"Flak Gauntlets",
+"Flak Helmet",
+"Flak Leggings",
+"Flak Chestpiece",
+"Riot Boots",
+"Riot Gauntlets",
+"Riot Helmet",
+"Riot Leggings",
+"Riot Chestpiece",
+"Hazard Suit Boots",
+"Hazard Suit Hat",
+"Hazard Suit Pants",
+"Hazard Suit Shirt",
+"Hazard Suit Gloves",
+"Metal Shield",
+"Riot Shield",
+"Glider Suit Skin",
+"Weapons : Pike Sword Electric Prod Crossbow Compound Bow Pump-Action Shotgun Fabricated Pistol Assault Rifle Fabricated Sniper Rifle Harpoon Launcher Whip Flamethrower Chainsaw Climbing Pick Mining Drill Minigun",
+"Pike",
+"Sword",
+"Electric Prod",
+"Crossbow",
+"Compound Bow",
+"Pump-Action Shotgun",
+"Fabricated Pistol",
+"Assault Rifle",
+"Fabricated Sniper Rifle",
+"Harpoon Launcher",
+"Whip",
+"Flamethrower",
+"Chainsaw",
+"Climbing Pick",
+"Mining Drill",
+"Minigun",
+"Carnivore Saddles : Thylacoleo Saddle Daeodon Saddle Allosaurus Saddle Megatherium Saddle Rex Saddle Spino Saddle Yutyrannus Saddle Giganotosaurus Saddle Megalodon Saddle Mosasaurus Saddle Mosasaurus Platform Saddle Plesiosaur Saddle Plesiosaur Platform Saddle Tusoteuthis Saddle Basilisk Saddle Ravager Saddle Karkinos Saddle Rock Drake Saddle Snow Owl Saddle Argentavis Saddle Andrewsarchus Saddle Velonasaur Saddle Rock Golem Saddle Magmasaur Saddle Arthropluera Saddle Baryonyx Saddle Megalosaurus Saddle Megalania Saddle Carno Saddle Raptor Saddle Hyaenodon Meatpack Kaprosuchus Saddle Sarco Saddle Deinonychus Saddle Pulmonoscorpius Saddle Sabertooth Saddle Araneo Saddle Mantis Saddle Thorny Dragon Saddle",
+"Thylacoleo Saddle",
+"Daeodon Saddle",
+"Allosaurus Saddle",
+"Megatherium Saddle",
+"Rex Saddle",
+"Spino Saddle",
+"Yutyrannus Saddle",
+"Giganotosaurus Saddle",
+"Megalodon Saddle",
+"Mosasaurus Saddle",
+"Mosasaurus Platform Saddle",
+"Plesiosaur Saddle",
+"Plesiosaur Platform Saddle",
+"Tusoteuthis Saddle",
+"Basilisk Saddle",
+"Ravager Saddle",
+"Karkinos Saddle",
+"Rock Drake Saddle",
+"Snow Owl Saddle",
+"Argentavis Saddle",
+"Andrewsarchus Saddle",
+"Velonasaur Saddle",
+"Rock Golem Saddle",
+"Magmasaur Saddle",
+"Arthropluera Saddle",
+"Baryonyx Saddle",
+"Megalosaurus Saddle",
+"Megalania Saddle",
+"Carno Saddle",
+"Raptor Saddle",
+"Hyaenodon Meatpack",
+"Kaprosuchus Saddle",
+"Sarco Saddle",
+"Deinonychus Saddle",
+"Pulmonoscorpius Saddle",
+"Sabertooth Saddle",
+"Araneo Saddle",
+"Mantis Saddle",
+"Thorny Dragon Saddle",
+"Herbivore Saddles : Quetz Saddle Quetz Platform Saddle Bronto Platform Saddle Bronto Saddle Paracer Saddle Paracer Platform Saddle Therizinosaurus Saddle Woolly Rhino Saddle Mammoth Saddle Roll Rat Saddle Gacha Saddle Gasbags Saddle Tapejara Saddle Pteranodon Saddle Basilosaurus Saddle Ankylo Saddle Doedicurus Saddle Castoroides Saddle Megaloceros Saddle Stego Saddle Trike Saddle Pachyrhinosaurus Saddle Megachelon Platform Saddle Carbonemys Saddle Procoptodon Saddle Maewing Saddle Pachyrhinosaurus Saddle Paracer Saddle Chalicotherium Saddle Diplodocus Saddle Dire Bear Saddle Ichthyosaurus Saddle Equus Saddle Gallimimus Saddle Iguanodon Saddle Phiomia Saddle Phiomia Saddle Tropeognathus Saddle Beelzebufo Saddle",
+"Quetz Saddle",
+"Quetz Platform Saddle",
+"Bronto Platform Saddle",
+"Bronto Saddle",
+"Paracer Saddle",
+"Paracer Platform Saddle",
+"Therizinosaurus Saddle",
+"Woolly Rhino Saddle",
+"Mammoth Saddle",
+"Roll Rat Saddle",
+"Gacha Saddle",
+"Gasbags Saddle",
+"Tapejara Saddle",
+"Pteranodon Saddle",
+"Basilosaurus Saddle",
+"Ankylo Saddle",
+"Doedicurus Saddle",
+"Castoroides Saddle",
+"Megaloceros Saddle",
+"Stego Saddle",
+"Trike Saddle",
+"Pachyrhinosaurus Saddle",
+"Megachelon Platform Saddle",
+"Carbonemys Saddle",
+"Procoptodon Saddle",
+"Maewing Saddle",
+"Pachyrhinosaurus Saddle",
+"Paracer Saddle",
+"Chalicotherium Saddle",
+"Diplodocus Saddle",
+"Dire Bear Saddle",
+"Ichthyosaurus Saddle",
+"Equus Saddle",
+"Gallimimus Saddle",
+"Iguanodon Saddle",
+"Phiomia Saddle",
+"Phiomia Saddle",
+"Tropeognathus Saddle",
+"Beelzebufo Saddle"
+]
+},
+"Iceworm Queen": {
+"": [
+"Iceworm Queen Trophy",
+"Alpha Deathworm Trophy",
+"AnglerGel",
+"Black Pearl",
+"Deathworm Horn",
+"Hide",
+"Keratin",
+"Leech Blood",
+"Manticore Helmet Skin",
+"Organic Polymer",
+"Raw Meat",
+"Raw Prime Meat"
+]
+},
+"Rockwell Prime": {},
+"Alpha Basilisk": {
+"": [
+"Alpha Basilisk Fang",
+"Basilisk Scale",
+"Hide",
+"Raw Meat",
+"Raw Prime Meat"
+]
+},
+"Alpha Blood Crystal Wyvern": {
+"Harvest": [
+"Crystal",
+"Hide",
+"Raw Prime Meat"
+],
+"Guaranteed Special Loot": [
+"Alpha Crystal Talon",
+"Primal Crystal",
+"Wyvern Gloves Skin"
+]
+},
+"Alpha Carnotaurus": {
+"Harvest": [
+"Hide",
+"Keratin",
+"Raw Prime Meat"
+],
+"Guaranteed Special Loot": [
+"Alpha Carnotaurus Arm",
+"Rex Bone Helmet Skin"
+]
+},
+"Alpha Deathworm": {
+"Harvest": [
+"Hide",
+"Keratin",
+"Raw Meat",
+"Raw Prime Meat"
+],
+"Random Special Loot": [
+"AnglerGel",
+"Black Pearls",
+"Leech Blood",
+"Organic Polymer"
+],
+"Guaranteed Special Loot": [
+"Alpha Deathworm Trophy",
+"Manticore Helmet Skin"
+]
+},
+"Alpha Fire Wyvern": {
+"": [
+"Raw Prime Meat",
+"Wyvern Gloves Skin",
+"Wyvern Milk (Must loot the dead Alpha Wyvern's inventory. Always gives 50)",
+"Alpha Wyvern Trophy"
+]
+},
+"Alpha Karkinos": {
+"": [
+"Alpha Karkinos Claw",
+"Chitin",
+"Organic Polymer",
+"Raw Meat"
+]
+},
+"Alpha Leedsichthys": {
+"Harvest": [
+"Hide",
+"Raw Fish Meat",
+"Raw Prime Fish Meat"
+],
+"Guaranteed Special Loot": [
+"Alpha Leedsichthys Blubber",
+"Captain's Hat Skin"
+]
+},
+"Alpha Megalodon": {
+"Harvest": [
+"Raw Prime Fish Meat"
+],
+"Guaranteed Special Loot": [
+"Alpha Megalodon Fin"
+]
+},
+"Alpha Mosasaur": {
+"Harvest": [
+"Fishing Rod",
+"Raw Prime Fish Meat",
+"Raw Prime Meat"
+],
+"Guaranteed Special Loot": [
+"Alpha Mosasaur Tooth",
+"100 × Black Pearl",
+"Fireworks Rocket Launcher Skin"
+]
+},
+"Alpha Raptor": {
+"Harvest": [
+"Hide",
+"Raw Prime Meat"
+],
+"Guaranteed Special Loot": [
+"Alpha Raptor Claw",
+"Rex Bone Helmet Skin"
+]
+},
+"Alpha Surface Reaper King": {
+"": [
+"Alpha Reaper King Barb",
+"Hide",
+"Raw Meat"
+]
+},
+"Alpha T-Rex": {
+"Harvest": [
+"Hide",
+"Raw Prime Meat"
+],
+"Guaranteed Special Loot": [
+"Alpha Rex Trophy",
+"Alpha Tyrannosaur Tooth",
+"Trike Bone Helmet Skin"
+]
+},
+"Alpha Tusoteuthis": {
+"Harvest": [
+"Absorbent Substrate",
+"Fishing Rod",
+"Keratin",
+"Raw Fish Meat",
+"Raw Prime Fish Meat"
+],
+"Guaranteed Special Loot": [
+"Alpha Tusoteuthis Eye",
+"Black Pearl",
+"Tusoteuthis Tentacle"
+]
+},
+"Alpha X-Triceratops": {
+"": [
+"Alpha X-Triceratops Skull"
+]
+},
+"Alpha Hulking Revenant": {
+"": [
+"Alpha Zombie Brains"
+]
+},
+"Alpha Ossidon": {
+"": [
+"Hide",
+"Raw Prime Meat",
+"Alpha Ossidon Skull"
+]
+},
+"Bunny Oviraptor": {
+"": [
+"Hide",
+"Raw Meat"
+]
+},
+"Neophyte": {
+"": [
+"Hide",
+"Neophyte Horns",
+"Raw Meat"
+]
+},
+"Lost King": {
+"Guaranteed Loot": [
+"Requires the defeat of the Lost Queen as well to receive all these rewards:"
+]
+},
+"Natrix": {
+"Harvests": [
+"Chitin",
+"Raw Meat",
+"Raw Prime Meat"
+]
+},
+"Kirayli": {
+"": [
+"Raw Meat",
+"Hide"
+]
+},
+"Pulmonoscorpius Monarch": {
+"": [
+"Raw Meat",
+"Raw Prime Meat",
+"Hide",
+"Keratin",
+"Nameless Venom"
+]
+},
+"Minotarchos": {
+"Guaranteed Loot": [
+"Artifact of the Strong",
+"30 Element"
+]
+},
+"Grendel": {
+"": [
+"Grendel Flag",
+"Grendel Trophy",
+"Element"
+]
+},
+"Moeder": {
+"": [
+"Moeder Flag",
+"Moeder Trophy"
+]
+},
+"Alpha Ice Wyvern": {
+"": [
+"Hide",
+"Raw Prime Meat",
+"Sulfur"
+]
+},
+"Alpha Lightning Wyvern": {
+"": [
+"Hide",
+"Raw Prime Meat",
+"Sulfur"
+],
+"Guaranteed Special Loot": [
+"Lightning Talon",
+"An assortment of basic gear with varying quality."
+]
+},
+"Alpha Poison Wyvern": {
+"": [
+"Hide",
+"Raw Prime Meat",
+"Sulfur"
+],
+"Guaranteed Special Loot": [
+"Poison Talon",
+"An assortment of basic gear with varying quality."
+]
+},
+"Colossus": {
+"Guaranteed Drops": [
+"30 Element"
+]
+},
+"Kroaratos": {
+"Guaranteed Drops": [
+"60 Element",
+"Boaratos Spartan Saddle Skin"
+]
+},
+"Enraged Corrupted Rex": {
+"Harvest": [
+"Corrupted Nodule",
+"Hide",
+"Raw Meat",
+"Raw Prime Meat"
+],
+"Guaranteed Special Loot": [
+"Alpha Tyrannosaur Tooth",
+"Corrupt Heart"
+]
+},
+"Abominable Snowman": {
+"": [
+"Hide",
+"Raw Meat"
+],
+"Guaranteed Special Loot": [
+"Coal",
+"Mistletoe"
+]
+},
+"Santa's Big Helper": {
+"": [
+"Hide",
+"Raw Meat"
+],
+"Guaranteed Special Loot": [
+"Coal",
+"Mistletoe"
+]
+},
+"Jerboa Elf": {
+"": [
+"Hide",
+"Raw Meat"
+],
+"Guaranteed Special Loot": [
+"Coal",
+"Mistletoe"
+]
+},
+"Pegomastax Grouch": {
+"": [
+"Hide",
+"Raw Meat"
+],
+"Guaranteed Special Loot": [
+"Coal",
+"Mistletoe"
+]
+},
+"Flovis": {
+"": [
+"Fiber",
+"Rare Flower",
+"Fiber",
+"Flovis Seed"
+]
+},
+"Alpha Palaeoctopus": {
+"": [
+"Chitin",
+"Raw Fish Meat",
+"Raw Prime Fish Meat",
+"Absorbent Substrate",
+"Black Pearl",
+"Prismatic Ink"
+]
+},
+"Yeti": {
+"": [
+"Hide",
+"Raw Meat"
+]
+},
+"Light Bug": {
+"": [
+"Cementing Paste",
+"Chitin",
+"Raw Meat",
+"Raw Prime Meat"
+]
+}
+},
+"corruptedTabs": {
+"Corrupted Arthropluera": {
+"": [
+"Chitin",
+"Corrupted Nodule",
+"Raw Meat"
+]
+},
+"Corrupted Carnotaurus": {
+"": [
+"Corrupted Nodule",
+"Hide",
+"Raw Meat"
+]
+},
+"Corrupted Chalicotherium": {
+"": [
+"Corrupted Nodule",
+"Hide",
+"Raw Meat"
+]
+},
+"Corrupted Dilophosaur": {
+"Random Special Loot": [
+"Corrupted Nodule",
+"Hide",
+"Raw Meat",
+"Nerdry Glasses Skin"
+]
+},
+"Corrupted Giganotosaurus": {
+"Harvest": [
+"Corrupted Nodule",
+"Hide",
+"Raw Meat",
+"Raw Prime Meat"
+],
+"Special Loot": [
+"7.4% Corrupt Heart",
+"92.5% Giganotosaurus Heart"
+]
+},
+"Corrupted Paraceratherium": {
+"": [
+"Corrupted Nodule",
+"Hide",
+"Raw Meat",
+"Raw Prime Meat"
+],
+"Random Special Loot": [
+"Corrupt Heart"
+]
+},
+"Corrupted Pteranodon": {
+"": [
+"Corrupted Nodule",
+"Hide",
+"Raw Meat"
+]
+},
+"Corrupted Raptor": {
+"": [
+"Corrupted Nodule",
+"Hide",
+"Raw Meat"
+]
+},
+"Corrupted Rex": {
+"Harvest": [
+"Corrupted Nodule",
+"Hide",
+"Raw Meat",
+"Raw Prime Meat"
+],
+"Guaranteed Special Loot": [
+"Tyrannosaurus Arm"
+],
+"Random Special Loot": [
+"Corrupt Heart"
+]
+},
+"Corrupted Rock Drake": {
+"Guaranteed Special Loot": [
+"Corrupted Nodule",
+"Hide",
+"Raw Meat",
+"Rock Drake Feather"
+]
+},
+"Corrupted Spinosaurus": {
+"Harvest": [
+"Corrupted Nodule",
+"Hide",
+"Raw Meat",
+"Raw Prime Meat"
+],
+"Guaranteed Special Loot": [
+"Spinosaurus Sail"
+],
+"Random Special Loot": [
+"Corrupt Heart"
+]
+},
+"Corrupted Stegosaurus": {
+"": [
+"Corrupted Nodule",
+"Hide",
+"Keratin",
+"Raw Meat"
+]
+},
+"Corrupted Triceratops": {
+"": [
+"Corrupted Nodule",
+"Hide",
+"Keratin",
+"Raw Meat"
+]
+},
+"Corrupted Wyvern": {
+"Guaranteed Special Loot": [
+"Corrupted Nodule",
+"Hide",
+"Raw Meat",
+"Raw Prime Meat",
+"Fire Talon"
+],
+"Random Special Loot": [
+"Corrupt Heart"
+]
+}
+},
+"sections": {
+"Drathorak": {
+"Tribute Requirements [ edit | edit source ]": {
+"tables": [
+[
+[
+"Item Required",
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"55",
+"70",
+"95"
+],
+[
+"Corrupted Alchemy Crystal",
+"3",
+"8",
+"15"
+],
+[
+"Gold Ingot",
+"25",
+"50",
+"100"
+],
+[
+"Zuffin Scales",
+"5",
+"-",
+"-"
+],
+[
+"Qilin Scales",
+"5",
+"-",
+"-"
+],
+[
+"Silvanor Scales",
+"5",
+"-",
+"-"
+],
+[
+"Pyraxus Scales",
+"-",
+"10",
+"-"
+],
+[
+"Lumina Scales",
+"-",
+"10",
+"-"
+],
+[
+"Nanuqo Scales",
+"-",
+"10",
+"-"
+],
+[
+"Vitryon Scales",
+"-",
+"10",
+"-"
+],
+[
+"Umbra Scales",
+"-",
+"-",
+"10"
+],
+[
+"Xeranox Scales",
+"-",
+"-",
+"10"
+],
+[
+"Khoron Quartz Scales",
+"-",
+"-",
+"5"
+],
+[
+"Khoron Toxic Scales",
+"-",
+"-",
+"5"
+]
+]
+],
+"txt": "The following items are needed to open a portal to Drathorak:"
+},
+"Drops [ edit | edit source ]": {
+"items": [
+"You only have a 25% chance on Gamma, 50% on Beta, or a 75% chance on Alpha to receive a tamed Drathorak. Your chance is always 100% in Single Player ."
+],
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Drathorak Flag",
+"1",
+"1",
+"1"
+],
+[
+"Drathorak Trophy",
+"1",
+"1",
+"1"
+],
+[
+"Element",
+"100",
+"400",
+"750"
+],
+[
+"Drathorak",
+"1",
+"1",
+"1"
+]
+]
+]
+},
+"Unlocks [ edit | edit source ]": {
+"tabs": {
+"Gamma": {
+"items": [
+"Tek Generator",
+"Tek Trough",
+"Tek Replicator",
+"Tek Gauntlets",
+"Tek Leggings",
+"Tek Boots",
+"Tek Dedicated Storage",
+"Small Tek Teleporter"
+]
+},
+"Beta": {
+"items": [
+"Tek Generator",
+"Tek Trough",
+"Tek Replicator",
+"Tek Gauntlets",
+"Tek Leggings",
+"Tek Boots",
+"Tek Dedicated Storage",
+"Tek Rifle",
+"Tek Turret",
+"Tek Helmet",
+"Medium Tek Teleporter",
+"Small Tek Teleporter",
+"Tek Chestpiece"
+]
+},
+"Alpha": {
+"items": [
+"Tek Generator",
+"Tek Trough",
+"Tek Replicator",
+"Tek Gauntlets",
+"Tek Leggings",
+"Tek Boots",
+"Tek Dedicated Storage",
+"Tek Rifle",
+"Tek Turret",
+"Tek Helmet",
+"Large Tek Teleporter",
+"Medium Tek Teleporter",
+"Small Tek Teleporter",
+"Tek Chestpiece",
+"Tek Forcefield"
+]
+}
+}
+}
+},
+"Nunatak": {
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item Required",
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"70",
+"80",
+"90"
+],
+[
+"Artifact of the Clever",
+"1"
+],
+[
+"Artifact of the Cunning",
+"1"
+],
+[
+"Artifact of the Devious",
+"1"
+],
+[
+"Artifact of the Devourer",
+"1"
+],
+[
+"Artifact of the Hunter",
+"1"
+],
+[
+"Artifact of the Immune",
+"1"
+],
+[
+"Artifact of the Massive",
+"1"
+],
+[
+"Artifact of the Pack",
+"1"
+],
+[
+"Artifact of the Skylord",
+"1"
+],
+[
+"Artifact of the Strong",
+"1"
+],
+[
+"Argentavis Talon",
+"",
+"10",
+"25"
+],
+[
+"Basilosaurus Blubber",
+"",
+"5",
+"10"
+],
+[
+"Megalania Toxin",
+"",
+"10",
+"25"
+],
+[
+"Megalodon Tooth",
+"",
+"10",
+"25"
+],
+[
+"Sarcosuchus Skin",
+"",
+"10",
+"25"
+],
+[
+"Sauropod Vertebra",
+"",
+"10",
+"25"
+],
+[
+"Spinosaurus Sail",
+"",
+"10",
+"25"
+],
+[
+"Thylacoleo Hook-Claw",
+"",
+"10",
+"25"
+],
+[
+"Titanoboa Venom",
+"",
+"10",
+"25"
+],
+[
+"Tusoteuthis Tentacle",
+"",
+"10",
+"25"
+]
+]
+],
+"txt": "The following items are needed to summon Nunatak:"
+},
+"Unlocks": {
+"tabs": {
+"Gamma": {
+"items": [
+"Tek Replicator",
+"Small Tek Teleporter",
+"Tek Behemoth Cellar Door",
+"Tek Behemoth Gate",
+"Tek Behemoth Gateway",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Leggings",
+"Tek Light",
+"Megalodon Tek Saddle",
+"Rex Tek Saddle",
+"Tapejara Tek Saddle",
+"Tek Trough"
+]
+},
+"Beta": {
+"items": [
+"Tek Replicator",
+"Small Tek Teleporter",
+"Medium Tek Teleporter",
+"Tek Behemoth Cellar Door",
+"Tek Behemoth Gate",
+"Tek Behemoth Gateway",
+"Tek Dedicated Storage",
+"Tek Doors & Windows",
+"Tek Fence Foundation & Support",
+"Tek Forcefield",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Leggings",
+"Tek Light",
+"Megalodon Tek Saddle",
+"Rex Tek Saddle",
+"Tapejara Tek Saddle",
+"Tek Rifle",
+"Tek Roof, Ramp & Stairs",
+"Tek Sword",
+"Tek Transmitter",
+"Tek Trough",
+"Vacuum Compartment & Moonpool"
+]
+},
+"Alpha": {
+"items": [
+"Tek Replicator",
+"Small Tek Teleporter",
+"Medium Tek Teleporter",
+"Large Tek Teleporter",
+"Tek Behemoth Cellar Door",
+"Tek Behemoth Gate",
+"Tek Behemoth Gateway",
+"Tek Chestpiece",
+"Tek Cloning Chamber",
+"Tek Dedicated Storage",
+"Tek Doors & Windows",
+"Tek Fence Foundation & Support",
+"Tek Forcefield",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Grenade",
+"Tek Leggings",
+"Tek Light",
+"Megalodon Tek Saddle",
+"Rex Tek Saddle",
+"Tapejara Tek Saddle",
+"Tek Rifle",
+"Tek Roof, Ramp & Stairs",
+"Tek Shield",
+"Tek Sword",
+"Tek Transmitter",
+"Tek Trough",
+"Vacuum Compartment & Moonpool"
+]
+}
+}
+}
+},
+"Rockwell": {
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item",
+"Quantity"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"60",
+"75",
+"100"
+],
+[
+"Artifact of the Depths",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Shadows",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Stalker",
+"1",
+"1",
+"1"
+],
+[
+"Basilisk Scale",
+"-",
+"4",
+"8"
+],
+[
+"Nameless Venom",
+"-",
+"12",
+"20"
+],
+[
+"Reaper Pheromone Gland",
+"-",
+"2",
+"7"
+],
+[
+"Rock Drake Feather",
+"-",
+"2",
+"7"
+],
+[
+"Alpha Basilisk Fang",
+"-",
+"-",
+"1"
+],
+[
+"Alpha Karkinos Claw",
+"-",
+"-",
+"1"
+],
+[
+"Alpha Reaper King Barb",
+"-",
+"-",
+"1"
+]
+]
+],
+"txt": "The following items are needed to open the Aberration Portal: Tribute Spawn Commands Uses these commands to give yourself all the items needed for tribute:"
+},
+"Drops": {
+"items": [
+"[Guaranteed Loot]"
+],
+"tabs": {
+"ARK: Survival Ascended": {
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Element",
+"48",
+"132",
+"264"
+],
+[
+"Rockwell Flag",
+"1",
+"1",
+"1"
+],
+[
+"Gamma Rockwell Trophy",
+"1",
+"",
+""
+],
+[
+"Beta Rockwell Trophy",
+"",
+"1",
+""
+],
+[
+"Alpha Rockwell Trophy",
+"",
+"",
+"1"
+],
+[
+"Chibi",
+"1",
+"2",
+"3"
+],
+[
+"Cute Dino Helmet Skin",
+"1",
+"1",
+"1"
+],
+[
+"Bulbdog Mask Skin",
+"1",
+"1",
+"1"
+],
+[
+"Otter Mask Skin",
+"1",
+"1",
+"1"
+],
+[
+"Chili Helmet Skin",
+"",
+"1",
+"1"
+],
+[
+"Decorative Ravager Saddle Skin",
+"",
+"1",
+"1"
+],
+[
+"Scary Skull Helmet Skin",
+"",
+"",
+"1"
+]
+]
+],
+"txt": "The Rockwell Trophy is rewarded when dealing the killing blow as well as in the element crates, likely a bug. For information on the rarity of the Chibis check the page Chibi-Pets."
+}
+}
+},
+"Unlocks": {
+"tabs": {
+"ARK: Survival Ascended": {
+"tabs": {
+"Gamma": {
+"items": [
+"Gamma Aberrant Implant",
+"Small Tek Teleporter",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Sleeping Pod",
+"Tek Trough"
+]
+},
+"Beta": {
+"items": [
+"Beta Aberrant Implant",
+"Medium Tek Teleporter",
+"Rock Drake Tek Saddle",
+"Small Tek Teleporter",
+"Tek Boots",
+"Tek Chestpiece",
+"Tek Dedicated Storage",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Sleeping Pod",
+"Tek Trough"
+]
+},
+"Alpha": {
+"items": [
+"Alpha Aberrant Implant",
+"Large Tek Teleporter",
+"Medium Tek Teleporter",
+"Rex Tek Saddle",
+"Rock Drake Tek Saddle",
+"Small Tek Teleporter",
+"Tek Boots",
+"Tek Chestpiece",
+"Tek Cloning Chamber",
+"Tek Dedicated Storage",
+"Tek Forcefield",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Railgun",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Sleeping Pod",
+"Tek Trough"
+]
+}
+}
+}
+}
+}
+},
+"Dragon": {
+"Tribute Requirements": {
+"tabs": {
+"Any map": {
+"tables": [
+[
+[
+"Item",
+"Quantity"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"55",
+"75",
+"100"
+],
+[
+"Artifact of the Cunning",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Immune",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Skylord",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Strong",
+"1",
+"1",
+"1"
+],
+[
+"Allosaurus Brain",
+"-",
+"5",
+"10"
+],
+[
+"Basilosaurus Blubber",
+"-",
+"5",
+"10"
+],
+[
+"Giganotosaurus Heart",
+"-",
+"1",
+"2"
+],
+[
+"Tusoteuthis Tentacle",
+"-",
+"5",
+"10"
+],
+[
+"Tyrannosaurus Arm",
+"-",
+"5",
+"15"
+],
+[
+"Yutyrannus Lungs",
+"-",
+"5",
+"10"
+]
+]
+]
+},
+"Fjordur": {
+"tables": [
+[
+[
+"Item",
+"Quantity"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"55",
+"75",
+"100"
+],
+[
+"Hati Relic",
+"1",
+"1",
+"1"
+],
+[
+"Sköll Relic",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Cunning",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Immune",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Skylord",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Strong",
+"1",
+"1",
+"1"
+],
+[
+"Allosaurus Brain",
+"-",
+"5",
+"10"
+],
+[
+"Basilosaurus Blubber",
+"-",
+"5",
+"10"
+],
+[
+"Giganotosaurus Heart",
+"-",
+"1",
+"2"
+],
+[
+"Tusoteuthis Tentacle",
+"-",
+"5",
+"10"
+],
+[
+"Tyrannosaurus Arm",
+"-",
+"5",
+"15"
+],
+[
+"Yutyrannus Lungs",
+"-",
+"5",
+"10"
+]
+]
+]
+}
+},
+"txt": "The following items are needed to summon the Dragon: Tribute Spawn Commands Use these commands to give yourself all the items needed for tribute:"
+},
+"Drops": {
+"items": [
+"[Harvests]",
+"Hide",
+"Raw Meat",
+"[Guaranteed Loot]"
+],
+"tabs": {
+"ARK: Survival Ascended": {
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Element",
+"96",
+"264",
+"528"
+],
+[
+"Dragon Flag",
+"1",
+"1",
+"1"
+],
+[
+"Gamma Dragon Trophy",
+"1",
+"",
+""
+],
+[
+"Beta Dragon Trophy",
+"",
+"1",
+""
+],
+[
+"Alpha Dragon Trophy",
+"",
+"",
+"1"
+]
+]
+]
+}
+}
+},
+"Unlocks": {
+"tables": [
+[
+[
+"",
+"Master Survivor You defeated ARK's third Ultimate Life Form !"
+]
+]
+],
+"tabs": {
+"ARK: Survival Ascended": {
+"tabs": {
+"Gamma": {
+"items": [
+"Megalodon Tek Saddle",
+"Small Tek Teleporter",
+"Tapejara Tek Saddle",
+"Tek Behemoth Cellar Door",
+"Tek Behemoth Gate",
+"Tek Behemoth Gateway",
+"Tek Leggings",
+"Tek Replicator"
+]
+},
+"Beta": {
+"items": [
+"Medium Tek Teleporter",
+"Megalodon Tek Saddle",
+"Small Tek Teleporter",
+"Tapejara Tek Saddle",
+"Tek Behemoth Cellar Door",
+"Tek Behemoth Gate",
+"Tek Behemoth Gateway",
+"Tek Dedicated Storage",
+"Tek Doors & Windows",
+"Tek Fence Foundation & Support",
+"Tek Forcefield",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Roof, Ramp & Stairs",
+"Tek Transmitter",
+"Vacuum Compartment & Moonpool"
+]
+},
+"Alpha": {
+"items": [
+"Large Tek Teleporter",
+"Medium Tek Teleporter",
+"Megalodon Tek Saddle",
+"Small Tek Teleporter",
+"Tapejara Tek Saddle",
+"Tek Behemoth Cellar Door",
+"Tek Behemoth Gate",
+"Tek Behemoth Gateway",
+"Tek Chestpiece",
+"Tek Cloning Chamber",
+"Tek Dedicated Storage",
+"Tek Doors & Windows",
+"Tek Fence Foundation & Support",
+"Tek Forcefield",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Roof, Ramp & Stairs",
+"Tek Transmitter",
+"Vacuum Compartment & Moonpool"
+]
+}
+}
+}
+},
+"txt": "Achievements"
+}
+},
+"Dinopithecus King": {
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item Required",
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"55",
+"75",
+"100"
+],
+[
+"Artifact of the Cunning",
+"1",
+"-",
+"-"
+],
+[
+"Artifact of the Hunter",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Pack",
+"1",
+"-",
+"-"
+],
+[
+"Artifact of the Skylord",
+"1",
+"-",
+"-"
+],
+[
+"Artifact of the Brute",
+"-",
+"1",
+"-"
+],
+[
+"Artifact of the Immune",
+"-",
+"1",
+"-"
+],
+[
+"Artifact of the Strong",
+"-",
+"1",
+"-"
+],
+[
+"Artifact of the Devious",
+"-",
+"-",
+"1"
+],
+[
+"Artifact of the Devourer",
+"-",
+"-",
+"1"
+],
+[
+"Artifact of the Massive",
+"-",
+"-",
+"1"
+],
+[
+"Allosaurus Brain",
+"3",
+"-",
+"-"
+],
+[
+"Argentavis Talon",
+"5",
+"-",
+"-"
+],
+[
+"Sarcosuchus Skin",
+"5",
+"-",
+"-"
+],
+[
+"Therizino Claws",
+"3",
+"-",
+"5"
+],
+[
+"Titanoboa Venom",
+"5",
+"-",
+"-"
+],
+[
+"Basilisk Scale",
+"-",
+"2",
+"2"
+],
+[
+"Megalodon Tooth",
+"-",
+"5",
+"10"
+],
+[
+"Sauropod Vertebra",
+"-",
+"5",
+"-"
+],
+[
+"Spinosaurus Sail",
+"-",
+"2",
+"2"
+],
+[
+"Thylacoleo Hook-Claw",
+"-",
+"5",
+"-"
+],
+[
+"Giganotosaurus Heart",
+"-",
+"-",
+"1"
+],
+[
+"Megalania Toxin",
+"-",
+"-",
+"10"
+],
+[
+"Tusoteuthis Tentacle",
+"-",
+"-",
+"2"
+],
+[
+"Tyrannosaurus Arm",
+"-",
+"-",
+"5"
+],
+[
+"Yutyrannus Lungs",
+"-",
+"-",
+"2"
+]
+]
+]
+},
+"Drops": {
+"items": [
+"Dinopithecus King Flag",
+"Dinopithecus King Trophy",
+"Element"
+],
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Element",
+"80",
+"220",
+"440"
+]
+]
+]
+},
+"Unlocks": {
+"tabs": {
+"Gamma": {
+"items": [
+"Behemoth Tek Gate",
+"Behemoth Tek Gateway",
+"Tek Generator",
+"Tek Leggings",
+"Tek Light",
+"Tek Replicator",
+"Tek Triangle Ceiling",
+"Tek Triangle Foundation",
+"Tek Triangle Roof",
+"Tek Trough"
+]
+},
+"Beta": {
+"items": [
+"Behemoth Tek Gate",
+"Behemoth Tek Gateway",
+"Sloped Tek Roof",
+"Sloped Tek Wall Left",
+"Sloped Tek Wall Right",
+"Tek Boots",
+"Tek Dedicated Storage",
+"Tek Forcefield",
+"Tek Generator",
+"Tek Leggings",
+"Tek Light",
+"Tek Pillar",
+"Tek Ramp",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Staircase",
+"Tek Sword",
+"Tek Transmitter",
+"Tek Triangle Ceiling",
+"Tek Triangle Foundation",
+"Tek Triangle Roof",
+"Tek Trough"
+]
+},
+"Alpha": {
+"items": [
+"Behemoth Tek Gate",
+"Behemoth Tek Gateway",
+"Large Tek Wall",
+"Mosasaur Tek Saddle",
+"Sloped Tek Roof",
+"Sloped Tek Wall Left",
+"Sloped Tek Wall Right",
+"Tek Boots",
+"Tek Dedicated Storage",
+"Tek Forcefield",
+"Tek Generator",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Light",
+"Tek Pillar",
+"Tek Ramp",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Shield",
+"Tek Staircase",
+"Tek Sword",
+"Tek Teleporter",
+"Tek Transmitter",
+"Tek Triangle Ceiling",
+"Tek Triangle Foundation",
+"Tek Triangle Roof",
+"Tek Trough"
+]
+}
+}
+}
+},
+"Crystal Wyvern Queen": {
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item Required",
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"55",
+"75",
+"100"
+],
+[
+"Primal Crystal",
+"10",
+"20",
+"30"
+],
+[
+"Crystal Talon",
+"5",
+"10",
+"15"
+],
+[
+"Alpha Crystal Talon",
+"1",
+"3",
+"5"
+],
+[
+"Artifact of the Massive",
+"1",
+"-",
+"-"
+],
+[
+"Artifact of the Devious",
+"1",
+"-",
+"-"
+],
+[
+"Artifact of the Skylord",
+"1",
+"-",
+"-"
+],
+[
+"Artifact of the Immune",
+"1",
+"-",
+"-"
+],
+[
+"Artifact of the Brute",
+"1",
+"-",
+"-"
+],
+[
+"Artifact of the Depths",
+"-",
+"1",
+"-"
+],
+[
+"Artifact of the Hunter",
+"-",
+"1",
+"-"
+],
+[
+"Artifact of the Clever",
+"-",
+"1",
+"-"
+],
+[
+"Artifact of the Devourer",
+"-",
+"1",
+"-"
+],
+[
+"Artifact of the Strong",
+"-",
+"1",
+"-"
+],
+[
+"Artifact of the Cunning",
+"-",
+"1",
+"-"
+],
+[
+"Artifact of the Pack",
+"-",
+"-",
+"1"
+],
+[
+"Artifact of the Shadows",
+"-",
+"-",
+"1"
+],
+[
+"Artifact of the Stalker",
+"-",
+"-",
+"1"
+],
+[
+"Artifact of the Lost",
+"-",
+"-",
+"1"
+],
+[
+"Artifact of the Gatekeeper",
+"-",
+"-",
+"1"
+],
+[
+"Artifact of the Crag",
+"-",
+"-",
+"1"
+],
+[
+"Artifact of the Destroyer",
+"-",
+"-",
+"1"
+]
+]
+]
+},
+"Drops": {
+"items": [
+"Crystal Wyvern Queen Flag",
+"Crystal Wyvern Queen Trophy",
+"Element"
+],
+"tables": [
+[
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"40",
+"110",
+"220"
+]
+]
+]
+},
+"Unlocks": {
+"tabs": {
+"Gamma": {
+"items": [
+"Behemoth Tek Gate",
+"Behemoth Tek Gateway",
+"Tek Foundation",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Trough",
+"Tek Window",
+"Tek Windowframe"
+]
+},
+"Beta": {
+"items": [
+"Behemoth Tek Gate",
+"Behemoth Tek Gateway",
+"Tek Ceiling",
+"Tek Dedicated Storage",
+"Tek Double Door",
+"Tek Double Doorframe",
+"Tek Fence Foundation",
+"Tek Fence Support",
+"Tek Forcefield",
+"Tek Foundation",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Stairs",
+"Tek Transmitter",
+"Tek Trough",
+"Tek Wall",
+"Tek Window",
+"Tek Windowframe",
+"Vacuum Compartment"
+]
+},
+"Alpha": {
+"items": [
+"Behemoth Tek Gate",
+"Behemoth Tek Gateway",
+"Cloning Chamber",
+"Large Tek Wall",
+"Tek Ceiling",
+"Tek Chestpiece",
+"Tek Dedicated Storage",
+"Tek Double Door",
+"Tek Double Doorframe",
+"Tek Fence Foundation",
+"Tek Fence Support",
+"Tek Forcefield",
+"Tek Foundation",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Stairs",
+"Tek Teleporter",
+"Tek Transmitter",
+"Tek Trough",
+"Tek Wall",
+"Tek Window",
+"Tek Windowframe",
+"Vacuum Compartment",
+"Vacuum Compartment Moonpool"
+]
+}
+}
+}
+},
+"Lava Elemental": {
+"Drops": {
+"items": [
+"Crystal",
+"Metal",
+"Obsidian",
+"Oil",
+"Stone",
+"Sulfur"
+],
+"tabs": {
+"Overview": {
+"items": [
+"Araneo Saddle",
+"Beelzebufo Saddle",
+"Bronto Platform Saddle",
+"Compound Bow",
+"Crossbow",
+"Doedicurus Saddle",
+"Electric Prod",
+"Fabricated Sniper Rifle",
+"Fur Boots",
+"Fur Cap",
+"Fur Chestpiece",
+"Fur Gauntlets",
+"Fur Leggings",
+"Ghillie Boots",
+"Ghillie Chestpiece",
+"Ghillie Gauntlets",
+"Ghillie Leggings",
+"Ghillie Mask",
+"Giganotosaurus Saddle",
+"Megaloceros Saddle",
+"Metal Shield",
+"Metal Sickle",
+"Mosasaur Platform Saddle",
+"Mosasaur Saddle",
+"Pachy Saddle",
+"Paracer Platform Saddle",
+"Paracer Saddle",
+"Plesiosaur Platform Saddle",
+"Pump-Action Shotgun",
+"Quetz Platform Saddle",
+"Quetz Saddle",
+"Riot Boots",
+"Riot Chestpiece",
+"Riot Gauntlets",
+"Riot Helmet",
+"Riot Leggings",
+"Riot Shield",
+"SCUBA Flippers",
+"SCUBA Leggings",
+"SCUBA Mask",
+"SCUBA Tank",
+"Sword",
+"Wooden Club",
+"Wooden Shield"
+]
+},
+"Detailed": {
+"items": [
+"Quality range: 300% - 700%",
+"The Lava Golem contains at least 10 and at most 20 of the following items.",
+"[Lava Golem]",
+"[not used drops - with quality]",
+"Araneo Saddle",
+"Beelzebufo Saddle",
+"Bronto Platform Saddle",
+"Compound Bow",
+"Crossbow",
+"Doedicurus Saddle",
+"Electric Prod",
+"Fabricated Sniper Rifle",
+"Fur Boots",
+"Fur Cap",
+"Fur Chestpiece",
+"Fur Gauntlets",
+"Fur Leggings",
+"Ghillie Boots",
+"Ghillie Chestpiece",
+"Ghillie Gauntlets",
+"Ghillie Leggings",
+"Ghillie Mask",
+"Giganotosaurus Saddle",
+"Megaloceros Saddle",
+"Metal Shield",
+"Metal Sickle",
+"Mosasaur Platform Saddle",
+"Mosasaur Saddle",
+"Pachy Saddle",
+"Paracer Platform Saddle",
+"Paracer Saddle",
+"Plesiosaur Platform Saddle",
+"Pump-Action Shotgun",
+"Quetz Platform Saddle",
+"Quetz Saddle",
+"Riot Boots",
+"Riot Chestpiece",
+"Riot Gauntlets",
+"Riot Helmet",
+"Riot Leggings",
+"Riot Shield",
+"SCUBA Flippers",
+"SCUBA Leggings",
+"SCUBA Mask",
+"SCUBA Tank",
+"Sword",
+"Wooden Club",
+"Wooden Shield"
+],
+"txt": "The tier set \"LavaGolem\" contains exactly 1 of the following item entries. The item entry \"not used drops - with quality\" contains exactly 1 of the following items. as item or as blueprint"
+}
+}
+}
+},
+"Manticore": {
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item",
+"Quantity"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"55",
+"70",
+"95"
+],
+[
+"Fire Talon",
+"2",
+"10",
+"20"
+],
+[
+"Lightning Talon",
+"2",
+"10",
+"20"
+],
+[
+"Poison Talon",
+"2",
+"10",
+"20"
+],
+[
+"Artifact of the Gatekeeper",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Crag",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Destroyer",
+"1",
+"1",
+"1"
+]
+]
+],
+"txt": "The following items are needed to open the Scorched Earth Portal: Tribute Spawn Commands Uses these commands to give yourself all the items needed for tribute:"
+},
+"Drops": {
+"tabs": {
+"ARK: Survival Ascended": {
+"tabs": {
+"Scorched Earth": {
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Element",
+"68",
+"244",
+"514"
+],
+[
+"Manticore Flag",
+"1",
+"1",
+"1"
+],
+[
+"Gamma Manticore Trophy",
+"1",
+"",
+""
+],
+[
+"Beta Manticore Trophy",
+"",
+"1",
+""
+],
+[
+"Alpha Manticore Trophy",
+"",
+"",
+"1"
+],
+[
+"Chibi",
+"1",
+"2",
+"3"
+],
+[
+"Manticore Shield Skin",
+"1",
+"1",
+"1"
+],
+[
+"Thorny Dragon Vagabond Saddle Skin",
+"1",
+"",
+""
+],
+[
+"Safari Hat Skin",
+"1",
+"",
+""
+],
+[
+"Manticore Boots Skin",
+"1",
+"",
+""
+],
+[
+"Manticore Chestpiece Skin",
+"",
+"1",
+""
+],
+[
+"Manticore Gauntlets Skin",
+"",
+"1",
+""
+],
+[
+"Manticore Leggings Skin",
+"",
+"",
+"1"
+]
+]
+],
+"txt": "For information on the rarity of the Chibis check the page Chibi-Pets."
+},
+"Astraeos": {
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Element",
+"68",
+"244",
+"514"
+],
+[
+"Manticore Flag",
+"1",
+"1",
+"1"
+],
+[
+"Gamma Manticore Trophy",
+"1",
+"",
+""
+],
+[
+"Beta Manticore Trophy",
+"",
+"1",
+""
+],
+[
+"Alpha Manticore Trophy",
+"",
+"",
+"1"
+],
+[
+"Manticore Shield Skin",
+"1",
+"1",
+"1"
+],
+[
+"Thorny Dragon Vagabond Saddle Skin",
+"1",
+"",
+""
+],
+[
+"Safari Hat Skin",
+"1",
+"",
+""
+],
+[
+"Manticore Boots Skin",
+"1",
+"",
+""
+],
+[
+"Manticore Chestpiece Skin",
+"",
+"1",
+""
+],
+[
+"Manticore Gauntlets Skin",
+"",
+"1",
+""
+],
+[
+"Manticore Leggings Skin",
+"",
+"",
+"1"
+]
+]
+]
+}
+}
+}
+}
+},
+"Unlocks": {
+"tabs": {
+"ARK: Survival Ascended": {
+"tabs": {
+"Gamma": {
+"items": [
+"Small Tek Teleporter",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Trough"
+]
+},
+"Beta": {
+"items": [
+"Medium Tek Teleporter",
+"Small Tek Teleporter",
+"Tapejara Tek Saddle",
+"Tek Dedicated Storage",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Trough"
+]
+},
+"Alpha": {
+"items": [
+"Large Tek Teleporter",
+"Medium Tek Teleporter",
+"Rex Tek Saddle",
+"Small Tek Teleporter",
+"Tapejara Tek Saddle",
+"Tek Cloning Chamber",
+"Tek Dedicated Storage",
+"Tek Forcefield",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Grenade",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Trough"
+]
+}
+}
+}
+}
+}
+},
+"Fenrisúlfr": {
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item Required",
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"55",
+"75",
+"100"
+],
+[
+"Alpha Broodmother Trophy",
+"-",
+"-",
+"1"
+],
+[
+"Alpha Dragon Trophy",
+"-",
+"-",
+"1"
+],
+[
+"Alpha Megapithecus Trophy",
+"-",
+"-",
+"1"
+],
+[
+"Beta Broodmother Trophy",
+"-",
+"1",
+"-"
+],
+[
+"Beta Dragon Trophy",
+"-",
+"1",
+"-"
+],
+[
+"Beta Megapithecus Trophy",
+"-",
+"1",
+"-"
+],
+[
+"Gamma Broodmother Trophy",
+"1",
+"-",
+"-"
+],
+[
+"Gamma Dragon Trophy",
+"1",
+"-",
+"-"
+],
+[
+"Gamma Megapithecus Trophy",
+"1",
+"-",
+"-"
+]
+]
+]
+},
+"Drops": {
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Element",
+"100",
+"250",
+"500"
+],
+[
+"Cryopod: Fenrir only one per defeat",
+"Lvl 150",
+"Lvl 190",
+"Lvl 225"
+],
+[
+"Fenrisúlfr Flag",
+"1"
+],
+[
+"Fenrisúlfr Trophy",
+"1"
+]
+]
+]
+},
+"Unlocks": {
+"items": [
+"Tek Sword"
+]
+}
+},
+"Erymanthian & Kalydonios": {
+"Tribute Requirements [ edit | edit source ]": {
+"tables": [
+[
+[
+"Item Required",
+"Amount"
+],
+[
+"Corrupt Heart",
+"2"
+],
+[
+"Corrupted Nodule",
+"25"
+],
+[
+"Fire Talon",
+"5"
+],
+[
+"Poison Talon",
+"5"
+],
+[
+"Therizino Claws",
+"10"
+]
+]
+],
+"txt": "The following items are needed to summon Erymanthian & Kalydonios:"
+},
+"Drops [ edit | edit source ]": {
+"items": [
+"[Guaranteed Loot]",
+"2*30x Element"
+]
+}
+},
+"Natrix": {
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item Required",
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"30",
+"50",
+"70"
+],
+[
+"Artifact of the Clever",
+"1"
+],
+[
+"Artifact of the Hunter",
+"1"
+],
+[
+"Artifact of the Massive",
+"1"
+],
+[
+"Argentavis Talon",
+"✖",
+"5",
+"10"
+],
+[
+"Sarcosuchus Skin",
+"✖",
+"5",
+"10"
+],
+[
+"Sauropod Vertebra",
+"✖",
+"5",
+"10"
+],
+[
+"Titanoboa Venom",
+"✖",
+"5",
+"10"
+]
+]
+],
+"txt": "The following items are needed to open a portal to Natrix, the Devious:"
+},
+"Drops": {
+"items": [
+"[Harvests]",
+"Chitin",
+"Raw Meat",
+"Raw Prime Meat",
+"[Guaranteed Loot]"
+],
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Element",
+"140",
+"300",
+"600"
+],
+[
+"Gamma Natrix Trophy",
+"1",
+"",
+""
+],
+[
+"Beta Natrix Trophy",
+"",
+"1",
+""
+],
+[
+"Alpha Natrix Trophy",
+"",
+"",
+"1"
+],
+[
+"Divine Sword Skin",
+"",
+"",
+"1"
+],
+[
+"Astraeos Boss Helmet Skin",
+"1",
+"1",
+"1"
+]
+]
+]
+},
+"Unlocks": {
+"tabs": {
+"Gamma": {
+"items": [
+"Tek Foundation",
+"Tek Quarter & Triangle Ceiling",
+"Tek Triangle & Quarter Foundation",
+"Tek Triangle Roof & Corner",
+"Tek Replicator"
+]
+},
+"Beta": {
+"items": [
+"Tek Boots",
+"Tek Ceiling & Hatchframe",
+"Tek Fence Foundation & Support",
+"Tek Foundation",
+"Tek Ladder",
+"Tek Quarter Wall & Railing",
+"Tek Quarter & Triangle Ceiling",
+"Tek Triangle & Quarter Foundation",
+"Tek Triangle Roof & Corner",
+"Tek Replicator",
+"Tek Roof, Ramp & Stairs",
+"Tek Sloped Wall",
+"Tek Wall, Doorways & Windowframe",
+"Tek Pillar"
+]
+},
+"Alpha": {
+"items": [
+"Mosasaur Tek Saddle",
+"Tek Boots",
+"Tek Ceiling & Hatchframe",
+"Tek Fence Foundation & Support",
+"Tek Foundation",
+"Tek Helmet",
+"Tek Ladder",
+"Tek Quarter Wall & Railing",
+"Tek Quarter & Triangle Ceiling",
+"Tek Triangle & Quarter Foundation",
+"Tek Triangle Roof & Corner",
+"Tek Replicator",
+"Tek Roof, Ramp & Stairs",
+"Tek Sloped Wall",
+"Tek Turret",
+"Tek Wall, Doorways & Windowframe",
+"Tek Pillar"
+]
+}
+}
+}
+},
+"Kirayli": {
+"Drops": {
+"items": [
+"Raw Meat",
+"Hide"
+]
+}
+},
+"Colossus": {
+"Drops": {
+"items": [
+"[Guaranteed Drops]",
+"30 Element"
+]
+}
+},
+"Hydraskos": {
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item",
+"Quantity"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"55",
+"75",
+"100"
+],
+[
+"Artifact of the Cunning",
+"1"
+],
+[
+"Artifact of the Immune",
+"1"
+],
+[
+"Artifact of the Skylord",
+"1"
+],
+[
+"Artifact of the Strong",
+"1"
+],
+[
+"Allosaurus Brain",
+"",
+"5",
+"10"
+],
+[
+"Basilosaurus Blubber",
+"",
+"5",
+"10"
+],
+[
+"Giganotosaurus Heart",
+"",
+"1",
+"2"
+],
+[
+"Tusoteuthis Tentacle",
+"",
+"5",
+"10"
+],
+[
+"Tyrannosaurus Arm",
+"",
+"5",
+"15"
+],
+[
+"Yutyrannus Lungs",
+"",
+"5",
+"10"
+]
+]
+],
+"txt": "The following items are needed to open a portal to Hydraskos, the Unbroken:"
+},
+"Drops": {
+"items": [
+"[Guaranteed Loot]"
+],
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Element",
+"220",
+"600",
+"800"
+],
+[
+"Gamma Hydraskos Trophy",
+"1",
+"",
+""
+],
+[
+"Beta Hydraskos Trophy",
+"",
+"1",
+""
+],
+[
+"Alpha Hydraskos Trophy",
+"",
+"",
+"1"
+],
+[
+"Astraeos Divine Armor Boots Skin",
+"",
+"",
+"1"
+],
+[
+"Astraeos Divine Armor Chestpiece with Cape Skin",
+"",
+"",
+"1"
+],
+[
+"Astraeos Divine Armor Chestpiece with Wings Skin",
+"",
+"",
+"1"
+],
+[
+"Astraeos Divine Armor Crown Skin",
+"",
+"",
+"1"
+],
+[
+"Astraeos Divine Armor Crown (No Halo) Skin",
+"",
+"",
+"1"
+],
+[
+"Astraeos Divine Armor Gauntlets Skin",
+"",
+"",
+"1"
+],
+[
+"Astraeos Divine Armor Hood Skin",
+"",
+"",
+"1"
+],
+[
+"Astraeos Divine Armor Leggings Skin",
+"",
+"",
+"1"
+],
+[
+"Divine Shield Skin",
+"",
+"",
+"1"
+],
+[
+"Astraeos Boss Helmet Skin",
+"1",
+"1",
+"1"
+]
+]
+]
+},
+"Unlocks": {
+"tabs": {
+"Gamma": {
+"items": [
+"Megalodon Tek Saddle",
+"Small Tek Teleporter",
+"Tapejara Tek Saddle",
+"Tek Behemoth Cellar Door",
+"Tek Behemoth Gate",
+"Tek Behemoth Gateway",
+"Tek Leggings",
+"Tek Replicator"
+]
+},
+"Beta": {
+"items": [
+"Medium Tek Teleporter",
+"Megalodon Tek Saddle",
+"Small Tek Teleporter",
+"Tapejara Tek Saddle",
+"Tek Behemoth Cellar Door",
+"Tek Behemoth Gate",
+"Tek Behemoth Gateway",
+"Tek Dedicated Storage",
+"Tek Fence Foundation & Support",
+"Tek Forcefield",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Roof, Ramp & Stairs",
+"Tek Transmitter",
+"Vacuum Compartment & Moonpool",
+"Tek Doors & Windows"
+]
+},
+"Alpha": {
+"items": [
+"Large Tek Teleporter",
+"Medium Tek Teleporter",
+"Megalodon Tek Saddle",
+"Small Tek Teleporter",
+"Tapejara Tek Saddle",
+"Tek Behemoth Cellar Door",
+"Tek Behemoth Gate",
+"Tek Behemoth Gateway",
+"Tek Chestpiece",
+"Tek Cloning Chamber",
+"Tek Dedicated Storage",
+"Tek Fence Foundation & Support",
+"Tek Forcefield",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Roof, Ramp & Stairs",
+"Tek Transmitter",
+"Vacuum Compartment & Moonpool",
+"Tek Doors & Windows"
+]
+}
+}
+}
+},
+"Kroaratos": {
+"Drops": {
+"items": [
+"[Guaranteed Drops]",
+"60 Element",
+"Boaratos Spartan Saddle Skin"
+]
+}
+},
+"Rockwell Prime": {
+"Mission Requirements": {
+"items": [
+"Gamma Rockwell Prime requires all missions to be completed on a minimum of GAMMA difficulty & have 6 mutagen",
+"Beta Rockwell Prime requires all missions to be completed on a minimum of BETA difficulty & have 12 mutagen (Not gamma mission needed)",
+"Alpha Rockwell Prime requires all missions to be completed on ALPHA difficulty & have 24 mutagen (Not gamma/beta mission needed)"
+],
+"txt": "All survivor participants going into the fight must meet the above requirement, or they will not be warped into the fight."
+},
+"Drops": {
+"tabs": {
+"Gamma": {
+"items": [
+"Rockwell Final Form Flag",
+"Rockwell Final Form Trophy"
+]
+},
+"Beta": {
+"items": [
+"Rockwell Final Form Flag",
+"Rockwell Final Form Trophy"
+]
+},
+"Alpha": {
+"items": [
+"Mutated Survivor Costume Skin",
+"Rockwell Final Form Flag",
+"Rockwell Final Form Trophy"
+]
+}
+}
+},
+"Unlocks": {
+"tabs": {
+"Gamma": {
+"items": [
+"Tek Boots",
+"Tek Dedicated Storage",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Trough",
+"Unassembled Exo-Mek"
+]
+},
+"Beta and Alpha": {
+"items": [
+"Tek Boots",
+"Tek Chestpiece",
+"Tek Dedicated Storage",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Teleporter",
+"Tek Trough",
+"Tek Turret",
+"Unassembled Exo-Mek"
+]
+}
+},
+"txt": "Defeating Rockwell Prime also rewards extra player levels: +5 on Gamma, +10 on Beta, and +15 on Alpha."
+}
+},
+"Megapithecus": {
+"Tribute Requirements": {
+"tabs": {
+"Any map": {
+"tables": [
+[
+[
+"Item",
+"Quantity"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"45",
+"65",
+"85"
+],
+[
+"Artifact of the Brute",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Devourer",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Pack",
+"1",
+"1",
+"1"
+],
+[
+"Megalania Toxin",
+"-",
+"5",
+"10"
+],
+[
+"Megalodon Tooth",
+"-",
+"5",
+"10"
+],
+[
+"Spinosaurus Sail",
+"-",
+"5",
+"10"
+],
+[
+"Therizino Claws",
+"-",
+"5",
+"10"
+],
+[
+"Thylacoleo Hook-Claw",
+"-",
+"5",
+"10"
+]
+]
+]
+},
+"Fjordur": {
+"tables": [
+[
+[
+"Item",
+"Quantity"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"45",
+"65",
+"85"
+],
+[
+"Steinbjörn Relic",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Brute",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Devourer",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Pack",
+"1",
+"1",
+"1"
+],
+[
+"Megalania Toxin",
+"-",
+"5",
+"10"
+],
+[
+"Megalodon Tooth",
+"-",
+"5",
+"10"
+],
+[
+"Spinosaurus Sail",
+"-",
+"5",
+"10"
+],
+[
+"Therizino Claws",
+"-",
+"5",
+"10"
+],
+[
+"Thylacoleo Hook-Claw",
+"-",
+"5",
+"10"
+]
+]
+]
+}
+},
+"txt": "The following items are needed to summon the Megapithecus: Tribute Spawn Commands Use these commands to give yourself all the items needed for tribute: Note that on Fjordur, Megapithecus can only be summoned from the appropriate terminal, which is located within the Beiygjaheimr (Fjordur) cave. The entrance to this cave is at 56.7/84.6, and the terminal within is located at 49.1/82.3"
+},
+"Drops": {
+"items": [
+"[Harvests]",
+"Hide",
+"Raw Meat",
+"[Guaranteed Loot]"
+],
+"tabs": {
+"ARK: Survival Ascended": {
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Element",
+"48",
+"132",
+"264"
+],
+[
+"Gorilla Flag",
+"1",
+"1",
+"1"
+],
+[
+"Gamma Megapithecus Trophy",
+"1",
+"",
+""
+],
+[
+"Beta Megapithecus Trophy",
+"",
+"1",
+""
+],
+[
+"Alpha Megapithecus Trophy",
+"",
+"",
+"1"
+]
+]
+]
+}
+}
+},
+"Unlocks": {
+"tables": [
+[
+[
+"",
+"Expert Survivor You defeated ARK's second Ultimate Life Form !"
+]
+],
+[
+[
+"",
+"Survivor of the Center You defeated the guardians of The Center !"
+]
+]
+],
+"tabs": {
+"ARK: Survival Ascended": {
+"tabs": {
+"Gamma (Island)": {
+"items": [
+"Tek Doors & Windows",
+"Tek Gauntlets",
+"Tek Replicator"
+]
+},
+"Beta (Island)": {
+"items": [
+"Tek Doors & Windows",
+"Tek Gate",
+"Tek Gateway",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Large Cellar Door",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Trough"
+]
+},
+"Alpha (Island)": {
+"items": [
+"Rex Tek Saddle",
+"Tek Doors & Windows",
+"Tek Gate",
+"Tek Gateway",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Grenade",
+"Tek Large Cellar Door",
+"Tek Large Wall",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Trough"
+]
+},
+"Gamma (The Center)": {
+"items": [
+"Tek Doors & Windows",
+"Tek Gauntlets",
+"Tek Replicator"
+]
+},
+"Beta (The Center)": {
+"items": [
+"Tek Doors & Windows",
+"Tek Gate",
+"Tek Gateway",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Large Cellar Door",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Trough"
+]
+},
+"Alpha (The Center)": {
+"items": [
+"Rex Tek Saddle",
+"Tek Doors & Windows",
+"Tek Gate",
+"Tek Gateway",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Grenade",
+"Tek Large Cellar Door",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Trough"
+]
+}
+}
+}
+},
+"txt": "Achievements:"
+}
+},
+"Minotarchos": {
+"Drops": {
+"items": [
+"[Guaranteed Loot]",
+"Artifact of the Strong",
+"30 Element"
+]
+}
+},
+"Desert Titan": {
+"Drops": {
+"items": [
+"[Harvest]",
+"Corrupted Nodule",
+"Hide",
+"Raw Meat",
+"Raw Prime Meat",
+"[Loot]"
+],
+"tabs": {
+"Overview": {
+"items": [
+"Advanced Bullet",
+"Advanced Rifle Bullet",
+"Advanced Sniper Bullet",
+"Assault Rifle",
+"Cannon Shell",
+"Compound Bow",
+"Element",
+"Fabricated Pistol",
+"Fabricated Sniper Rifle",
+"Flak Boots",
+"Flak Chestpiece",
+"Flak Gauntlets",
+"Flak Helmet",
+"Flak Leggings",
+"Fur Boots",
+"Fur Cap",
+"Fur Chestpiece",
+"Fur Gauntlets",
+"Fur Leggings",
+"Ghillie Boots",
+"Ghillie Chestpiece",
+"Ghillie Gauntlets",
+"Ghillie Leggings",
+"Ghillie Mask",
+"Longneck Rifle",
+"M.D.S.M.",
+"M.R.L.M.",
+"M.S.C.M.",
+"Pump-Action Shotgun",
+"Riot Boots",
+"Riot Chestpiece",
+"Riot Gauntlets",
+"Riot Helmet",
+"Riot Leggings",
+"Rocket Pod",
+"Rocket Propelled Grenade",
+"Simple Pistol",
+"Simple Shotgun Ammo",
+"Sword",
+"TEK Chestpiece",
+"Tek Boots",
+"Tek Gauntlets",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Railgun",
+"Tek Rifle",
+"Tek Sword"
+]
+},
+"Detailed": {
+"items": [
+"Quality range: 100% - 100%",
+"The crate contains of at least 12 and at most 18 of the following tier sets.",
+"[Items Common]",
+"[Items]",
+"Assault Rifle",
+"Compound Bow",
+"Fabricated Pistol",
+"Fabricated Sniper Rifle",
+"Flak Boots",
+"Flak Chestpiece",
+"Flak Gauntlets",
+"Flak Helmet",
+"Flak Leggings",
+"Fur Boots",
+"Fur Cap",
+"Fur Chestpiece",
+"Fur Gauntlets",
+"Fur Leggings",
+"Ghillie Boots",
+"Ghillie Chestpiece",
+"Ghillie Gauntlets",
+"Ghillie Leggings",
+"Ghillie Mask",
+"Longneck Rifle",
+"Pump-Action Shotgun",
+"Riot Boots",
+"Riot Chestpiece",
+"Riot Gauntlets",
+"Riot Helmet",
+"Riot Leggings",
+"Simple Pistol",
+"Sword",
+"[Items Rare]",
+"[Items]",
+"TEK Chestpiece",
+"Tek Boots",
+"Tek Gauntlets",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Railgun",
+"Tek Rifle",
+"Tek Sword",
+"[Very Rare]",
+"[Mek Saddles]",
+"40% M.R.L.M.",
+"100% M.D.S.M.",
+"40% M.S.C.M.",
+"[Ammo]",
+"[Element - Chance 40%]",
+"Element",
+"Rocket Propelled Grenade",
+"[Bullets]",
+"Advanced Bullet",
+"Advanced Rifle Bullet",
+"Advanced Sniper Bullet",
+"Simple Shotgun Ammo",
+"[MekAmmo - Chance 10%]",
+"Cannon Shell",
+"Rocket Pod"
+],
+"txt": "The tier set \"Items Common\" contains exactly 1 of the following item entries. The item entry \"Items\" contains at least 1 and at most 2 of the following items. as item or as blueprint with quality 180% - 300% The tier set \"Items Rare\" contains exactly 1 of the following item entries. The item entry \"Items\" contains at least 1 and at most 2 of the following items. only as blueprint with quality 180% - 300% The tier set \"Very Rare\" contains exactly 1 of the following item entries. The item entry \"Mek Saddles\" contains exactly 1 of the following items. only as blueprint with quality 180% - 300% The tier set \"Ammo\" contains at least 10 and at most 20 of the following item entries. The item entry \"Element\" contains at least 1 and at most 3 of the following items. The item entry \"Bullets\" contains at least 10 and at most 30 of the following items. The item entry \"MekAmmo\" contains at least 1 and at most 3 of the following items."
+}
+}
+},
+"Unlocks": {
+"items": [
+"Tek Boots",
+"Tek Dedicated Storage",
+"Tek Generator",
+"Tek Railgun",
+"Tek Replicator",
+"Tek Trough"
+]
+},
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item Required",
+"Desert Titan"
+],
+[
+"Player Level",
+"1"
+],
+[
+"Artifact of Chaos",
+"1"
+],
+[
+"Corrupt Heart",
+"100"
+],
+[
+"Fire Talon",
+"10"
+],
+[
+"Sarcosuchus Skin",
+"10"
+]
+]
+],
+"txt": "The following items are needed to open the Desert Titan Portal:"
+}
+},
+"King Titan": {
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item Required",
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"1",
+"1",
+"1"
+],
+[
+"Alpha Tyrannosaur Tooth",
+"5",
+"10",
+"10"
+],
+[
+"Corrupt Heart",
+"150",
+"300",
+"300"
+],
+[
+"Giganotosaurus Heart",
+"-",
+"-",
+"20"
+],
+[
+"Spinosaurus Sail",
+"-",
+"-",
+"20"
+],
+[
+"Titanoboa Venom",
+"10",
+"20",
+"20"
+],
+[
+"Desert Titan Trophy",
+"1",
+"1",
+"1"
+],
+[
+"Forest Titan Trophy",
+"1",
+"1",
+"1"
+],
+[
+"Ice Titan Trophy",
+"1",
+"1",
+"1"
+],
+[
+"King Titan Trophy (Gamma)",
+"-",
+"1",
+"-"
+],
+[
+"King Titan Trophy (Beta)",
+"-",
+"-",
+"1"
+]
+]
+],
+"txt": "The following items are needed to open the King Titan Portal:"
+},
+"Drops": {
+"items": [
+"[Guaranteed Loot]",
+"[Loot]",
+"[Alpha]",
+"[Beta]",
+"[Gamma]"
+],
+"tabs": {
+"ARK: Survival Ascended": {
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"King Titan Flag",
+"1",
+"1",
+"1"
+],
+[
+"Gamma King Titan Trophy",
+"1",
+"",
+""
+],
+[
+"Beta King Titan Trophy",
+"",
+"1",
+""
+],
+[
+"Alpha King Titan Trophy",
+"",
+"",
+"1"
+],
+[
+"Chibi",
+"1",
+"2",
+"3"
+],
+[
+"M.O.M.I.",
+"",
+"1",
+""
+],
+[
+"HomoDeus Shirt Skin",
+"",
+"",
+"1"
+]
+]
+],
+"txt": "For information on the rarity of the Chibis check the page Chibi-Pets."
+},
+"Overview": {
+"items": [
+"Advanced Bullet",
+"Advanced Rifle Bullet",
+"Advanced Sniper Bullet",
+"Assault Rifle",
+"Cannon Shell",
+"Compound Bow",
+"Element",
+"Fabricated Pistol",
+"Fabricated Sniper Rifle",
+"Flak Boots",
+"Flak Chestpiece",
+"Flak Gauntlets",
+"Flak Helmet",
+"Flak Leggings",
+"Fur Boots",
+"Fur Cap",
+"Fur Chestpiece",
+"Fur Gauntlets",
+"Fur Leggings",
+"Ghillie Boots",
+"Ghillie Chestpiece",
+"Ghillie Gauntlets",
+"Ghillie Leggings",
+"Ghillie Mask",
+"Longneck Rifle",
+"M.D.S.M.",
+"M.R.L.M.",
+"M.S.C.M.",
+"M.O.M.I.",
+"Pump-Action Shotgun",
+"Riot Boots",
+"Riot Chestpiece",
+"Riot Gauntlets",
+"Riot Helmet",
+"Riot Leggings",
+"Rocket Pod",
+"Rocket Propelled Grenade",
+"Simple Pistol",
+"Simple Shotgun Ammo",
+"Sword",
+"TEK Chestpiece",
+"Tek Boots",
+"Tek Gauntlets",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Railgun",
+"Tek Rifle",
+"Tek Sword"
+]
+},
+"Detailed": {
+"items": [
+"Quality range: 100% - 100%",
+"The crate contains of at least 18 and at most 24 of the following tier sets.",
+"[Items Common]",
+"[Items]",
+"Assault Rifle",
+"Compound Bow",
+"Fabricated Pistol",
+"Fabricated Sniper Rifle",
+"Flak Boots",
+"Flak Chestpiece",
+"Flak Gauntlets",
+"Flak Helmet",
+"Flak Leggings",
+"Fur Boots",
+"Fur Cap",
+"Fur Chestpiece",
+"Fur Gauntlets",
+"Fur Leggings",
+"Ghillie Boots",
+"Ghillie Chestpiece",
+"Ghillie Gauntlets",
+"Ghillie Leggings",
+"Ghillie Mask",
+"Longneck Rifle",
+"Pump-Action Shotgun",
+"Riot Boots",
+"Riot Chestpiece",
+"Riot Gauntlets",
+"Riot Helmet",
+"Riot Leggings",
+"Simple Pistol",
+"Sword",
+"[Items Rare]",
+"[TekItems]",
+"TEK Chestpiece",
+"Tek Boots",
+"Tek Gauntlets",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Railgun",
+"Tek Rifle",
+"Tek Sword",
+"[Very Rare]",
+"[Mek Saddles]",
+"60% M.R.L.M.",
+"100% M.D.S.M.",
+"40% M.S.C.M.",
+"[Very Rare]",
+"[Mek Saddles]",
+"60% M.R.L.M.",
+"100% M.D.S.M.",
+"40% M.S.C.M.",
+"[Ammo]",
+"[Element - Chance 60%]",
+"Element",
+"Rocket Propelled Grenade",
+"[Bullets]",
+"Advanced Bullet",
+"Advanced Rifle Bullet",
+"Advanced Sniper Bullet",
+"Simple Shotgun Ammo",
+"[MekAmmo - Chance 50%]",
+"Cannon Shell",
+"Rocket Pod"
+],
+"txt": "The tier set \"Items Common\" contains exactly 1 of the following item entries. The item entry \"Items\" contains at least 1 and at most 2 of the following items. with quality 200% - 450% The tier set \"Items Rare\" contains exactly 1 of the following item entries. The item entry \"TekItems\" contains exactly 1 of the following items. only as blueprint with quality 200% - 450% The tier set \"Very Rare\" contains exactly 1 of the following item entries. The item entry \"Mek Saddles\" contains exactly 1 of the following items. with quality 200% - 450% The tier set \"Very Rare\" contains exactly 1 of the following item entries. The item entry \"Mek Saddles\" contains exactly 1 of the following items. with quality 200% - 450% The tier set \"Ammo\" contains at least 20 and at most 30 of the following item entries. The item entry \"Element\" contains at least 1 and at most 3 of the following items. The item entry \"Bullets\" contains at least 10 and at most 30 of the following items. The item entry \"MekAmmo\" contains at least 1 and at most 3 of the following items."
+}
+}
+}
+},
+"Steinbjörn": {
+"Tribute Requirements": {
+"items": [
+"Player Level 50",
+"30 × Runestone"
+]
+},
+"Drops": {
+"items": [
+"Steinbjörn Relic",
+"Element"
+]
+}
+},
+"Ice Titan": {
+"Drops": {
+"items": [
+"[Harvest]",
+"Corrupted Nodule",
+"Hide",
+"Pelt",
+"Raw Meat",
+"Raw Prime Meat",
+"[Loot]"
+],
+"tabs": {
+"Overview": {
+"items": [
+"Advanced Bullet",
+"Advanced Rifle Bullet",
+"Advanced Sniper Bullet",
+"Assault Rifle",
+"Cannon Shell",
+"Compound Bow",
+"Element",
+"Fabricated Pistol",
+"Fabricated Sniper Rifle",
+"Flak Boots",
+"Flak Chestpiece",
+"Flak Gauntlets",
+"Flak Helmet",
+"Flak Leggings",
+"Fur Boots",
+"Fur Cap",
+"Fur Chestpiece",
+"Fur Gauntlets",
+"Fur Leggings",
+"Ghillie Boots",
+"Ghillie Chestpiece",
+"Ghillie Gauntlets",
+"Ghillie Leggings",
+"Ghillie Mask",
+"Longneck Rifle",
+"M.D.S.M.",
+"M.R.L.M.",
+"M.S.C.M.",
+"Pump-Action Shotgun",
+"Riot Boots",
+"Riot Chestpiece",
+"Riot Gauntlets",
+"Riot Helmet",
+"Riot Leggings",
+"Rocket Pod",
+"Rocket Propelled Grenade",
+"Simple Pistol",
+"Simple Shotgun Ammo",
+"Sword",
+"TEK Chestpiece",
+"Tek Boots",
+"Tek Gauntlets",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Railgun",
+"Tek Rifle",
+"Tek Sword"
+]
+},
+"Detailed": {
+"items": [
+"Quality range: 100% - 100%",
+"The crate contains of at least 12 and at most 18 of the following tier sets.",
+"[Items Common]",
+"[Items]",
+"Assault Rifle",
+"Compound Bow",
+"Fabricated Pistol",
+"Fabricated Sniper Rifle",
+"Flak Boots",
+"Flak Chestpiece",
+"Flak Gauntlets",
+"Flak Helmet",
+"Flak Leggings",
+"Fur Boots",
+"Fur Cap",
+"Fur Chestpiece",
+"Fur Gauntlets",
+"Fur Leggings",
+"Ghillie Boots",
+"Ghillie Chestpiece",
+"Ghillie Gauntlets",
+"Ghillie Leggings",
+"Ghillie Mask",
+"Longneck Rifle",
+"Pump-Action Shotgun",
+"Riot Boots",
+"Riot Chestpiece",
+"Riot Gauntlets",
+"Riot Helmet",
+"Riot Leggings",
+"Simple Pistol",
+"Sword",
+"[Items Rare]",
+"[]",
+"TEK Chestpiece",
+"Tek Boots",
+"Tek Gauntlets",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Railgun",
+"Tek Rifle",
+"Tek Sword",
+"[Very Rare]",
+"[Mek Saddles]",
+"30% M.R.L.M.",
+"100% M.D.S.M.",
+"60% M.S.C.M.",
+"[Ammo]",
+"[Element - Chance 40%]",
+"Element",
+"Rocket Propelled Grenade",
+"[Bullets]",
+"Advanced Bullet",
+"Advanced Rifle Bullet",
+"Advanced Sniper Bullet",
+"Simple Shotgun Ammo",
+"[MekAmmo - Chance 10%]",
+"Cannon Shell",
+"Rocket Pod"
+],
+"txt": "The tier set \"Items Common\" contains exactly 1 of the following item entries. The item entry \"Items\" contains at least 1 and at most 2 of the following items. with quality 180% - 360% The tier set \"Items Rare\" contains exactly 1 of the following item entries. The item entry \"\" contains at least 1 and at most 2 of the following items. with quality 180% - 360% The tier set \"Very Rare\" contains exactly 1 of the following item entries. The item entry \"Mek Saddles\" contains exactly 1 of the following items. only as blueprint with quality 180% - 300% The tier set \"Ammo\" contains at least 10 and at most 20 of the following item entries. The item entry \"Element\" contains at least 1 and at most 3 of the following items. The item entry \"Bullets\" contains at least 10 and at most 30 of the following items. The item entry \"MekAmmo\" contains at least 1 and at most 3 of the following items."
+}
+}
+},
+"Unlocks": {
+"items": [
+"Tapejara Tek Saddle",
+"Tek Chestpiece",
+"Tek Forcefield",
+"Tek Helmet",
+"Tek Replicator",
+"Tek Rifle"
+]
+},
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item Required",
+"Ice Titan"
+],
+[
+"Player Level",
+"1"
+],
+[
+"Artifact of the Void",
+"1"
+],
+[
+"Corrupt Heart",
+"100"
+],
+[
+"Spinosaurus Sail",
+"10"
+],
+[
+"Therizino Claws",
+"10"
+]
+]
+],
+"txt": "The following items are needed to open the Ice Titan Portal:"
+}
+},
+"Thanatos": {
+"Rewards": {
+"items": [
+"First place, Second place, Third place, in damage done to him receive a 1.15/1.1/1.05* XP multiplier to his kill XP",
+"He gives everyone that was in the fight a 1.1* XP multiplier for 120 minutes, and can trigger genesis 2 world buffs as well",
+"He rewards a random assortment of gear and Equipment Traits .",
+"He also rewards the King Titan Hologram."
+]
+}
+},
+"Overseer": {
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item Required",
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"60",
+"80",
+"100"
+],
+[
+"Gamma Broodmother Trophy",
+"1",
+"",
+""
+],
+[
+"Gamma Megapithecus Trophy",
+"1",
+"",
+""
+],
+[
+"Gamma Dragon Trophy",
+"1",
+"",
+""
+],
+[
+"Beta Broodmother Trophy",
+"",
+"1",
+""
+],
+[
+"Beta Megapithecus Trophy",
+"",
+"1",
+""
+],
+[
+"Beta Dragon Trophy",
+"",
+"1",
+""
+],
+[
+"Alpha Broodmother Trophy",
+"",
+"",
+"1"
+],
+[
+"Alpha Megapithecus Trophy",
+"",
+"",
+"1"
+],
+[
+"Alpha Dragon Trophy",
+"",
+"",
+"1"
+],
+[
+"Alpha Raptor Claw",
+"",
+"1",
+"1"
+],
+[
+"Alpha Carnotaurus Arm",
+"",
+"1",
+"1"
+],
+[
+"Alpha Tyrannosaur Tooth",
+"",
+"1",
+"1"
+],
+[
+"Alpha Megalodon Fin",
+"",
+"",
+"1"
+],
+[
+"Alpha Mosasaur Tooth",
+"",
+"",
+"1"
+],
+[
+"Alpha Tusoteuthis Eye",
+"",
+"",
+"1"
+],
+[
+"Alpha Leedsichthys Blubber",
+"",
+"",
+"1"
+]
+]
+],
+"txt": "The following items are needed to open the Tek Cave entrance. These items are not consumed in the process: It is also worth noting that the greater difficulty trophies can be used to open the Tek Cave entrance at lower difficulties. (i.e. the Alpha Broodmother, Megapithecus and Dragon trophies can open the Tek Cave at gamma difficulty) Tribute Spawn Commands Uses these commands to give yourself all the items needed for tribute:"
+},
+"Drops": {
+"items": [
+"[Guaranteed Loot]"
+],
+"tabs": {
+"ARK: Survival Ascended": {
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Chibi",
+"1",
+"2",
+"3"
+]
+]
+],
+"txt": "For information on the rarity of the Chibis check the page Chibi-Pets."
+}
+}
+},
+"Unlocks": {
+"tables": [
+[
+[
+"",
+"Gamma Ascension You ascended off the ARK, at Gamma level!"
+]
+],
+[
+[
+"",
+"Beta Ascension You ascended off the ARK, at Beta Level!"
+]
+],
+[
+[
+"",
+"Alpha Ascension You ascended off the ARK, at Alpha level!"
+]
+]
+],
+"tabs": {
+"ARK: Survival Ascended": {
+"tabs": {
+"Gamma": {
+"items": [
+"Gamma Ascension Implant"
+]
+},
+"Beta": {
+"items": [
+"Beta Ascension Implant"
+]
+},
+"Alpha": {
+"items": [
+"Alpha Ascension Implant",
+"Tek Binoculars"
+]
+}
+}
+}
+},
+"txt": "Achievements"
+}
+},
+"Hati and Sköll": {
+"Tribute Requirements": {
+"items": [
+"Player Level 50",
+"30 × Runestone"
+]
+},
+"Drops": {
+"items": [
+"Hati Relic",
+"Sköll Relic",
+"2*15 × Element"
+]
+}
+},
+"Lost King": {
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item Required",
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"55",
+"70",
+"95"
+],
+[
+"Alpha Ossidon Skull",
+"",
+"1",
+"5"
+],
+[
+"Alpha Zombie Brains",
+"1",
+"5",
+"10"
+],
+[
+"Neophyte Horns",
+"5",
+"10",
+"15"
+],
+[
+"Minor Aberrant Sigil",
+"100",
+"",
+""
+],
+[
+"Minor Crimson Sigil",
+"100",
+"",
+""
+],
+[
+"Greater Aberrant Sigil",
+"",
+"150",
+""
+],
+[
+"Greater Crimson Sigil",
+"",
+"150",
+""
+],
+[
+"Prime Aberrant Sigil",
+"",
+"",
+"200"
+],
+[
+"Prime Crimson Sigil",
+"",
+"",
+"200"
+]
+]
+],
+"txt": "The following items are needed to trigger this boss fight:"
+},
+"Drops": {
+"items": [
+"[Guaranteed Loot]",
+"Requires the defeat of the Lost Queen as well to receive all these rewards:"
+],
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Red Element",
+"100",
+"275",
+"550"
+],
+[
+"Lost King Flag",
+"1",
+"1",
+"1"
+],
+[
+"Lost Queen Flag",
+"1",
+"1",
+"1"
+],
+[
+"Lost King Trophy",
+"1",
+"1",
+"1"
+],
+[
+"Lost Queen Trophy",
+"1",
+"1",
+"1"
+],
+[
+"Gigadesmodus Egg Sac",
+"1",
+"1",
+"1"
+]
+]
+]
+},
+"Unlocks": {
+"items": [
+"Requires the defeat of Lost Queen as well in order to unlock the following Tekgrams:"
+],
+"tabs": {
+"Gamma": {
+"items": [
+"Gigadesmodus Platform Saddle",
+"Gigadesmodus Saddle",
+"Small Tek Teleporter",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Sleeping Pod",
+"Tek Spear",
+"Tek Trough"
+]
+},
+"Beta": {
+"items": [
+"Gigadesmodus Platform Saddle",
+"Gigadesmodus Saddle",
+"Medium Tek Teleporter",
+"Small Tek Teleporter",
+"Tek Boots",
+"Tek Chestpiece",
+"Tek Dedicated Storage",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Sleeping Pod",
+"Tek Spear",
+"Tek Trough"
+]
+},
+"Alpha": {
+"items": [
+"Gigadesmodus Platform Saddle",
+"Gigadesmodus Saddle",
+"Large Tek Teleporter",
+"Medium Tek Teleporter",
+"Rex Tek Saddle",
+"Small Tek Teleporter",
+"Tek Boots",
+"Tek Chestpiece",
+"Tek Cloning Chamber",
+"Tek Dedicated Storage",
+"Tek Forcefield",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Railgun",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Shield",
+"Tek Sleeping Pod",
+"Tek Spear",
+"Tek Trough"
+]
+}
+}
+}
+},
+"Grendel": {
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item Required",
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"70",
+"80",
+"90"
+],
+[
+"Artifact of the Brute",
+"0",
+"0",
+"1"
+],
+[
+"Artifact of the Crag",
+"0",
+"0",
+"1"
+],
+[
+"Artifact of the Cunning",
+"0",
+"1",
+"0"
+],
+[
+"Artifact of the Destroyer",
+"0",
+"0",
+"1"
+],
+[
+"Artifact of the Devourer",
+"1",
+"0",
+"0"
+],
+[
+"Artifact of the Gatekeeper",
+"0",
+"0",
+"1"
+],
+[
+"Artifact of the Immune",
+"0",
+"1",
+"0"
+],
+[
+"Artifact of the Pack",
+"1",
+"0",
+"0"
+],
+[
+"Artifact of the Skylord",
+"1",
+"0",
+"0"
+],
+[
+"Artifact of the Strong",
+"0",
+"1",
+"0"
+],
+[
+"Allosaurus Brain",
+"5",
+"10",
+"15"
+],
+[
+"Argentavis Talon",
+"5",
+"8",
+"15"
+],
+[
+"Giganotosaurus Heart",
+"0",
+"0",
+"2"
+],
+[
+"Sauropod Vertebra",
+"5",
+"8",
+"0"
+],
+[
+"Sarcosuchus Skin",
+"5",
+"8",
+"10"
+],
+[
+"Titanoboa Venom",
+"5",
+"5",
+"10"
+],
+[
+"Tyrannosaurus Arm",
+"0",
+"10",
+"15"
+]
+]
+],
+"txt": "The following items are needed to open the Grendel Portal:"
+},
+"Unlocks": {
+"tabs": {
+"ARK: Survival Ascended": {
+"tabs": {
+"Gamma": {
+"items": [
+"Megalodon Tek Saddle",
+"Small Tek Teleporter",
+"Tapejara Tek Saddle",
+"Tek Behemoth Gate",
+"Tek Behemoth Gateway",
+"Tek Ceiling & Hatchframe",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Large Cellar Door",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Trough",
+"Tek Wall, Doorways & Windowframe"
+]
+},
+"Beta": {
+"items": [
+"Megalodon Tek Saddle",
+"Small Tek Teleporter",
+"Tapejara Tek Saddle",
+"Tek Behemoth Gate",
+"Tek Behemoth Gateway",
+"Tek Ceiling & Hatchframe",
+"Tek Forcefield",
+"Tek Gate",
+"Tek Gateway",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Large Cellar Door",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Transmitter",
+"Tek Trough",
+"Tek Wall, Doorways & Windowframe",
+"Vacuum Compartment & Moonpool"
+]
+},
+"Alpha": {
+"items": [
+"Large Tek Teleporter",
+"Megalodon Tek Saddle",
+"Rex Tek Saddle",
+"Small Tek Teleporter",
+"Tapejara Tek Saddle",
+"Tek Behemoth Gate",
+"Tek Behemoth Gateway",
+"Tek Ceiling & Hatchframe",
+"Tek Chestpiece",
+"Tek Cloning Chamber",
+"Tek Forcefield",
+"Tek Gate",
+"Tek Gateway",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Grenade",
+"Tek Large Cellar Door",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Transmitter",
+"Tek Trough",
+"Tek Wall, Doorways & Windowframe",
+"Vacuum Compartment & Moonpool"
+]
+}
+}
+}
+}
+},
+"Drops": {
+"items": [
+"Grendel Flag",
+"Grendel Trophy",
+"Element",
+"[Inventory]"
+],
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Element",
+"90",
+"255",
+"520"
+]
+]
+]
+}
+},
+"Abyssalus": {
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item Required",
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"60",
+"75",
+"100"
+],
+[
+"Astral Soul",
+"20",
+"50",
+"100"
+],
+[
+"Gamma Natrix Trophy",
+"1",
+"",
+""
+],
+[
+"Gamma Thodes Trophy",
+"1",
+"",
+""
+],
+[
+"Gamma Hydraskos Trophy",
+"1",
+"",
+""
+],
+[
+"Beta Natrix Trophy",
+"",
+"1",
+""
+],
+[
+"Beta Thodes Trophy",
+"",
+"1",
+""
+],
+[
+"Beta Hydraskos Trophy",
+"",
+"1",
+""
+],
+[
+"Alpha Natrix Trophy",
+"",
+"",
+"1"
+],
+[
+"Alpha Thodes Trophy",
+"",
+"",
+"1"
+],
+[
+"Alpha Hydraskos Trophy",
+"",
+"",
+"1"
+]
+]
+],
+"txt": "The following items are needed to open a portal to Abyssalus, the Void Beneath:"
+},
+"Drops": {
+"items": [
+"[Guaranteed Loot]"
+],
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Element",
+"200",
+"350",
+"700"
+],
+[
+"Kraken Flag",
+"1",
+"1",
+"1"
+],
+[
+"Trireme Chair Skin",
+"0",
+"0",
+"1"
+],
+[
+"Astraeos Boss Helmet Skin",
+"1",
+"1",
+"1"
+]
+]
+]
+},
+"Unlocks": {
+"tabs": {
+"Gamma": {
+"items": [
+"Small Tek Teleporter",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Sleeping Pod",
+"Tek Trough"
+]
+},
+"Beta": {
+"items": [
+"Medium Tek Teleporter",
+"Rock Drake Tek Saddle",
+"Small Tek Teleporter",
+"Tek Boots",
+"Tek Chestpiece",
+"Tek Dedicated Storage",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Sleeping Pod",
+"Tek Trough"
+]
+},
+"Alpha": {
+"items": [
+"Large Tek Teleporter",
+"Medium Tek Teleporter",
+"Rex Tek Saddle",
+"Rock Drake Tek Saddle",
+"Small Tek Teleporter",
+"Tek Boots",
+"Tek Chestpiece",
+"Tek Cloning Chamber",
+"Tek Dedicated Storage",
+"Tek Forcefield",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Railgun",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Sleeping Pod",
+"Tek Trough"
+]
+}
+}
+}
+},
+"Moeder, Master of the Ocean": {
+"Drops [ edit | edit source ]": {
+"items": [
+"Moeder Flag",
+"Moeder Trophy"
+]
+},
+"Unlocks [ edit | edit source ]": {
+"tabs": {
+"ARK: Survival Ascended": {
+"tabs": {
+"Gamma": {
+"items": [
+"Small Tek Teleporter",
+"Tek Generator",
+"Tek Sensor",
+"Tek Trough"
+]
+},
+"Beta": {
+"items": [
+"Medium Tek Teleporter",
+"Small Tek Teleporter",
+"Tek Boots",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Helmet",
+"Tek Sensor",
+"Tek Trough"
+]
+},
+"Alpha": {
+"items": [
+"Large Tek Teleporter",
+"Medium Tek Teleporter",
+"Small Tek Teleporter",
+"Tek Boots",
+"Tek Forcefield",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Grenade Launcher",
+"Tek Helmet",
+"Tek Sensor",
+"Tek Trough"
+]
+}
+}
+}
+}
+}
+},
+"Broodmother Lysrix": {
+"Tribute Requirements": {
+"tabs": {
+"Any map": {
+"tables": [
+[
+[
+"Item Required",
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"30",
+"50",
+"70"
+],
+[
+"Artifact of the Clever",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Hunter",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Massive",
+"1",
+"1",
+"1"
+],
+[
+"Argentavis Talon",
+"-",
+"5",
+"10"
+],
+[
+"Sarcosuchus Skin",
+"-",
+"5",
+"10"
+],
+[
+"Sauropod Vertebra",
+"-",
+"5",
+"10"
+],
+[
+"Titanoboa Venom",
+"-",
+"5",
+"10"
+]
+]
+]
+},
+"Fjordur": {
+"tables": [
+[
+[
+"Item Required",
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"30",
+"50",
+"70"
+],
+[
+"Beyla Relic",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Clever",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Hunter",
+"1",
+"1",
+"1"
+],
+[
+"Artifact of the Massive",
+"1",
+"1",
+"1"
+],
+[
+"Argentavis Talon",
+"-",
+"5",
+"10"
+],
+[
+"Sarcosuchus Skin",
+"-",
+"5",
+"10"
+],
+[
+"Sauropod Vertebra",
+"-",
+"5",
+"10"
+],
+[
+"Titanoboa Venom",
+"-",
+"5",
+"10"
+]
+]
+]
+}
+},
+"txt": "The following items are needed to open the Broodmother Portal: Tribute Spawn Commands Use these commands to give yourself all the items needed for tribute:"
+},
+"Drops": {
+"items": [
+"[Harvests]",
+"Chitin",
+"Organic Polymer",
+"Raw Meat",
+"Raw Prime Meat",
+"[Guaranteed Loot]"
+],
+"tabs": {
+"ARK: Survival Ascended": {
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Element",
+"24",
+"68",
+"178"
+],
+[
+"Spider Flag",
+"1",
+"1",
+"1"
+],
+[
+"Gamma Broodmother Trophy",
+"1",
+"",
+""
+],
+[
+"Beta Broodmother Trophy",
+"",
+"1",
+""
+],
+[
+"Alpha Broodmother Trophy",
+"",
+"",
+"1"
+]
+]
+]
+}
+}
+},
+"Unlocks": {
+"tables": [
+[
+[
+"",
+"Veteran Survivor You defeated ARK's first Ultimate Life Form !"
+]
+],
+[
+[
+"",
+"Survivor of the Center You defeated the guardians of The Center !"
+]
+]
+],
+"tabs": {
+"ARK: Survival Ascended": {
+"tabs": {
+"Gamma (Island)": {
+"items": [
+"Tek Foundation",
+"Tek Quarter & Triangle Ceiling",
+"Tek Replicator",
+"Tek Triangle & Quarter Foundation",
+"Tek Triangle Roof & Corner"
+]
+},
+"Beta (Island)": {
+"items": [
+"Tek Boots",
+"Tek Ceiling & Hatchframe",
+"Tek Fence Foundation & Support",
+"Tek Foundation",
+"Tek Ladder",
+"Tek Quarter Wall & Railing",
+"Tek Quarter & Triangle Ceiling",
+"Tek Replicator",
+"Tek Roof, Ramp & Stairs",
+"Tek Sloped Wall",
+"Tek Triangle & Quarter Foundation",
+"Tek Triangle Roof & Corner",
+"Tek Wall, Doorways & Windowframe"
+]
+},
+"Alpha (Island)": {
+"items": [
+"Mosasaur Tek Saddle",
+"Tek Boots",
+"Tek Ceiling & Hatchframe",
+"Tek Fence Foundation & Support",
+"Tek Foundation",
+"Tek Helmet",
+"Tek Ladder",
+"Tek Quarter Wall & Railing",
+"Tek Quarter & Triangle Ceiling",
+"Tek Replicator",
+"Tek Roof, Ramp & Stairs",
+"Tek Sloped Wall",
+"Tek Triangle & Quarter Foundation",
+"Tek Triangle Roof & Corner",
+"Tek Turret",
+"Tek Wall, Doorways & Windowframe"
+]
+},
+"Gamma (The Center)": {
+"items": [
+"Tek Foundation",
+"Tek Replicator"
+]
+},
+"Beta (The Center)": {
+"items": [
+"Tek Boots",
+"Tek Ceiling & Hatchframe",
+"Tek Fence Foundation & Support",
+"Tek Foundation",
+"Tek Ladder",
+"Tek Pillar",
+"Tek Quarter Wall & Railing",
+"Tek Quarter & Triangle Ceiling",
+"Tek Replicator",
+"Tek Roof, Ramp & Stairs",
+"Tek Sloped Wall",
+"Tek Wall, Doorways & Windowframe"
+]
+},
+"Alpha (The Center)": {
+"items": [
+"Mosasaur Tek Saddle",
+"Tek Boots",
+"Tek Ceiling & Hatchframe",
+"Tek Fence Foundation & Support",
+"Tek Foundation",
+"Tek Helmet",
+"Tek Ladder",
+"Tek Pillar",
+"Tek Quarter Wall & Railing",
+"Tek Quarter & Triangle Ceiling",
+"Tek Replicator",
+"Tek Roof, Ramp & Stairs",
+"Tek Sloped Wall",
+"Tek Turret",
+"Tek Wall, Doorways & Windowframe"
+]
+}
+}
+}
+},
+"txt": "On Valguero, the wild spawning Broodmothers do not give the Tekgrams, but instead assorted Blueprint when killed. Achievements:"
+}
+},
+"Pulmonoscorpius Monarch": {
+"Drops": {
+"items": [
+"Raw Meat",
+"Raw Prime Meat",
+"Hide",
+"Keratin",
+"Nameless Venom"
+]
+}
+},
+"Thodes": {
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item Required",
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"45",
+"65",
+"85"
+],
+[
+"Artifact of the Brute",
+"1"
+],
+[
+"Artifact of the Pack",
+"1"
+],
+[
+"Artifact of the Devourer",
+"1"
+],
+[
+"Megalodon Tooth",
+"",
+"5",
+"10"
+],
+[
+"Megalania Toxin",
+"",
+"5",
+"10"
+],
+[
+"Spinosaurus Sail",
+"",
+"5",
+"10"
+],
+[
+"Therizino Claws",
+"",
+"5",
+"10"
+],
+[
+"Thylacoleo Hook-Claw",
+"",
+"5",
+"10"
+]
+]
+],
+"txt": "The following items are needed to open a portal to Thodes, the Widowmaker:"
+},
+"Drops": {
+"items": [
+"[Guaranteed Loot]"
+],
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Element",
+"200",
+"450",
+"750"
+],
+[
+"Gamma Thodes Trophy",
+"1",
+"",
+""
+],
+[
+"Beta Thodes Trophy",
+"",
+"1",
+""
+],
+[
+"Alpha Thodes Trophy",
+"",
+"",
+"1"
+],
+[
+"Divine Spear Skin",
+"",
+"",
+"1"
+],
+[
+"Astraeos Boss Helmet Skin",
+"1",
+"1",
+"1"
+]
+]
+]
+},
+"Unlocks": {
+"tabs": {
+"Gamma": {
+"items": [
+"Tek Doors & Windows",
+"Tek Gauntlets",
+"Tek Replicator"
+]
+},
+"Beta": {
+"items": [
+"Tek Doors & Windows",
+"Tek Gate",
+"Tek Gateway",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Large Cellar Door",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Trough"
+]
+},
+"Alpha": {
+"items": [
+"Rex Tek Saddle",
+"Tek Doors & Windows",
+"Tek Gate",
+"Tek Gateway",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Grenade",
+"Tek Large Cellar Door",
+"Tek Large Wall",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Trough"
+]
+}
+}
+}
+},
+"Forest Titan": {
+"Drops": {
+"items": [
+"[Harvest]",
+"Corrupted Nodule",
+"Fungal Wood",
+"Thatch",
+"[Loot]"
+],
+"tabs": {
+"Overview": {
+"items": [
+"Advanced Bullet",
+"Advanced Rifle Bullet",
+"Advanced Sniper Bullet",
+"Assault Rifle",
+"Cannon Shell",
+"Compound Bow",
+"Element",
+"Fabricated Pistol",
+"Fabricated Sniper Rifle",
+"Flak Boots",
+"Flak Chestpiece",
+"Flak Gauntlets",
+"Flak Helmet",
+"Flak Leggings",
+"Fur Boots",
+"Fur Cap",
+"Fur Chestpiece",
+"Fur Gauntlets",
+"Fur Leggings",
+"Ghillie Boots",
+"Ghillie Chestpiece",
+"Ghillie Gauntlets",
+"Ghillie Leggings",
+"Ghillie Mask",
+"Longneck Rifle",
+"M.D.S.M.",
+"M.R.L.M.",
+"M.S.C.M.",
+"Pump-Action Shotgun",
+"Riot Boots",
+"Riot Chestpiece",
+"Riot Gauntlets",
+"Riot Helmet",
+"Riot Leggings",
+"Rocket Pod",
+"Rocket Propelled Grenade",
+"Simple Pistol",
+"Simple Shotgun Ammo",
+"Sword",
+"TEK Chestpiece",
+"Tek Boots",
+"Tek Gauntlets",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Railgun",
+"Tek Rifle",
+"Tek Sword"
+]
+},
+"Detailed": {
+"items": [
+"Quality range: 100% - 100%",
+"The crate contains of at least 12 and at most 18 of the following tier sets.",
+"[Items Common]",
+"[Items]",
+"Assault Rifle",
+"Compound Bow",
+"Fabricated Pistol",
+"Fabricated Sniper Rifle",
+"Flak Boots",
+"Flak Chestpiece",
+"Flak Gauntlets",
+"Flak Helmet",
+"Flak Leggings",
+"Fur Boots",
+"Fur Cap",
+"Fur Chestpiece",
+"Fur Gauntlets",
+"Fur Leggings",
+"Ghillie Boots",
+"Ghillie Chestpiece",
+"Ghillie Gauntlets",
+"Ghillie Leggings",
+"Ghillie Mask",
+"Longneck Rifle",
+"Pump-Action Shotgun",
+"Riot Boots",
+"Riot Chestpiece",
+"Riot Gauntlets",
+"Riot Helmet",
+"Riot Leggings",
+"Simple Pistol",
+"Sword",
+"[Items Rare]",
+"[]",
+"TEK Chestpiece",
+"Tek Boots",
+"Tek Gauntlets",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Railgun",
+"Tek Rifle",
+"Tek Sword",
+"[Very Rare]",
+"[Mek Saddles]",
+"60% M.R.L.M.",
+"100% M.D.S.M.",
+"30% M.S.C.M.",
+"[Ammo]",
+"[Element - Chance 40%]",
+"Element",
+"Rocket Propelled Grenade",
+"[Bullets]",
+"Advanced Bullet",
+"Advanced Rifle Bullet",
+"Advanced Sniper Bullet",
+"Simple Shotgun Ammo",
+"[MekAmmo - Chance 10%]",
+"Cannon Shell",
+"Rocket Pod"
+],
+"txt": "The tier set \"Items Common\" contains exactly 1 of the following item entries. The item entry \"Items\" contains at least 1 and at most 2 of the following items. as item or as blueprint with quality 180% - 360% The tier set \"Items Rare\" contains exactly 1 of the following item entries. The item entry \"\" contains at least 1 and at most 2 of the following items. only as blueprint with quality 180% - 360% The tier set \"Very Rare\" contains exactly 1 of the following item entries. The item entry \"Mek Saddles\" contains exactly 1 of the following items. only as blueprint with quality 180% - 300% The tier set \"Ammo\" contains at least 10 and at most 20 of the following item entries. The item entry \"Element\" contains at least 1 and at most 3 of the following items. The item entry \"Bullets\" contains at least 10 and at most 30 of the following items. The item entry \"MekAmmo\" contains at least 1 and at most 3 of the following items."
+}
+}
+},
+"Unlocks": {
+"tabs": {
+"ARK: Survival Ascended": {
+"items": [
+"Large Tek Teleporter",
+"Medium Tek Teleporter",
+"Rex Tek Saddle",
+"Small Tek Teleporter",
+"Tek Gauntlets",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Sword"
+]
+}
+}
+},
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item Required",
+"Forest Titan"
+],
+[
+"Player Level",
+"1"
+],
+[
+"Artifact of Growth",
+"1"
+],
+[
+"Corrupt Heart",
+"100"
+],
+[
+"Sauropod Vertebra",
+"10"
+],
+[
+"Tyrannosaurus Arm",
+"10"
+]
+]
+],
+"txt": "The following items are needed to open the Forest Titan Portal:"
+}
+},
+"Corrupted Master Controller": {
+"Mission Requirements": {
+"items": [
+"GAMMA requires at least 58 missions to be completed.",
+"BETA requires at least 116 missions to be completed.",
+"ALPHA requires at least 168 missions to be completed."
+],
+"txt": "To access the boss fight, speak to HLN-A and select the \"Arrival Protocol\" option, then select a difficulty. Anyone can enter the System Root, but the Survivor initiating the teleport must have successfully completed a certain number of Missions. There is a console command that unlocks all 3 levels of Arrival Protocol without doing required amount of missions: DebugAllowVRMissionTeleport"
+},
+"Drops": {
+"items": [
+"Master Controller Trophy",
+"VR Boss Flag"
+]
+},
+"Unlocks": {
+"tabs": {
+"Gamma": {
+"items": [
+"Gamma Terran Ascension Implant",
+"Tek Claws",
+"Tek Dedicated Storage",
+"Tek Replicator",
+"Unassembled TEK Hover Skiff"
+]
+},
+"Beta": {
+"items": [
+"Beta Terran Ascension Implant",
+"Astrocetus Tek Saddle",
+"Tek Claws",
+"Tek Dedicated Storage",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Shoulder Cannon",
+"Unassembled TEK Hover Skiff"
+]
+},
+"Alpha": {
+"items": [
+"Alpha Terran Ascension Implant",
+"Astrocetus Tek Saddle",
+"Cruise Missile",
+"Tek Chestpiece",
+"Tek Claws",
+"Tek Dedicated Storage",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Shoulder Cannon",
+"Unassembled TEK Hover Skiff"
+]
+}
+}
+}
+},
+"Lost Queen": {
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item Required",
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"55",
+"70",
+"95"
+],
+[
+"Alpha Ossidon Skull",
+"",
+"1",
+"5"
+],
+[
+"Alpha Zombie Brains",
+"1",
+"5",
+"10"
+],
+[
+"Neophyte Horns",
+"5",
+"10",
+"15"
+],
+[
+"Minor Aberrant Sigil",
+"100",
+"",
+""
+],
+[
+"Minor Crimson Sigil",
+"100",
+"",
+""
+],
+[
+"Greater Aberrant Sigil",
+"",
+"150",
+""
+],
+[
+"Greater Crimson Sigil",
+"",
+"150",
+""
+],
+[
+"Prime Aberrant Sigil",
+"",
+"",
+"200"
+],
+[
+"Prime Crimson Sigil",
+"",
+"",
+"200"
+]
+]
+],
+"txt": "The following items are needed to trigger this boss fight:"
+},
+"Drops": {
+"items": [
+"[Guaranteed Loot]"
+],
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Red Element",
+"100",
+"275",
+"550"
+],
+[
+"Lost King Flag",
+"1",
+"1",
+"1"
+],
+[
+"Lost Queen Flag",
+"1",
+"1",
+"1"
+],
+[
+"Lost King Trophy",
+"1",
+"1",
+"1"
+],
+[
+"Lost Queen Trophy",
+"1",
+"1",
+"1"
+],
+[
+"Gigadesmodus Egg Sac",
+"1",
+"1",
+"1"
+]
+]
+]
+},
+"Unlocks": {
+"tabs": {
+"Gamma": {
+"items": [
+"Gigadesmodus Platform Saddle",
+"Gigadesmodus Saddle",
+"Small Tek Teleporter",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Sleeping Pod",
+"Tek Spear",
+"Tek Trough"
+]
+},
+"Beta": {
+"items": [
+"Gigadesmodus Platform Saddle",
+"Gigadesmodus Saddle",
+"Medium Tek Teleporter",
+"Small Tek Teleporter",
+"Tek Boots",
+"Tek Chestpiece",
+"Tek Dedicated Storage",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Sleeping Pod",
+"Tek Spear",
+"Tek Trough"
+]
+},
+"Alpha": {
+"items": [
+"Gigadesmodus Platform Saddle",
+"Gigadesmodus Saddle",
+"Large Tek Teleporter",
+"Medium Tek Teleporter",
+"Rex Tek Saddle",
+"Small Tek Teleporter",
+"Tek Boots",
+"Tek Chestpiece",
+"Tek Cloning Chamber",
+"Tek Dedicated Storage",
+"Tek Forcefield",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Railgun",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Shield",
+"Tek Sleeping Pod",
+"Tek Spear",
+"Tek Trough"
+]
+}
+}
+}
+},
+"Iceworm Queen": {
+"Drops": {
+"items": [
+"Iceworm Queen Trophy",
+"Alpha Deathworm Trophy",
+"AnglerGel",
+"Black Pearl",
+"Deathworm Horn",
+"Hide",
+"Keratin",
+"Leech Blood",
+"Manticore Helmet Skin",
+"Organic Polymer",
+"Raw Meat",
+"Raw Prime Meat"
+]
+}
+},
+"Shallocis": {
+"Tribute Requirements": {
+"tables": [
+[
+[
+"Item Required",
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Player Level",
+"60",
+"75",
+"100"
+],
+[
+"Hex Coins",
+"60",
+"150",
+"300"
+],
+[
+"Gamma Natrix Trophy",
+"1",
+"",
+""
+],
+[
+"Gamma Thodes Trophy",
+"1",
+"",
+""
+],
+[
+"Gamma Hydraskos Trophy",
+"1",
+"",
+""
+],
+[
+"Beta Natrix Trophy",
+"",
+"1",
+""
+],
+[
+"Beta Thodes Trophy",
+"",
+"1",
+""
+],
+[
+"Beta Hydraskos Trophy",
+"",
+"1",
+""
+],
+[
+"Alpha Natrix Trophy",
+"",
+"",
+"1"
+],
+[
+"Alpha Thodes Trophy",
+"",
+"",
+"1"
+],
+[
+"Alpha Hydraskos Trophy",
+"",
+"",
+"1"
+]
+]
+],
+"txt": "The following items are needed to open a portal to Shallocis, the Void Above:"
+},
+"Drops": {
+"items": [
+"[Guaranteed Loot]"
+],
+"tables": [
+[
+[
+"Item",
+"Difficulty"
+],
+[
+"Gamma",
+"Beta",
+"Alpha"
+],
+[
+"Element",
+"300",
+"450",
+"900"
+],
+[
+"Kraken Flag",
+"1",
+"1",
+"1"
+],
+[
+"Trireme Chair Skin",
+"0",
+"0",
+"1"
+],
+[
+"Astraeos Boss Helmet Skin",
+"1",
+"1",
+"1"
+]
+]
+]
+},
+"Unlocks": {
+"tabs": {
+"Gamma": {
+"items": [
+"Small Tek Teleporter",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Sleeping Pod",
+"Tek Trough"
+]
+},
+"Beta": {
+"items": [
+"Medium Tek Teleporter",
+"Rock Drake Tek Saddle",
+"Small Tek Teleporter",
+"Tek Boots",
+"Tek Chestpiece",
+"Tek Dedicated Storage",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Sleeping Pod",
+"Tek Trough"
+]
+},
+"Alpha": {
+"items": [
+"Large Tek Teleporter",
+"Medium Tek Teleporter",
+"Rex Tek Saddle",
+"Rock Drake Tek Saddle",
+"Small Tek Teleporter",
+"Tek Boots",
+"Tek Chestpiece",
+"Tek Cloning Chamber",
+"Tek Dedicated Storage",
+"Tek Forcefield",
+"Tek Gauntlets",
+"Tek Generator",
+"Tek Helmet",
+"Tek Leggings",
+"Tek Railgun",
+"Tek Replicator",
+"Tek Rifle",
+"Tek Sleeping Pod",
+"Tek Trough"
+]
+}
+}
+}
+}
+},
+"stats": {
+"Abyssalus": [
+[
+null,
+"Gamma",
+250000
+],
+[
+null,
+"Beta",
+500000
+],
+[
+null,
+"Alpha",
+750000
+]
+],
+"Attack Drone": [
+[
+null,
+"Gamma",
+146
+],
+[
+null,
+"Beta",
+585
+],
+[
+null,
+"Alpha",
+878
+]
+],
+"Broodmother Lysrix": [
+[
+null,
+"Gamma",
+324000
+],
+[
+null,
+"Beta",
+648000
+],
+[
+null,
+"Alpha",
+972000
+],
+[
+"The Center",
+"Gamma",
+356400
+],
+[
+"The Center",
+"Beta",
+421200
+],
+[
+"The Center",
+"Alpha",
+486000
+]
+],
+"Corrupted Master Controller": [
+[
+null,
+"Gamma",
+25000
+],
+[
+null,
+"Beta",
+60000
+],
+[
+null,
+"Alpha",
+150000
+]
+],
+"Crystal Wyvern Queen": [
+[
+null,
+"Gamma",
+400000
+],
+[
+null,
+"Beta",
+675000
+],
+[
+null,
+"Alpha",
+950000
+]
+],
+"Defense Unit": [
+[
+null,
+"Gamma",
+924
+],
+[
+null,
+"Beta",
+1848
+],
+[
+null,
+"Alpha",
+2772
+]
+],
+"Dinopithecus King": [
+[
+null,
+"Gamma",
+375000
+],
+[
+null,
+"Beta",
+600000
+],
+[
+null,
+"Alpha",
+825000
+]
+],
+"Dragon": [
+[
+null,
+"Gamma",
+432000
+],
+[
+null,
+"Beta",
+864000
+],
+[
+null,
+"Alpha",
+972000
+]
+],
+"Fenrisúlfr": [
+[
+null,
+"Gamma",
+385000
+],
+[
+null,
+"Beta",
+750000
+],
+[
+null,
+"Alpha",
+1200000
+]
+],
+"Grendel": [
+[
+null,
+"Gamma",
+300000
+],
+[
+null,
+"Beta",
+450000
+],
+[
+null,
+"Alpha",
+600000
+]
+],
+"Hydraskos": [
+[
+null,
+"Gamma",
+500000
+],
+[
+null,
+"Beta",
+750000
+],
+[
+null,
+"Alpha",
+1200000
+]
+],
+"King Titan": [
+[
+null,
+"Gamma",
+1500000
+],
+[
+null,
+"Beta",
+1500000
+],
+[
+null,
+"Alpha",
+1500000
+]
+],
+"Manticore": [
+[
+null,
+"Gamma",
+100000
+],
+[
+null,
+"Beta",
+130000
+],
+[
+null,
+"Alpha",
+160000
+]
+],
+"Megapithecus": [
+[
+null,
+"Gamma",
+180000
+],
+[
+null,
+"Beta",
+396000
+],
+[
+null,
+"Alpha",
+540000
+],
+[
+"The Center",
+"Gamma",
+352000
+],
+[
+"The Center",
+"Beta",
+400000
+],
+[
+"The Center",
+"Alpha",
+464000
+]
+],
+"Moeder, Master of the Ocean": [
+[
+null,
+"Gamma",
+490000
+],
+[
+null,
+"Beta",
+686000
+],
+[
+null,
+"Alpha",
+960400
+]
+],
+"Natrix": [
+[
+null,
+"Gamma",
+324000
+],
+[
+null,
+"Beta",
+648000
+],
+[
+null,
+"Alpha",
+972000
+]
+],
+"Nunatak": [
+[
+null,
+"Gamma",
+650000
+],
+[
+null,
+"Beta",
+950000
+],
+[
+null,
+"Alpha",
+1250000
+]
+],
+"Overseer": [
+[
+null,
+"Gamma",
+63360
+],
+[
+null,
+"Beta",
+132480
+],
+[
+null,
+"Alpha",
+207360
+]
+],
+"Reaper": [
+[
+null,
+"Alpha",
+42500
+]
+],
+"Rockwell": [
+[
+null,
+"Gamma",
+42000
+],
+[
+null,
+"Beta",
+68500
+],
+[
+null,
+"Alpha",
+115000
+]
+],
+"Rockwell Prime": [
+[
+null,
+"Gamma",
+25000
+],
+[
+null,
+"Beta",
+75000
+],
+[
+null,
+"Alpha",
+100000
+]
+],
+"Shallocis": [
+[
+null,
+"Gamma",
+375000
+],
+[
+null,
+"Beta",
+750000
+],
+[
+null,
+"Alpha",
+1125000
+]
+],
+"Thodes": [
+[
+null,
+"Gamma",
+400000
+],
+[
+null,
+"Beta",
+1200000
+],
+[
+null,
+"Alpha",
+1800000
+]
+]
+},
+"dododex": {
+"babyFoods": [
+[
+[
+"Meat (raw or cooked)"
+],
+[
+"Featherlight",
+"Glowtail",
+"Yi Ling",
+"Elderclaw",
+"Veilwyn",
+"Cosmo",
+"Armadoggo",
+"Astrodelphis",
+"Shadowmane",
+"Andrewsarchus",
+"Pyromane",
+"Gigantoraptor",
+"Grand Tortugar",
+"Xeranox",
+"Khoron",
+"Zuffin",
+"Vitryon",
+"Nanuqo",
+"Pyraxus",
+"Boaratos",
+"Solwyn",
+"Gloon"
+]
+],
+[
+[
+"Fish meat",
+"Meat (raw or cooked)"
+],
+[
+"Umbra",
+"Lumina"
+]
+],
+[
+[
+"Meat (raw or cooked)",
+"Berries"
+],
+[
+"Moschops",
+"Maewing",
+"Maeguana",
+"Parrot",
+"Dinopithecus"
+]
+],
+[
+[
+"Berries",
+"Crops"
+],
+[
+"Archelon",
+"Ferox",
+"Silvanor",
+"Qilin"
+]
+],
+[
+[
+"Eggs"
+],
+[
+"Basilisk"
+]
+],
+[
+[
+"Spoiled Meat",
+"Raw Meat",
+"Raw Fish Meat"
+],
+[
+"Dreadmare"
+]
+],
+[
+[
+"Extraordinary Kibble"
+],
+[
+"Gargantar"
+]
+]
+],
+"gathers": {
+"Achatina": [
+"Organic Polymer"
+],
+"Amargasaurus": [
+"Rare Flower",
+"Keratin",
+"Raw Prime Meat",
+"Crystal",
+"Thatch",
+"Wood",
+"Organic Polymer"
+],
+"Andrewsarchus": [
+"Raw Meat",
+"Raw Prime Meat",
+"Chitin",
+"Keratin",
+"Pelt",
+"Hide",
+"Raw Fish Meat",
+"Raw Mutton",
+"Raw Prime Fish Meat"
+],
+"Archelon": [
+"Bio Toxin"
+],
+"Astrodelphis": [
+"Black Pearl",
+"Raw Meat",
+"Hide"
+],
+"Bloodstalker": [
+"Chitin",
+"Raw Meat",
+"Keratin",
+"Raw Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Fish Meat",
+"Hide",
+"Raw Mutton",
+"Pelt"
+],
+"Carcharodontosaurus": [
+"Raw Meat",
+"Raw Prime Meat",
+"Chitin",
+"Keratin",
+"Hide",
+"Raw Fish Meat",
+"Raw Prime Fish Meat",
+"Fungal Wood",
+"Leech Blood",
+"Pelt",
+"Organic Polymer"
+],
+"Compy": [
+"Raw Prime Fish Meat",
+"Raw Fish Meat"
+],
+"Deinosuchus": [
+"Raw Prime Meat",
+"Chitin",
+"Raw Prime Fish Meat",
+"Raw Fish Meat",
+"Keratin",
+"Raw Meat",
+"Hide",
+"Raw Mutton",
+"Pelt"
+],
+"Deinotherium": [
+"Wood",
+"Thatch"
+],
+"Desmodus": [
+"Blood Pack",
+"Spoiled Meat",
+"Raw Meat"
+],
+"Diplodocus": [
+"Berries",
+"Thatch"
+],
+"Elderclaw": [
+"Raw Meat",
+"Rare Flower",
+"Thatch",
+"Fiber",
+"Raw Prime Meat",
+"Organic Polymer",
+"Hide",
+"Pelt",
+"Raw Fish Meat",
+"Berries",
+"Chitin",
+"Keratin"
+],
+"Giant Bee": [
+"Raw Meat"
+],
+"Bison": [
+"Thatch",
+"Rare Flower",
+"Rare Mushroom",
+"Wood"
+],
+"Gloon": [
+"Crystal"
+],
+"Grand Tortugar": [
+"Black Pearl"
+],
+"Helicoprion": [
+"Ammonite Bile",
+"Raw Fish Meat",
+"Raw Prime Fish Meat",
+"Angler Gel",
+"Raw Meat",
+"Raw Prime Meat",
+"Hide"
+],
+"Maeguana": [
+"Sap"
+],
+"Megachelon": [
+"Rare Mushroom",
+"Fiber",
+"Berries",
+"Rare Flower",
+"Thatch",
+"Raw Prime Fish Meat",
+"Crystal",
+"Black Pearl",
+"Raw Fish Meat"
+],
+"Megaraptor": [
+"Raw Meat",
+"Raw Prime Meat",
+"Hide"
+],
+"Rhyniognatha": [
+"Raw Meat",
+"Raw Prime Meat",
+"Hide"
+],
+"Shadowmane": [
+"Raw Prime Meat",
+"Chitin",
+"Keratin",
+"Raw Meat",
+"Raw Prime Fish Meat",
+"Raw Fish Meat",
+"Leech Blood",
+"Hide",
+"Pelt"
+],
+"Shastasaurus": [
+"Raw Prime Fish Meat",
+"Angler Gel",
+"Raw Fish Meat",
+"Raw Meat",
+"Raw Prime Meat",
+"Hide"
+],
+"Tropeognathus": [
+"Chitin",
+"Keratin",
+"Raw Meat",
+"Raw Prime Meat",
+"Thatch",
+"Raw Prime Fish Meat",
+"Raw Fish Meat",
+"Hide",
+"Pelt"
+],
+"Unicorn": [
+"Berries",
+"Crystal",
+"Thatch"
+],
+"Yi Ling": [
+"Raw Meat"
+]
+}
+}
+}

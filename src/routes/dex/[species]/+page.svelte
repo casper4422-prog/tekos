@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { bossesFor } from '$lib/bosses';
+	import { TIERS, dropLines, healthLines, type BossHealth, type BossLoot, type Drops, type TekUnlocks } from '$lib/wildLoot';
 	import { babyFood, birthLine, colorLine, type Raising } from '$lib/raising';
 	import { loadSpeciesDb, loadWildDb } from '$lib/speciesDb';
 	import { onMount } from 'svelte';
@@ -171,6 +173,13 @@
 		{@const tamingFoods = Array.isArray(s.tamingFoods) ? (s.tamingFoods as string[]) : []}
 		{@const gathers = Array.isArray(s.gathers) ? (s.gathers as string[]) : []}
 		{@const colors = colorLine(s.colorRegionNames, s.colorRegionsUsed)}
+		{@const drops = dropLines(s.drops as Drops | null)}
+		{@const bossLoot = Array.isArray(s.bossLoot) ? (s.bossLoot as BossLoot) : []}
+		{@const tek = Array.isArray(s.tekUnlocks) ? (s.tekUnlocks as TekUnlocks) : []}
+		{@const health = healthLines(s.bossHealth as BossHealth | null)}
+		{@const fightNotes = Array.isArray(s.fightNotes) ? (s.fightNotes as string[]) : []}
+		{@const breaks = s.obtain === 'wild' && Array.isArray(s.canDamage) ? (s.canDamage as string[]) : []}
+		{@const fights = bossesFor(name)}
 		{@const maps = Array.isArray(s.spawnMaps) ? (s.spawnMaps as unknown[]) : []}
 
 		<div class="split">
@@ -249,7 +258,7 @@
 
 				<!-- Action buttons under hero -->
 				{#if s.obtain === 'wild'}
-					<div class="wild-note">Wild only · can't be tamed</div>
+					<div class="wild-note">{String(dossier?.taming ?? '').startsWith('Temporary') ? 'Temporary tame only' : "Wild only · can't be tamed"}</div>
 				{:else}
 					<div class="dex-actions">
 						<a href="/specimens/add?species={encodeURIComponent(name)}" class="dex-btn primary">+ Add to Specimens</a>
@@ -414,6 +423,88 @@
 						</div>
 					{/if}
 
+					{#each fights as b}
+						<div class="compact {catClass} dossier roomy">
+							<span class="cmp-tier">Summon</span>
+							<div class="cmp-identity wide">
+								<div class="cmp-species wrap">{b.name.includes('&') && fights.length > 1 ? `${b.map} (${b.name})` : b.map}</div>
+								{#if b.tribute}
+									{#each TIERS as tier}
+										{@const need = b.tribute[tier.toLowerCase() as 'gamma' | 'beta' | 'alpha']}
+										{#if need?.length}<div class="cmp-nick dossier-text">{#if b.difficulties.length > 1}<b>{tier}:</b>{' '}{/if}{need.join(' · ')}</div>{/if}
+									{/each}
+								{:else if b.tributeNotes}<div class="cmp-nick dossier-text">{b.tributeNotes}</div>{/if}
+							</div>
+						</div>
+					{/each}
+
+					{#if health.length}
+						<div class="compact {catClass} dossier">
+							<span class="cmp-tier">Health</span>
+							<div class="cmp-identity wide">
+								{#each health as h}<div class="cmp-species wrap">{#if h.place}{h.place}:{' '}{/if}{h.text}</div>{/each}
+								<div class="cmp-nick">Gamma / Beta / Alpha</div>
+							</div>
+						</div>
+					{/if}
+
+					{#if fightNotes.length || breaks.length || s.torporImmune === true}
+						<div class="compact {catClass} dossier roomy">
+							<span class="cmp-tier">Fighting it</span>
+							<div class="cmp-identity wide">
+								<ul class="cmp-nick dossier-text extras">
+									{#if s.torporImmune === true}<li>Can't be knocked out.</li>{/if}
+									{#each fightNotes as n}<li>{n}</li>{/each}
+									{#if breaks.length}<li>Breaks {breaks.join(', ')}.</li>{/if}
+								</ul>
+							</div>
+						</div>
+					{/if}
+
+					{#if drops.length}
+						<div class="compact {catClass} dossier roomy">
+							<span class="cmp-tier">Drops</span>
+							<div class="cmp-identity wide">
+								{#each drops as l}<div class="cmp-nick dossier-text">{#if l.label}<b>{l.label}:</b>{' '}{/if}{l.text}</div>{/each}
+							</div>
+						</div>
+					{/if}
+
+					{#each bossLoot as t}
+						<div class="compact {catClass} dossier roomy">
+							<span class="cmp-tier">Boss loot</span>
+							<div class="cmp-identity wide">
+								{#if t.place}<div class="cmp-species wrap">{t.place}</div>{/if}
+								<table class="loot">
+									<thead><tr><th>Item</th>{#each TIERS as tier}<th>{tier}</th>{/each}</tr></thead>
+									<tbody>{#each t.rows as [item, ...n]}<tr><td>{item}</td>{#each n as v}<td>{v || '–'}</td>{/each}</tr>{/each}</tbody>
+								</table>
+							</div>
+						</div>
+					{/each}
+
+					{#if tek.length}
+						<div class="compact {catClass} dossier roomy">
+							<span class="cmp-tier">Unlocks</span>
+							<div class="cmp-identity wide">
+								{#each tek as u}
+									{#if u.place}<div class="cmp-species wrap">{u.place}</div>{/if}
+									{#if u.new.Any?.length}<div class="cmp-nick dossier-text">{u.new.Any.join(' · ')}</div>{/if}
+									{#each TIERS as tier, n}
+										{#if u.new[tier]?.length}<div class="cmp-nick dossier-text"><b>{tier}{n ? ' adds' : ''}:</b> {u.new[tier]?.join(' · ')}</div>{/if}
+									{/each}
+								{/each}
+							</div>
+						</div>
+					{/if}
+
+					{#if s.mapsPending && (bossLoot.length || drops.length)}
+						<div class="compact {catClass}">
+							<span class="cmp-tier">Note</span>
+							<div class="cmp-identity"><div class="cmp-species wrap">Not in ASA yet. These are the ARK: Survival Evolved numbers.</div></div>
+						</div>
+					{/if}
+
 					{#if colors}
 						<div class="compact {catClass}">
 							<span class="cmp-tier">Colors</span>
@@ -490,6 +581,12 @@
 	pointer-events: none;
 	z-index: 0;
 }
+
+.loot { width: 100%; border-collapse: collapse; font-size: 0.8rem; color: #cbd5e1; margin-top: 4px; }
+.loot th { font-family: var(--tek-mono); font-size: 0.62rem; letter-spacing: 0.06em; text-align: left; color: var(--tek-text-dim); font-weight: 700; padding: 2px 6px 4px 0; }
+.loot td { padding: 4px 6px 4px 0; border-top: 1px solid rgba(255,255,255,0.05); vertical-align: top; }
+.loot th:not(:first-child), .loot td:not(:first-child) { width: 15%; white-space: nowrap; }
+.dossier-text b { color: #cbd5e1; font-weight: 700; }
 
 .stage {
 	position: relative; z-index: 2;
@@ -1108,5 +1205,10 @@
 .compact.dossier.prose { display: block; }
 @media (max-width: 640px) {
 	.compact:not(.prose) { column-gap: 10px; grid-template-columns: 92px minmax(0, 1fr); }
+}
+/* Long lists and loot tables: on a phone the label sits on top so the text gets the full width. */
+@media (max-width: 640px) {
+	.compact.roomy { display: block; }
+	.compact.roomy .cmp-tier { display: inline-block; margin-bottom: 8px; }
 }
 </style>
