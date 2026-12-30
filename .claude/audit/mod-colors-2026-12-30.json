@@ -1,0 +1,530 @@
+{
+"Cyclops": [
+"Main body",
+null,
+"Stripes",
+null,
+"Belly",
+"Back"
+],
+"Minotaur": [
+"Main body",
+"Highlights",
+"Tusks",
+null,
+"Highlights",
+null
+],
+"Moro Raptor Gen 2": [
+"Dark muted-g",
+"Dark muted-g",
+"Dark muted-g",
+"Dark muted-g",
+"Dark muted-g",
+"Dark muted-g"
+],
+"Moro Rex": [
+"Dark muted-g",
+"Dark muted-g",
+"Dark muted-g",
+"Dark muted-g",
+"Dark muted-g",
+"Dark muted-g"
+],
+"MoroRex Gen2": [
+"Body",
+"Headcrests",
+null,
+null,
+null,
+"Underbelly"
+],
+"S-Acrocanthosaurus": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Allosaurus": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Andrewsarchus": [
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Ankylosaurus": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Araneo": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Argentavis": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Basilosaurus": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Carcharodontosaurus": [
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Castoroides": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Cat": [
+"Body fur",
+"Pattern definition",
+"Calico",
+null,
+"Belly",
+"Pattern"
+],
+"S-Ceratosaurus": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Daeodon": [
+"All muted no alb",
+null,
+"All muted no alb",
+null,
+null,
+"All muted no alb"
+],
+"S-Deinonychus": [
+"All muted no alb",
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Deinosuchus": [
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Desmodus": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Dire Bear": [
+"All muted no alb",
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Direwolf": [
+"All muted no alb",
+null,
+null,
+null,
+"All muted no alb",
+"All muted no alb"
+],
+"S-Doedicurus": [
+"All muted no alb",
+"All muted no alb",
+null,
+null,
+"All muted no alb",
+"All muted no alb"
+],
+"S-Dunkleosteus": [
+"All muted no alb",
+null,
+null,
+null,
+"All muted no alb",
+"All muted no alb"
+],
+"S-Fasolasuchus": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Fenrir": [
+"All muted no alb",
+"All muted no alb",
+null,
+null,
+"All muted no alb",
+"All muted no alb"
+],
+"S-Fire Wyvern": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Gargantar": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Giant Queen Bee": [
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Giganotosaurus": [
+"All muted no alb",
+null,
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb"
+],
+"S-Griffin": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Helicoprion": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Hesperornis": [
+"All muted no alb",
+null,
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb"
+],
+"S-Ice Wyvern": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Lightning Wyvern": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Maeguana": [
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Maewing": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Magmasaur": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Mammoth": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb"
+],
+"S-Managarmr": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Mantis": [
+"All muted no alb",
+null,
+null,
+null,
+"All muted no alb",
+"All muted no alb"
+],
+"S-Megalodon": [
+"All muted no alb",
+null,
+null,
+null,
+"All muted no alb",
+"All muted no alb"
+],
+"S-Megalosaurus": [
+"All muted no alb",
+null,
+null,
+null,
+"All muted no alb",
+"All muted no alb"
+],
+"S-Megaraptor": [
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb",
+null,
+"All muted no alb"
+],
+"S-Mosasaurus": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Ossidon": [
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Otter": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Plesiosaur": [
+"Body top",
+null,
+null,
+null,
+"Stripes",
+"Underside"
+],
+"S-Poison Wyvern": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Pyromane": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Reaper King": [
+"All muted no alb",
+null,
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb"
+],
+"S-Reaper Queen": [
+"All muted no alb",
+null,
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb"
+],
+"S-Rex": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Rhyniognatha": [
+"All muted no alb",
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Rock Drake": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Shinehorn": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Snow Owl": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Spino": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb"
+],
+"S-Therizinosaur": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Thylacoleo": [
+"All muted no alb",
+null,
+null,
+null,
+"All muted no alb",
+"All muted no alb"
+],
+"S-Titanoscorpius": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Triceratops": [
+"All muted no alb",
+"All muted no alb",
+null,
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Unicorn": [
+"All muted no alb",
+null,
+null,
+null,
+"All muted no alb",
+"All muted no alb"
+],
+"S-Velonasaur": [
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb",
+"All muted no alb"
+],
+"S-Yutyrannus": [
+"All muted no alb",
+"All muted no alb",
+null,
+null,
+"All muted no alb",
+"All muted no alb"
+],
+"Seahorse": [
+"Body",
+null,
+null,
+null,
+"Fin tips",
+"Body spots"
+]
+}

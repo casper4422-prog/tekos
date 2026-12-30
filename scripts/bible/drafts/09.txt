@@ -69,12 +69,12 @@ d Combat: Trap it first or it glides away
 d @Our data, from the wiki: Basic Kibble, saddle at level 19
 d Abilities: Glide and parachute / Carries up to 4 babies / Nursing feeds nearby babies; its nursing stat replaces movement speed
 
-# Magmasaur | Raised from a stolen egg, Ambergris
+# Magmasaur | Raised from a stolen egg, Ambergris or Sulfur
 W: It climbed out of the lava, shook itself, and it was not hot at all. I was. The Magmasaur is a beast of the volcano, swimming about in molten rock as others do in a pond. Water it cannot abide. When it is threatened it glows brighter and brighter, and one should not wait to learn what for. It flings a ball of fire that breaks into burning pools. They guard their nests with their lives. My boots melted. I note this purely for the sake of science.
-D: Do not think of taming a grown one. You must take an egg from the volcano, hatch it in fearsome heat, and feed the infant on ambergris, which comes from the moon. I did say that it was not simple. But then you may ride through lava in complete comfort, since its saddle protects you. It breaks stone for metal, carries metal at a quarter of the weight, and smelts it in its own belly. It is a miner, a cart, and a forge. It is a poor choice for a boat.
+D: Do not think of taming a grown one. You must take an egg from the volcano, hatch it in fearsome heat, and feed the infant on ambergris, which comes from the moon, or on plain sulfur. I did say that it was not simple. But then you may ride through lava in complete comfort, since its saddle protects you. It breaks stone for metal, carries metal at a quarter of the weight, and smelts it in its own belly. It is a miner, a cart, and a forge. It is a poor choice for a boat.
 w Behavior: Loves lava and swims in it; dislikes water; charges up with heat
 w Abilities, Searing Spit: Magma ball breaks into lava pools
-d @Our data, from the wiki: Hatched from an egg; Ambergris; saddle at level 95
+d @Our data, from the wiki: Hatched from an egg; Ambergris or Sulfur (wiki, Raising); saddle at level 95
 d Abilities: Saddle protects the rider from lava and fire / Harvests metal and stone from rocks / Smelts metal and cooks meat inside / Metal weighs 75% less
 
 # Malwyn | Evolved from a Veilwyn, with Corrupted Vulpite

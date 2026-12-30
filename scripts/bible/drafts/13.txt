@@ -74,7 +74,7 @@ w Variants: Aberrant variant of the Coelacanth; the same creature with a glowing
 w @Our data, from the wiki's spawn tables: Found on Aberration
 d @Our data: Tamed the same way and has the same abilities as the normal one
 
-# Aberrant Concavenator | Passive
+# Aberrant Concavenator | Passive, by stunning it and riding it
 W: I had thought that sand at least was a thing of the surface. Then the floor of the cavern leapt up, all patterned with light, and turned a somersault.
 D: It is won as its cousin is, with a charge set off beside its burrow and a dance in the air. There is less room overhead to dance in. I have a lump to show for it.
 w Variants: Aberrant variant of the Concavenator; the same creature with a glowing body
@@ -145,7 +145,7 @@ w Variants: Aberrant variant of the Electrophorus; the same creature with a glow
 w @Our data, from the wiki's spawn tables: Found on Aberration
 d @Our data: Tamed the same way and has the same abilities as the normal one
 
-# Aberrant Equus | Passive, Regular Kibble
+# Aberrant Equus | Passive, Simple Kibble
 W: A horse made of evening stood among the mushrooms, and I forgot that there was no sky.
 D: Rockarrots, patience, and a steady seat. One may throw a lasso from its back, and never lose sight of the horse.
 w Variants: Aberrant variant of the Equus; the same creature with a glowing body

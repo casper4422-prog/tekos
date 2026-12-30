@@ -66,7 +66,8 @@ const card = (s, isWild) => ({
 	taming: s.dossier?.taming || s.tamingMethod || null, tamingNotes: s.tamingNotes ?? null,
 	saddle: s.saddle ? { items: s.saddle.items ?? [], levels: s.saddle.levels ?? {}, tekgram: !!s.saddle.tekgram } : null,
 	rideable: s.rideable ?? null, saddleUnknown: !!s.saddleUnknown, dragWeight: s.dragWeight ?? null,
-	maps: RELEASED.filter((m) => (s.spawnMaps ?? []).includes(m)), colors: (s.colorRegionNames ?? []).filter(Boolean),
+	maps: RELEASED.filter((m) => (s.spawnMaps ?? []).includes(m)), colors: s.colorRegionNames ?? null, colorsUsed: s.colorRegionsUsed ?? null,
+	raising: s.raising ?? null, tamingFoods: s.tamingFoods ?? [],
 	wildText: s.dossier?.wild ?? null
 });
 fs.writeFileSync('src/lib/discordBot/speciesCards.json', JSON.stringify(Object.fromEntries([

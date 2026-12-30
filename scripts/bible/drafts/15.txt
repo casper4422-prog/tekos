@@ -104,7 +104,7 @@ d @Our data: Tamed like the normal one unless noted, and has its abilities
 w @S-Dino mod page: Starts with Rex-level stats
 d @S-Dino mod page: Hits an area; does not heal
 
-# S-Deinonychus | Raised from a stolen egg
+# S-Deinonychus | Raised from a stolen egg, Raw Meat
 W: It was on the wall, and then the roof, and then my hat.
 D: Darts are no use. It must be hatched from an egg, as with all its kind, and the parents will have views about that. It wears the ordinary saddle, though it has one of its own as well.
 w @S-Dino mod page: About a 10% chance to appear in place of the normal version
@@ -310,7 +310,7 @@ d @Our data: Tamed like the normal one unless noted, and has its abilities
 w @S-Dino mod page: Lives in jungle
 d @S-Dino mod page: Weapons can be used while riding; also has its own saddle from yellow and purple supply drops
 
-# S-Magmasaur | Raised from a stolen egg, Ambergris
+# S-Magmasaur | Raised from a stolen egg, Ambergris or Sulfur
 W: It burst up out of the lava in a sheet of fire, and I dropped my sandwich, and the sandwich was toast.
 D: It is raised as the others are. It strikes harder and wider, and melts metal faster than a forge. You can tell it which ore to take. When it taunts, it feels only half of what follows.
 w @S-Dino mod page: About a 10% chance to appear in place of the normal version

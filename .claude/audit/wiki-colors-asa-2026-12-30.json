@@ -1,0 +1,2407 @@
+{
+"Abominable Snowman": {
+"page": "Abominable Snowman",
+"regions": {
+"0": "Main Fur",
+"4": "Fur Pattern",
+"5": "Skin"
+}
+},
+"Achatina": {
+"page": "Achatina",
+"regions": {
+"0": "Body",
+"1": "Shell",
+"3": "Shell Highlights",
+"4": "Stripe",
+"5": "Underside"
+}
+},
+"Acrocanthosaurus": {
+"page": "Acrocanthosaurus",
+"regions": {
+"0": "Main Body",
+"1": "Dark Markings",
+"4": "Stripe",
+"5": "Tummy"
+}
+},
+"Allosaurus": {
+"page": "Allosaurus",
+"regions": {
+"0": "Body",
+"4": "Spine",
+"5": "Belly"
+}
+},
+"Alpha Carnotaurus": {
+"page": "Alpha Carnotaurus",
+"regions": {
+"0": "Body",
+"1": "Horns",
+"4": "Patterning",
+"5": "Belly"
+}
+},
+"Alpha Deathworm": {
+"page": "Alpha Deathworm",
+"regions": {
+"0": "Head and Sides",
+"2": "Claws",
+"4": "Back and Spikes",
+"5": "Underside"
+}
+},
+"Alpha Fire Wyvern": {
+"page": "Alpha Fire Wyvern",
+"regions": {
+"0": "Body",
+"2": "Belly and Foot Scales",
+"4": "Fins and Wings",
+"5": "Belly Detail"
+}
+},
+"Alpha Karkinos": {
+"page": "Alpha Karkinos",
+"regions": {
+"0": "Body Main",
+"4": "Highlights",
+"5": "Underbody"
+}
+},
+"Alpha Leedsichthys": {
+"page": "Alpha Leedsichthys",
+"regions": {
+"0": "Body",
+"4": "Body Highlights",
+"5": "Belly"
+}
+},
+"Alpha Megalodon": {
+"page": "Alpha Megalodon",
+"regions": {
+"0": "Body",
+"4": "Stripes",
+"5": "Belly"
+}
+},
+"Alpha Mosasaur": {
+"page": "Alpha Mosasaur",
+"regions": {
+"0": "Body",
+"2": "Spinal Ridge",
+"4": "Patterning",
+"5": "Underside"
+}
+},
+"Alpha Raptor": {
+"page": "Alpha Raptor",
+"regions": {
+"0": "Body Accent",
+"1": "Feather Tips",
+"3": "Body and Feathers",
+"4": "Spine",
+"5": "Belly"
+}
+},
+"Alpha T-Rex": {
+"page": "Alpha T-Rex",
+"regions": {
+"0": "Body",
+"1": "Spine",
+"3": "Highlights",
+"4": "Back",
+"5": "Belly"
+}
+},
+"Alpha Tusoteuthis": {
+"page": "Alpha Tusoteuthis",
+"regions": {
+"0": "Body Highlights",
+"1": "Tentacle Highlights",
+"4": "Tentacles",
+"5": "Main Body"
+}
+},
+"Ammonite": {
+"page": "Ammonite",
+"regions": {
+"0": "Shell",
+"2": "Tentacle Highlights",
+"4": "Shell Highlights",
+"5": "Tentacles"
+}
+},
+"Anglerfish": {
+"page": "Anglerfish",
+"regions": {
+"0": "Body",
+"4": "Spots",
+"5": "Tail fin and Accents"
+}
+},
+"Animated Series Giganotosaurus": {
+"page": "Giganotosaurus",
+"regions": {
+"0": "Main Body",
+"4": "Spikes, Spots and Nails",
+"5": "Underside"
+}
+},
+"Ankylosaurus": {
+"page": "Ankylosaurus",
+"regions": {
+"0": "Back",
+"1": "Spikes",
+"2": "Leg Plates",
+"3": "Spike Tips",
+"4": "Head and Back",
+"5": "Underside"
+}
+},
+"Araneo": {
+"page": "Araneo",
+"regions": {
+"0": "Stripes and Legs",
+"1": "Pimples",
+"2": "Underbelly",
+"4": "Spots, Tips and Fangs",
+"5": "Main Body"
+}
+},
+"Archaeopteryx": {
+"page": "Archaeopteryx",
+"regions": {
+"0": "Sides, Tail, Wings and Face",
+"2": "Skin",
+"4": "Top and Wing Tips",
+"5": "Underside and Accents"
+}
+},
+"Archelon": {
+"page": "Archelon",
+"regions": {
+"0": "Body",
+"1": "Carapace Rim",
+"3": "Carapace Highlights",
+"4": "Belly and Highlights"
+}
+},
+"Argentavis": {
+"page": "Argentavis",
+"regions": {
+"0": "Body",
+"2": "Wing Tips",
+"3": "Legs",
+"4": "Head Feathers",
+"5": "Underside"
+}
+},
+"Armadoggo": {
+"page": "Armadoggo",
+"regions": {
+"0": "Skin",
+"1": "Fur Highlight",
+"2": "Fur Back",
+"3": "Armor",
+"4": "Fur Main"
+}
+},
+"Arthropluera": {
+"page": "Arthropluera",
+"regions": {
+"0": "Segments",
+"1": "Head",
+"2": "Sternites",
+"3": "Legs, Antennae and Forcipules",
+"4": "Carapace Stripe",
+"5": "Underside of Head/Segments"
+}
+},
+"Aureliax": {
+"page": "Aureliax",
+"regions": {
+"0": "Main Body",
+"1": "Upper Fur, Innter Stripes, Horn Base, and Frill Secondary",
+"2": "Horns",
+"4": "Outer Stripes and Frill",
+"5": "Lower Body"
+}
+},
+"Baryonyx": {
+"page": "Baryonyx",
+"regions": {
+"0": "Body",
+"1": "Spines",
+"4": "Stripes",
+"5": "Underside"
+}
+},
+"Basilisk": {
+"page": "Basilisk",
+"regions": {
+"0": "Body Main",
+"1": "Horns",
+"2": "Underbelly",
+"4": "Emissive",
+"5": "Highlights"
+}
+},
+"Basilosaurus": {
+"page": "Basilosaurus",
+"regions": {
+"0": "Topside",
+"5": "Underside"
+}
+},
+"Beelzebufo": {
+"page": "Beelzebufo",
+"regions": {
+"0": "Body",
+"1": "Spikes",
+"4": "Stripes",
+"5": "Belly and Accents"
+}
+},
+"Bison": {
+"page": "Bison",
+"regions": {
+"0": "Skin",
+"1": "Fur Accent",
+"2": "Horn Tips",
+"3": "Horn Base",
+"4": "Fur",
+"5": "Unknown"
+}
+},
+"Bloodstalker": {
+"page": "Bloodstalker",
+"regions": {
+"0": "Legs",
+"1": "Back Plates",
+"3": "Arms",
+"4": "Skin Flap"
+}
+},
+"Boaratos": {
+"page": "Boaratos",
+"regions": {
+"0": "Main Body",
+"1": "Back Fur",
+"2": "Tusks and Hooves",
+"3": "Fire",
+"4": "Fur Highlights",
+"5": "Stripes and Belly"
+}
+},
+"Brontosaurus": {
+"page": "Brontosaurus",
+"regions": {
+"0": "Body",
+"1": "Spine",
+"4": "Back",
+"5": "Legs"
+}
+},
+"Bulbdog": {
+"page": "Bulbdog",
+"regions": {
+"0": "Main Body",
+"2": "Spots",
+"3": "Lantern",
+"4": "Belly",
+"5": "Back Stripes"
+}
+},
+"Burrowbuck": {
+"page": "Burrowbuck",
+"regions": {
+"0": "Body Main",
+"1": "Eyes",
+"2": "Spots",
+"3": "Antler accents",
+"4": "Belly",
+"5": "Back"
+}
+},
+"Carbonemys": {
+"page": "Carbonemys",
+"regions": {
+"0": "Body",
+"1": "Shell Base",
+"4": "Shell,  Plates and Claws",
+"5": "Body Accent"
+}
+},
+"Carcharodontosaurus": {
+"page": "Carcharodontosaurus",
+"regions": {
+"0": "Main Body",
+"2": "Spikes",
+"3": "Membrane",
+"4": "Belly",
+"5": "Spots"
+}
+},
+"Carnotaurus": {
+"page": "Carnotaurus",
+"regions": {
+"0": "Body",
+"1": "Horns",
+"4": "Patterning",
+"5": "Belly"
+}
+},
+"Castoroides": {
+"page": "Castoroides",
+"regions": {
+"0": "Body",
+"1": "Feet",
+"4": "Stripe",
+"5": "Tail"
+}
+},
+"Cat": {
+"page": "Cat",
+"regions": {
+"0": "Body Main",
+"2": "",
+"4": "Belly",
+"5": "Pattern"
+}
+},
+"Cat Calico": {
+"page": "Cat",
+"regions": {
+"0": "Body Main",
+"2": "Pattern",
+"4": "",
+"5": "Pattern"
+}
+},
+"Cat Spotted": {
+"page": "Cat",
+"regions": {
+"0": "Body Main",
+"2": "",
+"4": "Belly",
+"5": "Pattern"
+}
+},
+"Cat Striped": {
+"page": "Cat",
+"regions": {
+"0": "Body Main",
+"2": "",
+"4": "Belly",
+"5": "Pattern"
+}
+},
+"Cerberax": {
+"page": "Cerberax",
+"regions": {
+"0": "Base Fire Head Body",
+"1": "Fire Head",
+"2": "Electric Head",
+"3": "Corrupt Head",
+"4": "Highlights Fire and Electric",
+"5": "Belly"
+}
+},
+"Chalicotherium": {
+"page": "Chalicotherium",
+"regions": {
+"0": "Main Body",
+"4": "Fur Highlights",
+"5": "Stripes and Belly"
+}
+},
+"Coelacanth": {
+"page": "Coelacanth",
+"regions": {
+"0": "Body",
+"4": "Fins",
+"5": "Patterning"
+}
+},
+"Compy": {
+"page": "Compy",
+"regions": {
+"0": "Body",
+"3": "Feathers",
+"4": "Patterning",
+"5": "Belly"
+}
+},
+"Concavenator": {
+"page": "Concavenator",
+"regions": {
+"0": "Body Highlights",
+"2": "UnderBelly/Fur",
+"5": "Main Body"
+}
+},
+"Corrupted Carnotaurus": {
+"page": "Carnotaurus",
+"regions": {
+"0": "Body",
+"1": "Horns",
+"4": "Patterning",
+"5": "Belly"
+}
+},
+"Corrupted Chalicotherium": {
+"page": "Chalicotherium",
+"regions": {
+"0": "Main Body",
+"4": "Fur Highlights",
+"5": "Stripes and Belly"
+}
+},
+"Corrupted Dimorphodon": {
+"page": "Dimorphodon",
+"regions": {
+"0": "Body",
+"4": "Face and Wing Membrane",
+"5": "Feathers"
+}
+},
+"Corrupted Fire Wyvern": {
+"page": "Wyvern",
+"regions": {
+"0": "Body",
+"2": "Belly and Foot Scales",
+"4": "Fins and Wings",
+"5": "Belly Detail"
+}
+},
+"Corrupted Giganotosaurus": {
+"page": "Giganotosaurus",
+"regions": {
+"0": "Body",
+"4": "Back, Hands and Feet",
+"5": "Belly"
+}
+},
+"Corrupted Paraceratherium": {
+"page": "Paraceratherium",
+"regions": {
+"0": "Body",
+"4": "Back",
+"5": "Underside"
+}
+},
+"Corrupted Pteranodon": {
+"page": "Pteranodon",
+"regions": {
+"0": "Patterning",
+"1": "Wing Base",
+"2": "Face, Crest and Hands",
+"3": "Inner Crest",
+"4": "Wing Membrane",
+"5": "Body"
+}
+},
+"Corrupted Raptor": {
+"page": "Raptor",
+"regions": {
+"0": "Body Accent",
+"1": "Feather Tips",
+"3": "Body and Feathers",
+"4": "Spine",
+"5": "Belly"
+}
+},
+"Corrupted Reaper King": {
+"page": "Reaper",
+"regions": {
+"0": "Main Body",
+"2": "Highlights",
+"4": "Underbelly",
+"5": "Back"
+}
+},
+"Corrupted Rex": {
+"page": "Rex",
+"regions": {
+"0": "Dark Muted-g",
+"1": "Dark Muted-g",
+"2": "Unknown",
+"3": "Dark Muted-g",
+"4": "Dark Muted-g",
+"5": "Dark Muted-g"
+}
+},
+"Corrupted Rock Drake": {
+"page": "Rock Drake",
+"regions": {
+"0": "Main Body",
+"1": "Feathers Main",
+"2": "Back Highlights",
+"3": "Feather Highlights",
+"4": "Belly",
+"5": "Scales"
+}
+},
+"Corrupted Spino": {
+"page": "Spino",
+"regions": {
+"0": "Body",
+"1": "Sail Edge",
+"4": "Face, Tail, Inner Sail, and Frill",
+"5": "Belly"
+}
+},
+"Corrupted Stego": {
+"page": "Stegosaurus",
+"regions": {
+"0": "main",
+"1": "back",
+"2": "plates",
+"3": "plate edges",
+"4": "top",
+"5": "belly"
+}
+},
+"Corrupted Triceratops": {
+"page": "Triceratops",
+"regions": {
+"0": "main",
+"1": "top",
+"2": "unknown",
+"3": "scale edges",
+"4": "back",
+"5": "belly"
+}
+},
+"Cosmo": {
+"page": "Cosmo",
+"regions": {
+"0": "Body Main",
+"1": "Leg Patterning",
+"2": "Back Inner",
+"3": "Light",
+"4": "Fur Main",
+"5": "Fur Accent"
+}
+},
+"Cryolophosaurus": {
+"page": "Cryolophosaurus",
+"regions": {
+"0": "Main Body",
+"2": "Crest",
+"3": "Hyper Glow",
+"4": "Hair",
+"5": "Body Accents"
+}
+},
+"Daeodon": {
+"page": "Daeodon",
+"regions": {
+"0": "Underside",
+"2": "Fur",
+"5": "Top"
+}
+},
+"Deathworm": {
+"page": "Deathworm",
+"regions": {
+"0": "Head and Sides",
+"2": "Claws",
+"4": "Back and Spikes",
+"5": "Underside"
+}
+},
+"Deinonychus": {
+"page": "Deinonychus",
+"regions": {
+"0": "Main Body",
+"1": "Feather Accents",
+"3": "Feathers Main",
+"4": "Stripes",
+"5": "Highlights"
+}
+},
+"Desmodus": {
+"page": "Desmodus",
+"regions": {
+"0": "Arms and Mouth",
+"1": "Stripe",
+"2": "Wing Veins",
+"4": "Body",
+"5": "Wings"
+}
+},
+"Dilophosaur": {
+"page": "Dilophosaur",
+"regions": {
+"0": "Body",
+"1": "Back and Face",
+"2": "Spike Tips",
+"3": "Spine and Spike Base",
+"4": "Frill, Crest and Belly",
+"5": "Legs and Arms"
+}
+},
+"Dimetrodon": {
+"page": "Dimetrodon",
+"regions": {
+"0": "Body",
+"1": "Side Fin",
+"2": "Sail",
+"3": "Sail Spines",
+"4": "Legs and Belly"
+}
+},
+"Dimorphodon": {
+"page": "Dimorphodon",
+"regions": {
+"0": "Body",
+"4": "Face and Wing Membrane",
+"5": "Feathers"
+}
+},
+"Diplocaulus": {
+"page": "Diplocaulus",
+"regions": {
+"0": "Body",
+"1": "Fins",
+"4": "Body Highlights",
+"5": "Underbelly"
+}
+},
+"Diplodocus": {
+"page": "Diplodocus",
+"regions": {
+"0": "Main",
+"1": "Spikes",
+"4": "Back",
+"5": "Belly"
+}
+},
+"Dire Bear": {
+"page": "Dire Bear",
+"regions": {
+"0": "Back and Head",
+"5": "Belly and Legs"
+}
+},
+"Direwolf": {
+"page": "Direwolf",
+"regions": {
+"0": "Body",
+"4": "Tail, Back and Face",
+"5": "Feet"
+}
+},
+"Dodo": {
+"page": "Dodo",
+"regions": {
+"0": "Body",
+"1": "Face",
+"2": "Beak",
+"3": "Forehead, Neck and Feet",
+"4": "Head",
+"5": "Wings and Patterning"
+}
+},
+"Doedicurus": {
+"page": "Doedicurus",
+"regions": {
+"0": "Shell and Plates",
+"1": "Spikes and Claws",
+"4": "Shell Patterning",
+"5": "Underside"
+}
+},
+"Drakeling Autumn": {
+"page": "Drakeling",
+"regions": {
+"0": "Body Accents",
+"1": "Wing Pattern",
+"2": "Horns",
+"3": "Wings",
+"4": "Belly",
+"5": "Body Main"
+}
+},
+"Drakeling Lost": {
+"page": "Drakeling",
+"regions": {
+"0": "Scales",
+"2": "Horns",
+"3": "Facial Accents",
+"4": "Body Accents",
+"5": "Feet Accents"
+}
+},
+"Drakeling Spring": {
+"page": "Drakeling",
+"regions": {
+"0": "Body Accents",
+"1": "Highlights",
+"2": "Body and Head Scales",
+"3": "Wings and Fins",
+"4": "Belly",
+"5": "Body Main"
+}
+},
+"Drakeling Summer": {
+"page": "Drakeling",
+"regions": {
+"0": "Body Main",
+"1": "Wing Highlights",
+"2": "Wings and Horns",
+"3": "Wing Membranes",
+"4": "Belly",
+"5": "Body and Head Top"
+}
+},
+"Drakeling Winter": {
+"page": "Drakeling",
+"regions": {
+"0": "Belly",
+"1": "Back and Wings",
+"3": "Wings and Horns",
+"4": "Body Main",
+"5": "Feet"
+}
+},
+"Drathorak": {
+"page": "Drathorak",
+"regions": {
+"0": "Unknown",
+"1": "Gold",
+"2": "Clay",
+"3": "Clay highlights",
+"4": "Main highlights",
+"5": "Glow"
+}
+},
+"Dreadmare": {
+"page": "Dreadmare",
+"regions": {
+"0": "BodyMain",
+"1": "feathers",
+"2": "scales",
+"3": "feather tips",
+"4": "belly",
+"5": "back"
+}
+},
+"Dreadnoughtus": {
+"page": "Dreadnoughtus",
+"regions": {
+"0": "Outline Stripes",
+"1": "Secondary Pattern",
+"4": "Stripes",
+"5": "Body"
+}
+},
+"Dung Beetle": {
+"page": "Dung Beetle",
+"regions": {
+"0": "Shell",
+"1": "Legs",
+"3": "Palps and Leg Patterning",
+"4": "Shell Patterning",
+"5": "Underside"
+}
+},
+"Dunkleosteus": {
+"page": "Dunkleosteus",
+"regions": {
+"0": "Body",
+"4": "Spots",
+"5": "Head"
+}
+},
+"Elderclaw": {
+"page": "Elderclaw",
+"regions": {
+"0": "Wood Main",
+"1": "Flowers",
+"2": "Glow and Butterflies",
+"3": "Mushrooms",
+"4": "Wood Details",
+"5": "Wood Details"
+}
+},
+"Electrophorus": {
+"page": "Electrophorus",
+"regions": {
+"0": "Body",
+"1": "Fins",
+"2": "Spots",
+"3": "Fin Highlight",
+"5": "Belly"
+}
+},
+"Enforcer": {
+"page": "Enforcer",
+"regions": {
+"0": "Body",
+"4": "Algae",
+"5": "Metal"
+}
+},
+"Enigmasaur": {
+"page": "Enigmasaur",
+"regions": {
+"0": "0",
+"1": "1",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5"
+}
+},
+"Enraged Rex": {
+"page": "Enraged Corrupted Rex",
+"regions": {
+"0": "Dark Muted-g",
+"1": "Dark Muted-g",
+"2": "Unknown",
+"3": "Dark Muted-g",
+"4": "Dark Muted-g",
+"5": "Dark Muted-g"
+}
+},
+"Enraged Triceratops": {
+"page": "Enraged Triceratops",
+"regions": {
+"0": "main",
+"1": "top",
+"2": "unknown",
+"3": "scale edges",
+"4": "back",
+"5": "belly"
+}
+},
+"Equus": {
+"page": "Equus",
+"regions": {
+"0": "Body",
+"4": "Stripes",
+"5": "Legs and Beard"
+}
+},
+"Eurypterid": {
+"page": "Eurypterid",
+"regions": {
+"0": "Cephalothorax and Tail Flippers",
+"1": "Claws, Paddles and Legs",
+"2": "Stinger",
+"3": "Chelicerae and Appendage Shading",
+"5": "Abdomen"
+}
+},
+"Fasolasuchus": {
+"page": "Fasolasuchus",
+"regions": {
+"0": "Body",
+"1": "Spots",
+"2": "Spikes",
+"4": "Underside",
+"5": "Spine"
+}
+},
+"Featherlight": {
+"page": "Featherlight",
+"regions": {
+"0": "Main Body",
+"1": "Legs",
+"4": "Belly",
+"5": "Emissive"
+}
+},
+"Ferox": {
+"page": "Ferox",
+"regions": {
+"0": "Back Fur",
+"1": "Skin",
+"4": "Front Fur",
+"5": "Forehead and Tail Fur"
+}
+},
+"Ferox (Large)": {
+"page": "Ferox",
+"regions": {
+"0": "Back Fur",
+"1": "Skin",
+"4": "Front Fur",
+"5": "Forehead and Tail Fur"
+}
+},
+"Fire Wyvern": {
+"page": "Wyvern",
+"regions": {
+"0": "Body",
+"2": "Belly and Foot Scales",
+"4": "Fins and Wings",
+"5": "Belly Detail"
+}
+},
+"Flovis": {
+"page": "Flovis",
+"regions": {
+"0": "Body",
+"5": "Hooves and Facial Markings"
+}
+},
+"Gacha": {
+"page": "Gacha",
+"regions": {
+"0": "skin",
+"2": "light stripe",
+"3": "dark stripe",
+"4": "algae",
+"5": "fur main"
+}
+},
+"Gallimimus": {
+"page": "Gallimimus",
+"regions": {
+"0": "Body",
+"1": "Feathers",
+"3": "Back Accents",
+"4": "Spine and Feather Tips",
+"5": "Lower Body"
+}
+},
+"Gargantar": {
+"page": "Gargantar",
+"regions": {
+"0": "Main upper",
+"1": "Accent accents",
+"2": "Belly",
+"4": "Accents",
+"5": "Main lower"
+}
+},
+"Gasbags": {
+"page": "Gasbags",
+"regions": {
+"0": "Back Stripe",
+"2": "Splotches",
+"4": "Back Spots",
+"5": "Main Body"
+}
+},
+"Giant Bee": {
+"page": "Giant Bee",
+"regions": {
+"0": "Body Highlights",
+"2": "Legs Highlight",
+"5": "Body Dark"
+}
+},
+"Giant Queen Bee": {
+"page": "Giant Bee",
+"regions": {
+"0": "Body Highlights",
+"2": "Legs Highlight",
+"5": "Body Dark"
+}
+},
+"Gigadesmodus": {
+"page": "Gigadesmodus",
+"regions": {
+"0": "Wing Membranes",
+"1": "Main Body",
+"2": "Horn Tips",
+"3": "Horn Highlights",
+"4": "Body Highlights"
+}
+},
+"Giganotosaurus": {
+"page": "Giganotosaurus",
+"regions": {
+"0": "Main Body",
+"2": "Underside and Chin",
+"4": "Stripes",
+"5": "Main Patterning"
+}
+},
+"Gigantopithecus": {
+"page": "Gigantopithecus",
+"regions": {
+"0": "Fur Main",
+"4": "Fur Accent",
+"5": "Skin"
+}
+},
+"Gigantoraptor": {
+"page": "Gigantoraptor",
+"regions": {
+"0": "Body Main",
+"1": "Wattle Main",
+"2": "Wattle and Feather Pattern Main",
+"3": "Wattle and Feather Accents",
+"4": "Beak and Limbs",
+"5": "Feather Highlights"
+}
+},
+"Gloon": {
+"page": "Gloon",
+"regions": {
+"0": "Belly",
+"1": "Spine",
+"2": "Spots and Eyestalks",
+"4": "Fingers and Eyes",
+"5": "Main Body and Gloon Balloons"
+}
+},
+"Glowbug": {
+"page": "Light Bug",
+"regions": {
+"0": "Body Main",
+"2": "Wings",
+"4": "Feet and Highlights",
+"5": "Emmissive Glow"
+}
+},
+"Glowtail": {
+"page": "Glowtail",
+"regions": {
+"0": "Main Body",
+"2": "Wings",
+"3": "Lantern",
+"4": "Belly",
+"5": "Back Stripes"
+}
+},
+"Grand Tortugar": {
+"page": "Grand Tortugar",
+"regions": {
+"0": "Body",
+"2": "Spots",
+"3": "Emissive",
+"4": "Belly",
+"5": "Shell"
+}
+},
+"Griffin": {
+"page": "Griffin",
+"regions": {
+"0": "Wings and Main Body",
+"4": "Fur",
+"5": "Feather Highlights"
+}
+},
+"Hesperornis": {
+"page": "Hesperornis",
+"regions": {
+"0": "Main Body",
+"2": "Feet",
+"4": "Back",
+"5": "Underbelly"
+}
+},
+"Hyaenodon": {
+"page": "Hyaenodon",
+"regions": {
+"0": "Main Body",
+"4": "Highlights and Spots",
+"5": "Underside"
+}
+},
+"Ice Wyvern": {
+"page": "Alpha Ice Wyvern",
+"regions": {
+"0": "Main Body",
+"4": "Belly Scales",
+"5": "Top and Fin Scales"
+}
+},
+"Ichthyornis": {
+"page": "Ichthyornis",
+"regions": {
+"0": "Body",
+"1": "Feet",
+"5": "Face"
+}
+},
+"Ichthyosaurus": {
+"page": "Ichthyosaurus",
+"regions": {
+"0": "Body",
+"4": "Back and Fins",
+"5": "Belly"
+}
+},
+"Iguanodon": {
+"page": "Iguanodon",
+"regions": {
+"0": "Body",
+"4": "Stripes",
+"5": "Stomach and Accents"
+}
+},
+"Jerboa": {
+"page": "Jerboa",
+"regions": {
+"0": "Paws and Back",
+"4": "Back Stripes",
+"5": "Underside and Face"
+}
+},
+"Kairuku": {
+"page": "Kairuku",
+"regions": {
+"0": "Back and Markings",
+"1": "Beak",
+"2": "Feet",
+"4": "Osteoderms",
+"5": "Belly"
+}
+},
+"Kaprosuchus": {
+"page": "Kaprosuchus",
+"regions": {
+"0": "Body",
+"1": "Top Fins",
+"4": "Top Scales",
+"5": "Underbelly"
+}
+},
+"Karkinos": {
+"page": "Karkinos",
+"regions": {
+"0": "Body Main",
+"4": "Highlights",
+"5": "Underbody"
+}
+},
+"Kentrosaurus": {
+"page": "Kentrosaurus",
+"regions": {
+"0": "Main Body",
+"1": "Plate Base",
+"2": "Spikes",
+"3": "Plate Edge",
+"4": "Top",
+"5": "Underside"
+}
+},
+"Khoron": {
+"page": "Khoron",
+"regions": {
+"0": "Poison Body",
+"1": "Wing Gradient and Spots",
+"2": "Quartz Belly",
+"3": "Wing Base",
+"4": "Poison Belly and Spikes",
+"5": "Quartz Body"
+}
+},
+"Lamprey": {
+"page": "Lamprey",
+"regions": {
+"0": "Main Body",
+"1": "Fins",
+"4": "Main Stripe",
+"5": "Belly"
+}
+},
+"Leedsichthys": {
+"page": "Leedsichthys",
+"regions": {
+"0": "Body",
+"4": "Body Highlights",
+"5": "Belly"
+}
+},
+"Lightning Giganotosaurus": {
+"page": "Giganotosaurus",
+"regions": {
+"0": "Body",
+"4": "Back, Hands and Feet",
+"5": "Belly"
+}
+},
+"Lightning Wyvern": {
+"page": "Alpha Lightning Wyvern",
+"regions": {
+"0": "Main Body",
+"4": "Belly Scales",
+"5": "Top and Fin Scales"
+}
+},
+"Liopleurodon": {
+"page": "Liopleurodon",
+"regions": {
+"0": "Face, Sides, and Flipper Highlights",
+"4": "Spots and Flipper Edges",
+"5": "Main Body"
+}
+},
+"Lumina": {
+"page": "Lumina",
+"regions": {
+"0": "Main",
+"2": "Wings",
+"3": "Wing edges",
+"4": "Back",
+"5": "Belly"
+}
+},
+"Lymantria": {
+"page": "Lymantria",
+"regions": {
+"0": "Body",
+"1": "Wings",
+"2": "Legs",
+"3": "Wings",
+"4": "Face and Antennae",
+"5": "Proboscis and Underside"
+}
+},
+"Lystrosaurus": {
+"page": "Lystrosaurus",
+"regions": {
+"0": "Body",
+"4": "Underside",
+"5": "Spine and Feet"
+}
+},
+"Maeguana": {
+"page": "Maeguana",
+"regions": {
+"0": "main body",
+"1": "membrane accents",
+"2": "stripes",
+"3": "beak",
+"4": "belly",
+"5": "back"
+}
+},
+"Magmasaur": {
+"page": "Magmasaur",
+"regions": {
+"0": "Main Body",
+"2": "Vent Tips",
+"5": "Gradient"
+}
+},
+"Malwyn": {
+"page": "Malwyn",
+"regions": {
+"0": "Belly",
+"2": "Skull",
+"5": "Back"
+}
+},
+"Mammoth": {
+"page": "Mammoth",
+"regions": {
+"0": "Main Body",
+"1": "Highlights",
+"2": "Tusks",
+"4": "Highlights",
+"5": "Highlights"
+}
+},
+"Managarmr": {
+"page": "Managarmr",
+"regions": {
+"0": "Body Main",
+"1": "Side Highlights",
+"2": "Facial Highlights",
+"3": "Wings Main",
+"4": "Body Main",
+"5": "Wing Highlights"
+}
+},
+"Manta": {
+"page": "Manta",
+"regions": {
+"0": "Body",
+"1": "Spots",
+"4": "Patterning"
+}
+},
+"Mantis": {
+"page": "Mantis",
+"regions": {
+"0": "Body",
+"4": "Top",
+"5": "Underside"
+}
+},
+"Megachelon": {
+"page": "Megachelon",
+"regions": {
+"0": "Dark Scales",
+"1": "Rocks",
+"4": "Light Belly"
+}
+},
+"Megalania": {
+"page": "Megalania",
+"regions": {
+"0": "Main Body",
+"4": "Stripes",
+"5": "Belly"
+}
+},
+"Megaloceros": {
+"page": "Megaloceros",
+"regions": {
+"0": "Body",
+"2": "Antlers",
+"4": "Patterning"
+}
+},
+"Megalodon": {
+"page": "Megalodon",
+"regions": {
+"0": "Body",
+"4": "Stripes",
+"5": "Belly"
+}
+},
+"Megalosaurus": {
+"page": "Megalosaurus",
+"regions": {
+"0": "Face, Appendages, and Sides",
+"4": "Feathers, Osteoderms, & Patterning",
+"5": "Belly"
+}
+},
+"Meganeura": {
+"page": "Meganeura",
+"regions": {
+"0": "Thorax and Sides",
+"2": "Rear Legs",
+"3": "Front Legs",
+"4": "Topside",
+"5": "Underside"
+}
+},
+"Megaraptor": {
+"page": "Megaraptor",
+"regions": {
+"0": "Tail Underside",
+"2": "Stripes and Arms",
+"3": "Face and Limb Highlights",
+"5": "Body"
+}
+},
+"Megatherium": {
+"page": "Megatherium",
+"regions": {
+"0": "Main Body",
+"5": "Hands and Feet"
+}
+},
+"Mek": {
+"page": "Mek",
+"regions": {
+"0": "Accents",
+"2": "Body Mesh",
+"3": "Energy",
+"5": "Body"
+}
+},
+"Mesopithecus": {
+"page": "Mesopithecus",
+"regions": {
+"0": "Body",
+"2": "Eye Markings",
+"4": "Back, Lower Limbs and Tail Tip",
+"5": "Skin"
+}
+},
+"Microraptor": {
+"page": "Microraptor",
+"regions": {
+"0": "Body",
+"1": "Face",
+"2": "Skin",
+"4": "Neck",
+"5": "Belly / Wing Bands"
+}
+},
+"Mod AA Ceratosaurus": {
+"page": "Ceratosaurus",
+"regions": {
+"0": "Stripes and face",
+"4": "Spikes",
+"5": "Body main"
+}
+},
+"Mod AA Deinosuchus": {
+"page": "Deinosuchus",
+"regions": {
+"0": "Main Body",
+"4": "Body Accents",
+"5": "Belly"
+}
+},
+"Mod AA Deinotherium F": {
+"page": "Deinotherium",
+"regions": {
+"0": "Main body",
+"1": "Fur main",
+"4": "Fur edges",
+"5": "Leg stripes"
+}
+},
+"Mod AA Deinotherium M": {
+"page": "Deinotherium",
+"regions": {
+"0": "Main body",
+"1": "Fur main",
+"4": "Fur edges",
+"5": "Leg stripes"
+}
+},
+"Mod AA Helicoprion": {
+"page": "Helicoprion",
+"regions": {
+"0": "Body",
+"4": "Belly",
+"5": "Rings"
+}
+},
+"Mod AA Xiphactinus": {
+"page": "Xiphactinus",
+"regions": {
+"0": "Main Body",
+"4": "Back Stripes",
+"5": "Belly"
+}
+},
+"Morellatops": {
+"page": "Morellatops",
+"regions": {
+"0": "Body",
+"1": "Spine",
+"3": "Shell Details",
+"4": "Furred Stripes",
+"5": "Underside and Legs"
+}
+},
+"Mosasaurus": {
+"page": "Mosasaurus",
+"regions": {
+"0": "Body",
+"2": "Spinal Ridge",
+"4": "Patterning",
+"5": "Underside"
+}
+},
+"Moschops": {
+"page": "Moschops",
+"regions": {
+"0": "Main",
+"1": "Spines",
+"4": "Back",
+"5": "Underside / Tail"
+}
+},
+"Murder Turkey": {
+"page": "Super Turkey",
+"regions": {
+"0": "Main Feathers",
+"1": "Main Skin and Legs",
+"2": "Wing Tips",
+"3": "Bottom Tail Feathers",
+"4": "Secondary Skin and Legs",
+"5": "Top Tail Feathers"
+}
+},
+"Nameless": {
+"page": "Nameless",
+"regions": {
+"0": "Body Secondary",
+"4": "Fur Main",
+"5": "Belly"
+}
+},
+"Nanuqo": {
+"page": "Nanuqo",
+"regions": {
+"0": "Belly",
+"1": "Skin Accent Colors",
+"2": "Ice Tips and Wing Edges",
+"3": "Ice, Wings, Nails",
+"4": "Body",
+"5": "Ice Edging"
+}
+},
+"Neophyte": {
+"page": "Neophyte",
+"regions": {
+"0": "Muscles",
+"1": "Hair",
+"2": "Wings",
+"3": "Wing Details",
+"4": "Main Body"
+}
+},
+"Oasisaur": {
+"page": "Oasisaur",
+"regions": {
+"0": "Legs",
+"1": "Claws",
+"2": "Head and Joints",
+"3": "Head Details",
+"4": "Leg Details",
+"5": "Face Spots"
+}
+},
+"Oil Jug Bug": {
+"page": "Jug Bug",
+"regions": {
+"0": "Body",
+"4": "Head and Wings",
+"5": "Underside and Patterning"
+}
+},
+"Onyc": {
+"page": "Onyc",
+"regions": {
+"0": "Body",
+"1": "Claws",
+"2": "Membrane Shading",
+"4": "Abdomen and Legs",
+"5": "Wing Membrane"
+}
+},
+"Ossidon": {
+"page": "Alpha Ossidon",
+"regions": {
+"0": "Main Body",
+"2": "Horn Tips",
+"3": "Claws",
+"4": "Belly",
+"5": "Skull and Spike Base"
+}
+},
+"Otter": {
+"page": "Otter",
+"regions": {
+"0": "Body Main",
+"4": "Body Stripes and Highlights",
+"5": "Underbelly"
+}
+},
+"Oviraptor": {
+"page": "Oviraptor",
+"regions": {
+"0": "Body",
+"1": "Crest and Beak",
+"2": "Feathers",
+"4": "Patterning",
+"5": "Belly"
+}
+},
+"Ovis": {
+"page": "Ovis",
+"regions": {
+"0": "Body",
+"4": "Horns",
+"5": "Hooves and Facial Markings"
+}
+},
+"Pachy": {
+"page": "Pachy",
+"regions": {
+"0": "Body",
+"3": "Spikes and Claws",
+"4": "Beak and Plates",
+"5": "Body Accent"
+}
+},
+"Pachyrhinosaurus": {
+"page": "Pachyrhinosaurus",
+"regions": {
+"0": "Body",
+"2": "Spikes and Horns",
+"4": "Back",
+"5": "Face, Legs, and Underside"
+}
+},
+"Palaeoctopus": {
+"page": "Alpha Palaeoctopus",
+"regions": {
+"0": "Main Body",
+"1": "Tentacle Underside",
+"2": "Glow",
+"3": "Around Beak",
+"4": "Tips",
+"5": "Stripes"
+}
+},
+"Paraceratherium": {
+"page": "Paraceratherium",
+"regions": {
+"0": "Body",
+"4": "Back",
+"5": "Underside"
+}
+},
+"Parasaur": {
+"page": "Parasaur",
+"regions": {
+"0": "Bill",
+"1": "Beak and Frill",
+"2": "Frill Edge",
+"3": "Crest",
+"4": "Patterning",
+"5": "Belly"
+}
+},
+"Parrot": {
+"page": "Parrot",
+"regions": {
+"0": "Feathers Main",
+"1": "Wings",
+"2": "Long Feathers",
+"3": "Face",
+"4": "Belly",
+"5": "Highlights"
+}
+},
+"Pegomastax": {
+"page": "Pegomastax",
+"regions": {
+"0": "Main Body",
+"1": "Quill",
+"2": "Underside",
+"4": "Back Fur",
+"5": "Limb Highlights"
+}
+},
+"Pelagornis": {
+"page": "Pelagornis",
+"regions": {
+"0": "Feathers",
+"5": "Skin and Wing/Tail Tips"
+}
+},
+"Phiomia": {
+"page": "Phiomia",
+"regions": {
+"0": "Body",
+"4": "Spots",
+"5": "Smudges"
+}
+},
+"Phoenix": {
+"page": "Phoenix",
+"regions": {
+"0": "Main Body",
+"1": "Beak and Feet",
+"3": "Fire",
+"4": "Feather Highlights",
+"5": "Underbelly and Wing Highlights"
+}
+},
+"Piranha": {
+"page": "Piranha",
+"regions": {
+"0": "Body",
+"1": "Fin Base",
+"2": "Eye Area and Stripes",
+"4": "Fins",
+"5": "Patterning"
+}
+},
+"Plesiosaur": {
+"page": "Plesiosaur",
+"regions": {
+"0": "Body",
+"1": "Facial Fins",
+"2": "Underside Highlights",
+"4": "Back",
+"5": "Belly"
+}
+},
+"Poison Wyvern": {
+"page": "Alpha Poison Wyvern",
+"regions": {
+"0": "Main Body",
+"4": "Belly Scales",
+"5": "Top and Fin Scales"
+}
+},
+"Procoptodon": {
+"page": "Procoptodon",
+"regions": {
+"0": "Body",
+"4": "Back Stripes",
+"5": "Inner Ear, Snout, Belly and Appendages"
+}
+},
+"Pteranodon": {
+"page": "Pteranodon",
+"regions": {
+"0": "Patterning",
+"1": "Wing Base",
+"2": "Face, Crest and Hands",
+"3": "Inner Crest",
+"4": "Wing Membrane",
+"5": "Body"
+}
+},
+"Pulmonoscorpius": {
+"page": "Pulmonoscorpius",
+"regions": {
+"0": "Plate Edges",
+"1": "Claw Stripes, Barb Patterning, and Body Joints",
+"2": "Limb Joints",
+"3": "Body",
+"4": "Plates",
+"5": "Legs"
+}
+},
+"Purlovia": {
+"page": "Purlovia",
+"regions": {
+"0": "Body",
+"4": "Belly",
+"5": "Stripes"
+}
+},
+"Pyraxus": {
+"page": "Pyraxus",
+"regions": {
+"0": "Fire Cracks Gradient",
+"2": "Body Highlights",
+"3": "Spike Tips",
+"4": "Tongue and Cracks",
+"5": "Body"
+}
+},
+"Pyromane": {
+"page": "Pyromane",
+"regions": {
+"0": "",
+"1": "",
+"2": "Body Color",
+"3": "Flame",
+"4": "",
+"5": "Body Accent"
+}
+},
+"Qilin": {
+"page": "Qilin",
+"regions": {
+"0": "Wing Edge",
+"1": "Body",
+"3": "Skin",
+"4": "Body Accent Colors",
+"5": "Wing Spots Pattern"
+}
+},
+"Quetzal": {
+"page": "Quetzal",
+"regions": {
+"0": "Wing Membrane",
+"1": "Crest",
+"2": "Skin",
+"3": "Freckles",
+"4": "Beak",
+"5": "Body Feathers"
+}
+},
+"Raptor": {
+"page": "Raptor",
+"regions": {
+"0": "Body Accent",
+"1": "Feather Tips",
+"3": "Body and Feathers",
+"4": "Spine",
+"5": "Belly"
+}
+},
+"Ravager": {
+"page": "Ravager",
+"regions": {
+"0": "Body Main",
+"4": "Underbelly",
+"5": "Top Highlights"
+}
+},
+"Reaper King": {
+"page": "Reaper",
+"regions": {
+"0": "Main Body",
+"2": "Highlights",
+"4": "Underbelly",
+"5": "Back"
+}
+},
+"Reindeer": {
+"page": "Reindeer",
+"regions": {
+"0": "Body",
+"2": "Antlers",
+"4": "Nose",
+"5": "Patterning"
+}
+},
+"Rex": {
+"page": "Rex",
+"regions": {
+"0": "Body",
+"1": "Spine",
+"4": "Back",
+"5": "Belly"
+}
+},
+"Rhyniognatha": {
+"page": "Love Bug",
+"regions": {
+"0": "Body Main",
+"1": "Body Stripes",
+"2": "Eyes",
+"3": "Underbelly",
+"4": "Stripe Highlights",
+"5": "Leg Highlights"
+}
+},
+"Rock Drake": {
+"page": "Rock Drake",
+"regions": {
+"0": "Main Body",
+"1": "Feathers Main",
+"2": "Back Highlights",
+"3": "Feather Highlights",
+"4": "Belly",
+"5": "Scales"
+}
+},
+"Rock Elemental": {
+"page": "Rock Elemental",
+"regions": {
+"1": "Body"
+}
+},
+"Roll Rat": {
+"page": "Roll Rat",
+"regions": {
+"0": "Body Main",
+"4": "Scales",
+"5": "Underbelly"
+}
+},
+"Sabertooth": {
+"page": "Sabertooth",
+"regions": {
+"0": "Body",
+"4": "Mane and Face",
+"5": "Stripes"
+}
+},
+"Sabertooth Salmon": {
+"page": "Sabertooth Salmon",
+"regions": {
+"0": "Body",
+"4": "Lower Fins",
+"5": "Lower Body and Fin Tips"
+}
+},
+"Sarco": {
+"page": "Sarco",
+"regions": {
+"0": "Body",
+"2": "Stripe, Face and Tail",
+"3": "Snout and Tail Tip",
+"4": "Plates",
+"5": "Body Accent"
+}
+},
+"Scout": {
+"page": "Scout",
+"regions": {
+"0": "Thruster Highlights",
+"1": "Body Highlights",
+"2": "Thruster Highlights",
+"3": "Outer Body Highlights",
+"4": "Body",
+"5": "Energy"
+}
+},
+"Seeker": {
+"page": "Seeker",
+"regions": {
+"0": "Main Body",
+"2": "Wings",
+"4": "Underbelly and Highlights",
+"5": "Stripes"
+}
+},
+"Shastasaurus": {
+"page": "Shastasaurus",
+"regions": {
+"0": "Back",
+"2": "Underside",
+"4": "Accents",
+"5": "Stripes"
+}
+},
+"Shinehorn": {
+"page": "Shinehorn",
+"regions": {
+"0": "Main Body",
+"2": "Stripes",
+"3": "Lantern",
+"4": "Feet",
+"5": "Back"
+}
+},
+"Silvanor": {
+"page": "Silvanor",
+"regions": {
+"0": "Belly and Scutes",
+"1": "Body Moss and Wing Fingers",
+"2": "Wing Edges",
+"3": "Wings",
+"4": "Body"
+}
+},
+"Skeletal Giganotosaurus": {
+"page": "Giganotosaurus",
+"regions": {
+"0": "Spine",
+"1": "Top Skull",
+"2": "Legs and Feet",
+"3": "Bottom Skull",
+"4": "Rib Cage",
+"5": "Arms and Hands"
+}
+},
+"Snow Owl": {
+"page": "Snow Owl",
+"regions": {
+"0": "Body Main",
+"2": "Wing Highlights",
+"4": "Body Lower",
+"5": "Body Highlights"
+}
+},
+"Solwyn": {
+"page": "Solwyn",
+"regions": {
+"0": "Main Body",
+"2": "Feet, Tail, and Face",
+"4": "Neck Fur",
+"5": "Fur"
+}
+},
+"Spino": {
+"page": "Spino",
+"regions": {
+"0": "Body",
+"1": "Sail Edge",
+"4": "Face, Tail, Inner Sail, and Frill",
+"5": "Belly"
+}
+},
+"Stego": {
+"page": "Stegosaurus",
+"regions": {
+"0": "main",
+"1": "back",
+"2": "plates",
+"3": "plate edges",
+"4": "top",
+"5": "belly"
+}
+},
+"Tapejara": {
+"page": "Tapejara",
+"regions": {
+"0": "Body",
+"1": "Wing and Sail Markings",
+"3": "Wings and Sail",
+"4": "Back, Beak and Sail Spines",
+"5": "Sail and Throat"
+}
+},
+"Tek Giganotosaurus": {
+"page": "Giganotosaurus",
+"regions": {
+"0": "Secondary Plating",
+"1": "UnderBelly",
+"2": "Tertiary Plating",
+"3": "Highlights",
+"4": "Main Plating",
+"5": "Emissive"
+}
+},
+"Tek Parasaur": {
+"page": "Parasaur",
+"regions": {
+"0": "Internals",
+"1": "Limbs",
+"2": "Highlights and Neck",
+"3": "Head",
+"4": "Body Main",
+"5": "Emissive"
+}
+},
+"Tek Quetzal": {
+"page": "Quetzal",
+"regions": {
+"0": "Metal Main",
+"1": "metal accents",
+"2": "metal secondary",
+"3": "body main",
+"4": "metal tertiary",
+"5": "Emissive"
+}
+},
+"Tek Raptor": {
+"page": "Raptor",
+"regions": {
+"0": "Dark Muted",
+"1": "Light All,",
+"3": "All Muted",
+"4": "Light All",
+"5": "Emissive"
+}
+},
+"Tek Rex": {
+"page": "Rex",
+"regions": {
+"0": "Head Main",
+"1": "Spine",
+"2": "Body Main",
+"3": "Body Highlights",
+"4": "Internals",
+"5": "Emissives"
+}
+},
+"Tek Stego": {
+"page": "Stegosaurus",
+"regions": {
+"0": "Metal Main",
+"1": "Body Main",
+"2": "Metal Secondary",
+"3": "emissive",
+"4": "Metal Tertiary",
+"5": "Emissive"
+}
+},
+"Terror Bird": {
+"page": "Terror Bird",
+"regions": {
+"0": "Feathers",
+"4": "Belly/Wings Accent",
+"5": "Beak, Skin and Legs"
+}
+},
+"Therizinosaurus": {
+"page": "Therizinosaur",
+"regions": {
+"0": "Main Stripes",
+"1": "Back",
+"2": "Underside",
+"3": "Neck",
+"4": "Thin Stripes",
+"5": "Skin and Outline Stripes"
+}
+},
+"Thorny Dragon": {
+"page": "Thorny Dragon",
+"regions": {
+"0": "Mid-section and Legs",
+"1": "Quills",
+"2": "Belly",
+"4": "Top",
+"5": "Underside"
+}
+},
+"Thylacoleo": {
+"page": "Thylacoleo",
+"regions": {
+"0": "Body",
+"4": "Stripes",
+"5": "Stomach"
+}
+},
+"Tidepup": {
+"page": "Tidepup",
+"regions": {
+"0": "Body",
+"1": "Fins",
+"3": "Fin Pattern",
+"4": "Body Pattern",
+"5": "Body Spots"
+}
+},
+"Tidepup (Large)": {
+"page": "Tidepup",
+"regions": {
+"0": "Body",
+"1": "Fins",
+"3": "Fin Pattern",
+"4": "Body Pattern",
+"5": "Body Spots"
+}
+},
+"Titanoboa": {
+"page": "Titanoboa",
+"regions": {
+"0": "Body",
+"1": "Frill Middle Line 1",
+"2": "Frill Middle Line 2",
+"3": "Frill Middle Line 3",
+"4": "Body Accent and Inner Frill",
+"5": "Outer Frill"
+}
+},
+"Titanomyrma": {
+"page": "Titanomyrma",
+"regions": {
+"0": "Head and Thorax",
+"2": "Base of Legs",
+"3": "Legs",
+"4": "Abdomen",
+"5": "Head and Thorax Patterning"
+}
+},
+"Titanosaur": {
+"page": "Titanosaur",
+"regions": {
+"0": "Body",
+"4": "Back",
+"5": "Underside"
+}
+},
+"Triceratops": {
+"page": "Triceratops",
+"regions": {
+"0": "main",
+"1": "top",
+"2": "unknown",
+"3": "scale edges",
+"4": "back",
+"5": "belly"
+}
+},
+"Troodon": {
+"page": "Troodon",
+"regions": {
+"0": "Main Body",
+"4": "Body Highlights and Feathers",
+"5": "Belly"
+}
+},
+"Tusoteuthis": {
+"page": "Tusoteuthis",
+"regions": {
+"0": "Body Highlights",
+"1": "Tentacle Highlights",
+"4": "Tentacles",
+"5": "Main Body"
+}
+},
+"Umbra": {
+"page": "Umbra",
+"regions": {
+"0": "Main",
+"1": "Top",
+"2": "Wings",
+"3": "Unknown",
+"4": "Belly",
+"5": "Back"
+}
+},
+"Veilwyn": {
+"page": "Veilwyn",
+"regions": {
+"0": "Body",
+"1": "Back Fins (Inner)",
+"3": "Back Fins (Outer)",
+"4": "Face and Tail",
+"5": "Back"
+}
+},
+"Velonasaur": {
+"page": "Velonasaur",
+"regions": {
+"0": "Body Lower",
+"1": "Claws",
+"2": "Armor Plating Highlights",
+"3": "Spikes Base",
+"4": "Belly",
+"5": "Body Upper"
+}
+},
+"Vitryon": {
+"page": "Vitryon",
+"regions": {
+"0": "Wing Membrane",
+"1": "???",
+"2": "Body",
+"3": "Body Highlights",
+"4": "WingSplotches",
+"5": "Body Tips"
+}
+},
+"Vulture": {
+"page": "Vulture",
+"regions": {
+"0": "Body",
+"1": "Head Highlights",
+"4": "Skin",
+"5": "Feather Tips"
+}
+},
+"Water Jug Bug": {
+"page": "Jug Bug",
+"regions": {
+"0": "Body",
+"4": "Head and Wings",
+"5": "Underside and Patterning"
+}
+},
+"Woolly Rhino": {
+"page": "Woolly Rhino",
+"regions": {
+"0": "Skin",
+"1": "Back",
+"4": "Underside",
+"5": "Horn"
+}
+},
+"X-Acrocanthosaurus": {
+"page": "Acrocanthosaurus",
+"regions": {
+"0": "Tummy",
+"2": "Main Stripes",
+"3": "Spine",
+"4": "Face Stripes",
+"5": "Secondary Stripes"
+}
+},
+"X-Allosaurus": {
+"page": "Allosaurus",
+"regions": {
+"0": "Main",
+"4": "Spine",
+"5": "Belly"
+}
+},
+"X-Ankylosaurus": {
+"page": "Ankylosaurus",
+"regions": {
+"0": "Patterning",
+"1": "Spikes",
+"2": "Leg Plates",
+"3": "Spike Tips",
+"4": "Head and Back",
+"5": "Underside"
+}
+},
+"X-Archelon": {
+"page": "Archelon",
+"regions": {
+"0": "Main Patterning",
+"2": "Spots",
+"4": "Underside",
+"5": "Secondary Patterning"
+}
+},
+"X-Concavenator": {
+"page": "Concavenator",
+"regions": {
+"0": "Body Highlights",
+"2": "UnderBelly/Fur",
+"5": "Main Body"
+}
+},
+"X-Cryolophosaurus": {
+"page": "Cryolophosaurus",
+"regions": {
+"0": "Crest",
+"1": "Underside Patterning",
+"2": "Main Patterning",
+"3": "Secondary Patterning",
+"4": "Face Patterning",
+"5": "Crest Stripe"
+}
+},
+"X-Deinosuchus": {
+"page": "Deinosuchus",
+"regions": {
+"2": "Stripes",
+"3": "Main Body",
+"4": "Under the Scales",
+"5": "Scale Patterning"
+}
+},
+"X-Helicoprion": {
+"page": "Helicoprion",
+"regions": {
+"0": "Stripes and Belly",
+"4": "Back and Fins"
+}
+},
+"X-Xiphactinus": {
+"page": "Xiphactinus",
+"regions": {
+"0": "Main Body",
+"1": "Base of the Fins",
+"2": "Top and Bottom Stripes",
+"3": "Edge of the Fins",
+"5": "Body Stripes"
+}
+},
+"Xeranox": {
+"page": "Xeranox",
+"regions": {
+"0": "Scale base",
+"1": "Wing underside",
+"2": "Wing topside",
+"3": "Wing pattern",
+"4": "Skin",
+"5": "Scale tips"
+}
+},
+"Yeti": {
+"page": "Santa's Big Helper",
+"regions": {
+"0": "Hair",
+"4": "Hair Patterning",
+"5": "Skin"
+}
+},
+"Yi Ling": {
+"page": "Yi Ling",
+"regions": {
+"0": "Body Main",
+"1": "Wings Main",
+"2": "",
+"3": "Wing Accents",
+"4": "Belly",
+"5": "Body Accent"
+}
+},
+"Yutyrannus": {
+"page": "Yutyrannus",
+"regions": {
+"0": "Main Body",
+"1": "Facial Crest",
+"4": "Facial Highlights and Stripes",
+"5": "Hands and Feet"
+}
+},
+"Zuffin": {
+"page": "Zuffin",
+"regions": {
+"0": "Accent Body Color",
+"1": "Spike Striping and Wing Pattern",
+"2": "Scutes",
+"3": "Spikes and Wings",
+"4": "Underside",
+"5": "Body"
+}
+}
+}

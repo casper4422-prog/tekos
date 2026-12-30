@@ -1,0 +1,6024 @@
+{
+"Abominable Snowman": {
+"breedable": "No",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Abominable Snowman"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": null
+},
+"Abyssalus": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Abyssalus"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Achatina": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Sweet Vegetable Cake"
+],
+"for": [
+"Achatina",
+"Aberrant Achatina"
+],
+"gather": {},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Passive"
+},
+"Acrocanthosaurus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Acrocanthosaurus Egg",
+"eggRange": "43 - 44 °C / 109 - 111 °F Egg Incubator : 44 °C / 111 °F",
+"food": [],
+"for": [
+"Acrocanthosaurus",
+"S-Acrocanthosaurus",
+"X-Acrocanthosaurus"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Allosaurus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Allosaurus Egg",
+"eggRange": "26 - 32 °C / 79 - 90 °F Egg Incubator : 29 °C / 84 °F",
+"food": [
+"Superior Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Allosaurus",
+"S-Allosaurus",
+"R-Allosaurus",
+"X-Allosaurus"
+],
+"gather": {
+"Chitin or Keratin": 3,
+"Hide": 4,
+"Raw Meat": 5,
+"Raw Prime Meat": 5
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Alpha Basilisk": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Basilisk"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Alpha Blood Crystal Wyvern": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Blood Crystal Wyvern"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Alpha Carnotaurus": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Carnotaurus",
+"Astral Carnotaurus"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Alpha Deathworm": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Deathworm"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Extremely Territorial"
+},
+"Alpha Fire Wyvern": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Fire Wyvern",
+"Bone Fire Wyvern"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Alpha Hulking Revenant": {
+"breedable": "No",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Hulking Revenant"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Alpha Ice Wyvern": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Ice Wyvern"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Alpha Karkinos": {
+"breedable": "No",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Karkinos"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Alpha Leedsichthys": {
+"breedable": "No",
+"diet": "Piscivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Leedsichthys"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Defensive"
+},
+"Alpha Lightning Wyvern": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Lightning Wyvern"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Alpha Megalodon": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Megalodon",
+"Astral Megalodon"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Alpha Mosasaur": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Mosasaur"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Alpha Ossidon": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Ossidon"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Territorial"
+},
+"Alpha Palaeoctopus": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Palaeoctopus"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": null
+},
+"Alpha Poison Wyvern": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Poison Wyvern"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Alpha Raptor": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Raptor",
+"Astral Raptor"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Alpha Surface Reaper King": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Surface Reaper King"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Alpha T-Rex": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha T-Rex",
+"Astral Rex"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Alpha Tusoteuthis": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha Tusoteuthis",
+"Astral Tusoteuthis"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Alpha X-Triceratops": {
+"breedable": "No",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Alpha X-Triceratops"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Amargasaurus": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Amargasaurus Egg",
+"eggRange": "26 - 29 °C / 79 - 84 °F Incubator : 28 °C / 82 °F",
+"food": [],
+"for": [
+"Amargasaurus"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Extremely Aggressive"
+},
+"Ammonite": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Ammonite"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Passive"
+},
+"Andrewsarchus": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Andrewsarchus",
+"S-Andrewsarchus"
+],
+"gather": {},
+"gestation": true,
+"method": "Passive",
+"temperament": "Opportunistic"
+},
+"Anglerfish": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Angler Egg",
+"eggRange": "-75 - 75 °C / -103 - 167 °F Egg Incubator : 0 °C / 32 °F",
+"food": [
+"Regular Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Anglerfish",
+"Aberrant Anglerfish",
+"Anglerfish Ghost"
+],
+"gather": {
+"Raw Meat": 3,
+"Silica Pearls": 5
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Opportunistic"
+},
+"Ankylosaurus": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Ankylo Egg",
+"eggRange": "16 - 20 °C / 61 - 68 °F Egg Incubator : 18 °C / 64 °F",
+"food": [
+"Regular Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Ankylosaurus",
+"Aberrant Ankylosaurus",
+"S-Ankylo",
+"X-Ankylosaurus",
+"Ankylosaurus Ghost"
+],
+"gather": {
+"Berries": 4,
+"Cactus Sap": 4,
+"Crystal": 5,
+"Element Shard": 4,
+"Flint": 5,
+"Metal": 5,
+"Mutagel": 3,
+"Obsidian": 4,
+"Oil": 4,
+"Rare Flower": 5,
+"Rare Mushroom": 5,
+"Silicate": 3,
+"Stone": 3,
+"Sulfur": 4,
+"Thatch": 3,
+"Wood": 2
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Docile"
+},
+"Araneo": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Araneo Egg",
+"eggRange": "4 - 12 °C / 39 - 54 °F Egg Incubator : 8 °C / 46 °F",
+"food": [
+"Spoiled Meat",
+"Raw Meat",
+"Raw Fish Meat"
+],
+"for": [
+"Araneo",
+"Aberrant Araneo",
+"S-Araneo"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Archaeopteryx": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Archaeopteryx Egg",
+"eggRange": "16 - 20 °C / 61 - 68 °F Egg Incubator : 18 °C / 64 °F",
+"food": [
+"Simple Kibble",
+"Chitin"
+],
+"for": [
+"Archaeopteryx"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Fearful"
+},
+"Archelon": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": "26 - 29 °C / 79 - 84 °F Egg Incubator : 28 °C / 82 °F",
+"food": [],
+"for": [
+"Archelon",
+"X-Archelon"
+],
+"gather": {
+"Bio Toxin": 0
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Docile"
+},
+"Argentavis": {
+"breedable": "Yes",
+"diet": "Carrion feeder",
+"egg": "Argentavis Egg",
+"eggRange": "12 - 13.5 °C / 54 - 56 °F Egg Incubator : 13 °C / 55 °F",
+"food": [
+"Superior Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Argentavis",
+"X-Argentavis",
+"S-Argentavis",
+"Astral Argentavis",
+"Argentavis Ghost"
+],
+"gather": {
+"Chitin": 3,
+"Hide": 3,
+"Keratin": 3,
+"Organic Polymer": 1,
+"Pelt": 3,
+"Raw Meat": 4,
+"Raw Prime Meat": 4
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Territorial"
+},
+"Armadoggo": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Armadoggo"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Curious"
+},
+"Arthropluera": {
+"breedable": "Yes",
+"diet": "Carrion feeder",
+"egg": "Arthropluera Egg",
+"eggRange": "18 - 22 °C / 64 - 72 °F Egg Incubator : 20 °C / 68 °F",
+"food": [
+"Broth of Enlightenment",
+"Spoiled Meat",
+"Raw Meat",
+"Raw Fish Meat"
+],
+"for": [
+"Arthropluera",
+"Aberrant Arthropluera",
+"Lightning Arthropluera",
+"Corrupted Arthropluera"
+],
+"gather": {
+"Raw Meat": 2
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Astrocetus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Astrocetus"
+],
+"gather": {
+"Raw Meat": 2,
+"Raw Prime Meat": 2
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Territorial"
+},
+"Astrodelphis": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Astrodelphis"
+],
+"gather": {},
+"gestation": true,
+"method": "Passive",
+"temperament": "Curious"
+},
+"Attack Drone": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Attack Drone"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": null
+},
+"Aureliax": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Aureliax Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Aureliax"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Neutral"
+},
+"Baryonyx": {
+"breedable": "Yes",
+"diet": "Piscivore",
+"egg": "Baryonyx Egg",
+"eggRange": "29 - 35 °C / 84 - 95 °F Egg Incubator : 32 °C / 90 °F",
+"food": [
+"Regular Kibble",
+"Raw Prime Fish Meat",
+"Cooked Prime Fish Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Baryonyx",
+"Aberrant Baryonyx"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Territorial"
+},
+"Basilisk": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Basilisk Egg",
+"eggRange": "32 - 38 °C / 90 - 100 °F Egg Incubator : 35 °C / 95 °F",
+"food": [
+"Fertilized Rock Drake Egg",
+"Fertilized Magmasaur Egg",
+"Fertilized Voidwyrm Egg",
+"Fertilized Wyvern Egg"
+],
+"for": [
+"Basilisk",
+"Basilisk Ghost"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Basilosaurus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Exceptional Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Basilosaurus",
+"S-Basilosaurus",
+"X-Basilosaurus"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": true,
+"method": "Passive",
+"temperament": "Passive"
+},
+"Beelzebufo": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Beelzebufo Egg",
+"eggRange": "0 - 50 °C / 32 - 122 °F Egg Incubator : 25 °C / 77 °F",
+"food": [
+"Regular Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Beelzebufo",
+"Aberrant Beelzebufo"
+],
+"gather": {
+"Cementing Paste": 5,
+"Chitin": 4,
+"Hide": 2
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Languorous"
+},
+"Beyla": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Beyla"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Bison": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Bison"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Territorial"
+},
+"Bloodstalker": {
+"breedable": "Yes",
+"diet": "Sanguinivore",
+"egg": "Bloodstalker Egg",
+"eggRange": "27 - 30 °C / 81 - 86 °F Egg Incubator : 29 °C / 84 °F",
+"food": [],
+"for": [
+"Bloodstalker",
+"Bloodstalker Ghost"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Boaratos": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Boaratos",
+"Astral Boaratos"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Extremely Aggressive"
+},
+"Brontosaurus": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Bronto Egg",
+"eggRange": "28 - 31 °C / 82 - 88 °F Egg Incubator : 30 °C / 86 °F",
+"food": [
+"Exceptional Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Brontosaurus",
+"Skeletal Brontosaurus",
+"R-Brontosaurus",
+"Revenant Brontosaurus"
+],
+"gather": {
+"Berries": 5,
+"Plant Species X Seed": 5,
+"Thatch": 5,
+"Wood": 2
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Docile"
+},
+"Broodmother Lysrix": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Broodmother Lysrix"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Bulbdog": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Plant Species Z Seed",
+"Aquatic Mushroom",
+"Cooked Lamb Chop",
+"Cooked Prime Meat",
+"Raw Mutton",
+"Sweet Vegetable Cake",
+"Cooked Meat",
+"Raw Prime Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Fish Meat",
+"Raw Prime Fish Meat",
+"Raw Fish Meat",
+"Amarberry Seed",
+"Citronal Seed"
+],
+"for": [
+"Bulbdog",
+"Bulbdog Ghost"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": true,
+"method": "Passive",
+"temperament": "Passive"
+},
+"Bunny Oviraptor": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": "Bunny Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Bunny Oviraptor"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Skittish"
+},
+"Burrowbuck": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Burrowbuck",
+"Burrowbuck Ghost"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Skittish"
+},
+"Carbonemys": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Turtle Egg",
+"eggRange": "30 - 34 °C / 86 - 93 °F Egg Incubator : 32 °C / 90 °F",
+"food": [
+"Regular Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Carbonemys",
+"Aberrant Carbonemys",
+"R-Carbonemys"
+],
+"gather": {
+"Berries": 3,
+"Thatch": 3,
+"Wood": 2
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Defensive"
+},
+"Carcharodontosaurus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Carcharodontosaurus Egg",
+"eggRange": "37 - 39 °C / 99 - 102 °F Incubator : 38 °C / 100 °F",
+"food": [],
+"for": [
+"Carcharodontosaurus",
+"S-Carcharodontosaurus"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Extremely Aggressive"
+},
+"Carnotaurus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Carno Egg",
+"eggRange": "26 - 32 °C / 79 - 90 °F Egg Incubator : 29 °C / 84 °F",
+"food": [
+"Regular Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Carnotaurus",
+"Aberrant Carnotaurus",
+"Skeletal Carnotaurus",
+"R-Carnotaurus",
+"Lightning Carnotaurus",
+"Corrupted Carnotaurus",
+"Revenant Carnotaurus",
+"Lost Carnotaurus"
+],
+"gather": {
+"Chitin": 3,
+"Hide": 3,
+"Keratin": 3,
+"Pelt": 3,
+"Raw Meat": 5,
+"Raw Prime Meat": 5
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Castoroides": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Superior Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Castoroides",
+"S-Castoroides"
+],
+"gather": {
+"Berries": 3,
+"Thatch": 2,
+"Wood": 5
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Friendly"
+},
+"Cat": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Cat",
+"S-Cat",
+"Cat Ghost"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Cat"
+},
+"Ceratosaurus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Ceratosaurus Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Ceratosaurus",
+"S-Ceratosaurus",
+"Lost Ceratosaurus",
+"Ceratosaurus Ghost"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Extremely Aggressive"
+},
+"Cerberax": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Cerberax"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Chalicotherium": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Beer Jar"
+],
+"for": [
+"Chalicotherium",
+"Lightning Chalicotherium",
+"Corrupted Chalicotherium"
+],
+"gather": {
+"Berries": 5,
+"Thatch": 3,
+"Wood": 1
+},
+"gestation": true,
+"method": "Passive",
+"temperament": "Territorial"
+},
+"Cnidaria": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Aberrant Cnidaria",
+"Cnidaria"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Coelacanth": {
+"breedable": "No",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Coelacanth",
+"Aberrant Coelacanth"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Reactive"
+},
+"Colossus": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Colossus"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Compy": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Compy Egg",
+"eggRange": "24 - 32 °C / 75 - 90 °F Egg Incubator : 28 °C / 82 °F",
+"food": [
+"Raw Mutton",
+"Raw Prime Meat",
+"Raw Prime Fish Meat"
+],
+"for": [
+"Compy"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Curious"
+},
+"Concavenator": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Concavenator Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Concavenator",
+"Aberrant Concavenator",
+"X-Concavenator"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Territorial"
+},
+"Corrupted Master Controller": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Corrupted Master Controller"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Cosmo": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Cosmo"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Skittish"
+},
+"Cryolophosaurus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Cryolophosaurus Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Cryolophosaurus",
+"Lost Cryolophosaurus",
+"X-Cryolophosaurus"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Extremely Aggressive"
+},
+"Crystal Wyvern": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": [
+"Blood Crystal Wyvern Egg",
+"Ember Crystal Wyvern Egg",
+"Tropical Crystal Wyvern Egg"
+],
+"eggRange": "75 - 85 °C / 167 - 185 °F Egg Incubator : 80 °C / 176 °F",
+"food": [],
+"for": [
+"Crystal Wyvern",
+"Crystal Wyvern Ember",
+"Crystal Wyvern Tropical",
+"Crystal Wyvern Blood"
+],
+"gather": {
+"Cactus Sap": 5,
+"Thatch": 4,
+"Wood": 1
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Docile"
+},
+"Crystal Wyvern Queen": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Crystal Wyvern Queen"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Daeodon": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Superior Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Daeodon",
+"S-Daeodon",
+"R-Daeodon"
+],
+"gather": {},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Deathworm": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Deathworm",
+"Lightning Deathworm"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Extremely Territorial"
+},
+"Defense Unit": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Defense Unit"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": null
+},
+"Deinonychus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": [
+"Raptor Egg",
+"Deinonychus Egg"
+],
+"eggRange": "80 - 90 °C / 176 - 194 °F Egg Incubator : 85 °C / 185 °F",
+"food": [],
+"for": [
+"Deinonychus",
+"S-Deinonychus",
+"Deinonychus Ghost"
+],
+"gather": {
+"Raw Meat": 4
+},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Deinosuchus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Deinosuchus Egg",
+"eggRange": "30 - 34 °C / 86 - 93 °F Egg Incubator : 32 °C / 90 °F",
+"food": [],
+"for": [
+"Deinosuchus",
+"S-Deinosuchus",
+"Astral Deinosuchus",
+"X-Deinosuchus"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Deinotherium": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Deinotherium"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Territorial"
+},
+"Desert Titan": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Desert Titan"
+],
+"gather": {
+"Corrupted Nodule": 0,
+"Raw Meat": 0,
+"Raw Prime Meat": 0
+},
+"gestation": false,
+"method": null,
+"temperament": "Highly Aggressive"
+},
+"Desmodus": {
+"breedable": "Yes",
+"diet": "Sanguinivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Desmodus",
+"S-Desmodus",
+"Lost Desmodus"
+],
+"gather": {},
+"gestation": true,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Dilophosaur": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Dilo Egg",
+"eggRange": "28 - 32 °C / 82 - 90 °F Egg Incubator : 30 °C / 86 °F",
+"food": [
+"Basic Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Dilophosaur",
+"R-Dilophosaur",
+"Lightning Dilophosaur",
+"Corrupted Dilophosaur",
+"Revenant Dilophosaur"
+],
+"gather": {
+"Chitin": 2,
+"Hide": 2,
+"Keratin": 2,
+"Raw Fish Meat": 2,
+"Raw Meat": 3,
+"Raw Prime Fish Meat": 3,
+"Raw Prime Meat": 2
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Territorial"
+},
+"Dimetrodon": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Dimetrodon Egg",
+"eggRange": "30 - 34 °C / 86 - 93 °F Egg Incubator : 32 °C / 90 °F",
+"food": [
+"Regular Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Dimetrodon",
+"Aberrant Dimetrodon"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Reactive"
+},
+"Dimorphodon": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Dimorph Egg",
+"eggRange": "35 - 38 °C / 95 - 100 °F Egg Incubator : 37 °C / 99 °F",
+"food": [
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Dimorphodon",
+"Aberrant Dimorphodon",
+"Lightning Dimorphodon",
+"Corrupted Dimorphodon",
+"Revenant Dimorphodon"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Reactive"
+},
+"Dinopithecus": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Dinopithecus"
+],
+"gather": {},
+"gestation": true,
+"method": "Passive",
+"temperament": "Aggressive in large groups, Skittish in small groups"
+},
+"Dinopithecus King": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Dinopithecus King"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Diplocaulus": {
+"breedable": "Yes",
+"diet": "Piscivore",
+"egg": "Diplocaulus Egg",
+"eggRange": "0 - 50 °C / 32 - 122 °F Egg Incubator : 25 °C / 77 °F",
+"food": [
+"Simple Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Diplocaulus",
+"Aberrant Diplocaulus"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Skittish"
+},
+"Diplodocus": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Diplo Egg",
+"eggRange": "26 - 29 °C / 79 - 84 °F Egg Incubator : 28 °C / 82 °F",
+"food": [
+"Regular Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Diplodocus",
+"Aberrant Diplodocus"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout or Passive",
+"temperament": "Naive"
+},
+"Dire Bear": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Superior Kibble",
+"Giant Bee Honey",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Mejoberry",
+"Cooked Meat",
+"Berries",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Dire Bear",
+"Aberrant Dire Bear",
+"S-Dire Bear",
+"Spirit Dire Bear",
+"R-Dire Bear",
+"Lost Dire Bear",
+"Polar Bear",
+"Dire Polar Bear"
+],
+"gather": {
+"Berries": 3,
+"Chitin": 2,
+"Fiber": 5,
+"Hide": 3,
+"Organic Polymer": 5,
+"Raw Meat": 4,
+"Raw Prime Meat": 4
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Territorial"
+},
+"Direwolf": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Superior Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Direwolf",
+"Spirit Direwolf",
+"R-Direwolf",
+"Direwolf Ghost",
+"S-Direwolf",
+"Astral Direwolf",
+"Revenant Direwolf"
+],
+"gather": {
+"AnglerGel": 5,
+"Black Pearls": 2,
+"Chitin": 4,
+"Hide": 5,
+"Keratin": 4,
+"Leech Blood": 5,
+"Organic Polymer": 4,
+"Pelt": 5,
+"Raw Meat": 4,
+"Raw Mutton": 4,
+"Raw Prime Meat": 4,
+"Silica Pearls": 4
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Dodo": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Dodo Egg",
+"eggRange": "22 - 30 °C / 72 - 86 °F Egg Incubator : 26 °C / 79 °F",
+"food": [
+"Basic Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Dodo",
+"Aberrant Dodo",
+"Party Dodo",
+"Zomdodo",
+"Bunny Dodo"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Oblivious"
+},
+"Dodo Wyvern": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Dodo Wyvern"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"DodoRex": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"DodoRex"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Doedicurus": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Regular Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Doedicurus",
+"Aberrant Doedicurus",
+"S-Doedicurus"
+],
+"gather": {
+"Cactus Sap": 3,
+"Flint": 3,
+"Sand": 5,
+"Silicate": 0,
+"Stone": 5,
+"Thatch": 4,
+"Wood": 1
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Docile"
+},
+"Dragon": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Dragon"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Drakeling": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": [
+"Autumn Drakeling Egg",
+"Spring Drakeling Egg",
+"Summer Drakeling Egg",
+"Winter Drakeling Egg"
+],
+"eggRange": null,
+"food": [],
+"for": [
+"Spring Drakeling",
+"Winter Drakeling",
+"Autumn Drakeling",
+"Drakeling",
+"Autumn Drakeling Ghost",
+"Spring Drakeling Ghost",
+"Summer Drakeling Ghost",
+"Winter Drakeling Ghost"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Curious"
+},
+"Drathorak": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Drathorak"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Dreadmare": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Dreadmare",
+"S-Dreadmare"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Reactive"
+},
+"Dreadnoughtus": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Dreadnoughtus Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Dreadnoughtus"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Territorial"
+},
+"Dung Beetle": {
+"breedable": "No",
+"diet": "Coprophagic",
+"egg": null,
+"eggRange": null,
+"food": [
+"Large Animal Feces",
+"Medium Animal Feces",
+"Spoiled Meat",
+"Small Animal Feces",
+"Human Feces",
+"Raw Meat",
+"Raw Fish Meat"
+],
+"for": [
+"Dung Beetle",
+"Aberrant Dung Beetle"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Neutral"
+},
+"Dunkleosteus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Superior Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Dunkleosteus",
+"X-Dunkleosteus",
+"S-Dunkleosteus"
+],
+"gather": {
+"Black Pearl": 3,
+"Crystal": 5,
+"Metal": 4,
+"Oil": 5,
+"Stone": 4,
+"Wood": 5
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Territorial"
+},
+"Elderclaw": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": "Elderclaw Seed",
+"eggRange": null,
+"food": [],
+"for": [
+"Elderclaw"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Docile"
+},
+"Electrophorus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Eel Egg",
+"eggRange": "0 - 50 °C / 32 - 122 °F Egg Incubator : 25 °C / 77 °F",
+"food": [
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Bio Toxin",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Electrophorus",
+"Aberrant Electrophorus"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Extremely Territorial"
+},
+"Enforcer": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Enforcer"
+],
+"gather": {
+"Chitin": 0,
+"Electronics": 0,
+"Element Dust": 0,
+"Hide": 0,
+"Keratin": 0,
+"Oil": 0,
+"Raw Meat": 0,
+"Scrap Metal": 0
+},
+"gestation": false,
+"method": null,
+"temperament": "Reactive"
+},
+"Enigmasaur": {
+"breedable": "Yes",
+"diet": "Insectivore",
+"egg": [
+"File:Enigmasaur Egg.png",
+"Enigmasaur Egg"
+],
+"eggRange": null,
+"food": [],
+"for": [
+"Enigmasaur"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Evasive"
+},
+"Enraged Corrupted Rex": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Enraged Lightning Rex",
+"Enraged Corrupted Rex"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Highly Aggressive"
+},
+"Enraged Triceratops": {
+"breedable": "No",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Enraged Lightning Triceratops",
+"Enraged Corrupted Triceratops"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Highly Aggressive"
+},
+"Equus": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Simple Kibble",
+"Rockarrot",
+"Crops",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Sweet Vegetable Cake",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Equus",
+"Aberrant Equus",
+"R-Equus"
+],
+"gather": {},
+"gestation": true,
+"method": "Passive",
+"temperament": "Loyal"
+},
+"Eurypterid": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Eurypterid"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Exo-Mek": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Exo-mek"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": null
+},
+"Fasolasuchus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Fasolasuchus Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Fasolasuchus",
+"Aberrant Fasolasuchus",
+"S-Fasolasuchus"
+],
+"gather": {
+"Flint": 5,
+"Hide": 4,
+"Raw Meat": 4
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Featherlight": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": "Featherlight Egg",
+"eggRange": "29 - 32 °C / 84 - 90 °F Egg Incubator : 31 °C / 88 °F",
+"food": [
+"Plant Species Z Seed",
+"Auric Mushroom",
+"Amarberry Seed",
+"Citronal Seed"
+],
+"for": [
+"Featherlight"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Passive"
+},
+"Fenrir": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Fenrir",
+"S-Fenrir"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": null
+},
+"Fenrisúlfr": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Fenrisulfr"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Ferox": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Ferox"
+],
+"gather": {
+"Hide": 3,
+"Pelt": 3,
+"Raw Meat": 3
+},
+"gestation": true,
+"method": "Passive",
+"temperament": "Reactive"
+},
+"Fjordhawk": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Fjordhawk Egg",
+"eggRange": "29 - 32 °C / 84 - 90 °F Incubator : 31 °C / 88 °F",
+"food": [],
+"for": [
+"Fjordhawk"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Calculating"
+},
+"Flovis": {
+"breedable": "No",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Flovis"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Skittish"
+},
+"Forest Titan": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Forest Titan"
+],
+"gather": {
+"Corrupted Nodule": 0
+},
+"gestation": false,
+"method": null,
+"temperament": "Highly Aggressive"
+},
+"Gacha": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Gacha"
+],
+"gather": {
+"Blue Crystalized Sap": 1,
+"Corrupted Nodule": 3,
+"Fiber": 5,
+"Flint": 5,
+"Fungal Wood": 5,
+"Metal": 5,
+"Raw Meat": 5,
+"Raw Prime Meat": 5,
+"Red Crystalized Sap": 5,
+"Stone": 5,
+"Thatch": 5,
+"Wood": 5
+},
+"gestation": true,
+"method": "Passive",
+"temperament": "Docile"
+},
+"GachaClaus": {
+"breedable": "No",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"GachaClaus"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Docile"
+},
+"Gallimimus": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Gallimimus Egg",
+"eggRange": "24 - 28 °C / 75 - 82 °F Egg Incubator : 26 °C / 79 °F",
+"food": [
+"Simple Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Gallimimus"
+],
+"gather": {
+"Berries": 2,
+"Thatch": 2
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Skittish"
+},
+"Gargantar": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": "Gargantar Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Gargantar",
+"S-Gargantar",
+"Gargantar Ghost"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Neutral"
+},
+"Gasbags": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Superior Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Gasbags",
+"R-Gasbags"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Docile"
+},
+"Giant Bee": {
+"breedable": "No",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Simple Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Rare Flower",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Giant Bee",
+"S-Queen Bee"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Territorial"
+},
+"Gigadesmodus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Gigadesmodus Egg Sac",
+"eggRange": null,
+"food": [],
+"for": [
+"Gigadesmodus"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Giganotosaurus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": [
+"Giganotosaurus Egg",
+"Tek Giganotosaurus Egg"
+],
+"eggRange": "43 - 44 °C / 109 - 111 °F Egg Incubator : 44 °C / 111 °F",
+"food": [
+"Exceptional Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Giganotosaurus",
+"Tek Giganotosaurus",
+"Skeletal Giganotosaurus",
+"R-Giganotosaurus",
+"Experimental Giganotosaurus",
+"Lightning Giganotosaurus",
+"S-Giganotosaurus",
+"Corrupted Giganotosaurus"
+],
+"gather": {
+"Chitin": 3,
+"Fungal Wood": 4,
+"Hide": 4,
+"Keratin": 3,
+"Raw Fish Meat": 4,
+"Raw Meat": 5,
+"Raw Prime Meat": 5
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Extremely Aggressive"
+},
+"Gigantopithecus": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Regular Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Gigantopithecus",
+"Aberrant Gigantopithecus"
+],
+"gather": {
+"Berries": 4,
+"Fiber": 5,
+"Thatch": 3,
+"Wood": 2
+},
+"gestation": true,
+"method": "Passive",
+"temperament": "Territorial"
+},
+"Gigantoraptor": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": "Gigantoraptor Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Aberrant Gigantoraptor",
+"Gigantoraptor",
+"Gigantoraptor Ghost"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Territorial"
+},
+"Gloon": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": "Gloon Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Gloon"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Glowtail": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": "Glowtail Egg",
+"eggRange": "30 - 34 °C / 86 - 93 °F Egg Incubator : 32 °C / 90 °F",
+"food": [
+"Plant Species Z Seed",
+"Ascerbic Mushroom",
+"Amarberry Seed",
+"Citronal Seed"
+],
+"for": [
+"Glowtail"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Passive"
+},
+"Grand Tortugar": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": "Grand Tortugar Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Grand Tortugar"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Grendel": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Grendel"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Griffin": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Griffin Egg",
+"eggRange": null,
+"food": [
+"Extraordinary Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Griffin",
+"S-Griffin"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Hati and Sköll": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Hati and Sköll"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Helicoprion": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Helicoprion Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Helicoprion",
+"S-Helicoprion",
+"X-Helicoprion"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Docile"
+},
+"Hesperornis": {
+"breedable": "Yes",
+"diet": "Piscivore",
+"egg": [
+"Hesperornis Egg",
+"Golden Hesperornis Egg"
+],
+"eggRange": "22 - 30 °C / 72 - 86 °F Egg Incubator : 26 °C / 79 °F",
+"food": [],
+"for": [
+"Hesperornis",
+"S-Hesperornis"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Flippant"
+},
+"Hyaenodon": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Hyaenodon"
+],
+"gather": {},
+"gestation": true,
+"method": "Passive",
+"temperament": "Opportunistic"
+},
+"Hydraskos": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Hydraskos"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Ice Titan": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Ice Titan"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": false,
+"method": null,
+"temperament": "Highly Aggressive"
+},
+"Iceworm Male": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Iceworm Male"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Extremely Territorial"
+},
+"Iceworm Queen": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Iceworm Queen"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Extremely Territorial"
+},
+"Ichthyornis": {
+"breedable": "Yes",
+"diet": "Piscivore",
+"egg": "Ichthyornis Egg",
+"eggRange": "29 - 32 °C / 84 - 90 °F Egg Incubator : 31 °C / 88 °F",
+"food": [
+"Regular Kibble",
+"Raw Prime Fish Meat",
+"Cooked Prime Fish Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Ichthyornis"
+],
+"gather": {
+"Raw Fish Meat": 4,
+"Raw Meat": 4,
+"Raw Prime Fish Meat": 5,
+"Raw Prime Meat": 5
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Ichthyosaurus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Simple Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Ichthyosaurus",
+"X-Ichthyosaurus"
+],
+"gather": {},
+"gestation": true,
+"method": "Passive",
+"temperament": "Curious"
+},
+"Iguanodon": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Iguanodon Egg",
+"eggRange": "24 - 28 °C / 75 - 82 °F Egg Incubator : 26 °C / 79 °F",
+"food": [
+"Simple Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries",
+"Sweet Vegetable Cake"
+],
+"for": [
+"Aberrant Iguanodon",
+"Iguanodon",
+"Revenant Iguanodon"
+],
+"gather": {
+"Berries": 3,
+"Bio Toxin": 5,
+"Thatch": 3,
+"Wood": 2
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Reactive"
+},
+"Insect Swarm": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Insect Swarm"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Jerboa": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Plant Species Y Seed",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Jerboa",
+"Skeletal Jerboa"
+],
+"gather": {},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Cowardly"
+},
+"Jerboa Elf": {
+"breedable": "No",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Jerboa Elf"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": null
+},
+"Jug Bug": {
+"breedable": "No",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Jug Bug"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Passive"
+},
+"Kairuku": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Kairuku Egg",
+"eggRange": "22 - 30 °C / 72 - 86 °F Egg Incubator : 26 °C / 79 °F",
+"food": [
+"Basic Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Kairuku"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Friendly"
+},
+"Kaprosuchus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Kaprosuchus Egg",
+"eggRange": "29 - 35 °C / 84 - 95 °F Egg Incubator : 32 °C / 90 °F",
+"food": [
+"Regular Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Kaprosuchus"
+],
+"gather": {
+"Hide": 1,
+"Raw Fish Meat": 3,
+"Raw Meat": 1
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Patient"
+},
+"Karkinos": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Exceptional Kibble",
+"Spoiled Meat",
+"Raw Meat",
+"Raw Fish Meat"
+],
+"for": [
+"Karkinos"
+],
+"gather": {
+"Chitin": 3,
+"Hide": 4,
+"Keratin": 3,
+"Pelt": 3,
+"Raw Fish Meat": 4,
+"Raw Meat": 3,
+"Raw Prime Fish Meat": 3,
+"Raw Prime Meat": 3
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Kentrosaurus": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Kentro Egg",
+"eggRange": "24 - 30 °C / 75 - 86 °F Egg Incubator : 27 °C / 81 °F",
+"food": [
+"Regular Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Sweet Vegetable Cake",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Kentrosaurus"
+],
+"gather": {
+"Raw Meat": 3
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Short-Tempered"
+},
+"Khoron": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Khoron Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Khoron",
+"S-Khoron"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Extremely Territorial"
+},
+"King Titan": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"King Titan"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Highly Aggressive"
+},
+"Kirayli": {
+"breedable": "No",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Kirayli"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Territorial"
+},
+"Kroaratos": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Kroaratos"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Lamprey": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Lamprey"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Lava Elemental": {
+"breedable": "No",
+"diet": "Minerals",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Lava Elemental"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Extremely Territorial"
+},
+"Leech": {
+"breedable": "No",
+"diet": "Sanguinivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Leech",
+"Diseased Leech"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Leedsichthys": {
+"breedable": "No",
+"diet": "Piscivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Leedsichthys"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Defensive"
+},
+"Light Bug": {
+"breedable": "No",
+"diet": "Unknown",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Light Bug"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": false,
+"method": null,
+"temperament": "Passive"
+},
+"Liopleurodon": {
+"breedable": "No",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Giant Bee Honey"
+],
+"for": [
+"Liopleurodon"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Elusive"
+},
+"Lost King": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Lost King"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Lost Queen": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Lost Queen"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Love Bug": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Love Bug"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Lumina": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Lumina Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Lumina",
+"S-Lumina"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Neutral"
+},
+"Lymantria": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Moth Egg",
+"eggRange": "35 - 38 °C / 95 - 100 °F Egg Incubator : 37 °C / 99 °F",
+"food": [
+"Regular Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Lymantria"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Evasive"
+},
+"Lystrosaurus": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Lystro Egg",
+"eggRange": "24 - 28 °C / 75 - 82 °F Egg Incubator : 26 °C / 79 °F",
+"food": [
+"Rare Flower",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Aberrant Lystrosaurus",
+"Lystrosaurus"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Loyal"
+},
+"Macrophage": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Macrophage"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": null
+},
+"Maeguana": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": "Maeguana Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Maeguana",
+"S-Maeguana"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Skittish"
+},
+"Maewing": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": [
+"Basic Maewing Egg",
+"Simple Maewing Egg",
+"Regular Maewing Egg",
+"Superior Maewing Egg",
+"Exceptional Maewing Egg",
+"Extraordinary Maewing Egg"
+],
+"eggRange": "22 - 26 °C / 72 - 79 °F Egg Incubator : 24 °C / 75 °F",
+"food": [],
+"for": [
+"Maewing",
+"S-Maewing"
+],
+"gather": {
+"Berries": 5,
+"Cactus Sap": 3,
+"Chitin": 1,
+"Fiber": 4,
+"Hide": 3,
+"Meat": 2,
+"Wood": 2
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Skittish"
+},
+"Magmasaur": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": "Magmasaur Egg",
+"eggRange": "90 - 110 °C / 194 - 230 °F Egg Incubator : 100 °C / 212 °F",
+"food": [],
+"for": [
+"Magmasaur",
+"S-Magmasaur"
+],
+"gather": {
+"Chitin": 3,
+"Hide": 3,
+"Meat": 3,
+"Metal": 5,
+"Mutagel": 5,
+"Obsidian": 4,
+"Raw Prime Meat": 4,
+"Stone": 5,
+"Thatch": 3,
+"Wood": 4
+},
+"gestation": false,
+"method": null,
+"temperament": "Territorial"
+},
+"Malwyn": {
+"breedable": "No",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Malwyn",
+"Revenant Malwyn",
+"Lost Malwyn"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Mammoth": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Superior Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Mammoth",
+"Astral Mammoth",
+"Revenant Mammoth",
+"S-Mammoth"
+],
+"gather": {
+"Berries": 4,
+"Rare Flower": 4,
+"Rare Mushroom": 5,
+"Thatch": 4,
+"Wood": 3
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Docile"
+},
+"Managarmr": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Exceptional Kibble",
+"Raw Mutton",
+"Raw Prime Meat",
+"Cooked Lamb Chop",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Managarmr",
+"S-Managarmr"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Manta": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"AnglerGel"
+],
+"for": [
+"Aberrant Manta",
+"Manta"
+],
+"gather": {},
+"gestation": true,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Manticore": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Manticore"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Mantis": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Mantis Egg",
+"eggRange": "35 - 38 °C / 95 - 100 °F Egg Incubator : 37 °C / 99 °F",
+"food": [],
+"for": [
+"Mantis",
+"S-Mantis",
+"Mantis Ghost"
+],
+"gather": {
+"Cactus Sap": 3,
+"Chitin": 3,
+"Crystal": 4,
+"Element Ore": 3,
+"Fiber": 3,
+"Flint": 5,
+"Hide": 4,
+"Keratin": 2,
+"Metal": 3,
+"Mutagel": 5,
+"Obsidian": 3,
+"Organic Polymer": 2,
+"Raw Meat": 4,
+"Raw Prime Meat": 2,
+"Raw Salt": 4,
+"Sand": 4,
+"Silicate": 4,
+"Silk": 2,
+"Stone": 4,
+"Sulfur": 4,
+"Thatch": 5,
+"Wood": 4
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Megachelon": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": "Megachelon Egg",
+"eggRange": "-75 - 75 °C / -103 - 167 °F Egg Incubator : 0 °C / 32 °F",
+"food": [],
+"for": [
+"Megachelon"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Docile"
+},
+"Megalania": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Megalania Egg",
+"eggRange": "29 - 35 °C / 84 - 95 °F Egg Incubator : 32 °C / 90 °F",
+"food": [
+"Extraordinary Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Aberrant Megalania",
+"Megalania"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Territorial"
+},
+"Megaloceros": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Simple Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Megaloceros"
+],
+"gather": {
+"Thatch": 4,
+"Wood": 1
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Skittish"
+},
+"Megalodon": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Superior Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Megalodon",
+"S-Megalodon",
+"X-Megalodon",
+"Megalodon Ghost"
+],
+"gather": {
+"AnglerGel": 3,
+"Black Pearl": 2,
+"Chitin": 3,
+"Raw Meat": 4,
+"Raw Prime Meat": 2
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Megalosaurus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Megalosaurus Egg",
+"eggRange": "26 - 32 °C / 79 - 90 °F Egg Incubator : 29 °C / 84 °F",
+"food": [
+"Superior Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Megalosaurus",
+"Aberrant Megalosaurus",
+"S-Megalosaurus"
+],
+"gather": {
+"Raw Meat": 3
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Nocturnally Aggressive"
+},
+"Meganeura": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Aberrant Meganeura",
+"Meganeura"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Reactive"
+},
+"Megapithecus": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Megapithecus"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Megaraptor": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Megaraptor Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Megaraptor",
+"S-Megaraptor",
+"Megaraptor Ghost"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Extremely Aggressive"
+},
+"Megatherium": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Superior Kibble",
+"Raw Mutton",
+"Giant Bee Honey",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Mejoberry",
+"Cooked Meat",
+"Berries",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Megatherium",
+"R-Megatherium",
+"Lost Megatherium"
+],
+"gather": {
+"Berries": 4,
+"Cactus Sap": 5,
+"Chitin": 5,
+"Fiber": 4,
+"Hide": 3,
+"Thatch": 5,
+"Wood": 2
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Neutral"
+},
+"Mek": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Mek"
+],
+"gather": {
+"Raw Meat": 0,
+"Tributes": 5
+},
+"gestation": false,
+"method": null,
+"temperament": null
+},
+"Mesopithecus": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Basic Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Mesopithecus"
+],
+"gather": {
+"Berries": 2
+},
+"gestation": true,
+"method": "Passive",
+"temperament": "Curious"
+},
+"Microraptor": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Microraptor Egg",
+"eggRange": "24 - 28 °C / 75 - 82 °F Egg Incubator : 26 °C / 79 °F",
+"food": [
+"Rare Flower",
+"Rare Mushroom",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Microraptor"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Minotarchos": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Minotarchos"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Minotaur": {
+"breedable": "No",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Cave Minotaur"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Moeder, Master of the Ocean": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Eel Minion",
+"Moeder"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Morellatops": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Morellatops Egg",
+"eggRange": "22 - 28 °C / 72 - 82 °F Egg Incubator : 25 °C / 77 °F",
+"food": [
+"Simple Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Morellatops"
+],
+"gather": {
+"Berries": 4,
+"Cactus Sap": 4,
+"Thatch": 3,
+"Wood": 1
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Defensive"
+},
+"Mosasaurus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Exceptional Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Mosasaurus",
+"S-Mosasaurus",
+"X-Mosasaurus"
+],
+"gather": {
+"Hide": 4,
+"Raw Meat": 5,
+"Raw Prime Meat": 5
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Moschops": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": "Moschops Egg",
+"eggRange": "16 - 20 °C / 61 - 68 °F Egg Incubator : 18 °C / 64 °F",
+"food": [],
+"for": [
+"Moschops",
+"Aberrant Moschops"
+],
+"gather": {
+"Berries": 3,
+"Fiber": 3,
+"Thatch": 4,
+"Wood": 2
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Cowardly"
+},
+"Nameless": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Nameless"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Nanuqo": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Nanuqo Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Nanuqo"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Natrix": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Natrix"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Neophyte": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Neophyte"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Noglin": {
+"breedable": "No",
+"diet": "Free Will",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Noglin"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Nunatak": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Nunatak"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Oasisaur": {
+"breedable": "No",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Oasisaur"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Friendly"
+},
+"Onyc": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Onyc"
+],
+"gather": {},
+"gestation": true,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Ossidon": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Ossidon",
+"S-Ossidon",
+"Revenant Ossidon",
+"Lost Ossidon"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Otter": {
+"breedable": "Yes",
+"diet": "Piscivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Aberrant Otter",
+"S-Otter",
+"Otter",
+"X-Otter",
+"Otter Ghost"
+],
+"gather": {
+"Black Pearls": 3,
+"Raw Fish Meat": 4,
+"Raw Prime Fish Meat": 3,
+"Silica Pearls": 4
+},
+"gestation": true,
+"method": "Passive",
+"temperament": "Friendly"
+},
+"Overseer": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Overseer"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Oviraptor": {
+"breedable": "Yes",
+"diet": "Ovivore",
+"egg": "Oviraptor Egg",
+"eggRange": "26 - 30 °C / 79 - 86 °F Egg Incubator : 28 °C / 82 °F",
+"food": [
+"Giganotosaurus Egg",
+"Quetzal Egg",
+"Rex Egg",
+"Spino Egg",
+"Bronto Egg",
+"Carno Egg",
+"Archaeopteryx Egg",
+"Ankylo Egg",
+"Oviraptor Egg",
+"Baryonyx Egg",
+"Pachyrhino Egg",
+"Allosaurus Egg",
+"Dimetrodon Egg",
+"Eggs"
+],
+"for": [
+"Aberrant Oviraptor",
+"Oviraptor"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Skittish"
+},
+"Ovis": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Sweet Vegetable Cake"
+],
+"for": [
+"Aberrant Ovis",
+"Ovis"
+],
+"gather": {},
+"gestation": true,
+"method": "Passive",
+"temperament": "Stupid"
+},
+"Pachy": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Pachy Egg",
+"eggRange": "24 - 28 °C / 75 - 82 °F Egg Incubator : 26 °C / 79 °F",
+"food": [
+"Simple Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Pachycephalosaurus"
+],
+"gather": {
+"Thatch": 2,
+"Wood": 1
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Docile"
+},
+"Pachyrhinosaurus": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Pachyrhino Egg",
+"eggRange": "22 - 28 °C / 72 - 82 °F Egg Incubator : 25 °C / 77 °F",
+"food": [
+"Bug Repellant",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Pachyrhinosaurus"
+],
+"gather": {
+"Berries": 4,
+"Fiber": 2,
+"Thatch": 3,
+"Wood": 3
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Evasive"
+},
+"Palaeoctopus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Palaeoctopus Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Palaeoctopus"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Patient"
+},
+"Paraceratherium": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Superior Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Aberrant Paraceratherium",
+"Paraceratherium",
+"X-Paraceratherium",
+"Lightning Paraceratherium",
+"Corrupted Paraceratherium"
+],
+"gather": {
+"Berries": 3,
+"Rare Flower": 2,
+"Rare Mushroom": 3,
+"Thatch": 3,
+"Wood": 2
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Docile"
+},
+"Parasaur": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": [
+"Parasaur Egg",
+"Tek Parasaur Egg"
+],
+"eggRange": "24 - 28 °C / 75 - 82 °F Egg Incubator : 26 °C / 79 °F",
+"food": [
+"Basic Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Tek Parasaur",
+"Aberrant Parasaur",
+"Parasaur",
+"X-Parasaur",
+"R-Parasaur",
+"Revenant Parasaur"
+],
+"gather": {
+"Berries": 2,
+"Seeds": 1,
+"Thatch": 2,
+"Wood": 1
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Skittish"
+},
+"Parrot": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": "Parrot Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Parrot"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Curious"
+},
+"Pegomastax": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Pegomastax Egg",
+"eggRange": "28 - 32 °C / 82 - 90 °F Egg Incubator : 30 °C / 86 °F",
+"food": [
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Pegomastax"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Pegomastax Grouch": {
+"breedable": "No",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Pegomastax Grouch"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": null
+},
+"Pelagornis": {
+"breedable": "Yes",
+"diet": "Piscivore",
+"egg": "Pelagornis Egg",
+"eggRange": "29 - 32 °C / 84 - 90 °F Egg Incubator : 31 °C / 88 °F",
+"food": [
+"Regular Kibble",
+"Raw Prime Fish Meat",
+"Cooked Prime Fish Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Pelagornis"
+],
+"gather": {
+"Hide": 1,
+"Organic Polymer": 5,
+"Raw Fish Meat": 5,
+"Raw Meat": 3
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Skittish"
+},
+"Phiomia": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Basic Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Phiomia"
+],
+"gather": {
+"Thatch": 3,
+"Wood": 2
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Skittish"
+},
+"Phoenix": {
+"breedable": "Yes",
+"diet": "Flame Eater",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Phoenix"
+],
+"gather": {
+"Cactus Sap": 4,
+"Chitin": 3,
+"Crystal": 3,
+"Flint": 4,
+"Hide": 3,
+"Keratin": 3,
+"Metal": 4,
+"Obsidian": 4,
+"Pelt": 4,
+"Raw Meat": 4,
+"Raw Prime Meat": 4,
+"Raw Salt": 5,
+"Sand": 5,
+"Stone": 3,
+"Sulfur": 5,
+"Thatch": 4,
+"Wood": 3
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Elusive"
+},
+"Piranha": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Aberrant Piranha",
+"Piranha"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Plesiosaur": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Superior Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"S-Plesiosaur",
+"Plesiosaur"
+],
+"gather": {},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Procoptodon": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Rare Mushroom",
+"Plant Species X Seed"
+],
+"for": [
+"Procoptodon",
+"R-Procoptodon"
+],
+"gather": {},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Reactive"
+},
+"Pteranodon": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Pteranodon Egg",
+"eggRange": "29 - 32 °C / 84 - 90 °F Egg Incubator : 31 °C / 88 °F",
+"food": [
+"Regular Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Pteranodon",
+"Lightning Pteranodon",
+"Corrupted Pteranodon",
+"Revenant Pteranodon"
+],
+"gather": {
+"Chitin": 3,
+"Hide": 2,
+"Keratin": 1,
+"Organic Polymer": 2,
+"Raw Meat": 3,
+"Raw Prime Meat": 1
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Skittish"
+},
+"Pulmonoscorpius": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Pulmonoscorpius Egg",
+"eggRange": "12 - 16 °C / 54 - 61 °F Egg Incubator : 14 °C / 57 °F",
+"food": [
+"Regular Kibble",
+"Spoiled Meat",
+"Raw Meat",
+"Raw Fish Meat"
+],
+"for": [
+"Aberrant Pulmonoscorpius",
+"Pulmonoscorpius",
+"Lost Pulmonoscorpius"
+],
+"gather": {
+"Chitin": 2,
+"Hide": 2,
+"Keratin": 2,
+"Leech Blood": 3,
+"Organic Polymer": 2,
+"Pelt": 2,
+"Raw Fish Meat": 3,
+"Raw Meat": 3,
+"Raw Prime Fish Meat": 3,
+"Raw Prime Meat": 2
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Pulmonoscorpius Monarch": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Pulmonoscorpius Monarch",
+"Astral Pulmonoscorpius Monarch"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Purlovia": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Regular Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Aberrant Purlovia",
+"Purlovia"
+],
+"gather": {
+"Raw Meat": 3,
+"Raw Prime Meat": 3
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Patient"
+},
+"Pyraxus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Pyraxus Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Pyraxus"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Pyromane": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Pyromane",
+"S-Pyromane"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Qilin": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Qilin Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Qilin",
+"S-Qilin"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Docile"
+},
+"Quetzal": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": [
+"Quetzal Egg",
+"Tek Quetzal Egg"
+],
+"eggRange": "5 - 6 °C / 41 - 43 °F Egg Incubator : 6 °C / 43 °F",
+"food": [
+"Exceptional Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Tek Quetzal",
+"Quetzal",
+"Skeletal Quetzal",
+"R-Quetzal"
+],
+"gather": {
+"Chitin": 3,
+"Hide": 3,
+"Keratin": 3,
+"Organic Polymer": 2,
+"Pelt": 2,
+"Raw Fish Meat": 3,
+"Raw Meat": 3,
+"Raw Prime Fish Meat": 3,
+"Raw Prime Meat": 3
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Skittish"
+},
+"Raptor": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Raptor Egg",
+"eggRange": "20 - 28 °C / 68 - 82 °F Egg Incubator : 24 °C / 75 °F",
+"food": [
+"Simple Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Tek Raptor",
+"Aberrant Raptor",
+"Raptor",
+"Skeletal Raptor",
+"X-Raptor",
+"Lightning Raptor",
+"Corrupted Raptor",
+"Revenant Raptor",
+"Lost Raptor"
+],
+"gather": {
+"Chitin": 3,
+"Hide": 3,
+"Keratin": 3,
+"Pelt": 3,
+"Raw Meat": 4,
+"Raw Prime Meat": 4
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Ravager": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Ravager"
+],
+"gather": {
+"Chitin": 3,
+"Hide": 3,
+"Keratin": 3,
+"Raw Meat": 4,
+"Raw Prime Meat": 3
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Reaper": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Reaper",
+"S-Reaper",
+"Surface Reaper King Ghost",
+"R-Reaper King",
+"R-Reaper Queen",
+"Lightning Reaper King",
+"Reaper Queen",
+"Surface Reaper King",
+"Corrupted Reaper King",
+"Subterranean Reaper King",
+"Elemental Reaper King",
+"S-Reaper Queen"
+],
+"gather": {
+"Raw Meat": 3
+},
+"gestation": true,
+"method": null,
+"temperament": "Aggressive"
+},
+"Reindeer": {
+"breedable": "No",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Reindeer"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": null
+},
+"Revenant": {
+"breedable": "No",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Revenant",
+"Bloated Revenant",
+"Hulking Revenant"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Rex": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": [
+"Rex Egg",
+"Tek Rex Egg"
+],
+"eggRange": "32 - 34 °C / 90 - 93 °F Egg Incubator : 33 °C / 91 °F",
+"food": [
+"Exceptional Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Tek Rex",
+"S-Rex",
+"Rex",
+"Rex Ghost",
+"Skeletal Rex",
+"X-Rex",
+"Lightning Infused Rex",
+"Corrupted Rex",
+"Revenant Rex",
+"Lost Rex"
+],
+"gather": {
+"Chitin": 3,
+"Hide": 3,
+"Keratin": 3,
+"Pelt": 3,
+"Raw Meat": 5,
+"Raw Prime Meat": 5
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Rhyniognatha": {
+"breedable": "No",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Rhyniognatha",
+"S-Rhyniognatha",
+"Rhyniognatha Drone"
+],
+"gather": {},
+"gestation": true,
+"method": null,
+"temperament": "Aggressive"
+},
+"Rock Drake": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Rock Drake Egg",
+"eggRange": "-90 - -80 °C / -130 - -112 °F Egg Incubator : -85 °C / -121 °F",
+"food": [],
+"for": [
+"Rock Drake",
+"S-Rock Drake",
+"Astral Rock Drake",
+"Lightning Rock Drake",
+"Corrupted Rock Drake"
+],
+"gather": {
+"Hide": 4,
+"Raw Meat": 4
+},
+"gestation": false,
+"method": null,
+"temperament": "Territorial"
+},
+"Rock Elemental": {
+"breedable": "No",
+"diet": "Minerals",
+"egg": null,
+"eggRange": null,
+"food": [
+"Extraordinary Kibble",
+"Sulfur",
+"Clay",
+"Stone"
+],
+"for": [
+"Rock Elemental",
+"Scrap Golem",
+"Chalk Golem",
+"Ice Golem",
+"Rubble Golem",
+"X-Rock Elemental"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Extremely Territorial"
+},
+"Rockwell": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Rockwell"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Rockwell Prime": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Rockwell Prime"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Roll Rat": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Giant Bee Honey"
+],
+"for": [
+"Roll Rat"
+],
+"gather": {
+"Berries": 1,
+"Thatch": 2,
+"Wood": 5
+},
+"gestation": true,
+"method": "Passive",
+"temperament": "Neutral"
+},
+"Sabertooth": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Regular Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Sabertooth",
+"X-Sabertooth",
+"Revenant Sabertooth",
+"Lost Sabertooth"
+],
+"gather": {
+"Chitin": 5,
+"Hide": 5,
+"Keratin": 5,
+"Leech Blood": 4,
+"Oil": 1,
+"Organic Polymer": 5,
+"Pelt": 4,
+"Raw Meat": 3,
+"Raw Prime Meat": 3
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Sabertooth Salmon": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Aberrant Salmon",
+"Sabertooth Salmon",
+"X-Sabertooth Salmon"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Evasive, Aggressive when attacked"
+},
+"Santa's Big Helper": {
+"breedable": "No",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Santa's Big Helper"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": null
+},
+"Sarco": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Sarco Egg",
+"eggRange": "30 - 34 °C / 86 - 93 °F Egg Incubator : 32 °C / 90 °F",
+"food": [
+"Regular Kibble",
+"Raw Prime Fish Meat",
+"Raw Mutton",
+"Raw Prime Meat",
+"Cooked Lamb Chop",
+"Cooked Prime Fish Meat",
+"Cooked Prime Meat",
+"Raw Fish Meat",
+"Raw Meat",
+"Cooked Fish Meat",
+"Cooked Meat"
+],
+"for": [
+"Sarcosuchus",
+"Aberrant Sarcosuchus"
+],
+"gather": {
+"Chitin": 2,
+"Hide": 3,
+"Keratin": 2,
+"Raw Meat": 3
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Patient"
+},
+"Scout": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Scout"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": false,
+"method": null,
+"temperament": null
+},
+"Seeker": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Seeker"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Shadowmane": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Shadowmane"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": true,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Shallocis": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Shallocis"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Shastasaurus": {
+"breedable": "Yes",
+"diet": "Piscivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Shastasaurus"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Curious"
+},
+"Shinehorn": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Plant Species Z Seed",
+"Aggeravic Mushroom",
+"Sweet Vegetable Cake",
+"Amarberry Seed",
+"Citronal Seed"
+],
+"for": [
+"Shinehorn",
+"S-Shinehorn"
+],
+"gather": {},
+"gestation": true,
+"method": "Passive",
+"temperament": "Passive"
+},
+"Silvanor": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Silvanor Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Silvanor"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Neutral"
+},
+"Sinomacrops": {
+"breedable": "Yes",
+"diet": "Insectivore",
+"egg": "Sinomacrops Egg",
+"eggRange": "38 - 40 °C / 100 - 104 °F Incubator : 39 °C / 102 °F",
+"food": [],
+"for": [
+"Sinomacrops"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Reactive"
+},
+"Skeleton": {
+"breedable": "No",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Skeleton Piercer",
+"Skeleton Snarer",
+"Skeleton Warden"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Snow Owl": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Snow Owl Egg",
+"eggRange": "12 - 13.5 °C / 54 - 56 °F Egg Incubator : 13 °C / 55 °F",
+"food": [
+"Superior Kibble",
+"Raw Mutton",
+"Raw Prime Meat",
+"Cooked Lamb Chop",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Snow Owl",
+"S-Snow Owl",
+"Snow Owl Ghost",
+"R-Snow Owl"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Solwyn": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Solwyn"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Spino": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Spino Egg",
+"eggRange": "30 - 32 °C / 86 - 90 °F Egg Incubator : 31 °C / 88 °F",
+"food": [
+"Exceptional Kibble",
+"Raw Prime Fish Meat",
+"Raw Mutton",
+"Raw Prime Meat",
+"Cooked Lamb Chop",
+"Cooked Prime Fish Meat",
+"Cooked Prime Meat",
+"Raw Fish Meat",
+"Raw Meat",
+"Cooked Fish Meat",
+"Cooked Meat"
+],
+"for": [
+"Spinosaurus",
+"Aberrant Spinosaurus",
+"S-Spinosaurus",
+"X-Spinosaurus"
+],
+"gather": {
+"Chitin": 3,
+"Hide": 3,
+"Keratin": 2,
+"Pelt": 3,
+"Raw Fish Meat": 5,
+"Raw Meat": 4,
+"Raw Prime Fish Meat": 5,
+"Raw Prime Meat": 4
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Territorial"
+},
+"Stegosaurus": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": [
+"Stego Egg",
+"Tek Stego Egg"
+],
+"eggRange": "22 - 28 °C / 72 - 82 °F Egg Incubator : 25 °C / 77 °F",
+"food": [
+"Regular Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Stegosaurus",
+"Tek Stegosaurus",
+"Aberrant Stegosaurus",
+"Skeletal Stegosaurus",
+"Lightning Stegosaurus",
+"Corrupted Stegosaurus",
+"Revenant Stegosaurus"
+],
+"gather": {
+"Berries": 4,
+"Thatch": 4,
+"Wood": 4
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Docile"
+},
+"Steinbjörn": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Steinbjörn"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Stone Construct": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Stone Juggernaut",
+"Stone Sentinel"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Territorial"
+},
+"Summoner": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Summoner",
+"Macro-Summoner"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": null
+},
+"Super Turkey": {
+"breedable": "No",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Super Turkey"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Docile"
+},
+"Tapejara": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Tapejara Egg",
+"eggRange": "29 - 32 °C / 84 - 90 °F Egg Incubator : 31 °C / 88 °F",
+"food": [
+"Superior Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Tapejara",
+"X-Tapejara"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Skittish"
+},
+"Tek Stryder": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Tek Stryder"
+],
+"gather": {
+"Berries": 3,
+"Thatch": 3,
+"Wood": 2
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Docile"
+},
+"Terror Bird": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Terror Bird Egg",
+"eggRange": "20 - 28 °C / 68 - 82 °F Egg Incubator : 24 °C / 75 °F",
+"food": [
+"Regular Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Terror Bird"
+],
+"gather": {
+"Chitin": 3,
+"Hide": 3,
+"Keratin": 2,
+"Raw Fish Meat": 3,
+"Raw Meat": 3,
+"Raw Prime Fish Meat": 3,
+"Raw Prime Meat": 3
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Thanatos": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Thanatos"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Highly Aggressive"
+},
+"Therizinosaur": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Therizino Egg",
+"eggRange": "26 - 32 °C / 79 - 90 °F Egg Incubator : 29 °C / 84 °F",
+"food": [
+"Exceptional Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Therizinosaur",
+"S-Therizinosaurus",
+"Revenant Therizinosaur",
+"Lost Therizinosaur",
+"Therizinosaur Ghost"
+],
+"gather": {
+"Berries": 4,
+"Black Pearl": 3,
+"Cactus Sap": 5,
+"Chitin": 5,
+"Crystal": 3,
+"Fiber": 5,
+"Hide": 5,
+"Keratin": 5,
+"Organic Polymer": 4,
+"Plant Species Y Seed": 5,
+"Rare Flower": 5,
+"Rare Mushroom": 5,
+"Raw Fish Meat": 3,
+"Raw Meat": 3,
+"Raw Prime Fish Meat": 3,
+"Raw Prime Meat": 3,
+"Sap": 3,
+"Silk": 5,
+"Thatch": 3,
+"Wood": 5
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Territorial"
+},
+"Thodes": {
+"breedable": "No",
+"diet": null,
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Thodes"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Thorny Dragon": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Thorny Dragon Egg",
+"eggRange": "22 - 28 °C / 72 - 82 °F Egg Incubator : 25 °C / 77 °F",
+"food": [
+"Regular Kibble",
+"Raw Mutton",
+"Raw Prime Meat",
+"Cooked Lamb Chop",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Thorny Dragon"
+],
+"gather": {
+"Thatch": 2,
+"Wood": 5
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Territorial"
+},
+"Thrall": {
+"breedable": "No",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Thrall",
+"Thrall Archer",
+"Thrall Marksman",
+"Thrall Deadeye",
+"Thrall Demolisher",
+"Thrall Enforcer",
+"Thrall Gunslinger",
+"Thrall Herald",
+"Thrall Marauder",
+"Thrall Piercer",
+"Thrall Scattershot",
+"Thrall Snarer",
+"Thrall Subjugator",
+"Thrall Warden",
+"Thrall Bounty Hunter",
+"Thrall Cavalry Commander",
+"Thrall Forgemaster"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Neutral to Extremely Aggressive"
+},
+"Thylacoleo": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Extraordinary Kibble",
+"Cooked Lamb Chop",
+"Raw Mutton",
+"Cooked Prime Meat",
+"Cooked Meat",
+"Raw Prime Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Fish Meat",
+"Raw Prime Fish Meat",
+"Raw Fish Meat"
+],
+"for": [
+"Thylacoleo",
+"S-Thylacoleo",
+"R-Thylacoleo",
+"Lost Thylacoleo"
+],
+"gather": {
+"Chitin": 4,
+"Hide": 5,
+"Keratin": 4,
+"Organic Polymer": 5,
+"Raw Meat": 4
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Tidepup": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Tidepup Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Tidepup",
+"Tidepup Ghost"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Curious"
+},
+"Titanoboa": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": "Titanboa Egg",
+"eggRange": null,
+"food": [
+"Fertilized Giganotosaurus Egg",
+"Fertilized Bronto Egg",
+"Fertilized Dimetrodon Egg",
+"Fertilized Allosaurus Egg",
+"Fertilized Camelsaurus Egg",
+"Fertilized Baryonyx Egg",
+"Fertilized Oviraptor Egg",
+"Fertilized Ankylo Egg",
+"Fertilized Archaeopteryx Egg"
+],
+"for": [
+"Titanoboa",
+"Aberrant Titanoboa"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Titanomyrma": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Titanomyrma"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Titanosaur": {
+"breedable": "No",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Titanosaur"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Docile"
+},
+"Triceratops": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": "Trike Egg",
+"eggRange": "22 - 28 °C / 72 - 82 °F Egg Incubator : 25 °C / 77 °F",
+"food": [
+"Simple Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Triceratops",
+"Tek Triceratops",
+"Aberrant Triceratops",
+"S-Triceratops",
+"Skeletal Triceratops",
+"X-Triceratops",
+"Corrupted Triceratops"
+],
+"gather": {
+"Berries": 5,
+"Cactus Sap": 4,
+"Rare Flower": 2,
+"Rare Mushroom": 1,
+"Thatch": 5,
+"Wood": 1
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Docile"
+},
+"Trilobite": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Aberrant Trilobite",
+"Trilobite"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Evasive"
+},
+"Troodon": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Troodon Egg",
+"eggRange": "28 - 32 °C / 82 - 90 °F Egg Incubator : 30 °C / 86 °F",
+"food": [],
+"for": [
+"Troodon",
+"Revenant Troodon"
+],
+"gather": {
+"Raw Meat": 3
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Nocturnally Aggressive"
+},
+"Tropeognathus": {
+"breedable": "Yes",
+"diet": "Piscivore",
+"egg": "Tropeognathus Egg",
+"eggRange": "29 - 32 °C / 84 - 90 °F Egg Incubator : 31 °C / 88 °F",
+"food": [],
+"for": [
+"Tropeognathus"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Neutral"
+},
+"Tusoteuthis": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Tusoteuthis Egg",
+"eggRange": "0 - 50 °C / 32 - 122 °F Egg Incubator : 25 °C / 77 °F",
+"food": [
+"50 Black Pearls",
+"30 Cooked Lamb Chop",
+"30 Cooked Prime Meat",
+"20 Raw Meat",
+"30 Cooked Prime Fish Meat",
+"30 Cooked Meat",
+"20 Raw Fish Meat",
+"30 Cooked Fish Meat"
+],
+"for": [
+"Tusoteuthis"
+],
+"gather": {
+"Raw Meat": 5
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Umbra": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Umbra Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Umbra",
+"S-Umbra"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Neutral"
+},
+"Unicorn": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Simple Kibble",
+"Rockarrot",
+"Crops",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Sweet Vegetable Cake",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"S-Unicorn",
+"Unicorn"
+],
+"gather": {},
+"gestation": true,
+"method": "Passive",
+"temperament": "Loyal"
+},
+"Veilwyn": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Veilwyn",
+"Revenant Veilwyn",
+"Veilwyn Ghost"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Skittish (Aggressive in Groups)"
+},
+"Velonasaur": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Velonasaur Egg",
+"eggRange": "28 - 32 °C / 82 - 90 °F Egg Incubator : 30 °C / 86 °F",
+"food": [
+"Regular Kibble",
+"Raw Mutton",
+"Raw Prime Meat",
+"Cooked Lamb Chop",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"Velonasaur",
+"S-Velonasaur",
+"R-Velonasaur"
+],
+"gather": {
+"Raw Meat": 0
+},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Territorial"
+},
+"Vitryon": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Vitryon Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Vitryon"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Voidwyrm": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Voidwyrm Egg",
+"eggRange": "80 - 90 °C / 176 - 194 °F Egg Incubator : 85 °C / 185 °F",
+"food": [],
+"for": [
+"Voidwyrm"
+],
+"gather": {
+"Cactus Sap": 5,
+"Thatch": 4,
+"Wood": 1
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Aggressive"
+},
+"Vulture": {
+"breedable": "Yes",
+"diet": "Carrion feeder",
+"egg": "Vulture Egg",
+"eggRange": "35 - 38 °C / 95 - 100 °F Egg Incubator : 37 °C / 99 °F",
+"food": [
+"Spoiled Meat",
+"Raw Meat",
+"Raw Fish Meat"
+],
+"for": [
+"Vulture"
+],
+"gather": {
+"Chitin": 0,
+"Hide": 0,
+"Keratin": 0,
+"Pelt": 0,
+"Raw Meat": 0,
+"Raw Mutton": 0,
+"Raw Prime Meat": 0,
+"Spoiled Meat": 0
+},
+"gestation": false,
+"method": "Passive",
+"temperament": "Docile"
+},
+"Woolly Rhino": {
+"breedable": "Yes",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [
+"Superior Kibble",
+"Fresh Barley",
+"Fresh Wheat",
+"Soybean",
+"Dried Wheat",
+"Mejoberry",
+"Berries"
+],
+"for": [
+"Woolly Rhino",
+"X-Woolly Rhino",
+"Lost Woolly Rhino"
+],
+"gather": {
+"Berries": 4,
+"Thatch": 4,
+"Wood": 1
+},
+"gestation": true,
+"method": "Knockout",
+"temperament": "Friendly"
+},
+"Wyvern": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": [
+"Fire Wyvern Egg",
+"Ice Wyvern Egg",
+"Lightning Wyvern Egg",
+"Poison Wyvern Egg"
+],
+"eggRange": "80 - 90 °C / 176 - 194 °F Egg Incubator : 85 °C / 185 °F",
+"food": [],
+"for": [
+"Fire Wyvern",
+"Lightning Wyvern",
+"Poison Wyvern",
+"Ice Wyvern",
+"S-Fire Wyvern",
+"S-Ice Wyvern",
+"S-Lightning Wyvern",
+"S-Poison Wyvern",
+"Forest Wyvern",
+"Lightning Fire Wyvern",
+"Corrupted Wyvern"
+],
+"gather": {
+"Cactus Sap": 5,
+"Thatch": 4,
+"Wood": 1
+},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Xeranox": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Xeranox Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Xeranox",
+"S-Xeranox"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Extremely Aggressive"
+},
+"Xiphactinus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Xiphactinus Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Xiphactinus",
+"X-Xiphactinus"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Frenzied"
+},
+"Yeti": {
+"breedable": "No",
+"diet": "Herbivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Yeti"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Yi Ling": {
+"breedable": "Yes",
+"diet": "Omnivore",
+"egg": "Yi Ling Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Yi Ling",
+"Yi Ling Ghost"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Extremely Aggressive"
+},
+"Yutyrannus": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Yutyrannus Egg",
+"eggRange": "32 - 34 °C / 90 - 93 °F Egg Incubator : 33 °C / 91 °F",
+"food": [
+"Extraordinary Kibble",
+"Raw Mutton",
+"Cooked Lamb Chop",
+"Raw Prime Meat",
+"Cooked Prime Meat",
+"Raw Prime Fish Meat",
+"Raw Meat",
+"Cooked Prime Fish Meat",
+"Cooked Meat",
+"Raw Fish Meat",
+"Cooked Fish Meat"
+],
+"for": [
+"X-Yutyrannus",
+"Yutyrannus",
+"S-Yutyrannus",
+"Revenant Yutyrannus",
+"Lost Yutyrannus"
+],
+"gather": {},
+"gestation": false,
+"method": "Knockout",
+"temperament": "Aggressive"
+},
+"Zombie Wyvern": {
+"breedable": "No",
+"diet": "Carnivore",
+"egg": null,
+"eggRange": null,
+"food": [],
+"for": [
+"Zombie Fire Wyvern",
+"Zombie Lightning Wyvern",
+"Zombie Poison Wyvern"
+],
+"gather": {},
+"gestation": false,
+"method": null,
+"temperament": "Aggressive"
+},
+"Zuffin": {
+"breedable": "Yes",
+"diet": "Carnivore",
+"egg": "Zuffin Egg",
+"eggRange": null,
+"food": [],
+"for": [
+"Zuffin",
+"S-Zuffin"
+],
+"gather": {},
+"gestation": false,
+"method": "Passive",
+"temperament": "Evasive"
+}
+}

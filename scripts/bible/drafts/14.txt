@@ -37,7 +37,7 @@ D: Feed it exceptional kibble by hand, and mind its friends. It keeps its rider 
 d @Our data: Tamed the same way and has the same abilities as the normal one
 w Variants: From the Ocean biome; glowing pattern
 
-# X-Concavenator | Passive
+# X-Concavenator | Passive, by stunning it and riding it
 W: It came up out of the hot ash as if it were surf. It had soot on its nose, and it looked extremely pleased.
 D: You may win it as you would the other sort: a charge beside its burrow, and then a dance in the air. Bring thicker boots.
 d @Our data: Tamed the same way and has the same abilities as the normal one
@@ -225,7 +225,7 @@ D: Superior kibble, and no saddle. They lead and follow as wolves do. They have 
 d @Our data: Tamed the same way and has the same abilities as the normal one
 w Variants: From Genesis Part 2; more damage and less health
 
-# R-Equus | Passive, Regular Kibble
+# R-Equus | Passive, Simple Kibble
 W: A pink horse looked at me across a meadow under a sky with a planet in it. I sat down on the grass. I needed to.
 D: Rockarrots, a quiet step, and a steady seat. It kicks harder than an ordinary horse and is not so hardy.
 d @Our data: Tamed the same way and has the same abilities as the normal one

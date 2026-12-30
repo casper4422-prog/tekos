@@ -47,7 +47,7 @@
   "batch": 9,
   "species": "Karkinos versatus",
   "time": "Unknown",
-  "diet": "Omnivore",
+  "diet": "Carnivore",
   "temperament": "Aggressive",
   "taming": "Knockout, Exceptional Kibble",
   "wild": "I had thought of crabs as something that happened to other, smaller creatures. The Karkinos is as tall as a Spinosaurus and often stands beside one. It lives about the water, any water, in numbers I did not care for, and it attacks all that walks on land. The claws can each hold a grown animal. I watched it pick up two at once, seem to compare them, and throw them both away. I have not eaten shellfish since. It seemed best not to give offense.",
@@ -365,9 +365,9 @@
   "time": null,
   "diet": "Omnivore",
   "temperament": "Territorial",
-  "taming": "Raised from a stolen egg, Ambergris",
+  "taming": "Raised from a stolen egg, Ambergris or Sulfur",
   "wild": "It climbed out of the lava, shook itself, and it was not hot at all. I was. The Magmasaur is a beast of the volcano, swimming about in molten rock as others do in a pond. Water it cannot abide. When it is threatened it glows brighter and brighter, and one should not wait to learn what for. It flings a ball of fire that breaks into burning pools. They guard their nests with their lives. My boots melted. I note this purely for the sake of science.",
-  "domesticated": "Do not think of taming a grown one. You must take an egg from the volcano, hatch it in fearsome heat, and feed the infant on ambergris, which comes from the moon. I did say that it was not simple. But then you may ride through lava in complete comfort, since its saddle protects you. It breaks stone for metal, carries metal at a quarter of the weight, and smelts it in its own belly. It is a miner, a cart, and a forge. It is a poor choice for a boat.",
+  "domesticated": "Do not think of taming a grown one. You must take an egg from the volcano, hatch it in fearsome heat, and feed the infant on ambergris, which comes from the moon, or on plain sulfur. I did say that it was not simple. But then you may ride through lava in complete comfort, since its saddle protects you. It breaks stone for metal, carries metal at a quarter of the weight, and smelts it in its own belly. It is a miner, a cart, and a forge. It is a poor choice for a boat.",
   "claims": [
    {
     "claim": "Loves lava and swims in it; dislikes water; charges up with heat",

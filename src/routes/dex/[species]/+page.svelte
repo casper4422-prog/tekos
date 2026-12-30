@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { babyFood, birthLine, colorLine, type Raising } from '$lib/raising';
 	import { loadSpeciesDb, loadWildDb } from '$lib/speciesDb';
 	import { onMount } from 'svelte';
 	import { page } from '$app/stores';
@@ -166,6 +167,10 @@
 		{@const variantNotes = Array.isArray(s.variantNotes) ? (s.variantNotes as string[]) : []}
 		{@const carriedBy = Array.isArray(s.carriedBy) ? (s.carriedBy as string[]) : []}
 		{@const canCarry = Array.isArray(s.canCarry) ? (s.canCarry as string[]) : []}
+		{@const raising = (s.raising && typeof s.raising === 'object') ? s.raising as Raising : null}
+		{@const tamingFoods = Array.isArray(s.tamingFoods) ? (s.tamingFoods as string[]) : []}
+		{@const gathers = Array.isArray(s.gathers) ? (s.gathers as string[]) : []}
+		{@const colors = colorLine(s.colorRegionNames, s.colorRegionsUsed)}
 		{@const maps = Array.isArray(s.spawnMaps) ? (s.spawnMaps as unknown[]) : []}
 
 		<div class="split">
@@ -285,6 +290,18 @@
 							<div class="cmp-identity wide">
 								<div class="cmp-species wrap">{dossier?.taming || String(s.tamingMethod)}</div>
 								{#if s.tamingNotes}<div class="cmp-nick dossier-text">{String(s.tamingNotes)}</div>{/if}
+								{#if tamingFoods.length > 1}<div class="cmp-nick dossier-text">Takes, best first: {tamingFoods.join(', ')}</div>{/if}
+							</div>
+						</div>
+					{/if}
+
+					{#if raising}
+						<div class="compact {catClass} dossier">
+							<span class="cmp-tier">Raising</span>
+							<div class="cmp-identity wide">
+								<div class="cmp-species wrap">{babyFood(raising)}</div>
+								{#if birthLine(raising)}<div class="cmp-nick dossier-text">{birthLine(raising)}</div>{/if}
+								{#if raising.note}<div class="cmp-nick dossier-text">{raising.note}</div>{/if}
 							</div>
 						</div>
 					{/if}
@@ -384,6 +401,25 @@
 										<div class="cmp-nick dossier-text">{canCarry.join(' · ')}</div>
 									</details>
 								{/if}
+							</div>
+						</div>
+					{/if}
+
+					{#if gathers.length}
+						<div class="compact {catClass}">
+							<span class="cmp-tier">Gathers</span>
+							<div class="cmp-identity">
+								<div class="cmp-species wrap">{gathers.join(' · ')}</div>
+							</div>
+						</div>
+					{/if}
+
+					{#if colors}
+						<div class="compact {catClass}">
+							<span class="cmp-tier">Colors</span>
+							<div class="cmp-identity">
+								<div class="cmp-species wrap">{colors}</div>
+								<div class="cmp-nick">Color regions</div>
 							</div>
 						</div>
 					{/if}
